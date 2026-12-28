@@ -1,0 +1,13 @@
+{"k": 7, "N": 6, "must_remove_more_than": 0, "verdict": "VERIFIED", "proof_bytes": 84, "cnf_sha256": "215666a5fd085fd04f19109be1b88f76d457f7989f96317511aa93adf2be009f"}
+{"k": 7, "N": 10, "must_remove_more_than": 1, "verdict": "VERIFIED", "proof_bytes": 565, "cnf_sha256": "328a3c04a5e0a04b61f3143695de319cc68e7f01671834e9560effd2c1d99315"}
+{"k": 7, "N": 11, "must_remove_more_than": 2, "verdict": "VERIFIED", "proof_bytes": 4169, "cnf_sha256": "8f0c56ccde3bad61e7e35483e969a729ca3c32c3ec95d13613c218e7b8b9571a"}
+{"k": 7, "N": 13, "must_remove_more_than": 3, "verdict": "VERIFIED", "proof_bytes": 13921, "cnf_sha256": "569a06da351372a18b2dd41bac9e6e4f273afe8801220365dba7b04314ee4556"}
+{"k": 7, "N": 14, "must_remove_more_than": 4, "verdict": "VERIFIED", "proof_bytes": 50770, "cnf_sha256": "916bd983f1ce5ff03966d354d418f88bd2270be6c89ca201dcc45c963cfe5166"}
+{"k": 7, "N": 16, "must_remove_more_than": 5, "verdict": "VERIFIED", "proof_bytes": 148364, "cnf_sha256": "7493b7a810cf434f29553ec7e7d3a354d0233d1f5e4ae138e356c0bdef429cd3"}
+{"k": 7, "N": 17, "must_remove_more_than": 6, "verdict": "VERIFIED", "proof_bytes": 666050, "cnf_sha256": "d6948ce1221adce945c3257ec0b67406faf036db4633bb87d370c889fb66c802"}
+{"k": 7, "N": 18, "must_remove_more_than": 7, "verdict": "VERIFIED", "proof_bytes": 2787175, "cnf_sha256": "422fb92cd816673bb0e046a78472e845d23582458fde777f08f0b28e9fa1774e"}
+{"k": 7, "N": 20, "must_remove_more_than": 8, "verdict": "VERIFIED", "proof_bytes": 3205345, "cnf_sha256": "0452ff8018e3ba333385a5aec1416340c217d1a5c3eb90e1fef9763472fcb458"}
+{"k": 7, "N": 21, "must_remove_more_than": 9, "verdict": "VERIFIED", "proof_bytes": 22154315, "cnf_sha256": "2a593fa8924b3a2dd3b98741ce9a51baf772afba1df569bc043aa1377165eda5"}
+{"k": 7, "N": 22, "must_remove_more_than": 10, "verdict": "VERIFIED", "proof_bytes": 90146102, "cnf_sha256": "923439bb02ae2c08fdcce4224a2ad067dd037932354545cde27aec7f742e0526"}
+{"k": 7, "N": 23, "must_remove_more_than": 11, "verdict": "VERIFIED", "proof_bytes": 315394466, "cnf_sha256": "8d57eb1af8655ff441221e4d75e5511b2bbb7e950938730e888183953468cac2"}
+{"k": 7, "N": 23, "proved": "g_7(23) <= 12", "claimed": 12, "accepted": true}

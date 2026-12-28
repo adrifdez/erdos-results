@@ -1,0 +1,23 @@
+k=8 N=1 r=0 g=2 mode=plain configurations=0 minimal=0 refuted_nodes=0 found_nodes=1 seconds=0.0 removed
+k=8 N=2 r=0 g=3 mode=plain configurations=0 minimal=0 refuted_nodes=0 found_nodes=1 seconds=0.0 removed
+k=8 N=3 r=0 g=4 mode=plain configurations=0 minimal=0 refuted_nodes=0 found_nodes=1 seconds=0.0 removed
+k=8 N=4 r=0 g=5 mode=plain configurations=0 minimal=0 refuted_nodes=0 found_nodes=1 seconds=0.0 removed
+k=8 N=5 r=0 g=6 mode=plain configurations=0 minimal=0 refuted_nodes=0 found_nodes=1 seconds=0.0 removed
+k=8 N=6 r=0 g=7 mode=plain configurations=0 minimal=0 refuted_nodes=0 found_nodes=1 seconds=0.0 removed
+k=8 N=7 r=1 g=7 mode=plain configurations=2 minimal=1 refuted_nodes=1 found_nodes=2 seconds=0.0 removed 1
+k=8 N=8 r=1 g=8 mode=plain configurations=13 minimal=2 refuted_nodes=1 found_nodes=2 seconds=0.0 removed 3
+k=8 N=9 r=1 g=9 mode=plain configurations=57 minimal=3 refuted_nodes=1 found_nodes=2 seconds=0.0 removed 5
+k=8 N=10 r=1 g=10 mode=plain configurations=228 minimal=26 refuted_nodes=1 found_nodes=2 seconds=0.0 removed 9
+k=8 N=11 r=1 g=11 mode=plain configurations=809 minimal=154 refuted_nodes=1 found_nodes=2 seconds=0.0 removed 11
+k=8 N=12 r=2 g=11 mode=plain configurations=2529 minimal=584 refuted_nodes=14 found_nodes=3 seconds=0.0 removed 1 13
+k=8 N=13 r=3 g=11 mode=plain configurations=6869 minimal=1763 refuted_nodes=108 found_nodes=4 seconds=0.0 removed 9 13 16
+k=8 N=14 r=3 g=12 mode=plain configurations=16382 minimal=4695 refuted_nodes=107 found_nodes=4 seconds=0.0 removed 11 13 18
+k=8 N=15 r=4 g=12 mode=plain configurations=35265 minimal=11519 refuted_nodes=836 found_nodes=5 seconds=0.1 removed 9 13 18 21
+k=8 N=16 r=4 g=13 mode=plain configurations=70111 minimal=26313 refuted_nodes=765 found_nodes=187 seconds=0.2 removed 11 13 20 21
+k=8 N=17 r=5 g=13 mode=plain configurations=130918 minimal=57015 refuted_nodes=4434 found_nodes=6 seconds=0.6 removed 11 12 13 20 23
+k=8 N=18 r=6 g=13 mode=plain configurations=232403 minimal=117081 refuted_nodes=23200 found_nodes=7 seconds=1.3 removed 5 11 13 20 23 27
+k=8 N=19 r=6 g=14 mode=plain configurations=395641 minimal=226302 refuted_nodes=19803 found_nodes=1299 seconds=2.6 removed 11 13 16 22 23 27
+k=8 N=20 r=7 g=14 mode=plain configurations=650102 minimal=413129 refuted_nodes=94965 found_nodes=8 seconds=6.0 removed 8 13 15 21 22 25 31
+k=8 N=21 r=8 g=14 mode=plain configurations=1036130 minimal=719963 refuted_nodes=447717 found_nodes=9 seconds=14.9 removed 10 13 17 18 22 25 27 33
+k=8 N=22 r=8 g=15 mode=plain configurations=1607949 minimal=1200425 refuted_nodes=353743 found_nodes=2439 seconds=27.2 removed 11 13 18 23 24 25 29 33
+k=8 N=23 r=9 g=15 mode=plain configurations=2437236 minimal=1926045 refuted_nodes=1556063 found_nodes=17035 seconds=84.2 removed 11 13 17 24 26 27 29 34 35

@@ -1,0 +1,4 @@
+refuted k=6 N=21 r=13 mode=window nodes=12090634 seconds=71.1
+k=6 N=21 r=14 g=8 mode=window configurations=257249 minimal=238711 refuted_nodes=12090634 found_nodes=22606 seconds=71.2 removed 7 9 12 16 17 18 20 23 25 28 29 30 31 35
+k=6 N=22 r=14 g=9 mode=window configurations=350551 minimal=328284 refuted_nodes=0 found_nodes=23127372 seconds=139.5 removed 4 6 8 10 12 14 16 20 22 24 26 30 32 36
+refuted k=6 N=23 r=14 mode=window nodes=16914385 seconds=174.2

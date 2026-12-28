@@ -9,3 +9,4 @@ Submissions go to [Erdős Problem a Day](https://erdosproblemaday.com). To repor
 | Problem | Result |
 |---|---|
 | [788](788) | f(41) to f(51) = 19, 19, 20, 20, 20, 21, 21, 21, 22, 22, 22 |
+| [866](866) | Exact values of g_k(N) for k = 6 to 10 and N ≤ 23. New: g_6(21) to g_6(23) and every value for k ≥ 7 |

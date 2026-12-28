@@ -1,0 +1,2 @@
+refuted k=6 N=23 r=14 mode=odd nodes=3226 seconds=4.1
+k=6 N=23 r=15 g=9 mode=odd configurations=470448 minimal=444064 refuted_nodes=3226 found_nodes=441 seconds=4.1 removed 2 6 8 10 12 14 16 18 22 24 26 28 32 34 38

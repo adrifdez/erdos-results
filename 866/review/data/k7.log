@@ -1,0 +1,14 @@
+g_7(1) = 2 | SAT k=7 N=1 budget=0 rounds=1 seconds=0.0 removed
+g_7(2) = 3 | SAT k=7 N=2 budget=0 rounds=1 seconds=0.0 removed
+g_7(3) = 4 | SAT k=7 N=3 budget=0 rounds=1 seconds=0.0 removed
+g_7(4) = 5 | SAT k=7 N=4 budget=0 rounds=1 seconds=0.0 removed
+g_7(5) = 6 | SAT k=7 N=5 budget=0 rounds=1 seconds=0.0 removed
+g_7(6) = 6 | UNSAT k=7 N=6 budget=0 rounds=2 tuples=1 seconds=0.0
+g_7(7) = 7 | SAT k=7 N=7 budget=1 rounds=1 seconds=0.0 removed 3
+g_7(8) = 8 | SAT k=7 N=8 budget=1 rounds=1 seconds=0.0 removed 5
+g_7(9) = 9 | SAT k=7 N=9 budget=1 rounds=5 seconds=0.0 removed 9
+g_7(10) = 9 | UNSAT k=7 N=10 budget=1 rounds=4 tuples=15 seconds=0.0
+g_7(11) = 9 | UNSAT k=7 N=11 budget=2 rounds=16 tuples=98 seconds=0.0
+g_7(12) = 10 | SAT k=7 N=12 budget=3 rounds=15 seconds=0.0 removed 8 13 15
+g_7(13) = 10 | UNSAT k=7 N=13 budget=3 rounds=26 tuples=350 seconds=0.0
+g_7(14) = 10 | UNSAT k=7 N=14 budget=4 rounds=80 tuples=786 seconds=0.0

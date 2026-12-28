@@ -1,0 +1,6 @@
+{"k": 10, "N": 9, "must_remove_more_than": 0, "verdict": "VERIFIED", "proof_bytes": 126, "cnf_sha256": "aaed32c7fb3d2ead3067a7a8d7e9a692439295871d1c5a3657e5fe0df3fd7ce0"}
+{"k": 10, "N": 16, "must_remove_more_than": 1, "verdict": "VERIFIED", "proof_bytes": 1357, "cnf_sha256": "86f754b91ee3d046a981f87111c280de4135ecb87e1e6c83d6c855f97bf9def9"}
+{"k": 10, "N": 17, "must_remove_more_than": 2, "verdict": "VERIFIED", "proof_bytes": 17634, "cnf_sha256": "2eec3d2d55ce02ea3fbf8950592ce289437034185208522868dad0c8a6c362ee"}
+{"k": 10, "N": 19, "must_remove_more_than": 3, "verdict": "VERIFIED", "proof_bytes": 98193, "cnf_sha256": "812ef548ec31063f076d78e71c678d15325e0a3329a73897177aa83458ec9b87"}
+{"k": 10, "N": 22, "must_remove_more_than": 4, "verdict": "VERIFIED", "proof_bytes": 525593, "cnf_sha256": "43caaab3da42ec24a326b03d9d88e1468e7e0e0221cb7590d0cd4d05f9b95ab4"}
+{"k": 10, "N": 23, "proved": "g_10(23) <= 19", "claimed": 19, "accepted": true}

@@ -1,0 +1,1 @@
+refuted k=6 N=23 r=14 mode=plain nodes=30132651 seconds=392.0

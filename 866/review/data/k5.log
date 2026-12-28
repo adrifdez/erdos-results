@@ -1,0 +1,17 @@
+g_5(1) = 2 | SAT k=5 N=1 budget=0 rounds=1 seconds=0.0 removed
+g_5(2) = 3 | SAT k=5 N=2 budget=0 rounds=1 seconds=0.0 removed
+g_5(3) = 4 | SAT k=5 N=3 budget=0 rounds=1 seconds=0.0 removed
+g_5(4) = 4 | UNSAT k=5 N=4 budget=0 rounds=2 tuples=1 seconds=0.0
+g_5(5) = 5 | SAT k=5 N=5 budget=1 rounds=1 seconds=0.0 removed 3
+g_5(6) = 5 | UNSAT k=5 N=6 budget=1 rounds=3 tuples=4 seconds=0.0
+g_5(7) = 5 | UNSAT k=5 N=7 budget=2 rounds=8 tuples=35 seconds=0.0
+g_5(8) = 5 | UNSAT k=5 N=8 budget=3 rounds=17 tuples=90 seconds=0.0
+g_5(9) = 5 | UNSAT k=5 N=9 budget=4 rounds=31 tuples=168 seconds=0.0
+g_5(10) = 5 | UNSAT k=5 N=10 budget=5 rounds=39 tuples=282 seconds=0.0
+g_5(11) = 5 | UNSAT k=5 N=11 budget=6 rounds=51 tuples=462 seconds=0.0
+g_5(12) = 5 | UNSAT k=5 N=12 budget=7 rounds=57 tuples=663 seconds=0.1
+g_5(13) = 5 | UNSAT k=5 N=13 budget=8 rounds=64 tuples=950 seconds=0.1
+g_5(14) = 5 | UNSAT k=5 N=14 budget=9 rounds=76 tuples=1340 seconds=0.3
+g_5(15) = 5 | UNSAT k=5 N=15 budget=10 rounds=86 tuples=1809 seconds=0.5
+g_5(16) = 5 | UNSAT k=5 N=16 budget=11 rounds=90 tuples=2107 seconds=1.1
+g_5(17) = 5 | UNSAT k=5 N=17 budget=12 rounds=106 tuples=2589 seconds=2.3

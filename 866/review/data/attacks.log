@@ -1,0 +1,113 @@
+ok  exit=0 expected=accept k=6 intact, true bound | {"k": 6, "N": 13, "proved": "g_6(13) <= 8", "claimed": 8, "accepted": true}
+ok  exit=1 expected=reject k=6 intact, bound one too small | {"k": 6, "N": 13, "proved": "g_6(13) <= 8", "claimed": 7, "accepted": false}
+ok  exit=0 expected=accept k=6 intact, goal N=1 | {"k": 6, "N": 1, "proved": "g_6(1) <= 2", "claimed": 2, "accepted": true}
+ok  exit=1 expected=reject k=6 intact, goal N=1, bound one too small | {"k": 6, "N": 1, "proved": "g_6(1) <= 2", "claimed": 1, "accepted": false}
+ok  exit=0 expected=accept k=6 intact, goal N=2 | {"k": 6, "N": 2, "proved": "g_6(2) <= 3", "claimed": 3, "accepted": true}
+ok  exit=1 expected=reject k=6 intact, goal N=2, bound one too small | {"k": 6, "N": 2, "proved": "g_6(2) <= 3", "claimed": 2, "accepted": false}
+ok  exit=0 expected=accept k=6 intact, goal N=3 | {"k": 6, "N": 3, "proved": "g_6(3) <= 4", "claimed": 4, "accepted": true}
+ok  exit=1 expected=reject k=6 intact, goal N=3, bound one too small | {"k": 6, "N": 3, "proved": "g_6(3) <= 4", "claimed": 3, "accepted": false}
+ok  exit=0 expected=accept k=6 intact, goal N=4 | {"k": 6, "N": 4, "proved": "g_6(4) <= 5", "claimed": 5, "accepted": true}
+ok  exit=1 expected=reject k=6 intact, goal N=4, bound one too small | {"k": 6, "N": 4, "proved": "g_6(4) <= 5", "claimed": 4, "accepted": false}
+ok  exit=0 expected=accept k=6 intact, goal N=5 | {"k": 6, "N": 5, "proved": "g_6(5) <= 5", "claimed": 5, "accepted": true}
+ok  exit=1 expected=reject k=6 intact, goal N=5, bound one too small | {"k": 6, "N": 5, "proved": "g_6(5) <= 5", "claimed": 4, "accepted": false}
+ok  exit=0 expected=accept k=6 intact, goal N=6 | {"k": 6, "N": 6, "proved": "g_6(6) <= 6", "claimed": 6, "accepted": true}
+ok  exit=1 expected=reject k=6 intact, goal N=6, bound one too small | {"k": 6, "N": 6, "proved": "g_6(6) <= 6", "claimed": 5, "accepted": false}
+ok  exit=0 expected=accept k=6 intact, goal N=7 | {"k": 6, "N": 7, "proved": "g_6(7) <= 7", "claimed": 7, "accepted": true}
+ok  exit=1 expected=reject k=6 intact, goal N=7, bound one too small | {"k": 6, "N": 7, "proved": "g_6(7) <= 7", "claimed": 6, "accepted": false}
+ok  exit=0 expected=accept k=6 intact, goal N=8 | {"k": 6, "N": 8, "proved": "g_6(8) <= 7", "claimed": 7, "accepted": true}
+ok  exit=1 expected=reject k=6 intact, goal N=8, bound one too small | {"k": 6, "N": 8, "proved": "g_6(8) <= 7", "claimed": 6, "accepted": false}
+ok  exit=0 expected=accept k=6 intact, goal N=9 | {"k": 6, "N": 9, "proved": "g_6(9) <= 7", "claimed": 7, "accepted": true}
+ok  exit=1 expected=reject k=6 intact, goal N=9, bound one too small | {"k": 6, "N": 9, "proved": "g_6(9) <= 7", "claimed": 6, "accepted": false}
+ok  exit=0 expected=accept k=6 intact, goal N=10 | {"k": 6, "N": 10, "proved": "g_6(10) <= 8", "claimed": 8, "accepted": true}
+ok  exit=1 expected=reject k=6 intact, goal N=10, bound one too small | {"k": 6, "N": 10, "proved": "g_6(10) <= 8", "claimed": 7, "accepted": false}
+ok  exit=0 expected=accept k=6 intact, goal N=11 | {"k": 6, "N": 11, "proved": "g_6(11) <= 8", "claimed": 8, "accepted": true}
+ok  exit=1 expected=reject k=6 intact, goal N=11, bound one too small | {"k": 6, "N": 11, "proved": "g_6(11) <= 8", "claimed": 7, "accepted": false}
+ok  exit=0 expected=accept k=6 intact, goal N=12 | {"k": 6, "N": 12, "proved": "g_6(12) <= 8", "claimed": 8, "accepted": true}
+ok  exit=1 expected=reject k=6 intact, goal N=12, bound one too small | {"k": 6, "N": 12, "proved": "g_6(12) <= 8", "claimed": 7, "accepted": false}
+ok  exit=0 expected=accept k=7 intact, true bound | {"k": 7, "N": 14, "proved": "g_7(14) <= 10", "claimed": 10, "accepted": true}
+ok  exit=1 expected=reject k=7 intact, bound one too small | {"k": 7, "N": 14, "proved": "g_7(14) <= 10", "claimed": 9, "accepted": false}
+ok  exit=0 expected=accept k=7 intact, goal N=1 | {"k": 7, "N": 1, "proved": "g_7(1) <= 2", "claimed": 2, "accepted": true}
+ok  exit=1 expected=reject k=7 intact, goal N=1, bound one too small | {"k": 7, "N": 1, "proved": "g_7(1) <= 2", "claimed": 1, "accepted": false}
+ok  exit=0 expected=accept k=7 intact, goal N=2 | {"k": 7, "N": 2, "proved": "g_7(2) <= 3", "claimed": 3, "accepted": true}
+ok  exit=1 expected=reject k=7 intact, goal N=2, bound one too small | {"k": 7, "N": 2, "proved": "g_7(2) <= 3", "claimed": 2, "accepted": false}
+ok  exit=0 expected=accept k=7 intact, goal N=3 | {"k": 7, "N": 3, "proved": "g_7(3) <= 4", "claimed": 4, "accepted": true}
+ok  exit=1 expected=reject k=7 intact, goal N=3, bound one too small | {"k": 7, "N": 3, "proved": "g_7(3) <= 4", "claimed": 3, "accepted": false}
+ok  exit=0 expected=accept k=7 intact, goal N=4 | {"k": 7, "N": 4, "proved": "g_7(4) <= 5", "claimed": 5, "accepted": true}
+ok  exit=1 expected=reject k=7 intact, goal N=4, bound one too small | {"k": 7, "N": 4, "proved": "g_7(4) <= 5", "claimed": 4, "accepted": false}
+ok  exit=0 expected=accept k=7 intact, goal N=5 | {"k": 7, "N": 5, "proved": "g_7(5) <= 6", "claimed": 6, "accepted": true}
+ok  exit=1 expected=reject k=7 intact, goal N=5, bound one too small | {"k": 7, "N": 5, "proved": "g_7(5) <= 6", "claimed": 5, "accepted": false}
+ok  exit=0 expected=accept k=7 intact, goal N=6 | {"k": 7, "N": 6, "proved": "g_7(6) <= 6", "claimed": 6, "accepted": true}
+ok  exit=1 expected=reject k=7 intact, goal N=6, bound one too small | {"k": 7, "N": 6, "proved": "g_7(6) <= 6", "claimed": 5, "accepted": false}
+ok  exit=0 expected=accept k=7 intact, goal N=7 | {"k": 7, "N": 7, "proved": "g_7(7) <= 7", "claimed": 7, "accepted": true}
+ok  exit=1 expected=reject k=7 intact, goal N=7, bound one too small | {"k": 7, "N": 7, "proved": "g_7(7) <= 7", "claimed": 6, "accepted": false}
+ok  exit=0 expected=accept k=7 intact, goal N=8 | {"k": 7, "N": 8, "proved": "g_7(8) <= 8", "claimed": 8, "accepted": true}
+ok  exit=1 expected=reject k=7 intact, goal N=8, bound one too small | {"k": 7, "N": 8, "proved": "g_7(8) <= 8", "claimed": 7, "accepted": false}
+ok  exit=0 expected=accept k=7 intact, goal N=9 | {"k": 7, "N": 9, "proved": "g_7(9) <= 9", "claimed": 9, "accepted": true}
+ok  exit=1 expected=reject k=7 intact, goal N=9, bound one too small | {"k": 7, "N": 9, "proved": "g_7(9) <= 9", "claimed": 8, "accepted": false}
+ok  exit=0 expected=accept k=7 intact, goal N=10 | {"k": 7, "N": 10, "proved": "g_7(10) <= 9", "claimed": 9, "accepted": true}
+ok  exit=1 expected=reject k=7 intact, goal N=10, bound one too small | {"k": 7, "N": 10, "proved": "g_7(10) <= 9", "claimed": 8, "accepted": false}
+ok  exit=0 expected=accept k=7 intact, goal N=11 | {"k": 7, "N": 11, "proved": "g_7(11) <= 9", "claimed": 9, "accepted": true}
+ok  exit=1 expected=reject k=7 intact, goal N=11, bound one too small | {"k": 7, "N": 11, "proved": "g_7(11) <= 9", "claimed": 8, "accepted": false}
+ok  exit=0 expected=accept k=7 intact, goal N=12 | {"k": 7, "N": 12, "proved": "g_7(12) <= 10", "claimed": 10, "accepted": true}
+ok  exit=1 expected=reject k=7 intact, goal N=12, bound one too small | {"k": 7, "N": 12, "proved": "g_7(12) <= 10", "claimed": 9, "accepted": false}
+ok  exit=0 expected=accept k=7 intact, goal N=13 | {"k": 7, "N": 13, "proved": "g_7(13) <= 10", "claimed": 10, "accepted": true}
+ok  exit=1 expected=reject k=7 intact, goal N=13, bound one too small | {"k": 7, "N": 13, "proved": "g_7(13) <= 10", "claimed": 9, "accepted": false}
+ok  exit=0 expected=accept k=10 intact, true bound | {"k": 10, "N": 17, "proved": "g_10(17) <= 15", "claimed": 15, "accepted": true}
+ok  exit=1 expected=reject k=10 intact, bound one too small | {"k": 10, "N": 17, "proved": "g_10(17) <= 15", "claimed": 14, "accepted": false}
+ok  exit=0 expected=accept k=10 intact, goal N=1 | {"k": 10, "N": 1, "proved": "g_10(1) <= 2", "claimed": 2, "accepted": true}
+ok  exit=1 expected=reject k=10 intact, goal N=1, bound one too small | {"k": 10, "N": 1, "proved": "g_10(1) <= 2", "claimed": 1, "accepted": false}
+ok  exit=0 expected=accept k=10 intact, goal N=2 | {"k": 10, "N": 2, "proved": "g_10(2) <= 3", "claimed": 3, "accepted": true}
+ok  exit=1 expected=reject k=10 intact, goal N=2, bound one too small | {"k": 10, "N": 2, "proved": "g_10(2) <= 3", "claimed": 2, "accepted": false}
+ok  exit=0 expected=accept k=10 intact, goal N=3 | {"k": 10, "N": 3, "proved": "g_10(3) <= 4", "claimed": 4, "accepted": true}
+ok  exit=1 expected=reject k=10 intact, goal N=3, bound one too small | {"k": 10, "N": 3, "proved": "g_10(3) <= 4", "claimed": 3, "accepted": false}
+ok  exit=0 expected=accept k=10 intact, goal N=4 | {"k": 10, "N": 4, "proved": "g_10(4) <= 5", "claimed": 5, "accepted": true}
+ok  exit=1 expected=reject k=10 intact, goal N=4, bound one too small | {"k": 10, "N": 4, "proved": "g_10(4) <= 5", "claimed": 4, "accepted": false}
+ok  exit=0 expected=accept k=10 intact, goal N=5 | {"k": 10, "N": 5, "proved": "g_10(5) <= 6", "claimed": 6, "accepted": true}
+ok  exit=1 expected=reject k=10 intact, goal N=5, bound one too small | {"k": 10, "N": 5, "proved": "g_10(5) <= 6", "claimed": 5, "accepted": false}
+ok  exit=0 expected=accept k=10 intact, goal N=6 | {"k": 10, "N": 6, "proved": "g_10(6) <= 7", "claimed": 7, "accepted": true}
+ok  exit=1 expected=reject k=10 intact, goal N=6, bound one too small | {"k": 10, "N": 6, "proved": "g_10(6) <= 7", "claimed": 6, "accepted": false}
+ok  exit=0 expected=accept k=10 intact, goal N=7 | {"k": 10, "N": 7, "proved": "g_10(7) <= 8", "claimed": 8, "accepted": true}
+ok  exit=1 expected=reject k=10 intact, goal N=7, bound one too small | {"k": 10, "N": 7, "proved": "g_10(7) <= 8", "claimed": 7, "accepted": false}
+ok  exit=0 expected=accept k=10 intact, goal N=8 | {"k": 10, "N": 8, "proved": "g_10(8) <= 9", "claimed": 9, "accepted": true}
+ok  exit=1 expected=reject k=10 intact, goal N=8, bound one too small | {"k": 10, "N": 8, "proved": "g_10(8) <= 9", "claimed": 8, "accepted": false}
+ok  exit=0 expected=accept k=10 intact, goal N=9 | {"k": 10, "N": 9, "proved": "g_10(9) <= 9", "claimed": 9, "accepted": true}
+ok  exit=1 expected=reject k=10 intact, goal N=9, bound one too small | {"k": 10, "N": 9, "proved": "g_10(9) <= 9", "claimed": 8, "accepted": false}
+ok  exit=0 expected=accept k=10 intact, goal N=10 | {"k": 10, "N": 10, "proved": "g_10(10) <= 10", "claimed": 10, "accepted": true}
+ok  exit=1 expected=reject k=10 intact, goal N=10, bound one too small | {"k": 10, "N": 10, "proved": "g_10(10) <= 10", "claimed": 9, "accepted": false}
+ok  exit=0 expected=accept k=10 intact, goal N=11 | {"k": 10, "N": 11, "proved": "g_10(11) <= 11", "claimed": 11, "accepted": true}
+ok  exit=1 expected=reject k=10 intact, goal N=11, bound one too small | {"k": 10, "N": 11, "proved": "g_10(11) <= 11", "claimed": 10, "accepted": false}
+ok  exit=0 expected=accept k=10 intact, goal N=12 | {"k": 10, "N": 12, "proved": "g_10(12) <= 12", "claimed": 12, "accepted": true}
+ok  exit=1 expected=reject k=10 intact, goal N=12, bound one too small | {"k": 10, "N": 12, "proved": "g_10(12) <= 12", "claimed": 11, "accepted": false}
+ok  exit=0 expected=accept k=10 intact, goal N=13 | {"k": 10, "N": 13, "proved": "g_10(13) <= 13", "claimed": 13, "accepted": true}
+ok  exit=1 expected=reject k=10 intact, goal N=13, bound one too small | {"k": 10, "N": 13, "proved": "g_10(13) <= 13", "claimed": 12, "accepted": false}
+ok  exit=0 expected=accept k=10 intact, goal N=14 | {"k": 10, "N": 14, "proved": "g_10(14) <= 14", "claimed": 14, "accepted": true}
+ok  exit=1 expected=reject k=10 intact, goal N=14, bound one too small | {"k": 10, "N": 14, "proved": "g_10(14) <= 14", "claimed": 13, "accepted": false}
+ok  exit=0 expected=accept k=10 intact, goal N=15 | {"k": 10, "N": 15, "proved": "g_10(15) <= 15", "claimed": 15, "accepted": true}
+ok  exit=1 expected=reject k=10 intact, goal N=15, bound one too small | {"k": 10, "N": 15, "proved": "g_10(15) <= 15", "claimed": 14, "accepted": false}
+ok  exit=0 expected=accept k=10 intact, goal N=16 | {"k": 10, "N": 16, "proved": "g_10(16) <= 15", "claimed": 15, "accepted": true}
+ok  exit=1 expected=reject k=10 intact, goal N=16, bound one too small | {"k": 10, "N": 16, "proved": "g_10(16) <= 15", "claimed": 14, "accepted": false}
+ok  exit=1 expected=reject first step missing | ValueError: gap in chain work/damaged: [1, 2, 3, 4, 5]
+ok  exit=1 expected=reject middle step missing | ValueError: gap in chain work/damaged: [0, 1, 3, 4, 5]
+ok  exit=1 expected=reject last step missing | {"k": 6, "N": 13, "proved": "g_6(13) <= 9", "claimed": 8, "accepted": false}
+ok  exit=1 expected=reject repeated integer | ValueError: bad tuple in work/damaged/N13_r05.tuples: 0 2 4 6 8 8
+ok  exit=1 expected=reject largest sum above 2N | ValueError: bad tuple in work/damaged/N13_r05.tuples: 0 2 4 6 8 19
+ok  exit=1 expected=reject smallest sum zero | ValueError: bad tuple in work/damaged/N13_r05.tuples: -2 2 4 6 8 10
+ok  exit=1 expected=reject tuple of five integers | ValueError: bad tuple in work/damaged/N13_r05.tuples: 2 4 6 8 10
+ok  exit=1 expected=reject tuple of seven integers | ValueError: bad tuple in work/damaged/N13_r05.tuples: 0 2 4 6 8 10 11
+ok  exit=1 expected=reject last step labelled N-1 | ValueError: bad tuple in work/damaged/N12_r05.tuples: 4 6 8 10 12 14
+ok  exit=1 expected=reject last step labelled N-1, fitting tuples only | {"k": 6, "N": 13, "proved": "g_6(13) <= 9", "claimed": 8, "accepted": false}
+ok  exit=1 expected=reject last step labelled N-1, claim for N-1 | {"k": 6, "N": 12, "proved": "g_6(12) <= 8", "claimed": 7, "accepted": false}
+ok  exit=1 expected=reject budgets of last two steps swapped | {"k": 6, "N": 13, "proved": "g_6(13) <= 9", "claimed": 8, "accepted": false}
+ok  exit=1 expected=reject extra step for a false lemma | {"k": 6, "N": 13, "proved": "g_6(13) <= 8", "claimed": 7, "accepted": false}
+ok  exit=1 expected=reject false lemma in the middle, later budgets shifted | {"k": 6, "N": 13, "proved": "g_6(13) <= 11", "claimed": 7, "accepted": false}
+ok  exit=1 expected=reject middle lemma with a third of its tuples | {"k": 6, "N": 13, "proved": "g_6(13) <= 12", "claimed": 8, "accepted": false}
+ok  exit=1 expected=reject last file empty | {"k": 6, "N": 13, "proved": "g_6(13) <= 9", "claimed": 8, "accepted": false}
+ok  exit=1 expected=reject two files for one budget | ValueError: two files for budget 5 in work/damaged
+ok  exit=1 expected=reject k=7 chain offered for k=6 | ValueError: bad tuple in work/damaged/N06_r00.tuples: 0 1 2 3 4 5 6
+ok  exit=1 expected=reject k=6 chain offered for k=7 | ValueError: bad tuple in work/damaged/N05_r00.tuples: 0 1 2 3 4 5
+ok  exit=1 expected=reject solver lies with a false proof, false step | {"k": 6, "N": 13, "proved": "g_6(13) <= 13", "claimed": 7, "accepted": false}
+ok  exit=1 expected=reject solver lies with an empty proof, false step | {"k": 6, "N": 13, "proved": "g_6(13) <= 13", "claimed": 7, "accepted": false}
+ok  exit=1 expected=reject proof checker says NOT VERIFIED with exit 0 | {"k": 6, "N": 13, "proved": "g_6(13) <= 14", "claimed": 8, "accepted": false}
+ok  exit=1 expected=reject proof checker times out | {"k": 6, "N": 13, "proved": "g_6(13) <= 14", "claimed": 8, "accepted": false}
+ok  exit=1 expected=reject proof checker missing | FileNotFoundError: [Errno 2] No such file or directory: 'work/nowhere/drat-trim/drat-trim'
+trials 112 unexpected 0

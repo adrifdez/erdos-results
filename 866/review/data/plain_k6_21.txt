@@ -1,0 +1,1 @@
+k=6 N=21 r=14 g=8 mode=plain configurations=257249 minimal=238711 refuted_nodes=15587014 found_nodes=22641 seconds=155.5 removed 7 9 12 16 17 18 20 23 25 28 29 30 31 35

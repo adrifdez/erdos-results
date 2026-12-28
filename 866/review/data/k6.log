@@ -1,0 +1,13 @@
+g_6(1) = 2 | SAT k=6 N=1 budget=0 rounds=1 seconds=0.0 removed
+g_6(2) = 3 | SAT k=6 N=2 budget=0 rounds=1 seconds=0.0 removed
+g_6(3) = 4 | SAT k=6 N=3 budget=0 rounds=1 seconds=0.0 removed
+g_6(4) = 5 | SAT k=6 N=4 budget=0 rounds=1 seconds=0.0 removed
+g_6(5) = 5 | UNSAT k=6 N=5 budget=0 rounds=2 tuples=1 seconds=0.0
+g_6(6) = 6 | SAT k=6 N=6 budget=1 rounds=1 seconds=0.0 removed 3
+g_6(7) = 7 | SAT k=6 N=7 budget=1 rounds=5 seconds=0.0 removed 7
+g_6(8) = 7 | UNSAT k=6 N=8 budget=1 rounds=4 tuples=11 seconds=0.0
+g_6(9) = 7 | UNSAT k=6 N=9 budget=2 rounds=9 tuples=59 seconds=0.0
+g_6(10) = 8 | SAT k=6 N=10 budget=3 rounds=10 seconds=0.0 removed 7 12 13
+g_6(11) = 8 | UNSAT k=6 N=11 budget=3 rounds=12 tuples=147 seconds=0.0
+g_6(12) = 8 | UNSAT k=6 N=12 budget=4 rounds=32 tuples=402 seconds=0.0
+g_6(13) = 8 | UNSAT k=6 N=13 budget=5 rounds=57 tuples=760 seconds=0.1

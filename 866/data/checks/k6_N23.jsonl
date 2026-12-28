@@ -1,0 +1,16 @@
+{"k": 6, "N": 5, "must_remove_more_than": 0, "verdict": "VERIFIED", "proof_bytes": 70, "cnf_sha256": "acb7eab464daad64ef70e03ffb0716a5fa439cf94bf12a9b8420e2eaa78f63aa"}
+{"k": 6, "N": 8, "must_remove_more_than": 1, "verdict": "VERIFIED", "proof_bytes": 396, "cnf_sha256": "d305679ecc615e88e42d39ef2da22c47fba2a60ccfba2fe7886d3407f75111f3"}
+{"k": 6, "N": 9, "must_remove_more_than": 2, "verdict": "VERIFIED", "proof_bytes": 2267, "cnf_sha256": "6e4fdab10e9152dd3d4bb5e6f10ae5da7123b97a9ff4fd764ee4fcb61ca3e141"}
+{"k": 6, "N": 11, "must_remove_more_than": 3, "verdict": "VERIFIED", "proof_bytes": 4735, "cnf_sha256": "1c7ca58b9da221f961c508a08fc5ca9d9fb8be082a4d4f8e619c7b3c1dffbd2d"}
+{"k": 6, "N": 12, "must_remove_more_than": 4, "verdict": "VERIFIED", "proof_bytes": 18503, "cnf_sha256": "e69f2d114e8fd64d48e660b063b7a169a8913a8fe79ed3484e530ad74a2c6195"}
+{"k": 6, "N": 13, "must_remove_more_than": 5, "verdict": "VERIFIED", "proof_bytes": 47973, "cnf_sha256": "43434f81a48d85ff5dcc9936108a30f70cc5e2066aa4b515736fb297ac19a9af"}
+{"k": 6, "N": 14, "must_remove_more_than": 6, "verdict": "VERIFIED", "proof_bytes": 177286, "cnf_sha256": "788a7a05156ca9fc4750a3c39ab2ca938e15694f8e3d34fbcb40bc964ed590be"}
+{"k": 6, "N": 15, "must_remove_more_than": 7, "verdict": "VERIFIED", "proof_bytes": 542136, "cnf_sha256": "924243950d0b17b1c5847190e782b8e433d70485045ded984de1efd792fb81db"}
+{"k": 6, "N": 16, "must_remove_more_than": 8, "verdict": "VERIFIED", "proof_bytes": 1697319, "cnf_sha256": "7961a5d2a8875a06e61d3fbfcbdfa4a9abd4d457daf1e2416bef6e6ce5a93f5c"}
+{"k": 6, "N": 17, "must_remove_more_than": 9, "verdict": "VERIFIED", "proof_bytes": 5591750, "cnf_sha256": "2f22f82f4a807ef239a0e1a02dd02899244e3f39f68cf6d12b4c24c3873f533f"}
+{"k": 6, "N": 18, "must_remove_more_than": 10, "verdict": "VERIFIED", "proof_bytes": 12711853, "cnf_sha256": "b80bd9861b9d8efe31c25cf2d6ffe6453cf306a1beca32998f0a5ed1c92a86f6"}
+{"k": 6, "N": 19, "must_remove_more_than": 11, "verdict": "VERIFIED", "proof_bytes": 32555005, "cnf_sha256": "74443144b3f512a3d47d46bc02bdeeb5d3c947b190887c5fa2b50bc6767dd738"}
+{"k": 6, "N": 20, "must_remove_more_than": 12, "verdict": "VERIFIED", "proof_bytes": 94015266, "cnf_sha256": "46935186489dec7721481c67b79780b988ea968400d0bcfe89b27c29a5161a8a"}
+{"k": 6, "N": 21, "must_remove_more_than": 13, "verdict": "VERIFIED", "proof_bytes": 257336655, "cnf_sha256": "4d1b92a282384cb349c87c8caa29acd34531b1f911aa92c2a5a96bc80a14c9b6"}
+{"k": 6, "N": 23, "must_remove_more_than": 14, "verdict": "VERIFIED", "proof_bytes": 92505780, "cnf_sha256": "48ac38c05a1832c340ab2f6de311d3ccd25e0bb387edb57699381f5bb47205ed"}
+{"k": 6, "N": 23, "proved": "g_6(23) <= 9", "claimed": 9, "accepted": true}
