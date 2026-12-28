@@ -1,0 +1,88 @@
+windows {2: (20, (21, 19)), 3: (21, (22, 18)), 4: (26, (27, 17)), 5: (29, (30, 16)), 6: (33, (34, 15)), 7: (33, (34, 14)), 8: (38, (39, 13)), 9: (39, (40, 12)), 10: (41, (42, 11)), 11: (41, (42, 10)), 12: (43, (44, 9)), 13: (43, (44, 8)), 14: (44, (45, 7)), 15: (43, (44, 6)), 16: (42, (43, 5)), 17: (38, (39, 4)), 18: (36, (37, 3)), 19: (38, (39, 2))}
+descending {2: (20, (21, 19)), 3: (21, (22, 18)), 4: (26, (27, 17)), 5: (29, (30, 16)), 6: (33, (34, 15)), 7: (32, None), 8: (36, None), 9: (36, None), 10: (40, None), 11: (41, None), 12: (43, (44, 9)), 13: (43, (44, 8)), 14: (44, (45, 7)), 15: (43, (44, 6)), 16: (42, (43, 5)), 17: (38, (39, 4)), 18: (36, (37, 3)), 19: (38, (39, 2))}
+s 2 common sizes 18 differences []
+s 3 common sizes 18 differences []
+s 4 common sizes 22 differences []
+s 5 common sizes 24 differences []
+s 6 common sizes 27 differences []
+s 7 common sizes 25 differences []
+s 8 common sizes 28 differences []
+s 9 common sizes 27 differences []
+s 10 common sizes 30 differences []
+s 11 common sizes 30 differences []
+s 12 common sizes 31 differences []
+s 13 common sizes 30 differences []
+s 14 common sizes 30 differences []
+s 15 common sizes 28 differences []
+s 16 common sizes 26 differences []
+s 17 common sizes 21 differences []
+s 18 common sizes 18 differences []
+s 19 common sizes 19 differences []
+f(3) >= 2 attained at s=[1, 2] claimed None
+f(4) >= 3 attained at s=[2, 3] claimed None
+f(5) >= 3 attained at s=[2] claimed None
+f(6) >= 4 attained at s=[3] claimed None
+f(7) >= 4 attained at s=[3] claimed None
+f(8) >= 5 attained at s=[4] claimed None
+f(9) >= 5 attained at s=[4] claimed None
+f(10) >= 6 attained at s=[5] claimed None
+f(11) >= 6 attained at s=[5] claimed None
+f(12) >= 7 attained at s=[6] claimed None
+f(13) >= 7 attained at s=[6] claimed None
+f(14) >= 8 attained at s=[7] claimed None
+f(15) >= 8 attained at s=[7] claimed None
+f(16) >= 9 attained at s=[8] claimed None
+f(17) >= 9 attained at s=[8] claimed None
+f(18) >= 10 attained at s=[6, 7, 9] claimed None
+f(19) >= 10 attained at s=[9] claimed None
+f(20) >= 11 attained at s=[6, 7, 8, 10] claimed None
+f(21) >= 11 attained at s=[10] claimed None
+f(22) >= 12 attained at s=[7, 8, 9, 11] claimed None
+f(23) >= 12 attained at s=[8, 11] claimed None
+f(24) >= 13 attained at s=[7, 8, 9, 10, 12] claimed None
+f(25) >= 13 attained at s=[8, 9, 10, 12] claimed None
+f(26) >= 13 attained at s=[8] claimed None
+f(27) >= 14 attained at s=[8, 9, 10, 13] claimed None
+f(28) >= 14 attained at s=[8, 9, 10] claimed None
+f(29) >= 15 attained at s=[8, 9, 10, 11, 14] claimed None
+f(30) >= 15 attained at s=[9, 10, 11] claimed 15
+f(31) >= 15 attained at s=[10] claimed 15
+f(32) >= 16 attained at s=[9, 10, 11, 12] claimed 16
+f(33) >= 16 attained at s=[10, 12] claimed 16
+f(34) >= 16 attained at s=[10] claimed 16
+f(35) >= 17 attained at s=[10, 11, 12] claimed 17
+f(36) >= 17 attained at s=[10, 11, 12] claimed 17
+f(37) >= 17 attained at s=[12] claimed 17
+f(38) >= 18 attained at s=[10, 11, 12, 13] claimed 18
+f(39) >= 18 attained at s=[12] claimed 18
+f(40) >= 18 attained at s=[12] claimed 18
+f(41) >= 19 attained at s=[12, 13, 14] claimed 19
+f(42) >= 19 attained at s=[12, 13, 14] claimed 19
+f(43) >= 20 attained at s=[12, 13, 14, 15, 16] claimed 20
+f(44) >= 20 attained at s=[12, 13, 14, 15] claimed 20
+f(45) >= 20 attained at s=[14] claimed 20
+f(46) >= 21 attained at s=[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] claimed 21
+f(47) >= 21 attained at s=[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] claimed 21
+f(48) >= 21 attained at s=[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] claimed 21
+witness n=30 distinct_in_range=True |B|=5 max|C|=10 total=15 claimed=15 equal=True
+witness n=31 distinct_in_range=True |B|=5 max|C|=10 total=15 claimed=15 equal=True
+witness n=32 distinct_in_range=True |B|=6 max|C|=10 total=16 claimed=16 equal=True
+witness n=33 distinct_in_range=True |B|=6 max|C|=10 total=16 claimed=16 equal=True
+witness n=34 distinct_in_range=True |B|=6 max|C|=10 total=16 claimed=16 equal=True
+witness n=35 distinct_in_range=True |B|=7 max|C|=10 total=17 claimed=17 equal=True
+witness n=36 distinct_in_range=True |B|=7 max|C|=10 total=17 claimed=17 equal=True
+witness n=37 distinct_in_range=True |B|=5 max|C|=12 total=17 claimed=17 equal=True
+witness n=38 distinct_in_range=True |B|=8 max|C|=10 total=18 claimed=18 equal=True
+witness n=39 distinct_in_range=True |B|=6 max|C|=12 total=18 claimed=18 equal=True
+witness n=40 distinct_in_range=True |B|=6 max|C|=12 total=18 claimed=18 equal=True
+witness n=41 distinct_in_range=True |B|=7 max|C|=12 total=19 claimed=19 equal=True
+witness n=42 distinct_in_range=True |B|=7 max|C|=12 total=19 claimed=19 equal=True
+witness n=43 distinct_in_range=True |B|=8 max|C|=12 total=20 claimed=20 equal=True
+witness n=44 distinct_in_range=True |B|=8 max|C|=12 total=20 claimed=20 equal=True
+witness n=45 distinct_in_range=True |B|=6 max|C|=14 total=20 claimed=20 equal=True
+witness n=46 distinct_in_range=True |B|=9 max|C|=12 total=21 claimed=21 equal=True
+witness n=47 distinct_in_range=True |B|=9 max|C|=12 total=21 claimed=21 equal=True
+witness n=48 distinct_in_range=True |B|=7 max|C|=14 total=21 claimed=21 equal=True
+witness n=49 distinct_in_range=True |B|=10 max|C|=12 total=22 claimed=22 equal=True
+witness n=50 distinct_in_range=True |B|=9 max|C|=13 total=22 claimed=22 equal=True
+witness n=51 distinct_in_range=True |B|=8 max|C|=14 total=22 claimed=22 equal=True

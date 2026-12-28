@@ -1,0 +1,22 @@
+UNSAT s=4 N=5 k=0 nodes=4 seconds=0.00 T=
+SAT s=4 N=5 k=1 nodes=7 seconds=0.00 T=8
+SAT s=4 N=6 k=1 nodes=10 seconds=0.00 T=9
+SAT s=4 N=7 k=1 nodes=9 seconds=0.00 T=8
+SAT s=4 N=8 k=1 nodes=8 seconds=0.00 T=9
+UNSAT s=4 N=9 k=1 nodes=4 seconds=0.00 T=
+UNSAT s=4 N=9 k=2 nodes=61 seconds=0.00 T=
+SAT s=4 N=9 k=3 nodes=180 seconds=0.00 T=8,12,14
+SAT s=4 N=10 k=3 nodes=95 seconds=0.00 T=8,12,14
+UNSAT s=4 N=11 k=3 nodes=35 seconds=0.00 T=
+SAT s=4 N=11 k=4 nodes=502 seconds=0.00 T=8,12,14,18
+SAT s=4 N=12 k=4 nodes=169 seconds=0.00 T=8,12,14,18
+UNSAT s=4 N=13 k=4 nodes=48 seconds=0.00 T=
+SAT s=4 N=13 k=5 nodes=444 seconds=0.00 T=8,12,14,18,20
+UNSAT s=4 N=14 k=5 nodes=137 seconds=0.00 T=
+SAT s=4 N=14 k=6 nodes=1956 seconds=0.00 T=8,12,14,18,20,22
+UNSAT s=4 N=15 k=6 nodes=595 seconds=0.00 T=
+SAT s=4 N=15 k=7 nodes=3933 seconds=0.00 T=8,12,14,18,20,22,24
+UNSAT s=4 N=16 k=7 nodes=926 seconds=0.00 T=
+SAT s=4 N=16 k=8 nodes=13484 seconds=0.00 T=8,12,14,18,20,22,24,28
+SAT s=4 N=17 k=8 nodes=4777 seconds=0.00 T=8,12,14,18,20,22,24,28
+REACHED s=4 N=17 K=8

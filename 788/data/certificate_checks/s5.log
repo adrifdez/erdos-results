@@ -1,0 +1,15 @@
+{"s": 5, "N": 6, "k": 0, "verdict": "VERIFIED", "proof_bytes": 67, "cnf_sha256": "b6e7e1e3a3aed7d6d54ff42d41a01ea0228b2d434b18b7f48e31ae29c0d70007"}
+{"s": 5, "N": 11, "k": 1, "verdict": "VERIFIED", "proof_bytes": 179, "cnf_sha256": "d278a717af8ec63e81e583611a5e70d4db6a75857535296a93ed4e823f4a34ff"}
+{"s": 5, "N": 11, "k": 2, "verdict": "VERIFIED", "proof_bytes": 1280, "cnf_sha256": "c202f94ffdaf26a26608ece4e8566d0356f33857e6e2b789e1e3887fce74c364"}
+{"s": 5, "N": 13, "k": 3, "verdict": "VERIFIED", "proof_bytes": 3375, "cnf_sha256": "fb5b440cffb3cb5109b259d1b3135c182e74ba4520e1d4576d5c773bb4bb26f8"}
+{"s": 5, "N": 15, "k": 4, "verdict": "VERIFIED", "proof_bytes": 7507, "cnf_sha256": "920181e87aad403c623a0978387a2af25a178411673ac0155fbd289ecf2eae9b"}
+{"s": 5, "N": 16, "k": 5, "verdict": "VERIFIED", "proof_bytes": 20261, "cnf_sha256": "596707b14376feaf6376a61094cb909d90f94c45a0ae0f39499a0f6ded75ce1a"}
+{"s": 5, "N": 18, "k": 6, "verdict": "VERIFIED", "proof_bytes": 46453, "cnf_sha256": "676cf46a8851aef8a74f50cdfa5d4690446f4cc7168c32b6d6043e8b651ff4e6"}
+{"s": 5, "N": 19, "k": 7, "verdict": "VERIFIED", "proof_bytes": 85085, "cnf_sha256": "b97c73df4d7f1b5184f7e83d95c0d5c7c2c0e267c2c6971f5be821478a4b55c3"}
+{"s": 5, "N": 20, "k": 8, "verdict": "VERIFIED", "proof_bytes": 470931, "cnf_sha256": "3f79c163654d5d2452777cb80d2d7106db82a6463fcfde740c2a72735b6bd7ab"}
+{"s": 5, "N": 22, "k": 9, "verdict": "VERIFIED", "proof_bytes": 318020, "cnf_sha256": "41405fc3c43fdba644887af0ebb713bf9005a0b711239974f8dce7679ce4bc32"}
+{"s": 5, "N": 23, "k": 10, "verdict": "VERIFIED", "proof_bytes": 1763827, "cnf_sha256": "cf03940131466b4d4811235ac2923352e334bf61bde583455105a001711a6c43"}
+{"s": 5, "N": 24, "k": 11, "verdict": "VERIFIED", "proof_bytes": 2142333, "cnf_sha256": "c48b7de0198b40b300887d5b92b814890e403b1f3baf65839ed5ef2f521109a5"}
+{"s": 5, "N": 25, "k": 12, "verdict": "VERIFIED", "proof_bytes": 8933000, "cnf_sha256": "caf10246e24b7833033e908beb8770b1e78e133f6ac7f1dec4b64d01eebf9413"}
+{"s": 5, "N": 26, "k": 13, "verdict": "VERIFIED", "proof_bytes": 9221543, "cnf_sha256": "6fb4d02c3a6e42c95fd4910a101a2a2d7437299bd966c8669edde795ea3cbdad"}
+{"s": 5, "goal": "K(40,5)>=14", "reached": 14, "failures": 0, "accepted": true}

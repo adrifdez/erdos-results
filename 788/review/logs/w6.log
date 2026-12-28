@@ -1,0 +1,16 @@
+UNSAT s=6 N=7 k=0 nodes=6 seconds=0.00 T=
+SAT s=6 N=7 k=1 nodes=13 seconds=0.00 T=12
+SAT s=6 N=8 k=1 nodes=16 seconds=0.00 T=12
+SAT s=6 N=9 k=1 nodes=17 seconds=0.00 T=12
+SAT s=6 N=10 k=1 nodes=17 seconds=0.00 T=12
+SAT s=6 N=11 k=1 nodes=15 seconds=0.00 T=12
+SAT s=6 N=12 k=1 nodes=12 seconds=0.00 T=13
+UNSAT s=6 N=13 k=1 nodes=6 seconds=0.00 T=
+UNSAT s=6 N=13 k=2 nodes=206 seconds=0.00 T=
+SAT s=6 N=13 k=3 nodes=903 seconds=0.00 T=12,18,20
+SAT s=6 N=14 k=3 nodes=594 seconds=0.00 T=12,18,20
+UNSAT s=6 N=15 k=3 nodes=304 seconds=0.00 T=
+SAT s=6 N=15 k=4 nodes=5512 seconds=0.00 T=12,18,20,24
+SAT s=6 N=16 k=4 nodes=2915 seconds=0.00 T=12,18,20,24
+SAT s=6 N=17 k=4 nodes=1220 seconds=0.00 T=12,18,20,24
+REACHED s=6 N=17 K=4

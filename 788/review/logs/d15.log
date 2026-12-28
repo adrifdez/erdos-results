@@ -1,0 +1,4 @@
+UNSAT s=15 N=16 k=0 nodes=28 seconds=0.000333621 T=
+SAT s=15 N=16 k=1 nodes=149 seconds=0.000196474 T=17
+SAT s=15 N=17 k=1 nodes=162 seconds=0.000175381 T=18
+REACHED s=15 N=17 K=1

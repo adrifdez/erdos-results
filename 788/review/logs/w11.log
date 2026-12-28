@@ -1,0 +1,8 @@
+UNSAT s=11 N=12 k=0 nodes=11 seconds=0.00 T=
+SAT s=11 N=12 k=1 nodes=37 seconds=0.00 T=22
+SAT s=11 N=13 k=1 nodes=42 seconds=0.00 T=22
+SAT s=11 N=14 k=1 nodes=46 seconds=0.00 T=22
+SAT s=11 N=15 k=1 nodes=48 seconds=0.00 T=22
+SAT s=11 N=16 k=1 nodes=49 seconds=0.00 T=22
+SAT s=11 N=17 k=1 nodes=48 seconds=0.00 T=22
+REACHED s=11 N=17 K=1

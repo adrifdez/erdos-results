@@ -1,0 +1,47 @@
+windows s=2 needed=20 proved K(48,2)>=25 first at N=22 closed=True last_size=26 
+windows s=3 needed=19 proved K(48,3)>=24 first at N=22 closed=True last_size=27 
+windows s=4 needed=18 proved K(48,4)>=23 first at N=29 closed=True last_size=34 
+windows s=5 needed=17 proved K(48,5)>=22 first at N=30 closed=True last_size=37 
+windows s=6 needed=16 proved K(48,6)>=21 first at N=35 closed=True last_size=41 
+windows s=7 needed=15 proved K(48,7)>=15 first at N=36 closed=False last_size=37 
+windows s=8 needed=14 proved K(48,8)>=15 first at N=41 closed=False last_size=43 
+windows s=9 needed=13 proved K(48,9)>=13 first at N=42 closed=False last_size=43 
+windows s=10 needed=12 proved K(48,10)>=12 first at N=45 closed=False last_size=46 
+windows s=11 needed=11 proved K(48,11)>=11 first at N=44 closed=False last_size=46 
+windows s=12 needed=10 proved K(48,12)>=10 first at N=47 closed=False last_size=48 
+windows s=13 needed=9 proved K(48,13)>=9 first at N=47 closed=False last_size=51 
+windows s=14 needed=8 proved K(48,14)>=8 first at N=48 closed=False last_size=54 
+windows s=15 needed=7 proved K(48,15)>=7 first at N=48 closed=False last_size=55 
+windows s=16 needed=6 proved K(48,16)>=6 first at N=47 closed=False last_size=56 
+windows s=17 needed=5 proved K(48,17)>=6 first at N=44 closed=False last_size=59 
+windows s=18 needed=4 proved K(48,18)>=5 first at N=41 closed=True last_size=62 
+windows s=19 needed=3 proved K(48,19)>=5 first at N=39 closed=True last_size=61 
+windows s=20 needed=2 proved K(48,20)>=4 first at N=41 closed=True last_size=62 
+windows s=21 needed=1 proved K(48,21)>=4 first at N=22 closed=True last_size=58 
+windows sets checked 716 problems []
+windows UNSAT steps with the same node count as my own runs 189 different []
+descending s=2 needed=20 proved K(48,2)>=20 first at N=22 closed=True last_size=21 
+descending s=3 needed=19 proved K(48,3)>=19 first at N=22 closed=True last_size=21 
+descending s=4 needed=18 proved K(48,4)>=18 first at N=29 closed=True last_size=28 
+descending s=5 needed=17 proved K(48,5)>=17 first at N=30 closed=True last_size=29 
+descending s=6 needed=16 proved K(48,6)>=16 first at N=35 closed=True last_size=34 
+descending s=7 needed=15 proved K(48,7)>=15 first at N=36 closed=True last_size=35 
+descending s=8 needed=14 proved K(48,8)>=14 first at N=41 closed=True last_size=40 
+descending s=9 needed=13 proved K(48,9)>=12 first at N=None closed=False last_size=40 INSUFFICIENT
+descending s=10 needed=12 proved K(48,10)>=12 first at N=45 closed=True last_size=44 
+descending s=11 needed=11 proved K(48,11)>=11 first at N=44 closed=True last_size=43 
+descending s=12 needed=10 proved K(48,12)>=10 first at N=47 closed=True last_size=46 
+descending s=13 needed=9 proved K(48,13)>=9 first at N=47 closed=True last_size=46 
+descending s=14 needed=8 proved K(48,14)>=8 first at N=48 closed=True last_size=47 
+descending s=15 needed=7 proved K(48,15)>=7 first at N=48 closed=True last_size=47 
+descending s=16 needed=6 proved K(48,16)>=6 first at N=47 closed=True last_size=46 
+descending s=17 needed=5 proved K(48,17)>=5 first at N=44 closed=True last_size=43 
+descending s=18 needed=4 proved K(48,18)>=4 first at N=41 closed=True last_size=40 
+descending s=19 needed=3 proved K(48,19)>=3 first at N=39 closed=True last_size=38 
+descending s=20 needed=2 proved K(48,20)>=2 first at N=41 closed=True last_size=40 
+descending sets checked 519 problems []
+descending UNSAT steps with the same node count as my own runs 182 different []
+witness 48 range True total 21 max|C| 14
+witness 49 range True total 22 max|C| 12
+witness 50 range True total 22 max|C| 13
+witness 51 range True total 22 max|C| 14

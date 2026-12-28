@@ -1,0 +1,10 @@
+{"s": 10, "N": 11, "k": 0, "verdict": "VERIFIED", "proof_bytes": 137, "cnf_sha256": "24d37c32bc574d0335e15712d9f24222b5140a0f63f27b46333d64abd54c1598"}
+{"s": 10, "N": 21, "k": 1, "verdict": "VERIFIED", "proof_bytes": 410, "cnf_sha256": "c2f3144d77ec7d313c553516949ddfbe9fea0ad0f62e8ac393b3c6c170cf5b4d"}
+{"s": 10, "N": 21, "k": 2, "verdict": "VERIFIED", "proof_bytes": 7804, "cnf_sha256": "e011bef14fb632bd468b3f746cfba76ced13cf9b1801c2af7e6c260b5975a63b"}
+{"s": 10, "N": 25, "k": 3, "verdict": "VERIFIED", "proof_bytes": 34299, "cnf_sha256": "bc8579c0ede092472706412102157d693172f52f980b2d4994b4bffa52d10b27"}
+{"s": 10, "N": 28, "k": 4, "verdict": "VERIFIED", "proof_bytes": 272722, "cnf_sha256": "6a6eb5a8abf6f7150427af5c9b91a01f6f89e5abe4a9ff477c719c1b216f3fc0"}
+{"s": 10, "N": 31, "k": 5, "verdict": "VERIFIED", "proof_bytes": 1636137, "cnf_sha256": "3e17d91b1ca5c149f43fdbf38c10de75178202e61001a8014db96f6ae32f20c4"}
+{"s": 10, "N": 34, "k": 6, "verdict": "VERIFIED", "proof_bytes": 7172431, "cnf_sha256": "f018591c07ce4fd05cfa65d49a2aec8b6d8761e466d8369f30c803de5583f47d"}
+{"s": 10, "N": 36, "k": 7, "verdict": "VERIFIED", "proof_bytes": 19247565, "cnf_sha256": "55ed0f794e1c9c880b0451293c9f83592c9f64fc70312ca2a43051faa11bab77"}
+{"s": 10, "N": 38, "k": 8, "verdict": "VERIFIED", "proof_bytes": 138924640, "cnf_sha256": "9bbcd8533fbb95a93e8feafad2fbe7ff46f182c956e6b6a2ce108346d4307942"}
+{"s": 10, "goal": "K(40,10)>=9", "reached": 9, "failures": 0, "accepted": true}

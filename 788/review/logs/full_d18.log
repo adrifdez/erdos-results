@@ -1,0 +1,22 @@
+UNSAT s=18 N=19 k=0 nodes=34 seconds=0.000508993 T=
+SAT s=18 N=19 k=1 nodes=206 seconds=0.000349543 T=20
+SAT s=18 N=20 k=1 nodes=222 seconds=0.000337589 T=21
+SAT s=18 N=21 k=1 nodes=235 seconds=0.000304842 T=22
+SAT s=18 N=22 k=1 nodes=245 seconds=0.000355294 T=23
+SAT s=18 N=23 k=1 nodes=252 seconds=0.000359984 T=24
+SAT s=18 N=24 k=1 nodes=256 seconds=0.000368611 T=25
+SAT s=18 N=25 k=1 nodes=257 seconds=0.000420685 T=26
+SAT s=18 N=26 k=1 nodes=255 seconds=0.000389782 T=27
+SAT s=18 N=27 k=1 nodes=250 seconds=0.000424844 T=28
+SAT s=18 N=28 k=1 nodes=242 seconds=0.000441158 T=29
+SAT s=18 N=29 k=1 nodes=231 seconds=0.000385715 T=30
+SAT s=18 N=30 k=1 nodes=217 seconds=0.000426147 T=31
+SAT s=18 N=31 k=1 nodes=200 seconds=0.000381916 T=32
+SAT s=18 N=32 k=1 nodes=180 seconds=0.000399192 T=33
+SAT s=18 N=33 k=1 nodes=157 seconds=0.000364663 T=34
+SAT s=18 N=34 k=1 nodes=131 seconds=0.000320464 T=35
+SAT s=18 N=35 k=1 nodes=102 seconds=0.000330945 T=36
+SAT s=18 N=36 k=1 nodes=70 seconds=0.000222627 T=37
+UNSAT s=18 N=37 k=1 nodes=0 seconds=0.000186787 T=
+UNSAT s=18 N=37 k=2 nodes=11886 seconds=0.0699057 T=
+EXCEEDS s=18 N=37 K>=3

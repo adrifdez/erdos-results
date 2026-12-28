@@ -1,0 +1,13 @@
+UNSAT s=8 N=9 k=0 nodes=14 seconds=0.000266776 T=
+SAT s=8 N=9 k=1 nodes=51 seconds=0.000182186 T=10
+SAT s=8 N=10 k=1 nodes=57 seconds=0.000177016 T=11
+SAT s=8 N=11 k=1 nodes=60 seconds=0.000135132 T=12
+SAT s=8 N=12 k=1 nodes=60 seconds=0.000136885 T=13
+SAT s=8 N=13 k=1 nodes=57 seconds=0.000133459 T=14
+SAT s=8 N=14 k=1 nodes=51 seconds=0.000130131 T=15
+SAT s=8 N=15 k=1 nodes=42 seconds=0.000128027 T=16
+SAT s=8 N=16 k=1 nodes=30 seconds=0.0001438 T=17
+UNSAT s=8 N=17 k=1 nodes=0 seconds=0.000179951 T=
+UNSAT s=8 N=17 k=2 nodes=1034 seconds=0.000532471 T=
+SAT s=8 N=17 k=3 nodes=6471 seconds=0.00309655 T=17,18,33
+REACHED s=8 N=17 K=3

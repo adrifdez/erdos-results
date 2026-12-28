@@ -1,0 +1,14 @@
+{"s": 6, "N": 7, "k": 0, "verdict": "VERIFIED", "proof_bytes": 81, "cnf_sha256": "be3d5e73eb15d2b7d8aab7f9ad52df0b520f2a2a21172391d472edf67e706b95"}
+{"s": 6, "N": 13, "k": 1, "verdict": "VERIFIED", "proof_bytes": 219, "cnf_sha256": "6453b434ed555ffb65a835aaa4ddba34cc253c05efb30256069b912f275ce8b8"}
+{"s": 6, "N": 13, "k": 2, "verdict": "VERIFIED", "proof_bytes": 1996, "cnf_sha256": "8bc2210ddb6a91f2cb2e2d84741184b297c4524d812f9fa2d0a8f30d02bed5f4"}
+{"s": 6, "N": 15, "k": 3, "verdict": "VERIFIED", "proof_bytes": 8358, "cnf_sha256": "c71112f4ca4564b5a8489ec9e29b6ce6fc852518ac29143e2ec1c45aba66faf0"}
+{"s": 6, "N": 18, "k": 4, "verdict": "VERIFIED", "proof_bytes": 11081, "cnf_sha256": "17c8d601e5beb4e0f4a60d1e3a568ea13095a9f742529d4b26614a7955e34016"}
+{"s": 6, "N": 20, "k": 5, "verdict": "VERIFIED", "proof_bytes": 33867, "cnf_sha256": "374c7efcc7ae745a993607cdeaf2da97efca5954314823beae29b5ba9c816ca4"}
+{"s": 6, "N": 21, "k": 6, "verdict": "VERIFIED", "proof_bytes": 247851, "cnf_sha256": "232fe21223c1e27ffb5af94026bd4af1e3d23011e0b5f5126f67f2b09ffadfd7"}
+{"s": 6, "N": 23, "k": 7, "verdict": "VERIFIED", "proof_bytes": 190014, "cnf_sha256": "0b0940ea7a31ee9d616c8a7c385b6360047937dfdf97eaddcd8ebaea63f2688d"}
+{"s": 6, "N": 25, "k": 8, "verdict": "VERIFIED", "proof_bytes": 1168892, "cnf_sha256": "d3c659fe9d5f72f36b12af359cc85df76ccef12f7a7dc4181e1117e590922ba2"}
+{"s": 6, "N": 26, "k": 9, "verdict": "VERIFIED", "proof_bytes": 2384934, "cnf_sha256": "f288faf42c034709524489dc4e6a8e4a5d02246f9054c317e625b841af660b2b"}
+{"s": 6, "N": 27, "k": 10, "verdict": "VERIFIED", "proof_bytes": 10557177, "cnf_sha256": "fea743cb34cd2afa803c14a114c1a7a71d4d1c91b978ce367f5030a3727697a1"}
+{"s": 6, "N": 29, "k": 11, "verdict": "VERIFIED", "proof_bytes": 9591052, "cnf_sha256": "0fa95e686c1618f07472c1588f232d29110415b3d74ed111ca7354c8a5e790de"}
+{"s": 6, "N": 31, "k": 12, "verdict": "VERIFIED", "proof_bytes": 37621534, "cnf_sha256": "2ba1707625e61e3e5f0ee78a5311634629b21cfdff50b5469b46de3dcfc7d326"}
+{"s": 6, "goal": "K(40,6)>=13", "reached": 13, "failures": 0, "accepted": true}
