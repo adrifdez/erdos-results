@@ -1,0 +1,5 @@
+brute: compared n = 2..24
+A400042: compared n = 2..28 (r >= 0 convention)
+Balsa: compared 276 cells; its R(n) column differs from f(pi+1,n) at [22, 23, 24]
+formula R(n) for f(pi+1,n): compared n = 2..141, differs at []
+total disagreements with brute, A400042 and Balsa: 0

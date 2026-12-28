@@ -1,0 +1,66 @@
+== n080_r07.txt: n=80 r=7 M=23 cuts=36
+intact: PASS DRAT verified (15380 vars, 32467 clauses)
+M-1 claimed with witness minus its last element: FAIL cnf-satisfiable
+M+1 claimed with witness + 1: FAIL witness-violated
+each cut with its smallest prime replaced by the least prime outside it: {'PASS DRAT verified': 35, 'FAIL cnf-satisfiable': 1}
+intact CNF: 20 ['s VERIFIED']
+dominance clauses: 496, in the DRAT core: 77
+one core dominance clause [-16, 80] dropped, original proof: ['s VERIFIED']
+all dominance clauses dropped, CaDiCaL exit: 20
+proof truncated to half: ['s NOT VERIFIED']
+proof that only claims the empty clause: ['s NOT VERIFIED']
+proof with the first literal of lemma line 42504 negated: ['s NOT VERIFIED']
+checker with the saved text proof: PASS DRAT verified (15380 vars, 32467 clauses)
+checker with the truncated proof: FAIL proof-rejected
+PLANTED unsound encoding (dominance reversed), intact claim: PASS DRAT verified (15380 vars, 32467 clauses)
+PLANTED unsound encoding (dominance reversed), M-1 claim: PASS DRAT verified (15459 vars, 32624 clauses)
+== n060_r05.txt: n=60 r=5 M=19 cuts=25
+intact: PASS DRAT verified (5923 vars, 12671 clauses)
+M-1 claimed with witness minus its last element: FAIL cnf-satisfiable
+M+1 claimed with witness + 1: FAIL witness-violated
+each cut with its smallest prime replaced by the least prime outside it: {'PASS DRAT verified': 21, 'FAIL cnf-satisfiable': 4}
+intact CNF: 20 ['s VERIFIED']
+dominance clauses: 317, in the DRAT core: 74
+one core dominance clause [-13, 26] dropped, original proof: ['s VERIFIED']
+all dominance clauses dropped, CaDiCaL exit: 10
+  its model: 20 elements; x n=60 r=5 M=20 maxcover=6 VIOLATED by 2 5 7 11 23
+proof truncated to half: ['s VERIFIED']
+proof that only claims the empty clause: ['s NOT VERIFIED']
+proof with the first literal of lemma line 531 negated: ['s VERIFIED']
+checker with the saved text proof: PASS DRAT verified (5923 vars, 12671 clauses)
+checker with the truncated proof: PASS DRAT verified (5923 vars, 12671 clauses)
+PLANTED unsound encoding (dominance reversed), intact claim: PASS DRAT verified (5923 vars, 12671 clauses)
+PLANTED unsound encoding (dominance reversed), M-1 claim: PASS DRAT verified (5982 vars, 12788 clauses)
+== n100_r05.txt: n=100 r=5 M=31 cuts=70
+intact: PASS DRAT verified (18626 vars, 39845 clauses)
+M-1 claimed with witness minus its last element: FAIL cnf-satisfiable
+M+1 claimed with witness + 1: FAIL witness-violated
+each cut with its smallest prime replaced by the least prime outside it: {'PASS DRAT verified': 63, 'FAIL cnf-satisfiable': 7}
+intact CNF: 20 ['s VERIFIED']
+dominance clauses: 693, in the DRAT core: 86
+one core dominance clause [-18, 84] dropped, original proof: ['s VERIFIED']
+all dominance clauses dropped, CaDiCaL exit: 10
+  its model: 32 elements; x n=100 r=5 M=32 maxcover=6 VIOLATED by 2 3 19 23 31
+proof truncated to half: ['s NOT VERIFIED']
+proof that only claims the empty clause: ['s NOT VERIFIED']
+proof with the first literal of lemma line 32146 negated: ['s VERIFIED']
+checker with the saved text proof: PASS DRAT verified (18626 vars, 39845 clauses)
+checker with the truncated proof: FAIL proof-rejected
+PLANTED unsound encoding (dominance reversed), intact claim: PASS DRAT verified (18626 vars, 39845 clauses)
+PLANTED unsound encoding (dominance reversed), M-1 claim: PASS DRAT verified (18725 vars, 40042 clauses)
+== n030_r03.txt: n=30 r=3 M=12 cuts=6
+intact: PASS DRAT verified (743 vars, 1623 clauses)
+M-1 claimed with witness minus its last element: FAIL cnf-satisfiable
+M+1 claimed with witness + 1: FAIL witness-violated
+each cut with its smallest prime replaced by the least prime outside it: {'FAIL cnf-satisfiable': 3, 'PASS DRAT verified': 3}
+intact CNF: 20 ['s VERIFIED']
+dominance clauses: 114, in the DRAT core: 33
+one core dominance clause [-8, 28] dropped, original proof: ['s VERIFIED']
+all dominance clauses dropped, CaDiCaL exit: 20
+proof truncated to half: ['s VERIFIED']
+proof that only claims the empty clause: ['s NOT VERIFIED']
+proof with the first literal of lemma line 60 negated: ['s NOT VERIFIED']
+checker with the saved text proof: PASS DRAT verified (743 vars, 1623 clauses)
+checker with the truncated proof: PASS DRAT verified (743 vars, 1623 clauses)
+PLANTED unsound encoding (dominance reversed), intact claim: PASS DRAT verified (743 vars, 1623 clauses)
+PLANTED unsound encoding (dominance reversed), M-1 claim: PASS DRAT verified (772 vars, 1680 clauses)

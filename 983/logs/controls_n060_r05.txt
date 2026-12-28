@@ -1,0 +1,13 @@
+OK  intact: expected PASS, got PASS | PASS work_n060_r05/control_intact.txt n=60 r=5 M=19 cuts=25 relevant_primes=17 unions_checked=159 sets_checked=6188 max_cover=5 refutation=DRAT verified (5923 vars, 12671 clauses)
+OK  witness_one_extra_same_M: expected witness-size, got witness-size | FAIL work_n060_r05/control_witness_one_extra_same_M.txt witness-size witness has 20 elements, claimed M = 19
+OK  witness_one_extra_claimed_M_plus_1: expected witness-violated, got witness-violated | FAIL work_n060_r05/control_witness_one_extra_claimed_M_plus_1.txt witness-violated primes [2, 3, 5, 7, 11] cover 6 > r = 5 elements
+OK  witness_swap_59_for_1: expected witness-violated, got witness-violated | FAIL work_n060_r05/control_witness_swap_59_for_1.txt witness-violated primes [2, 3, 5, 7, 11] cover 6 > r = 5 elements
+OK  claimed_M_minus_1: expected cnf-satisfiable, got cnf-satisfiable | FAIL work_n060_r05/control_claimed_M_minus_1.txt cnf-satisfiable CaDiCaL found an assignment: the cut list does not refute size M+1
+OK  cut_with_composite: expected cut-invalid, got cut-invalid | FAIL work_n060_r05/control_cut_with_composite.txt cut-invalid cut [4, 3, 5, 7, 11] contains 4, not a prime <= n
+OK  cut_with_r_plus_1_primes: expected cut-invalid, got cut-invalid | FAIL work_n060_r05/control_cut_with_r_plus_1_primes.txt cut-invalid cut [2, 3, 5, 7, 11, 13] is not a set of exactly r = 5 primes
+OK  cut_with_prime_above_n: expected cut-invalid, got cut-invalid | FAIL work_n060_r05/control_cut_with_prime_above_n.txt cut-invalid cut [2, 3, 5, 7, 61] contains 61, not a prime <= n
+OK  cut_with_r_minus_1_primes: expected cut-invalid, got cut-invalid | FAIL work_n060_r05/control_cut_with_r_minus_1_primes.txt cut-invalid cut [2, 3, 5, 7] is not a set of exactly r = 5 primes
+OK  needed_cut_removed: dropped each of 25 cuts in turn -> PASS: 21, cnf-satisfiable: 4; needed cuts (CNF becomes satisfiable): [[2, 3, 13, 17, 19], [2, 23, 29, 31, 37], [2, 3, 13, 17, 23], [2, 3, 17, 19, 23]]
+OK  kept_proof_rechecked: expected PASS, got PASS | PASS out/n060_r05.txt n=60 r=5 M=19 cuts=25 relevant_primes=17 unions_checked=159 sets_checked=6188 max_cover=5 refutation=DRAT verified (5923 vars, 12671 clauses)
+OK  proof_with_only_the_empty_clause: expected proof-rejected, got proof-rejected | FAIL out/n060_r05.txt proof-rejected drat-trim said ['s NOT VERIFIED']
+ALL CONTROLS BEHAVED AS EXPECTED

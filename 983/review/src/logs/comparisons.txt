@@ -1,0 +1,16 @@
+first: n range 2..120, 119 rows, incomplete=[], extra files=[]
+second: n range 2..141, 140 rows, incomplete=[], extra files=[]
+first: rows where M_0(n) != n-1: []
+first vs second: 774 shared (n,r), disagreements=[]
+(n,r) with r>=1 in first but not in second (n within second's range): [] count=0
+f first(r>=0) vs second(r>=1): 5222 shared, 119 differ, all differences at k=n with f=0: True
+A400042: 27 terms n=2..28, mismatches=[]
+Balsa: header=['n', 'pi(n)', 'f(pi+1,n)', 'f(pi+2,n)', 'f(pi+3,n)', 'f(pi+4,n)', 'R(n)'], cells compared=276, mismatches=[], R column != formula at [(22, 4, 5), (23, 4, 5), (24, 4, 5)]
+R(n) vs f(pi+1,n), 4<=n<=120: mismatches=[]
+R(n) vs second f(pi+1,n), 4<=n<=141: mismatches=[]
+small n: n=2 f(pi+1)=0 R=1; n=3 f(pi+1)=0 R=1; n=4 f(pi+1)=1 R=1; n=5 f(pi+1)=1 R=1
+row n=40: [39, 32, 24, 17, 15, 13, 12]
+row n=60: [59, 51, 37, 26, 23, 19, 18, 17]
+row n=80: [79, 70, 51, 37, 31, 25, 24, 23, 22]
+row n=100: [99, 89, 65, 45, 38, 31, 29, 27, 26, 25]
+row n=120: [119, 109, 81, 57, 47, 38, 36, 33, 32, 30]

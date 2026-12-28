@@ -1,0 +1,1 @@
+n=65 r=7 T=19 UNSAT rounds=67 cuts=66 time=121.04 (cegar_doll, prefix bounds from rows verified for j<65)

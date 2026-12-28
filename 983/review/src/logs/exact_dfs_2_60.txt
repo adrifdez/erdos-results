@@ -1,0 +1,221 @@
+n=2 r=0 M=1 sets=1 nodes=4 time=0.00 witness 2
+n=3 r=0 M=2 sets=1 nodes=6 time=0.00 witness 3 2
+n=4 r=0 M=3 sets=1 nodes=8 time=0.00 witness 4 3 2
+n=4 r=1 M=2 sets=2 nodes=13 time=0.00 witness 4 3
+n=5 r=0 M=4 sets=1 nodes=10 time=0.00 witness 5 4 3 2
+n=5 r=1 M=3 sets=3 nodes=20 time=0.00 witness 5 4 3
+n=6 r=0 M=5 sets=1 nodes=12 time=0.00 witness 6 5 4 3 2
+n=6 r=1 M=4 sets=3 nodes=29 time=0.00 witness 6 5 4 3
+n=6 r=2 M=3 sets=3 nodes=43 time=0.00 witness 6 5 4
+n=7 r=0 M=6 sets=1 nodes=14 time=0.00 witness 7 6 5 4 3 2
+n=7 r=1 M=5 sets=4 nodes=40 time=0.00 witness 7 6 5 4 3
+n=7 r=2 M=4 sets=6 nodes=66 time=0.00 witness 7 6 5 4
+n=8 r=0 M=7 sets=1 nodes=16 time=0.00 witness 8 7 6 5 4 3 2
+n=8 r=1 M=5 sets=4 nodes=77 time=0.00 witness 8 7 6 5 3
+n=8 r=2 M=4 sets=6 nodes=111 time=0.00 witness 8 7 6 5
+n=9 r=0 M=8 sets=1 nodes=18 time=0.00 witness 9 8 7 6 5 4 3 2
+n=9 r=1 M=5 sets=4 nodes=162 time=0.00 witness 9 8 7 6 5
+n=9 r=2 M=4 sets=6 nodes=183 time=0.00 witness 9 8 7 5
+n=10 r=0 M=9 sets=1 nodes=20 time=0.00 witness 10 9 8 7 6 5 4 3 2
+n=10 r=1 M=6 sets=4 nodes=252 time=0.00 witness 10 9 8 7 6 5
+n=10 r=2 M=5 sets=6 nodes=238 time=0.00 witness 10 9 7 6 5
+n=10 r=3 M=4 sets=4 nodes=389 time=0.00 witness 10 9 8 7
+n=11 r=0 M=10 sets=1 nodes=22 time=0.00 witness 11 10 9 8 7 6 5 4 3 2
+n=11 r=1 M=7 sets=5 nodes=383 time=0.00 witness 11 10 9 8 7 6 5
+n=11 r=2 M=6 sets=10 nodes=383 time=0.00 witness 11 10 9 7 6 5
+n=11 r=3 M=5 sets=10 nodes=586 time=0.00 witness 11 10 9 8 7
+n=12 r=0 M=11 sets=1 nodes=24 time=0.00 witness 12 11 10 9 8 7 6 5 4 3 2
+n=12 r=1 M=8 sets=5 nodes=568 time=0.00 witness 12 11 10 9 8 7 6 5
+n=12 r=2 M=6 sets=10 nodes=651 time=0.00 witness 12 11 10 9 7 5
+n=12 r=3 M=5 sets=10 nodes=921 time=0.00 witness 12 11 10 9 7
+n=13 r=0 M=12 sets=1 nodes=26 time=0.00 witness 13 12 11 10 9 8 7 6 5 4 3 2
+n=13 r=1 M=9 sets=6 nodes=822 time=0.00 witness 13 12 11 10 9 8 7 6 5
+n=13 r=2 M=7 sets=15 nodes=1057 time=0.00 witness 13 12 11 10 9 7 5
+n=13 r=3 M=6 sets=20 nodes=1480 time=0.00 witness 13 12 11 10 9 7
+n=14 r=0 M=13 sets=1 nodes=28 time=0.00 witness 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=14 r=1 M=10 sets=6 nodes=1162 time=0.00 witness 14 13 12 11 10 9 8 7 6 5
+n=14 r=2 M=8 sets=15 nodes=1454 time=0.00 witness 14 13 12 11 10 9 7 5
+n=14 r=3 M=6 sets=20 nodes=2659 time=0.00 witness 14 13 12 11 10 9
+n=15 r=0 M=14 sets=1 nodes=30 time=0.00 witness 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=15 r=1 M=11 sets=6 nodes=1607 time=0.00 witness 15 14 13 12 11 10 9 8 7 6 5
+n=15 r=2 M=9 sets=15 nodes=2043 time=0.00 witness 15 14 13 12 11 10 7 6 5
+n=15 r=3 M=7 sets=20 nodes=3215 time=0.00 witness 15 14 13 12 11 10 7
+n=15 r=4 M=6 sets=15 nodes=4955 time=0.00 witness 15 14 13 12 11 10
+n=16 r=0 M=15 sets=1 nodes=32 time=0.00 witness 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=16 r=1 M=11 sets=6 nodes=2785 time=0.00 witness 16 15 14 13 12 11 10 9 7 6 5
+n=16 r=2 M=9 sets=15 nodes=3425 time=0.00 witness 15 14 13 12 11 10 7 6 5
+n=16 r=3 M=7 sets=20 nodes=4620 time=0.00 witness 15 14 13 12 11 10 7
+n=16 r=4 M=6 sets=15 nodes=6904 time=0.00 witness 16 15 14 13 12 11
+n=17 r=0 M=16 sets=1 nodes=34 time=0.00 witness 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=17 r=1 M=12 sets=7 nodes=3912 time=0.00 witness 17 16 15 14 13 12 11 10 9 7 6 5
+n=17 r=2 M=10 sets=21 nodes=5074 time=0.00 witness 17 15 14 13 12 11 10 7 6 5
+n=17 r=3 M=8 sets=35 nodes=7477 time=0.00 witness 17 15 14 13 12 11 10 7
+n=17 r=4 M=7 sets=35 nodes=10656 time=0.00 witness 17 16 15 14 13 12 11
+n=18 r=0 M=17 sets=1 nodes=36 time=0.00 witness 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=18 r=1 M=13 sets=7 nodes=5411 time=0.00 witness 18 17 16 15 14 13 12 11 10 9 7 6 5
+n=18 r=2 M=10 sets=21 nodes=7471 time=0.00 witness 18 17 15 14 13 12 11 10 7 5
+n=18 r=3 M=8 sets=35 nodes=10338 time=0.00 witness 18 17 15 14 13 11 10 7
+n=18 r=4 M=7 sets=35 nodes=15003 time=0.00 witness 18 17 16 15 14 13 11
+n=19 r=0 M=18 sets=1 nodes=38 time=0.00 witness 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=19 r=1 M=14 sets=8 nodes=7380 time=0.00 witness 19 18 17 16 15 14 13 12 11 10 9 7 6 5
+n=19 r=2 M=11 sets=28 nodes=11836 time=0.00 witness 19 18 17 15 14 13 12 11 10 7 5
+n=19 r=3 M=9 sets=56 nodes=17353 time=0.00 witness 19 18 17 15 14 13 11 10 7
+n=19 r=4 M=8 sets=70 nodes=24601 time=0.00 witness 19 18 17 16 15 14 13 11
+n=20 r=0 M=19 sets=1 nodes=40 time=0.00 witness 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=20 r=1 M=15 sets=8 nodes=9936 time=0.00 witness 20 19 18 17 16 15 14 13 12 11 10 9 7 6 5
+n=20 r=2 M=11 sets=28 nodes=24075 time=0.00 witness 20 19 18 17 15 14 13 12 11 10 7
+n=20 r=3 M=9 sets=56 nodes=26301 time=0.00 witness 20 19 18 17 15 14 13 11 7
+n=20 r=4 M=8 sets=70 nodes=36140 time=0.00 witness 20 19 18 17 16 14 13 11
+n=21 r=0 M=20 sets=1 nodes=42 time=0.00 witness 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=21 r=1 M=16 sets=8 nodes=13217 time=0.00 witness 21 20 19 18 17 16 15 14 13 12 11 10 9 7 6 5
+n=21 r=2 M=12 sets=28 nodes=35743 time=0.00 witness 21 20 19 18 17 15 14 13 12 11 10 7
+n=21 r=3 M=9 sets=56 nodes=46523 time=0.00 witness 21 20 19 18 17 15 14 13 11
+n=21 r=4 M=8 sets=70 nodes=57182 time=0.00 witness 21 20 19 18 17 16 13 11
+n=22 r=0 M=21 sets=1 nodes=44 time=0.00 witness 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=22 r=1 M=17 sets=8 nodes=17384 time=0.00 witness 22 21 20 19 18 17 16 15 14 13 12 11 10 9 7 6 5
+n=22 r=2 M=13 sets=28 nodes=50436 time=0.00 witness 22 21 20 19 18 17 15 14 13 12 11 10 7
+n=22 r=3 M=10 sets=56 nodes=61828 time=0.00 witness 22 21 20 19 18 17 15 14 13 11
+n=22 r=4 M=9 sets=70 nodes=72650 time=0.02 witness 22 21 20 19 17 15 14 13 11
+n=22 r=5 M=8 sets=56 nodes=111416 time=0.00 witness 22 21 20 19 18 17 16 13
+n=23 r=0 M=22 sets=1 nodes=46 time=0.00 witness 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=23 r=1 M=18 sets=9 nodes=22623 time=0.00 witness 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 7 6 5
+n=23 r=2 M=14 sets=36 nodes=80296 time=0.00 witness 23 22 21 20 19 18 17 15 14 13 12 11 10 7
+n=23 r=3 M=11 sets=84 nodes=105533 time=0.00 witness 23 22 21 20 19 18 17 15 14 13 11
+n=23 r=4 M=10 sets=126 nodes=124017 time=0.00 witness 23 22 21 20 19 17 15 14 13 11
+n=23 r=5 M=9 sets=126 nodes=178222 time=0.01 witness 23 22 21 20 19 18 17 16 13
+n=24 r=0 M=23 sets=1 nodes=48 time=0.00 witness 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=24 r=1 M=19 sets=9 nodes=29147 time=0.00 witness 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 7 6 5
+n=24 r=2 M=14 sets=36 nodes=131597 time=0.00 witness 24 23 22 21 20 19 18 17 15 14 13 11 10 7
+n=24 r=3 M=11 sets=84 nodes=140923 time=0.00 witness 24 23 22 21 20 19 17 15 14 13 11
+n=24 r=4 M=10 sets=126 nodes=174761 time=0.00 witness 23 22 21 20 19 17 15 14 13 11
+n=24 r=5 M=9 sets=126 nodes=235783 time=0.01 witness 24 23 22 21 20 19 18 17 13
+n=25 r=0 M=24 sets=1 nodes=50 time=0.00 witness 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=25 r=1 M=19 sets=9 nodes=98024 time=0.00 witness 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 7 6
+n=25 r=2 M=14 sets=36 nodes=226913 time=0.00 witness 25 24 23 22 21 20 19 18 17 15 14 13 11 7
+n=25 r=3 M=11 sets=84 nodes=199658 time=0.00 witness 25 24 23 22 21 19 17 15 14 13 11
+n=25 r=4 M=10 sets=126 nodes=228258 time=0.00 witness 25 23 22 21 19 17 15 14 13 11
+n=25 r=5 M=9 sets=126 nodes=320439 time=0.01 witness 25 24 23 22 21 20 19 17 13
+n=26 r=0 M=25 sets=1 nodes=52 time=0.00 witness 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=26 r=1 M=20 sets=9 nodes=130776 time=0.00 witness 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 7 6
+n=26 r=2 M=15 sets=36 nodes=347285 time=0.00 witness 26 25 24 23 22 21 20 19 18 17 15 14 13 11 7
+n=26 r=3 M=11 sets=84 nodes=354782 time=0.00 witness 26 25 24 23 22 21 19 17 15 14 13
+n=26 r=4 M=10 sets=126 nodes=380631 time=0.01 witness 26 25 23 22 21 19 17 15 14 13
+n=26 r=5 M=9 sets=126 nodes=522097 time=0.03 witness 26 25 24 23 22 21 20 19 17
+n=27 r=0 M=26 sets=1 nodes=54 time=0.00 witness 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=27 r=1 M=20 sets=9 nodes=289251 time=0.00 witness 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 7 6
+n=27 r=2 M=15 sets=36 nodes=500379 time=0.00 witness 26 25 24 23 22 21 20 19 18 17 15 14 13 11 7
+n=27 r=3 M=11 sets=84 nodes=437501 time=0.01 witness 27 26 23 22 21 20 19 17 15 14 13
+n=27 r=4 M=10 sets=126 nodes=491539 time=0.01 witness 26 25 23 22 21 19 17 15 14 13
+n=27 r=5 M=9 sets=126 nodes=653140 time=0.02 witness 27 26 25 24 23 22 21 19 17
+n=28 r=0 M=27 sets=1 nodes=56 time=0.00 witness 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=28 r=1 M=21 sets=9 nodes=398014 time=0.00 witness 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 7 6
+n=28 r=2 M=15 sets=36 nodes=989043 time=0.01 witness 28 27 26 24 23 22 21 20 19 17 15 14 13 11 10
+n=28 r=3 M=11 sets=84 nodes=655764 time=0.01 witness 28 27 26 23 22 21 20 19 17 15 13
+n=28 r=4 M=10 sets=126 nodes=672578 time=0.01 witness 28 26 25 23 22 21 19 17 15 13
+n=28 r=5 M=9 sets=126 nodes=906761 time=0.02 witness 28 27 26 25 24 23 22 19 17
+n=29 r=0 M=28 sets=1 nodes=58 time=0.00 witness 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=29 r=1 M=22 sets=10 nodes=542629 time=0.00 witness 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 7 6
+n=29 r=2 M=16 sets=45 nodes=1650197 time=0.03 witness 29 28 27 26 24 23 22 21 20 19 17 15 14 13 11 10
+n=29 r=3 M=12 sets=120 nodes=1158815 time=0.02 witness 29 28 27 26 23 22 21 20 19 17 15 13
+n=29 r=4 M=11 sets=210 nodes=1181962 time=0.03 witness 29 28 26 25 23 22 21 19 17 15 13
+n=29 r=5 M=10 sets=252 nodes=1547084 time=0.08 witness 29 28 27 26 25 24 23 22 19 17
+n=30 r=0 M=29 sets=1 nodes=60 time=0.00 witness 30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=30 r=1 M=23 sets=10 nodes=733083 time=0.00 witness 30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 7 6
+n=30 r=2 M=17 sets=45 nodes=2735440 time=0.03 witness 30 29 28 27 26 24 23 22 21 20 19 17 15 14 13 11 10
+n=30 r=3 M=12 sets=120 nodes=1817828 time=0.03 witness 30 29 28 27 26 25 23 22 21 19 17 13
+n=30 r=4 M=11 sets=210 nodes=1614295 time=0.04 witness 30 29 28 26 25 23 22 21 19 17 13
+n=30 r=5 M=10 sets=252 nodes=2087010 time=0.10 witness 30 29 28 27 26 25 23 22 19 17
+n=31 r=0 M=30 sets=1 nodes=62 time=0.00 witness 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=31 r=1 M=24 sets=11 nodes=981588 time=0.00 witness 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 7 6
+n=31 r=2 M=18 sets=55 nodes=4498858 time=0.03 witness 31 30 29 28 27 26 24 23 22 21 20 19 17 15 14 13 11 10
+n=31 r=3 M=13 sets=165 nodes=3221261 time=0.07 witness 31 30 29 28 27 26 25 23 22 21 19 17 13
+n=31 r=4 M=12 sets=330 nodes=2865659 time=0.12 witness 31 30 29 28 26 25 23 22 21 19 17 13
+n=31 r=5 M=11 sets=462 nodes=3661132 time=0.27 witness 31 30 29 28 27 26 25 23 22 19 17
+n=32 r=0 M=31 sets=1 nodes=64 time=0.00 witness 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=32 r=1 M=24 sets=11 nodes=1653747 time=0.01 witness 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 15 14 13 12 11 10 7 6
+n=32 r=2 M=18 sets=55 nodes=5644004 time=0.04 witness 31 30 29 28 27 26 24 23 22 21 20 19 17 15 14 13 11 10
+n=32 r=3 M=13 sets=165 nodes=3730441 time=0.08 witness 31 30 29 28 27 26 25 23 22 21 19 17 13
+n=32 r=4 M=12 sets=330 nodes=3424689 time=0.17 witness 31 30 29 28 26 25 23 22 21 19 17 13
+n=32 r=5 M=11 sets=462 nodes=4261638 time=0.34 witness 32 31 30 29 28 27 26 23 22 19 17
+n=33 r=0 M=32 sets=1 nodes=66 time=0.00 witness 33 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=33 r=1 M=25 sets=11 nodes=2228063 time=0.01 witness 33 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 15 14 13 12 11 10 7 6
+n=33 r=2 M=19 sets=55 nodes=7860463 time=0.06 witness 33 31 30 29 28 26 25 24 23 22 21 20 19 18 17 15 14 13 11
+n=33 r=3 M=14 sets=165 nodes=5283610 time=0.12 witness 33 31 30 29 28 27 26 25 23 22 21 19 17 13
+n=33 r=4 M=13 sets=330 nodes=4108554 time=0.22 witness 33 31 30 29 28 26 25 23 22 21 19 17 13
+n=33 r=5 M=11 sets=462 nodes=6347208 time=0.43 witness 33 32 31 30 29 28 27 26 23 19 17
+n=34 r=0 M=33 sets=1 nodes=68 time=0.00 witness 34 33 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=34 r=1 M=26 sets=11 nodes=2978119 time=0.01 witness 34 33 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 15 14 13 12 11 10 7 6
+n=34 r=2 M=20 sets=55 nodes=11344003 time=0.10 witness 34 33 31 30 29 28 26 25 24 23 22 21 20 19 18 17 15 14 13 11
+n=34 r=3 M=14 sets=165 nodes=9301158 time=0.18 witness 34 33 31 30 29 28 27 26 25 23 22 21 19 17
+n=34 r=4 M=13 sets=330 nodes=6745364 time=0.29 witness 34 33 31 30 29 28 26 25 23 22 21 19 17
+n=34 r=5 M=11 sets=462 nodes=10284927 time=0.68 witness 34 33 32 31 30 29 28 27 26 23 19
+n=35 r=0 M=34 sets=1 nodes=70 time=0.00 witness 35 34 33 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=35 r=1 M=27 sets=11 nodes=3950642 time=0.01 witness 35 34 33 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 15 14 13 12 11 10 7 6
+n=35 r=2 M=21 sets=55 nodes=17606837 time=0.15 witness 35 34 33 31 30 29 28 26 25 24 23 22 21 20 19 18 17 15 14 13 11
+n=35 r=3 M=15 sets=165 nodes=13767747 time=0.30 witness 35 34 33 31 30 29 28 27 26 23 22 21 20 19 17
+n=35 r=4 M=13 sets=330 nodes=10174172 time=0.58 witness 35 34 33 31 30 29 28 26 23 22 21 19 17
+n=35 r=5 M=12 sets=462 nodes=11817992 time=0.83 witness 35 34 33 31 30 29 28 26 23 22 19 17
+n=35 r=6 M=11 sets=462 nodes=15945614 time=1.30 witness 35 34 33 32 31 30 29 28 26 23 19
+n=36 r=0 M=35 sets=1 nodes=72 time=0.00 witness 36 35 34 33 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=36 r=1 M=28 sets=11 nodes=5203026 time=0.03 witness 36 35 34 33 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 15 14 13 12 11 10 7 6
+n=36 r=2 M=21 sets=55 nodes=26823637 time=0.22 witness 36 35 34 33 31 30 29 28 26 25 24 23 22 21 20 19 17 15 14 13 11
+n=36 r=3 M=15 sets=165 nodes=16779532 time=0.33 witness 36 35 34 33 31 30 29 28 26 25 23 22 21 19 17
+n=36 r=4 M=13 sets=330 nodes=12582595 time=0.49 witness 35 34 33 31 30 29 28 26 23 22 21 19 17
+n=36 r=5 M=12 sets=462 nodes=14606733 time=0.92 witness 35 34 33 31 30 29 28 26 23 22 19 17
+n=36 r=6 M=11 sets=462 nodes=19206752 time=1.47 witness 36 35 34 33 32 31 30 29 26 23 19
+n=37 r=0 M=36 sets=1 nodes=74 time=0.00 witness 37 36 35 34 33 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=37 r=1 M=29 sets=12 nodes=6805386 time=0.02 witness 37 36 35 34 33 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 15 14 13 12 11 10 7 6
+n=37 r=2 M=22 sets=66 nodes=43085530 time=0.38 witness 37 36 35 34 33 31 30 29 28 26 25 24 23 22 21 20 19 17 15 14 13 11
+n=37 r=3 M=16 sets=220 nodes=29933914 time=0.66 witness 37 36 35 34 33 31 30 29 28 26 25 23 22 21 19 17
+n=37 r=4 M=14 sets=495 nodes=22305537 time=1.11 witness 37 35 34 33 31 30 29 28 26 23 22 21 19 17
+n=37 r=5 M=13 sets=792 nodes=25768148 time=2.32 witness 37 35 34 33 31 30 29 28 26 23 22 19 17
+n=37 r=6 M=12 sets=924 nodes=32890186 time=3.97 witness 37 36 35 34 33 32 31 30 29 26 23 19
+n=38 r=0 M=37 sets=1 nodes=76 time=0.00 witness 38 37 36 35 34 33 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=38 r=1 M=30 sets=12 nodes=8842930 time=0.03 witness 38 37 36 35 34 33 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 15 14 13 12 11 10 7 6
+n=38 r=2 M=23 sets=66 nodes=65668584 time=0.73 witness 38 37 36 35 34 33 31 30 29 28 26 25 24 23 22 21 20 19 17 15 14 13 11
+n=38 r=3 M=16 sets=220 nodes=52916404 time=1.33 witness 38 37 36 35 34 33 31 30 29 28 26 25 23 22 21 19
+n=38 r=4 M=14 sets=495 nodes=36459171 time=2.11 witness 38 37 35 34 33 31 30 29 28 26 23 22 21 19
+n=38 r=5 M=13 sets=792 nodes=41355888 time=4.28 witness 38 37 35 34 33 31 30 29 28 26 23 22 19
+n=38 r=6 M=12 sets=924 nodes=52519226 time=7.71 witness 38 37 36 35 34 33 32 31 30 29 26 23
+n=39 r=0 M=38 sets=1 nodes=78 time=0.00 witness 39 38 37 36 35 34 33 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=39 r=1 M=31 sets=12 nodes=11418684 time=0.08 witness 39 38 37 36 35 34 33 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 15 14 13 12 11 10 7 6
+n=39 r=2 M=24 sets=66 nodes=95911563 time=0.96 witness 39 38 37 36 35 34 33 31 30 29 28 26 25 24 23 22 21 20 19 17 15 14 13 11
+n=39 r=3 M=17 sets=220 nodes=78412903 time=1.91 witness 39 38 37 36 35 34 33 31 30 29 28 26 25 23 22 21 19
+n=39 r=4 M=15 sets=495 nodes=45929077 time=2.67 witness 39 38 37 35 34 33 31 30 29 28 26 23 22 21 19
+n=39 r=5 M=13 sets=792 nodes=60860141 time=6.12 witness 39 38 37 35 34 33 31 30 29 28 26 23 22
+n=39 r=6 M=12 sets=924 nodes=76677621 time=9.25 witness 39 38 37 36 35 34 33 32 31 30 29 23
+n=40 r=0 M=39 sets=1 nodes=80 time=0.00 witness 40 39 38 37 36 35 34 33 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=40 r=1 M=32 sets=12 nodes=14656607 time=0.05 witness 40 39 38 37 36 35 34 33 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 15 14 13 12 11 10 7 6
+n=40 r=2 M=24 sets=66 nodes=179417240 time=1.48 witness 40 39 38 37 36 35 34 33 31 30 29 28 26 25 24 23 22 21 19 17 15 14 13 11
+n=40 r=3 M=17 sets=220 nodes=103892439 time=2.06 witness 40 39 38 37 36 35 34 33 31 30 29 28 26 23 22 21 19
+n=40 r=4 M=15 sets=495 nodes=57498545 time=2.84 witness 40 39 38 37 35 34 33 31 30 29 26 23 22 21 19
+n=40 r=5 M=13 sets=792 nodes=75223397 time=6.15 witness 40 39 38 37 35 34 33 31 29 28 26 23 22
+n=40 r=6 M=12 sets=924 nodes=94385330 time=10.76 witness 40 39 38 37 36 35 34 33 32 31 29 23
+n=41 r=0 M=40 sets=1 nodes=82 time=0.00 witness 41 40 39 38 37 36 35 34 33 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=41 r=1 M=33 sets=13 nodes=18705135 time=0.08 witness 41 40 39 38 37 36 35 34 33 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 15 14 13 12 11 10 7 6
+n=41 r=2 M=25 sets=78 nodes=283729664 time=2.36 witness 41 40 39 38 37 36 35 34 33 31 30 29 28 26 25 24 23 22 21 19 17 15 14 13 11
+n=41 r=3 M=18 sets=286 nodes=185521712 time=4.14 witness 41 40 39 38 37 36 35 34 33 31 30 29 28 26 23 22 21 19
+n=41 r=4 M=16 sets=715 nodes=103645173 time=7.25 witness 41 40 39 38 37 35 34 33 31 30 29 26 23 22 21 19
+n=41 r=5 M=14 sets=1287 nodes=136122886 time=16.86 witness 41 40 39 38 37 35 34 33 31 29 28 26 23 22
+n=41 r=6 M=13 sets=1716 nodes=168341743 time=31.42 witness 41 40 39 38 37 36 35 34 33 32 31 29 23
+n=42 r=0 M=41 sets=1 nodes=84 time=0.00 witness 42 41 40 39 38 37 36 35 34 33 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=42 r=1 M=34 sets=13 nodes=23741195 time=0.10 witness 42 41 40 39 38 37 36 35 34 33 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 15 14 13 12 11 10 7 6
+n=42 r=2 M=26 sets=78 nodes=444723383 time=3.85 witness 42 41 40 39 38 37 36 35 34 33 31 30 29 28 26 25 24 23 22 21 19 17 15 14 13 11
+n=42 r=3 M=19 sets=286 nodes=261194770 time=5.93 witness 42 41 40 39 38 37 35 34 33 31 30 29 28 26 23 22 21 19 15
+n=42 r=4 M=16 sets=715 nodes=145145018 time=8.27 witness 42 41 40 39 38 37 35 34 33 31 30 29 26 23 22 19
+n=42 r=5 M=14 sets=1287 nodes=179185505 time=21.53 witness 42 41 40 39 38 37 35 34 33 31 29 26 23 22
+n=42 r=6 M=13 sets=1716 nodes=219715623 time=38.91 witness 42 41 40 39 38 37 36 35 34 33 31 29 23
+n=43 r=0 M=42 sets=1 nodes=86 time=0.00 witness 43 42 41 40 39 38 37 36 35 34 33 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=43 r=1 M=35 sets=14 nodes=29974732 time=0.12 witness 43 42 41 40 39 38 37 36 35 34 33 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 15 14 13 12 11 10 7 6
+n=43 r=2 M=27 sets=91 nodes=691221385 time=6.08 witness 43 42 41 40 39 38 37 36 35 34 33 31 30 29 28 26 25 24 23 22 21 19 17 15 14 13 11
+n=43 r=3 M=20 sets=364 nodes=460827989 time=11.87 witness 43 42 41 40 39 38 37 35 34 33 31 30 29 28 26 23 22 21 19 15
+n=43 r=4 M=17 sets=1001 nodes=262066792 time=18.59 witness 43 42 41 40 39 38 37 35 34 33 31 30 29 26 23 22 19
+n=43 r=5 M=15 sets=2002 nodes=325429255 time=51.12 witness 43 42 41 40 39 38 37 35 34 33 31 29 26 23 22
+n=43 r=6 M=14 sets=3003 nodes=396873832 time=110.94 witness 43 42 41 40 39 38 37 36 35 34 33 31 29 23
+n=44 r=0 M=43 sets=1 nodes=88 time=0.00 witness 44 43 42 41 40 39 38 37 36 35 34 33 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2
+n=44 r=1 M=36 sets=14 nodes=37653794 time=0.16 witness 44 43 42 41 40 39 38 37 36 35 34 33 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 15 14 13 12 11 10 7 6
+n=44 r=2 M=27 sets=91 nodes=1591429838 time=13.43 witness 44 43 42 41 40 39 38 37 36 35 34 33 31 30 29 28 26 25 24 23 22 21 19 17 15 14 13
+n=44 r=3 M=20 sets=364 nodes=728223421 time=17.80 witness 44 43 42 41 40 39 38 37 35 34 33 31 30 29 28 26 23 22 21 15
+n=44 r=4 M=17 sets=1001 nodes=373865122 time=25.18 witness 44 43 42 41 40 39 38 37 35 34 33 31 30 29 26 23 19
+n=44 r=5 M=15 sets=2002 nodes=443384673 time=68.01 witness 44 43 42 41 40 39 38 37 35 34 33 31 29 26 23
+STOP n=44 r=6 timeout

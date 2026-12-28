@@ -1,0 +1,4 @@
+n = 2..140: 954 common cells, 0 differences
+rows missing in one program: []
+cells only in the first program (r >= 1): []
+cells only in the second program: []

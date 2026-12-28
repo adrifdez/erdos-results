@@ -1,0 +1,13 @@
+OK  intact: expected PASS, got PASS | PASS work_n030_r03/control_intact.txt n=30 r=3 M=12 cuts=6 relevant_primes=10 unions_checked=16 sets_checked=120 max_cover=3 refutation=DRAT verified (743 vars, 1623 clauses)
+OK  witness_one_extra_same_M: expected witness-size, got witness-size | FAIL work_n030_r03/control_witness_one_extra_same_M.txt witness-size witness has 13 elements, claimed M = 12
+OK  witness_one_extra_claimed_M_plus_1: expected witness-violated, got witness-violated | FAIL work_n030_r03/control_witness_one_extra_claimed_M_plus_1.txt witness-violated primes [2, 3, 5] cover 4 > r = 3 elements
+OK  witness_swap_30_for_1: expected witness-violated, got witness-violated | FAIL work_n030_r03/control_witness_swap_30_for_1.txt witness-violated primes [2, 3, 7] cover 4 > r = 3 elements
+OK  claimed_M_minus_1: expected cnf-satisfiable, got cnf-satisfiable | FAIL work_n030_r03/control_claimed_M_minus_1.txt cnf-satisfiable CaDiCaL found an assignment: the cut list does not refute size M+1
+OK  cut_with_composite: expected cut-invalid, got cut-invalid | FAIL work_n030_r03/control_cut_with_composite.txt cut-invalid cut [4, 3, 5] contains 4, not a prime <= n
+OK  cut_with_r_plus_1_primes: expected cut-invalid, got cut-invalid | FAIL work_n030_r03/control_cut_with_r_plus_1_primes.txt cut-invalid cut [2, 3, 5, 7] is not a set of exactly r = 3 primes
+OK  cut_with_prime_above_n: expected cut-invalid, got cut-invalid | FAIL work_n030_r03/control_cut_with_prime_above_n.txt cut-invalid cut [2, 3, 31] contains 31, not a prime <= n
+OK  cut_with_r_minus_1_primes: expected cut-invalid, got cut-invalid | FAIL work_n030_r03/control_cut_with_r_minus_1_primes.txt cut-invalid cut [2, 3] is not a set of exactly r = 3 primes
+OK  needed_cut_removed: dropped each of 6 cuts in turn -> PASS: 3, cnf-satisfiable: 3; needed cuts (CNF becomes satisfiable): [[2, 3, 5], [2, 7, 11], [2, 11, 13]]
+OK  kept_proof_rechecked: expected PASS, got PASS | PASS out/n030_r03.txt n=30 r=3 M=12 cuts=6 relevant_primes=10 unions_checked=16 sets_checked=120 max_cover=3 refutation=DRAT verified (743 vars, 1623 clauses)
+OK  proof_with_only_the_empty_clause: expected proof-rejected, got proof-rejected | FAIL out/n030_r03.txt proof-rejected drat-trim said ['s NOT VERIFIED']
+ALL CONTROLS BEHAVED AS EXPECTED

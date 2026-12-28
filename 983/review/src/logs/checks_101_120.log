@@ -1,0 +1,200 @@
+PASS first_out/n101_r00.txt n=101 r=0 M=100 cuts=1 relevant_primes=0 unions_checked=1 sets_checked=1 max_cover=0 refutation=DRAT verified (101 vars, 896 clauses) seconds=0.1
+PASS first_out/n101_r01.txt n=101 r=1 M=90 cuts=4 relevant_primes=26 unions_checked=1 sets_checked=26 max_cover=1 refutation=DRAT verified (1115 vars, 2911 clauses) seconds=0.1
+PASS first_out/n101_r02.txt n=101 r=2 M=66 cuts=9 relevant_primes=26 unions_checked=52 sets_checked=325 max_cover=2 refutation=DRAT verified (3710 vars, 8128 clauses) seconds=0.1
+PASS first_out/n101_r03.txt n=101 r=3 M=46 cuts=25 relevant_primes=26 unions_checked=148 sets_checked=2600 max_cover=3 refutation=DRAT verified (6578 vars, 14038 clauses) seconds=0.1
+PASS first_out/n101_r04.txt n=101 r=4 M=39 cuts=24 relevant_primes=26 unions_checked=450 sets_checked=14950 max_cover=4 refutation=DRAT verified (8842 vars, 18840 clauses) seconds=0.2
+PASS first_out/n101_r05.txt n=101 r=5 M=32 cuts=58 relevant_primes=26 unions_checked=770 sets_checked=65780 max_cover=5 refutation=DRAT verified (16960 vars, 36227 clauses) seconds=0.9
+PASS first_out/n101_r06.txt n=101 r=6 M=30 cuts=54 relevant_primes=26 unions_checked=1547 sets_checked=230230 max_cover=6 refutation=DRAT verified (20898 vars, 44355 clauses) seconds=2.4
+PASS first_out/n101_r07.txt n=101 r=7 M=28 cuts=55 relevant_primes=26 unions_checked=2358 sets_checked=657800 max_cover=7 refutation=DRAT verified (25832 vars, 54508 clauses) seconds=6.5
+PASS first_out/n101_r08.txt n=101 r=8 M=27 cuts=49 relevant_primes=26 unions_checked=3386 sets_checked=1562275 max_cover=8 refutation=DRAT verified (29202 vars, 61318 clauses) seconds=13.5
+PASS first_out/n101_r09.txt n=101 r=9 M=26 cuts=52 relevant_primes=26 unions_checked=4192 max_cover=9 refutation=DRAT verified (35320 vars, 73843 clauses) seconds=25.6
+PASS first_out/n102_r00.txt n=102 r=0 M=101 cuts=1 relevant_primes=0 unions_checked=1 sets_checked=1 max_cover=0 refutation=DRAT verified (102 vars, 922 clauses) seconds=0.1
+PASS first_out/n102_r01.txt n=102 r=1 M=91 cuts=4 relevant_primes=26 unions_checked=1 sets_checked=26 max_cover=1 refutation=DRAT verified (1126 vars, 2956 clauses) seconds=0.1
+PASS first_out/n102_r02.txt n=102 r=2 M=67 cuts=9 relevant_primes=26 unions_checked=52 sets_checked=325 max_cover=2 refutation=DRAT verified (3741 vars, 8209 clauses) seconds=0.1
+PASS first_out/n102_r03.txt n=102 r=3 M=47 cuts=28 relevant_primes=26 unions_checked=133 sets_checked=2600 max_cover=3 refutation=DRAT verified (6755 vars, 14443 clauses) seconds=0.1
+PASS first_out/n102_r04.txt n=102 r=4 M=39 cuts=30 relevant_primes=26 unions_checked=403 sets_checked=14950 max_cover=4 refutation=DRAT verified (9705 vars, 20735 clauses) seconds=0.2
+PASS first_out/n102_r05.txt n=102 r=5 M=32 cuts=82 relevant_primes=26 unions_checked=710 sets_checked=65780 max_cover=5 refutation=DRAT verified (21151 vars, 45311 clauses) seconds=1.2
+PASS first_out/n102_r06.txt n=102 r=6 M=30 cuts=67 relevant_primes=26 unions_checked=1502 sets_checked=230230 max_cover=6 refutation=DRAT verified (23310 vars, 49492 clauses) seconds=2.9
+PASS first_out/n102_r07.txt n=102 r=7 M=28 cuts=93 relevant_primes=26 unions_checked=3014 sets_checked=657800 max_cover=7 refutation=DRAT verified (40989 vars, 86714 clauses) seconds=9.4
+PASS first_out/n102_r08.txt n=102 r=8 M=27 cuts=68 relevant_primes=26 unions_checked=3904 sets_checked=1562275 max_cover=8 refutation=DRAT verified (38373 vars, 80650 clauses) seconds=20.2
+PASS first_out/n102_r09.txt n=102 r=9 M=26 cuts=60 relevant_primes=26 unions_checked=3569 max_cover=9 refutation=DRAT verified (40676 vars, 85076 clauses) seconds=33.5
+PASS first_out/n103_r00.txt n=103 r=0 M=102 cuts=1 relevant_primes=0 unions_checked=1 sets_checked=1 max_cover=0 refutation=DRAT verified (103 vars, 925 clauses) seconds=0.1
+PASS first_out/n103_r01.txt n=103 r=1 M=92 cuts=4 relevant_primes=27 unions_checked=1 sets_checked=27 max_cover=1 refutation=DRAT verified (1137 vars, 2979 clauses) seconds=0.1
+PASS first_out/n103_r02.txt n=103 r=2 M=68 cuts=9 relevant_primes=27 unions_checked=52 sets_checked=351 max_cover=2 refutation=DRAT verified (3776 vars, 8280 clauses) seconds=0.1
+PASS first_out/n103_r03.txt n=103 r=3 M=48 cuts=28 relevant_primes=27 unions_checked=133 sets_checked=2925 max_cover=3 refutation=DRAT verified (6810 vars, 14554 clauses) seconds=0.1
+PASS first_out/n103_r04.txt n=103 r=4 M=40 cuts=30 relevant_primes=27 unions_checked=403 sets_checked=17550 max_cover=4 refutation=DRAT verified (9768 vars, 20862 clauses) seconds=0.2
+PASS first_out/n103_r05.txt n=103 r=5 M=33 cuts=62 relevant_primes=27 unions_checked=688 sets_checked=80730 max_cover=5 refutation=DRAT verified (17751 vars, 37918 clauses) seconds=1.3
+PASS first_out/n103_r06.txt n=103 r=6 M=31 cuts=71 relevant_primes=27 unions_checked=1614 sets_checked=296010 max_cover=6 refutation=DRAT verified (25362 vars, 53903 clauses) seconds=2.9
+PASS first_out/n103_r07.txt n=103 r=7 M=29 cuts=58 relevant_primes=27 unions_checked=2015 sets_checked=888030 max_cover=7 refutation=DRAT verified (28260 vars, 59673 clauses) seconds=8.5
+PASS first_out/n103_r08.txt n=103 r=8 M=28 cuts=74 relevant_primes=27 unions_checked=3392 sets_checked=2220075 max_cover=8 refutation=DRAT verified (39968 vars, 83983 clauses) seconds=21.8
+PASS first_out/n103_r09.txt n=103 r=9 M=27 cuts=49 relevant_primes=27 unions_checked=3363 max_cover=9 refutation=DRAT verified (34911 vars, 72997 clauses) seconds=29.5
+PASS first_out/n104_r00.txt n=104 r=0 M=103 cuts=1 relevant_primes=0 unions_checked=1 sets_checked=1 max_cover=0 refutation=DRAT verified (104 vars, 936 clauses) seconds=0.1
+PASS first_out/n104_r01.txt n=104 r=1 M=93 cuts=4 relevant_primes=27 unions_checked=1 sets_checked=27 max_cover=1 refutation=DRAT verified (1148 vars, 3010 clauses) seconds=0.1
+PASS first_out/n104_r02.txt n=104 r=2 M=68 cuts=9 relevant_primes=27 unions_checked=52 sets_checked=351 max_cover=2 refutation=DRAT verified (3916 vars, 8569 clauses) seconds=0.1
+PASS first_out/n104_r03.txt n=104 r=3 M=48 cuts=25 relevant_primes=27 unions_checked=145 sets_checked=2925 max_cover=3 refutation=DRAT verified (6923 vars, 14782 clauses) seconds=0.1
+PASS first_out/n104_r04.txt n=104 r=4 M=40 cuts=28 relevant_primes=27 unions_checked=473 sets_checked=17550 max_cover=4 refutation=DRAT verified (9630 vars, 20526 clauses) seconds=0.2
+PASS first_out/n104_r05.txt n=104 r=5 M=33 cuts=71 relevant_primes=27 unions_checked=673 sets_checked=80730 max_cover=5 refutation=DRAT verified (19879 vars, 42528 clauses) seconds=1.3
+PASS first_out/n104_r06.txt n=104 r=6 M=31 cuts=65 relevant_primes=27 unions_checked=1757 sets_checked=296010 max_cover=6 refutation=DRAT verified (24469 vars, 51983 clauses) seconds=3.1
+PASS first_out/n104_r07.txt n=104 r=7 M=29 cuts=79 relevant_primes=27 unions_checked=2805 sets_checked=888030 max_cover=7 refutation=DRAT verified (36375 vars, 76898 clauses) seconds=9.7
+PASS first_out/n104_r08.txt n=104 r=8 M=28 cuts=74 relevant_primes=27 unions_checked=2978 sets_checked=2220075 max_cover=8 refutation=DRAT verified (42226 vars, 88767 clauses) seconds=25.0
+PASS first_out/n104_r09.txt n=104 r=9 M=27 cuts=71 relevant_primes=27 unions_checked=3461 max_cover=9 refutation=DRAT verified (45944 vars, 96079 clauses) seconds=28.8
+PASS first_out/n105_r00.txt n=105 r=0 M=104 cuts=1 relevant_primes=0 unions_checked=1 sets_checked=1 max_cover=0 refutation=DRAT verified (105 vars, 953 clauses) seconds=0.2
+PASS first_out/n105_r01.txt n=105 r=1 M=94 cuts=4 relevant_primes=27 unions_checked=1 sets_checked=27 max_cover=1 refutation=DRAT verified (1159 vars, 3047 clauses) seconds=0.2
+PASS first_out/n105_r02.txt n=105 r=2 M=69 cuts=9 relevant_primes=27 unions_checked=52 sets_checked=351 max_cover=2 refutation=DRAT verified (3952 vars, 8656 clauses) seconds=0.2
+PASS first_out/n105_r03.txt n=105 r=3 M=49 cuts=25 relevant_primes=27 unions_checked=146 sets_checked=2925 max_cover=3 refutation=DRAT verified (6979 vars, 14908 clauses) seconds=0.2
+PASS first_out/n105_r04.txt n=105 r=4 M=41 cuts=28 relevant_primes=27 unions_checked=424 sets_checked=17550 max_cover=4 refutation=DRAT verified (9698 vars, 20677 clauses) seconds=0.3
+PASS first_out/n105_r05.txt n=105 r=5 M=33 cuts=55 relevant_primes=27 unions_checked=604 sets_checked=80730 max_cover=5 refutation=DRAT verified (17154 vars, 36591 clauses) seconds=1.5
+PASS first_out/n105_r06.txt n=105 r=6 M=31 cuts=57 relevant_primes=27 unions_checked=1590 sets_checked=296010 max_cover=6 refutation=DRAT verified (22954 vars, 48732 clauses) seconds=3.0
+PASS first_out/n105_r07.txt n=105 r=7 M=29 cuts=76 relevant_primes=27 unions_checked=2485 sets_checked=888030 max_cover=7 refutation=DRAT verified (35259 vars, 74515 clauses) seconds=11.6
+PASS first_out/n105_r08.txt n=105 r=8 M=28 cuts=48 relevant_primes=27 unions_checked=2637 sets_checked=2220075 max_cover=8 refutation=DRAT verified (30702 vars, 64477 clauses) seconds=18.8
+PASS first_out/n105_r09.txt n=105 r=9 M=27 cuts=31 relevant_primes=27 unions_checked=3732 max_cover=9 refutation=DRAT verified (25380 vars, 53019 clauses) seconds=20.8
+PASS first_out/n106_r00.txt n=106 r=0 M=105 cuts=1 relevant_primes=0 unions_checked=1 sets_checked=1 max_cover=0 refutation=DRAT verified (106 vars, 963 clauses) seconds=0.1
+PASS first_out/n106_r01.txt n=106 r=1 M=95 cuts=4 relevant_primes=27 unions_checked=1 sets_checked=27 max_cover=1 refutation=DRAT verified (1170 vars, 3077 clauses) seconds=0.1
+PASS first_out/n106_r02.txt n=106 r=2 M=70 cuts=9 relevant_primes=27 unions_checked=60 sets_checked=351 max_cover=2 refutation=DRAT verified (3989 vars, 8738 clauses) seconds=0.1
+PASS first_out/n106_r03.txt n=106 r=3 M=49 cuts=30 relevant_primes=27 unions_checked=170 sets_checked=2925 max_cover=3 refutation=DRAT verified (7351 vars, 15714 clauses) seconds=0.1
+PASS first_out/n106_r04.txt n=106 r=4 M=41 cuts=31 relevant_primes=27 unions_checked=486 sets_checked=17550 max_cover=4 refutation=DRAT verified (10012 vars, 21336 clauses) seconds=0.2
+PASS first_out/n106_r05.txt n=106 r=5 M=33 cuts=57 relevant_primes=27 unions_checked=898 sets_checked=80730 max_cover=5 refutation=DRAT verified (17867 vars, 38121 clauses) seconds=1.2
+PASS first_out/n106_r06.txt n=106 r=6 M=31 cuts=69 relevant_primes=27 unions_checked=2184 sets_checked=296010 max_cover=6 refutation=DRAT verified (25144 vars, 53382 clauses) seconds=2.8
+PASS first_out/n106_r07.txt n=106 r=7 M=29 cuts=54 relevant_primes=27 unions_checked=3008 sets_checked=888030 max_cover=7 refutation=DRAT verified (27832 vars, 58735 clauses) seconds=8.5
+PASS first_out/n106_r08.txt n=106 r=8 M=28 cuts=70 relevant_primes=27 unions_checked=4591 sets_checked=2220075 max_cover=8 refutation=DRAT verified (39877 vars, 83782 clauses) seconds=22.7
+PASS first_out/n106_r09.txt n=106 r=9 M=27 cuts=50 relevant_primes=27 unions_checked=5987 max_cover=9 refutation=DRAT verified (37453 vars, 78322 clauses) seconds=36.4
+PASS first_out/n107_r00.txt n=107 r=0 M=106 cuts=1 relevant_primes=0 unions_checked=1 sets_checked=1 max_cover=0 refutation=DRAT verified (107 vars, 966 clauses) seconds=0.1
+PASS first_out/n107_r01.txt n=107 r=1 M=96 cuts=4 relevant_primes=28 unions_checked=1 sets_checked=28 max_cover=1 refutation=DRAT verified (1181 vars, 3100 clauses) seconds=0.1
+PASS first_out/n107_r02.txt n=107 r=2 M=71 cuts=9 relevant_primes=28 unions_checked=60 sets_checked=378 max_cover=2 refutation=DRAT verified (4025 vars, 8811 clauses) seconds=0.1
+PASS first_out/n107_r03.txt n=107 r=3 M=50 cuts=30 relevant_primes=28 unions_checked=170 sets_checked=3276 max_cover=3 refutation=DRAT verified (7408 vars, 15829 clauses) seconds=0.1
+PASS first_out/n107_r04.txt n=107 r=4 M=42 cuts=30 relevant_primes=28 unions_checked=565 sets_checked=20475 max_cover=4 refutation=DRAT verified (10033 vars, 21372 clauses) seconds=0.2
+PASS first_out/n107_r05.txt n=107 r=5 M=34 cuts=70 relevant_primes=28 unions_checked=959 sets_checked=98280 max_cover=5 refutation=DRAT verified (20020 vars, 42779 clauses) seconds=1.3
+PASS first_out/n107_r06.txt n=107 r=6 M=32 cuts=84 relevant_primes=28 unions_checked=2181 sets_checked=376740 max_cover=6 refutation=DRAT verified (29551 vars, 62829 clauses) seconds=3.8
+PASS first_out/n107_r07.txt n=107 r=7 M=30 cuts=65 relevant_primes=28 unions_checked=3207 sets_checked=1184040 max_cover=7 refutation=DRAT verified (31633 vars, 66793 clauses) seconds=11.0
+PASS first_out/n107_r08.txt n=107 r=8 M=29 cuts=62 relevant_primes=28 unions_checked=6240 max_cover=8 refutation=DRAT verified (36627 vars, 76931 clauses) seconds=18.4
+PASS first_out/n107_r09.txt n=107 r=9 M=28 cuts=51 relevant_primes=28 unions_checked=5929 max_cover=9 refutation=DRAT verified (37811 vars, 79061 clauses) seconds=36.2
+PASS first_out/n108_r00.txt n=108 r=0 M=107 cuts=1 relevant_primes=0 unions_checked=1 sets_checked=1 max_cover=0 refutation=DRAT verified (108 vars, 987 clauses) seconds=0.1
+PASS first_out/n108_r01.txt n=108 r=1 M=97 cuts=4 relevant_primes=28 unions_checked=1 sets_checked=28 max_cover=1 refutation=DRAT verified (1192 vars, 3141 clauses) seconds=0.2
+PASS first_out/n108_r02.txt n=108 r=2 M=71 cuts=9 relevant_primes=28 unions_checked=60 sets_checked=378 max_cover=2 refutation=DRAT verified (4170 vars, 9120 clauses) seconds=0.2
+PASS first_out/n108_r03.txt n=108 r=3 M=50 cuts=34 relevant_primes=28 unions_checked=146 sets_checked=3276 max_cover=3 refutation=DRAT verified (7740 vars, 16555 clauses) seconds=0.2
+PASS first_out/n108_r04.txt n=108 r=4 M=42 cuts=28 relevant_primes=28 unions_checked=486 sets_checked=20475 max_cover=4 refutation=DRAT verified (10113 vars, 21535 clauses) seconds=0.4
+PASS first_out/n108_r05.txt n=108 r=5 M=34 cuts=69 relevant_primes=28 unions_checked=842 sets_checked=98280 max_cover=5 refutation=DRAT verified (20355 vars, 43503 clauses) seconds=2.1
+PASS first_out/n108_r06.txt n=108 r=6 M=32 cuts=66 relevant_primes=28 unions_checked=1830 sets_checked=376740 max_cover=6 refutation=DRAT verified (24885 vars, 52815 clauses) seconds=4.5
+PASS first_out/n108_r07.txt n=108 r=7 M=30 cuts=87 relevant_primes=28 unions_checked=3234 sets_checked=1184040 max_cover=7 refutation=DRAT verified (40210 vars, 85010 clauses) seconds=13.3
+PASS first_out/n108_r08.txt n=108 r=8 M=29 cuts=48 relevant_primes=28 unions_checked=4145 max_cover=8 refutation=DRAT verified (30812 vars, 64681 clauses) seconds=17.0
+PASS first_out/n108_r09.txt n=108 r=9 M=28 cuts=68 relevant_primes=28 unions_checked=5317 max_cover=9 refutation=DRAT verified (46295 vars, 96816 clauses) seconds=34.8
+PASS first_out/n109_r00.txt n=109 r=0 M=108 cuts=1 relevant_primes=0 unions_checked=1 sets_checked=1 max_cover=0 refutation=DRAT verified (109 vars, 990 clauses) seconds=0.1
+PASS first_out/n109_r01.txt n=109 r=1 M=98 cuts=4 relevant_primes=29 unions_checked=1 sets_checked=29 max_cover=1 refutation=DRAT verified (1203 vars, 3164 clauses) seconds=0.1
+PASS first_out/n109_r02.txt n=109 r=2 M=72 cuts=9 relevant_primes=29 unions_checked=60 sets_checked=406 max_cover=2 refutation=DRAT verified (4207 vars, 9195 clauses) seconds=0.1
+PASS first_out/n109_r03.txt n=109 r=3 M=51 cuts=34 relevant_primes=29 unions_checked=146 sets_checked=3654 max_cover=3 refutation=DRAT verified (7798 vars, 16672 clauses) seconds=0.2
+PASS first_out/n109_r04.txt n=109 r=4 M=43 cuts=28 relevant_primes=29 unions_checked=486 sets_checked=23751 max_cover=4 refutation=DRAT verified (10179 vars, 21668 clauses) seconds=0.3
+PASS first_out/n109_r05.txt n=109 r=5 M=35 cuts=71 relevant_primes=29 unions_checked=1045 sets_checked=118755 max_cover=5 refutation=DRAT verified (20854 vars, 44577 clauses) seconds=1.4
+PASS first_out/n109_r06.txt n=109 r=6 M=33 cuts=60 relevant_primes=29 unions_checked=2068 sets_checked=475020 max_cover=6 refutation=DRAT verified (24217 vars, 51392 clauses) seconds=3.6
+PASS first_out/n109_r07.txt n=109 r=7 M=31 cuts=64 relevant_primes=29 unions_checked=3431 sets_checked=1560780 max_cover=7 refutation=DRAT verified (31433 vars, 66353 clauses) seconds=10.9
+PASS first_out/n109_r08.txt n=109 r=8 M=30 cuts=52 relevant_primes=29 unions_checked=7647 max_cover=8 refutation=DRAT verified (33259 vars, 69840 clauses) seconds=19.1
+PASS first_out/n109_r09.txt n=109 r=9 M=29 cuts=50 relevant_primes=29 unions_checked=5105 max_cover=9 refutation=DRAT verified (37393 vars, 78177 clauses) seconds=32.1
+PASS first_out/n110_r00.txt n=110 r=0 M=109 cuts=1 relevant_primes=0 unions_checked=1 sets_checked=1 max_cover=0 refutation=DRAT verified (110 vars, 1012 clauses) seconds=0.1
+PASS first_out/n110_r01.txt n=110 r=1 M=99 cuts=4 relevant_primes=29 unions_checked=1 sets_checked=29 max_cover=1 refutation=DRAT verified (1214 vars, 3206 clauses) seconds=0.1
+PASS first_out/n110_r02.txt n=110 r=2 M=73 cuts=9 relevant_primes=29 unions_checked=60 sets_checked=406 max_cover=2 refutation=DRAT verified (4244 vars, 9289 clauses) seconds=0.1
+PASS first_out/n110_r03.txt n=110 r=3 M=52 cuts=24 relevant_primes=29 unions_checked=154 sets_checked=3654 max_cover=3 refutation=DRAT verified (7466 vars, 15927 clauses) seconds=0.2
+PASS first_out/n110_r04.txt n=110 r=4 M=43 cuts=25 relevant_primes=29 unions_checked=502 sets_checked=23751 max_cover=4 refutation=DRAT verified (10222 vars, 21751 clauses) seconds=0.3
+PASS first_out/n110_r05.txt n=110 r=5 M=35 cuts=70 relevant_primes=29 unions_checked=808 sets_checked=118755 max_cover=5 refutation=DRAT verified (20897 vars, 44658 clauses) seconds=1.3
+PASS first_out/n110_r06.txt n=110 r=6 M=33 cuts=50 relevant_primes=29 unions_checked=2265 sets_checked=475020 max_cover=6 refutation=DRAT verified (21714 vars, 46016 clauses) seconds=3.6
+PASS first_out/n110_r07.txt n=110 r=7 M=31 cuts=61 relevant_primes=29 unions_checked=3277 sets_checked=1560780 max_cover=7 refutation=DRAT verified (30640 vars, 64666 clauses) seconds=10.4
+PASS first_out/n110_r08.txt n=110 r=8 M=30 cuts=58 relevant_primes=29 unions_checked=5372 max_cover=8 refutation=DRAT verified (36151 vars, 75932 clauses) seconds=16.8
+PASS first_out/n110_r09.txt n=110 r=9 M=29 cuts=57 relevant_primes=29 unions_checked=5806 max_cover=9 refutation=DRAT verified (40327 vars, 84305 clauses) seconds=27.2
+PASS first_out/n111_r00.txt n=111 r=0 M=110 cuts=1 relevant_primes=0 unions_checked=1 sets_checked=1 max_cover=0 refutation=DRAT verified (111 vars, 1020 clauses) seconds=0.1
+PASS first_out/n111_r01.txt n=111 r=1 M=100 cuts=4 relevant_primes=29 unions_checked=1 sets_checked=29 max_cover=1 refutation=DRAT verified (1225 vars, 3234 clauses) seconds=0.1
+PASS first_out/n111_r02.txt n=111 r=2 M=74 cuts=9 relevant_primes=29 unions_checked=61 sets_checked=406 max_cover=2 refutation=DRAT verified (4282 vars, 9371 clauses) seconds=0.1
+PASS first_out/n111_r03.txt n=111 r=3 M=53 cuts=27 relevant_primes=29 unions_checked=176 sets_checked=3654 max_cover=3 refutation=DRAT verified (7642 vars, 16315 clauses) seconds=0.2
+PASS first_out/n111_r04.txt n=111 r=4 M=44 cuts=31 relevant_primes=29 unions_checked=510 sets_checked=23751 max_cover=4 refutation=DRAT verified (10858 vars, 23147 clauses) seconds=0.3
+PASS first_out/n111_r05.txt n=111 r=5 M=35 cuts=67 relevant_primes=29 unions_checked=957 sets_checked=118755 max_cover=5 refutation=DRAT verified (20258 vars, 43235 clauses) seconds=1.8
+PASS first_out/n111_r06.txt n=111 r=6 M=33 cuts=70 relevant_primes=29 unions_checked=2103 sets_checked=475020 max_cover=6 refutation=DRAT verified (27518 vars, 58445 clauses) seconds=4.5
+PASS first_out/n111_r07.txt n=111 r=7 M=31 cuts=60 relevant_primes=29 unions_checked=3234 sets_checked=1560780 max_cover=7 refutation=DRAT verified (31229 vars, 65913 clauses) seconds=12.5
+PASS first_out/n111_r08.txt n=111 r=8 M=30 cuts=60 relevant_primes=29 unions_checked=5221 max_cover=8 refutation=DRAT verified (37694 vars, 79176 clauses) seconds=23.4
+PASS first_out/n111_r09.txt n=111 r=9 M=29 cuts=45 relevant_primes=29 unions_checked=8125 max_cover=9 refutation=DRAT verified (36046 vars, 75359 clauses) seconds=51.9
+PASS first_out/n112_r00.txt n=112 r=0 M=111 cuts=1 relevant_primes=0 unions_checked=1 sets_checked=1 max_cover=0 refutation=DRAT verified (112 vars, 1034 clauses) seconds=0.1
+PASS first_out/n112_r01.txt n=112 r=1 M=101 cuts=4 relevant_primes=29 unions_checked=1 sets_checked=29 max_cover=1 refutation=DRAT verified (1236 vars, 3268 clauses) seconds=0.1
+PASS first_out/n112_r02.txt n=112 r=2 M=74 cuts=9 relevant_primes=29 unions_checked=61 sets_checked=406 max_cover=2 refutation=DRAT verified (4432 vars, 9683 clauses) seconds=0.1
+PASS first_out/n112_r03.txt n=112 r=3 M=53 cuts=27 relevant_primes=29 unions_checked=164 sets_checked=3654 max_cover=3 refutation=DRAT verified (7802 vars, 16643 clauses) seconds=0.2
+PASS first_out/n112_r04.txt n=112 r=4 M=44 cuts=29 relevant_primes=29 unions_checked=501 sets_checked=23751 max_cover=4 refutation=DRAT verified (10832 vars, 23063 clauses) seconds=0.3
+PASS first_out/n112_r05.txt n=112 r=5 M=35 cuts=68 relevant_primes=29 unions_checked=957 sets_checked=118755 max_cover=5 refutation=DRAT verified (20955 vars, 44737 clauses) seconds=1.6
+PASS first_out/n112_r06.txt n=112 r=6 M=33 cuts=64 relevant_primes=29 unions_checked=2114 sets_checked=475020 max_cover=6 refutation=DRAT verified (25469 vars, 54021 clauses) seconds=4.7
+PASS first_out/n112_r07.txt n=112 r=7 M=31 cuts=64 relevant_primes=29 unions_checked=2525 sets_checked=1560780 max_cover=7 refutation=DRAT verified (32855 vars, 69353 clauses) seconds=14.3
+PASS first_out/n112_r08.txt n=112 r=8 M=30 cuts=40 relevant_primes=29 unions_checked=4383 max_cover=8 refutation=DRAT verified (27710 vars, 58107 clauses) seconds=21.6
+PASS first_out/n112_r09.txt n=112 r=9 M=29 cuts=60 relevant_primes=29 unions_checked=4606 max_cover=9 refutation=DRAT verified (44024 vars, 92056 clauses) seconds=69.4
+PASS first_out/n113_r00.txt n=113 r=0 M=112 cuts=1 relevant_primes=0 unions_checked=1 sets_checked=1 max_cover=0 refutation=DRAT verified (113 vars, 1037 clauses) seconds=0.1
+PASS first_out/n113_r01.txt n=113 r=1 M=102 cuts=4 relevant_primes=30 unions_checked=1 sets_checked=30 max_cover=1 refutation=DRAT verified (1247 vars, 3291 clauses) seconds=0.1
+PASS first_out/n113_r02.txt n=113 r=2 M=75 cuts=9 relevant_primes=30 unions_checked=61 sets_checked=435 max_cover=2 refutation=DRAT verified (4470 vars, 9760 clauses) seconds=0.1
+PASS first_out/n113_r03.txt n=113 r=3 M=54 cuts=27 relevant_primes=30 unions_checked=164 sets_checked=4060 max_cover=3 refutation=DRAT verified (7861 vars, 16762 clauses) seconds=0.2
+PASS first_out/n113_r04.txt n=113 r=4 M=45 cuts=25 relevant_primes=30 unions_checked=507 sets_checked=27405 max_cover=4 refutation=DRAT verified (10468 vars, 22244 clauses) seconds=0.3
+PASS first_out/n113_r05.txt n=113 r=5 M=36 cuts=57 relevant_primes=30 unions_checked=956 sets_checked=142506 max_cover=5 refutation=DRAT verified (18927 vars, 40316 clauses) seconds=1.7
+PASS first_out/n113_r06.txt n=113 r=6 M=34 cuts=51 relevant_primes=30 unions_checked=1770 sets_checked=593775 max_cover=6 refutation=DRAT verified (22806 vars, 48317 clauses) seconds=4.5
+PASS first_out/n113_r07.txt n=113 r=7 M=32 cuts=55 relevant_primes=30 unions_checked=2891 sets_checked=2035800 max_cover=7 refutation=DRAT verified (30087 vars, 63474 clauses) seconds=17.2
+PASS first_out/n113_r08.txt n=113 r=8 M=31 cuts=64 relevant_primes=30 unions_checked=5227 max_cover=8 refutation=DRAT verified (38864 vars, 81608 clauses) seconds=24.9
+PASS first_out/n113_r09.txt n=113 r=9 M=30 cuts=53 relevant_primes=30 unions_checked=5454 max_cover=9 refutation=DRAT verified (39769 vars, 83128 clauses) seconds=53.8
+PASS first_out/n114_r00.txt n=114 r=0 M=113 cuts=1 relevant_primes=0 unions_checked=1 sets_checked=1 max_cover=0 refutation=DRAT verified (114 vars, 1064 clauses) seconds=0.1
+PASS first_out/n114_r01.txt n=114 r=1 M=103 cuts=4 relevant_primes=30 unions_checked=1 sets_checked=30 max_cover=1 refutation=DRAT verified (1258 vars, 3339 clauses) seconds=0.1
+PASS first_out/n114_r02.txt n=114 r=2 M=76 cuts=9 relevant_primes=30 unions_checked=61 sets_checked=435 max_cover=2 refutation=DRAT verified (4512 vars, 9874 clauses) seconds=0.1
+PASS first_out/n114_r03.txt n=114 r=3 M=55 cuts=20 relevant_primes=30 unions_checked=156 sets_checked=4060 max_cover=3 refutation=DRAT verified (7670 vars, 16346 clauses) seconds=0.2
+PASS first_out/n114_r04.txt n=114 r=4 M=45 cuts=21 relevant_primes=30 unions_checked=456 sets_checked=27405 max_cover=4 refutation=DRAT verified (10350 vars, 21977 clauses) seconds=0.3
+PASS first_out/n114_r05.txt n=114 r=5 M=36 cuts=54 relevant_primes=30 unions_checked=740 sets_checked=142506 max_cover=5 refutation=DRAT verified (18807 vars, 40057 clauses) seconds=1.6
+PASS first_out/n114_r06.txt n=114 r=6 M=34 cuts=54 relevant_primes=30 unions_checked=1779 sets_checked=593775 max_cover=6 refutation=DRAT verified (24197 vars, 51309 clauses) seconds=4.1
+PASS first_out/n114_r07.txt n=114 r=7 M=32 cuts=57 relevant_primes=30 unions_checked=2567 sets_checked=2035800 max_cover=7 refutation=DRAT verified (31112 vars, 65657 clauses) seconds=11.7
+PASS first_out/n114_r08.txt n=114 r=8 M=31 cuts=56 relevant_primes=30 unions_checked=5330 max_cover=8 refutation=DRAT verified (35392 vars, 74298 clauses) seconds=12.1
+PASS first_out/n114_r09.txt n=114 r=9 M=30 cuts=47 relevant_primes=30 unions_checked=6200 max_cover=9 refutation=DRAT verified (36433 vars, 76146 clauses) seconds=34.5
+PASS first_out/n115_r00.txt n=115 r=0 M=114 cuts=1 relevant_primes=0 unions_checked=1 sets_checked=1 max_cover=0 refutation=DRAT verified (115 vars, 1070 clauses) seconds=0.1
+PASS first_out/n115_r01.txt n=115 r=1 M=104 cuts=4 relevant_primes=30 unions_checked=1 sets_checked=30 max_cover=1 refutation=DRAT verified (1269 vars, 3365 clauses) seconds=0.1
+PASS first_out/n115_r02.txt n=115 r=2 M=77 cuts=9 relevant_primes=30 unions_checked=62 sets_checked=435 max_cover=2 refutation=DRAT verified (4550 vars, 9953 clauses) seconds=0.1
+PASS first_out/n115_r03.txt n=115 r=3 M=56 cuts=20 relevant_primes=30 unions_checked=164 sets_checked=4060 max_cover=3 refutation=DRAT verified (7729 vars, 16467 clauses) seconds=0.2
+PASS first_out/n115_r04.txt n=115 r=4 M=46 cuts=27 relevant_primes=30 unions_checked=502 sets_checked=27405 max_cover=4 refutation=DRAT verified (11159 vars, 23759 clauses) seconds=0.3
+PASS first_out/n115_r05.txt n=115 r=5 M=37 cuts=52 relevant_primes=30 unions_checked=817 sets_checked=142506 max_cover=5 refutation=DRAT verified (18440 vars, 39247 clauses) seconds=1.8
+PASS first_out/n115_r06.txt n=115 r=6 M=35 cuts=71 relevant_primes=30 unions_checked=2041 sets_checked=593775 max_cover=6 refutation=DRAT verified (28009 vars, 59456 clauses) seconds=4.3
+PASS first_out/n115_r07.txt n=115 r=7 M=32 cuts=43 relevant_primes=30 unions_checked=2985 sets_checked=2035800 max_cover=7 refutation=DRAT verified (25645 vars, 54014 clauses) seconds=13.3
+PASS first_out/n115_r08.txt n=115 r=8 M=31 cuts=72 relevant_primes=30 unions_checked=4031 max_cover=8 refutation=DRAT verified (44157 vars, 92773 clauses) seconds=21.8
+PASS first_out/n115_r09.txt n=115 r=9 M=30 cuts=41 relevant_primes=30 unions_checked=6015 max_cover=9 refutation=DRAT verified (33940 vars, 70917 clauses) seconds=40.2
+PASS first_out/n116_r00.txt n=116 r=0 M=115 cuts=1 relevant_primes=0 unions_checked=1 sets_checked=1 max_cover=0 refutation=DRAT verified (116 vars, 1080 clauses) seconds=0.1
+PASS first_out/n116_r01.txt n=116 r=1 M=105 cuts=4 relevant_primes=30 unions_checked=1 sets_checked=30 max_cover=1 refutation=DRAT verified (1280 vars, 3394 clauses) seconds=0.1
+PASS first_out/n116_r02.txt n=116 r=2 M=77 cuts=10 relevant_primes=30 unions_checked=55 sets_checked=435 max_cover=2 refutation=DRAT verified (4719 vars, 10302 clauses) seconds=0.2
+PASS first_out/n116_r03.txt n=116 r=3 M=56 cuts=28 relevant_primes=30 unions_checked=185 sets_checked=4060 max_cover=3 refutation=DRAT verified (8210 vars, 17512 clauses) seconds=0.2
+PASS first_out/n116_r04.txt n=116 r=4 M=46 cuts=31 relevant_primes=30 unions_checked=498 sets_checked=27405 max_cover=4 refutation=DRAT verified (11713 vars, 24948 clauses) seconds=0.4
+PASS first_out/n116_r05.txt n=116 r=5 M=37 cuts=77 relevant_primes=30 unions_checked=778 sets_checked=142506 max_cover=5 refutation=DRAT verified (23056 vars, 49243 clauses) seconds=2.5
+PASS first_out/n116_r06.txt n=116 r=6 M=35 cuts=86 relevant_primes=30 unions_checked=2278 sets_checked=593775 max_cover=6 refutation=DRAT verified (32504 vars, 69077 clauses) seconds=5.8
+PASS first_out/n116_r07.txt n=116 r=7 M=32 cuts=96 relevant_primes=30 unions_checked=3054 sets_checked=2035800 max_cover=7 refutation=DRAT verified (45511 vars, 96189 clauses) seconds=24.5
+PASS first_out/n116_r08.txt n=116 r=8 M=31 cuts=80 relevant_primes=30 unions_checked=5219 max_cover=8 refutation=DRAT verified (49074 vars, 103137 clauses) seconds=46.3
+PASS first_out/n116_r09.txt n=116 r=9 M=30 cuts=51 relevant_primes=30 unions_checked=4298 max_cover=9 refutation=DRAT verified (39988 vars, 83577 clauses) seconds=69.5
+PASS first_out/n117_r00.txt n=117 r=0 M=116 cuts=1 relevant_primes=0 unions_checked=1 sets_checked=1 max_cover=0 refutation=DRAT verified (117 vars, 1089 clauses) seconds=0.1
+PASS first_out/n117_r01.txt n=117 r=1 M=106 cuts=4 relevant_primes=30 unions_checked=1 sets_checked=30 max_cover=1 refutation=DRAT verified (1291 vars, 3423 clauses) seconds=0.1
+PASS first_out/n117_r02.txt n=117 r=2 M=78 cuts=10 relevant_primes=30 unions_checked=55 sets_checked=435 max_cover=2 refutation=DRAT verified (4758 vars, 10387 clauses) seconds=0.1
+PASS first_out/n117_r03.txt n=117 r=3 M=56 cuts=28 relevant_primes=30 unions_checked=193 sets_checked=4060 max_cover=3 refutation=DRAT verified (8353 vars, 17793 clauses) seconds=0.2
+PASS first_out/n117_r04.txt n=117 r=4 M=46 cuts=29 relevant_primes=30 unions_checked=534 sets_checked=27405 max_cover=4 refutation=DRAT verified (11671 vars, 24821 clauses) seconds=0.4
+PASS first_out/n117_r05.txt n=117 r=5 M=37 cuts=79 relevant_primes=30 unions_checked=947 sets_checked=142506 max_cover=5 refutation=DRAT verified (23496 vars, 50168 clauses) seconds=2.3
+PASS first_out/n117_r06.txt n=117 r=6 M=35 cuts=66 relevant_primes=30 unions_checked=1932 sets_checked=593775 max_cover=6 refutation=DRAT verified (26899 vars, 57026 clauses) seconds=6.5
+PASS first_out/n117_r07.txt n=117 r=7 M=32 cuts=99 relevant_primes=30 unions_checked=3416 sets_checked=2035800 max_cover=7 refutation=DRAT verified (47356 vars, 100099 clauses) seconds=29.1
+PASS first_out/n117_r08.txt n=117 r=8 M=31 cuts=83 relevant_primes=30 unions_checked=4586 max_cover=8 refutation=DRAT verified (49227 vars, 103419 clauses) seconds=46.8
+PASS first_out/n117_r09.txt n=117 r=9 M=30 cuts=83 relevant_primes=30 unions_checked=5505 max_cover=9 refutation=DRAT verified (59306 vars, 124055 clauses) seconds=122.5
+PASS first_out/n118_r00.txt n=118 r=0 M=117 cuts=1 relevant_primes=0 unions_checked=1 sets_checked=1 max_cover=0 refutation=DRAT verified (118 vars, 1099 clauses) seconds=0.1
+PASS first_out/n118_r01.txt n=118 r=1 M=107 cuts=4 relevant_primes=30 unions_checked=1 sets_checked=30 max_cover=1 refutation=DRAT verified (1302 vars, 3453 clauses) seconds=0.2
+PASS first_out/n118_r02.txt n=118 r=2 M=79 cuts=10 relevant_primes=30 unions_checked=63 sets_checked=435 max_cover=2 refutation=DRAT verified (4798 vars, 10475 clauses) seconds=0.3
+PASS first_out/n118_r03.txt n=118 r=3 M=56 cuts=30 relevant_primes=30 unions_checked=194 sets_checked=4060 max_cover=3 refutation=DRAT verified (8649 vars, 18425 clauses) seconds=0.4
+PASS first_out/n118_r04.txt n=118 r=4 M=46 cuts=27 relevant_primes=30 unions_checked=546 sets_checked=27405 max_cover=4 refutation=DRAT verified (11436 vars, 24260 clauses) seconds=0.9
+PASS first_out/n118_r05.txt n=118 r=5 M=37 cuts=92 relevant_primes=30 unions_checked=1164 sets_checked=142506 max_cover=5 refutation=DRAT verified (26229 vars, 56083 clauses) seconds=3.2
+PASS first_out/n118_r06.txt n=118 r=6 M=35 cuts=80 relevant_primes=30 unions_checked=2578 sets_checked=593775 max_cover=6 refutation=DRAT verified (30741 vars, 65240 clauses) seconds=8.1
+PASS first_out/n118_r07.txt n=118 r=7 M=32 cuts=91 relevant_primes=30 unions_checked=6048 sets_checked=2035800 max_cover=7 refutation=DRAT verified (43534 vars, 91943 clauses) seconds=34.2
+PASS first_out/n118_r08.txt n=118 r=8 M=31 cuts=63 relevant_primes=30 unions_checked=7156 max_cover=8 refutation=DRAT verified (40951 vars, 85974 clauses) seconds=58.6
+PASS first_out/n118_r09.txt n=118 r=9 M=30 cuts=61 relevant_primes=30 unions_checked=7886 max_cover=9 refutation=DRAT verified (46677 vars, 97576 clauses) seconds=100.9
+PASS first_out/n119_r00.txt n=119 r=0 M=118 cuts=1 relevant_primes=0 unions_checked=1 sets_checked=1 max_cover=0 refutation=DRAT verified (119 vars, 1105 clauses) seconds=0.2
+PASS first_out/n119_r01.txt n=119 r=1 M=108 cuts=4 relevant_primes=30 unions_checked=1 sets_checked=30 max_cover=1 refutation=DRAT verified (1313 vars, 3478 clauses) seconds=0.2
+PASS first_out/n119_r02.txt n=119 r=2 M=80 cuts=10 relevant_primes=30 unions_checked=64 sets_checked=435 max_cover=2 refutation=DRAT verified (4833 vars, 10543 clauses) seconds=0.3
+PASS first_out/n119_r03.txt n=119 r=3 M=57 cuts=37 relevant_primes=30 unions_checked=198 sets_checked=4060 max_cover=3 refutation=DRAT verified (9060 vars, 19341 clauses) seconds=0.5
+PASS first_out/n119_r04.txt n=119 r=4 M=47 cuts=37 relevant_primes=30 unions_checked=605 sets_checked=27405 max_cover=4 refutation=DRAT verified (12803 vars, 27276 clauses) seconds=0.6
+PASS first_out/n119_r05.txt n=119 r=5 M=38 cuts=93 relevant_primes=30 unions_checked=1189 sets_checked=142506 max_cover=5 refutation=DRAT verified (26440 vars, 56524 clauses) seconds=5.0
+PASS first_out/n119_r06.txt n=119 r=6 M=36 cuts=96 relevant_primes=30 unions_checked=2909 sets_checked=593775 max_cover=6 refutation=DRAT verified (35697 vars, 75866 clauses) seconds=14.6
+PASS first_out/n119_r07.txt n=119 r=7 M=33 cuts=135 relevant_primes=30 unions_checked=4771 sets_checked=2035800 max_cover=7 refutation=DRAT verified (61283 vars, 129654 clauses) seconds=42.6
+PASS first_out/n119_r09.txt n=119 r=9 M=30 cuts=93 relevant_primes=30 unions_checked=8869 max_cover=9 refutation=DRAT verified (68694 vars, 143742 clauses) seconds=277.7
+PASS first_out/n120_r00.txt n=120 r=0 M=119 cuts=1 relevant_primes=0 unions_checked=1 sets_checked=1 max_cover=0 refutation=DRAT verified (120 vars, 1139 clauses) seconds=0.1
+PASS first_out/n120_r01.txt n=120 r=1 M=109 cuts=4 relevant_primes=30 unions_checked=1 sets_checked=30 max_cover=1 refutation=DRAT verified (1324 vars, 3532 clauses) seconds=0.2
+PASS first_out/n120_r02.txt n=120 r=2 M=81 cuts=10 relevant_primes=30 unions_checked=64 sets_checked=435 max_cover=2 refutation=DRAT verified (4872 vars, 10653 clauses) seconds=0.1
+PASS first_out/n120_r03.txt n=120 r=3 M=57 cuts=29 relevant_primes=30 unions_checked=204 sets_checked=4060 max_cover=3 refutation=DRAT verified (8917 vars, 19002 clauses) seconds=0.3
+PASS first_out/n120_r04.txt n=120 r=4 M=47 cuts=31 relevant_primes=30 unions_checked=642 sets_checked=27405 max_cover=4 refutation=DRAT verified (12426 vars, 26435 clauses) seconds=0.5
+PASS first_out/n120_r05.txt n=120 r=5 M=38 cuts=94 relevant_primes=30 unions_checked=1039 sets_checked=142506 max_cover=5 refutation=DRAT verified (27115 vars, 57995 clauses) seconds=4.4
+PASS first_out/n119_r08.txt n=119 r=8 M=32 cuts=82 relevant_primes=30 unions_checked=8977 max_cover=8 refutation=DRAT verified (51121 vars, 107420 clauses) seconds=79.2
+PASS first_out/n120_r06.txt n=120 r=6 M=36 cuts=97 relevant_primes=30 unions_checked=3450 sets_checked=593775 max_cover=6 refutation=DRAT verified (36625 vars, 77868 clauses) seconds=13.9
+PASS first_out/n120_r07.txt n=120 r=7 M=33 cuts=106 relevant_primes=30 unions_checked=4197 sets_checked=2035800 max_cover=7 refutation=DRAT verified (50183 vars, 106073 clauses) seconds=49.6
+PASS first_out/n120_r08.txt n=120 r=8 M=32 cuts=83 relevant_primes=30 unions_checked=8578 max_cover=8 refutation=DRAT verified (51919 vars, 109113 clauses) seconds=58.4
+PASS first_out/n120_r09.txt n=120 r=9 M=30 cuts=120 relevant_primes=30 unions_checked=7982 max_cover=9 refutation=DRAT verified (83644 vars, 175068 clauses) seconds=352.9
