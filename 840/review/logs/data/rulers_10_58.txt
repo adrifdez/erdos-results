@@ -1,0 +1,4 @@
+set 0 0 2 15 21 22 32 46 50 55 58
+cell k=10 D=58 limit=0 bound=2 sym=1 nodes=212663 wall=0.04 cpu=0.04 result=found minloss=0 g=55 count=2 witness=0,2,15,21,22,32,46,50,55,58
+histogram 0:2
+verify leaves=0 failures=0

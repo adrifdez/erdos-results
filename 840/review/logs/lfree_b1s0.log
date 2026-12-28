@@ -1,0 +1,98 @@
+cell k=13 D=37 limit=22 bound=1 sym=0 nodes=13976928 wall=1.05 cpu=2.52 result=found minloss=22 g=69 count=24 witness=0,1,2,3,9,14,19,24,29,33,35,36,37
+histogram 22:24
+cell k=13 D=38 limit=20 bound=1 sym=0 nodes=12780002 wall=1.19 cpu=2.36 result=found minloss=20 g=71 count=4 witness=0,1,3,4,10,15,17,23,28,34,35,37,38
+histogram 20:4
+cell k=13 D=39 limit=20 bound=1 sym=0 nodes=19070745 wall=1.86 cpu=3.47 result=found minloss=20 g=71 count=26 witness=0,1,2,4,5,11,16,24,29,35,36,38,39
+histogram 20:26
+cell k=13 D=40 limit=18 bound=1 sym=0 nodes=16310536 wall=2.18 cpu=3.04 result=found minloss=18 g=73 count=5 witness=0,1,3,4,9,13,20,27,31,36,37,39,40
+histogram 18:5
+cell k=13 D=41 limit=17 bound=1 sym=0 nodes=17337826 wall=2.24 cpu=3.31 result=found minloss=17 g=74 count=2 witness=0,1,2,4,9,13,19,23,29,33,38,40,41
+histogram 17:2
+cell k=13 D=42 limit=17 bound=1 sym=0 nodes=26120127 wall=2.98 cpu=4.88 result=found minloss=17 g=74 count=12 witness=0,1,2,5,7,15,18,24,27,35,37,41,42
+histogram 17:12
+cell k=13 D=43 limit=16 bound=1 sym=0 nodes=26856810 wall=3.30 cpu=5.13 result=found minloss=16 g=75 count=6 witness=0,1,2,4,9,13,19,25,29,35,40,42,43
+histogram 16:6
+cell k=13 D=44 limit=16 bound=1 sym=0 nodes=39694288 wall=3.28 cpu=7.53 result=found minloss=16 g=75 count=44 witness=0,1,2,3,9,14,20,24,30,35,42,43,44
+histogram 16:44
+cell k=13 D=45 limit=14 bound=1 sym=0 nodes=27015002 wall=2.79 cpu=5.29 result=found minloss=14 g=77 count=2 witness=0,2,3,8,12,15,19,26,33,37,42,43,45
+histogram 14:2
+cell k=13 D=46 limit=12 bound=1 sym=0 nodes=17988711 wall=1.63 cpu=3.52 result=found minloss=12 g=79 count=2 witness=0,1,3,4,10,15,23,31,36,42,43,45,46
+histogram 12:2
+cell k=13 D=48 limit=12 bound=1 sym=0 nodes=34551512 wall=3.71 cpu=6.83 result=found minloss=12 g=79 count=4 witness=0,1,3,8,9,14,18,30,34,40,45,47,48
+histogram 12:4
+cell k=13 D=49 limit=11 bound=1 sym=0 nodes=30909042 wall=2.33 cpu=6.08 result=found minloss=11 g=80 count=2 witness=0,1,3,4,9,16,20,30,34,41,46,47,49
+histogram 11:2
+cell k=13 D=51 limit=11 bound=1 sym=0 nodes=57682121 wall=5.30 cpu=11.33 result=found minloss=11 g=80 count=30 witness=0,1,3,7,10,15,20,31,36,44,48,50,51
+histogram 11:30
+cell k=13 D=52 limit=10 bound=1 sym=0 nodes=50163566 wall=3.97 cpu=10.00 result=found minloss=10 g=81 count=18 witness=0,1,2,6,8,19,22,31,34,45,47,51,52
+histogram 10:18
+cell k=13 D=53 limit=9 bound=1 sym=0 nodes=41764495 wall=3.11 cpu=8.27 result=found minloss=9 g=82 count=2 witness=0,1,4,6,14,21,23,32,39,47,49,52,53
+histogram 9:2
+cell k=13 D=54 limit=8 bound=1 sym=0 nodes=34288086 wall=3.34 cpu=6.72 result=found minloss=8 g=83 count=1 witness=0,1,5,7,15,18,27,36,39,47,49,53,54
+histogram 8:1
+cell k=13 D=57 limit=8 bound=1 sym=0 nodes=75812936 wall=6.61 cpu=15.24 result=found minloss=8 g=83 count=32 witness=0,1,2,6,14,17,24,33,40,43,51,55,57
+histogram 8:32
+cell k=13 D=58 limit=6 bound=1 sym=0 nodes=32176937 wall=2.69 cpu=6.29 result=found minloss=6 g=85 count=6 witness=0,1,3,12,19,25,29,33,39,46,55,57,58
+histogram 6:6
+cell k=13 D=62 limit=6 bound=1 sym=0 nodes=85182722 wall=8.55 cpu=17.05 result=found minloss=6 g=85 count=42 witness=0,1,3,5,12,20,26,36,42,50,57,61,62
+histogram 6:42
+cell k=13 D=63 limit=5 bound=1 sym=0 nodes=56200808 wall=5.64 cpu=11.15 result=found minloss=5 g=86 count=2 witness=0,3,4,10,21,23,35,37,48,54,55,58,63
+histogram 5:2
+cell k=13 D=73 limit=5 bound=1 sym=0 nodes=525079200 wall=36.11 cpu=106.16 result=found minloss=5 g=86 count=946 witness=0,1,3,6,18,22,31,42,51,55,65,72,73
+histogram 5:946
+cell k=13 D=74 limit=4 bound=1 sym=0 nodes=291850580 wall=27.38 cpu=59.47 result=found minloss=4 g=87 count=2 witness=0,1,5,7,17,35,45,47,51,52,60,71,74
+histogram 4:2
+cell k=13 D=83 limit=4 bound=1 sym=0 nodes=1823381021 wall=162.36 cpu=378.50 result=found minloss=4 g=87 count=1414 witness=0,1,2,8,18,22,31,46,58,72,78,80,83
+histogram 4:1414
+cell k=13 D=84 limit=3 bound=1 sym=0 nodes=844409784 wall=87.01 cpu=173.76 result=found minloss=3 g=88 count=6 witness=0,1,3,10,30,44,48,56,61,67,72,80,84
+histogram 3:6
+cell k=13 D=92 limit=3 bound=1 sym=0 nodes=3641286116 wall=253.63 cpu=750.70 result=found minloss=3 g=88 count=1598 witness=0,1,2,5,17,27,35,41,64,72,83,85,92
+histogram 3:1598
+cell k=13 D=93 limit=2 bound=1 sym=0 nodes=1434922871 wall=96.89 cpu=299.06 result=found minloss=2 g=89 count=2 witness=0,3,14,16,27,30,50,56,71,81,88,89,93
+histogram 2:2
+cell k=13 D=100 limit=2 bound=1 sym=0 nodes=4407281336 wall=254.21 cpu=925.18 result=found minloss=2 g=89 count=2022 witness=0,1,2,6,19,33,44,54,70,78,90,93,100
+histogram 2:2022
+cell k=13 D=101 limit=1 bound=1 sym=0 nodes=1236645194 wall=78.85 cpu=255.31 result=found minloss=1 g=90 count=6 witness=0,1,4,12,18,43,45,64,69,79,92,99,101
+histogram 1:6
+cell k=13 D=105 limit=1 bound=1 sym=0 nodes=2253086285 wall=122.44 cpu=470.19 result=found minloss=1 g=90 count=168 witness=0,1,3,12,28,38,45,51,59,81,85,100,105
+histogram 1:168
+cell k=13 D=106 limit=0 bound=1 sym=0 nodes=295530994 wall=15.11 cpu=60.23 result=found minloss=0 g=91 count=2 witness=0,2,5,25,37,43,59,70,85,89,98,99,106
+histogram 0:2
+cell k=12 D=36 limit=14 bound=1 sym=0 nodes=2795927 wall=0.14 cpu=0.47 result=found minloss=14 g=64 count=2 witness=0,1,3,8,12,14,18,24,28,33,35,36
+histogram 14:2
+cell k=12 D=37 limit=13 bound=1 sym=0 nodes=2910296 wall=0.18 cpu=0.50 result=found minloss=13 g=65 count=2 witness=0,1,2,4,10,15,22,27,33,35,36,37
+histogram 13:2
+cell k=12 D=38 limit=11 bound=1 sym=0 nodes=2086034 wall=0.10 cpu=0.37 result=found minloss=11 g=67 count=1 witness=0,1,3,4,10,15,23,28,34,35,37,38
+histogram 11:1
+cell k=12 D=39 limit=11 bound=1 sym=0 nodes=2946225 wall=0.17 cpu=0.52 result=found minloss=11 g=67 count=3 witness=0,1,3,4,9,13,20,27,31,36,37,39
+histogram 11:3
+cell k=12 D=40 limit=9 bound=1 sym=0 nodes=1836345 wall=0.10 cpu=0.33 result=found minloss=9 g=69 count=1 witness=0,1,3,8,12,18,22,28,32,37,39,40
+histogram 9:1
+cell k=12 D=44 limit=9 bound=1 sym=0 nodes=7029325 wall=0.38 cpu=1.25 result=found minloss=9 g=69 count=32 witness=0,1,2,5,11,18,26,33,39,42,43,44
+histogram 9:32
+cell k=12 D=45 limit=7 bound=1 sym=0 nodes=3472919 wall=0.18 cpu=0.62 result=found minloss=7 g=71 count=2 witness=0,1,5,7,15,18,27,30,38,40,44,45
+histogram 7:2
+cell k=12 D=47 limit=7 bound=1 sym=0 nodes=6372524 wall=0.33 cpu=1.14 result=found minloss=7 g=71 count=5 witness=0,1,3,9,13,20,27,34,38,44,46,47
+histogram 7:5
+cell k=12 D=48 limit=5 bound=1 sym=0 nodes=2690536 wall=0.16 cpu=0.48 result=found minloss=5 g=73 count=8 witness=0,1,3,8,14,18,30,34,40,45,47,48
+histogram 5:8
+cell k=12 D=58 limit=5 bound=1 sym=0 nodes=35916990 wall=1.81 cpu=6.42 result=found minloss=5 g=73 count=631 witness=0,1,2,6,15,25,33,36,43,52,56,58
+histogram 5:631
+cell k=12 D=59 limit=4 bound=1 sym=0 nodes=21751246 wall=1.10 cpu=3.97 result=found minloss=4 g=74 count=6 witness=0,1,5,7,17,20,28,42,52,54,58,59
+histogram 4:6
+cell k=12 D=67 limit=4 bound=1 sym=0 nodes=138091437 wall=6.89 cpu=25.26 result=found minloss=4 g=74 count=1940 witness=0,1,2,7,19,22,32,48,56,60,65,67
+histogram 4:1940
+cell k=12 D=68 limit=3 bound=1 sym=0 nodes=68620850 wall=3.44 cpu=12.48 result=found minloss=3 g=75 count=4 witness=0,1,5,15,26,32,39,45,48,56,66,68
+histogram 3:4
+cell k=12 D=74 limit=3 bound=1 sym=0 nodes=236269248 wall=10.96 cpu=43.91 result=found minloss=3 g=75 count=1228 witness=0,1,2,7,24,34,43,45,59,63,71,74
+histogram 3:1228
+cell k=12 D=75 limit=2 bound=1 sym=0 nodes=101954112 wall=5.18 cpu=18.93 result=found minloss=2 g=76 count=6 witness=0,1,5,12,30,32,47,53,56,66,69,75
+histogram 2:6
+cell k=12 D=81 limit=2 bound=1 sym=0 nodes=311774361 wall=14.71 cpu=58.91 result=found minloss=2 g=76 count=1132 witness=0,1,2,5,16,28,37,50,57,67,75,81
+histogram 2:1132
+cell k=12 D=82 limit=1 bound=1 sym=0 nodes=89793948 wall=4.55 cpu=16.65 result=found minloss=1 g=77 count=2 witness=0,1,7,18,31,33,54,60,70,74,79,82
+histogram 1:2
+cell k=12 D=84 limit=1 bound=1 sym=0 nodes=126546290 wall=7.04 cpu=23.37 result=found minloss=1 g=77 count=8 witness=0,1,3,13,20,34,49,57,73,75,79,84
+histogram 1:8
+cell k=12 D=85 limit=0 bound=1 sym=0 nodes=20988523 wall=1.09 cpu=3.90 result=found minloss=0 g=78 count=2 witness=0,2,6,24,29,40,43,55,68,75,76,85
+histogram 0:2

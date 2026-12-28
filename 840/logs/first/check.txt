@@ -1,0 +1,268 @@
+k=3: 2 witnesses checked, D = 2..3
+k=3 column s(k,n), n = 3..4:
+  3:5 4:6
+k=3 thresholds (value taken -> least n, maximizers with diameter n-1):
+  5 -> 3  count=1
+  6 -> 4  count=2
+k=3 least diameter by loss L (|A+A| >= C(k+1,2) - L):
+  L0:3 L1:2 L2:2 L3:2 L4:2 L5:2 L6:2
+PASS k=3: saturates exactly at n = G(k)+1 = 4
+k=4: 4 witnesses checked, D = 3..6
+k=4 column s(k,n), n = 4..7:
+  4:7 5:9 6:9 7:10
+k=4 thresholds (value taken -> least n, maximizers with diameter n-1):
+  7 -> 4  count=1
+  9 -> 5  count=1
+  10 -> 7  count=2
+k=4 least diameter by loss L (|A+A| >= C(k+1,2) - L):
+  L0:6 L1:4 L2:4 L3:3 L4:3 L5:3 L6:3
+PASS k=4: saturates exactly at n = G(k)+1 = 7
+k=5: 8 witnesses checked, D = 4..11
+k=5 column s(k,n), n = 5..12:
+  5:9 6:11 7:13 8:13 9:14 10:14 11:14 12:15
+k=5 thresholds (value taken -> least n, maximizers with diameter n-1):
+  9 -> 5  count=1
+  11 -> 6  count=2
+  13 -> 7  count=1
+  14 -> 9  count=4
+  15 -> 12  count=4
+k=5 least diameter by loss L (|A+A| >= C(k+1,2) - L):
+  L0:11 L1:8 L2:6 L3:6 L4:5 L5:5 L6:4
+PASS k=5: saturates exactly at n = G(k)+1 = 12
+k=6: 13 witnesses checked, D = 5..17
+k=6 column s(k,n), n = 6..18:
+  6:11 7:13 8:15 9:17 10:17 11:19 12:19 13:19 14:20 15:20 16:20 17:20 18:21
+k=6 thresholds (value taken -> least n, maximizers with diameter n-1):
+  11 -> 6  count=1
+  13 -> 7  count=3
+  15 -> 8  count=4
+  17 -> 9  count=1
+  19 -> 11  count=3
+  20 -> 14  count=2
+  21 -> 18  count=8
+k=6 least diameter by loss L (|A+A| >= C(k+1,2) - L):
+  L0:17 L1:13 L2:10 L3:10 L4:8 L5:8 L6:7
+PASS k=6: saturates exactly at n = G(k)+1 = 18
+k=7: 20 witnesses checked, D = 6..25
+k=7 column s(k,n), n = 7..26:
+  7:13 8:15 9:17 10:19 11:21 12:22 13:23 14:23 15:25 16:25 17:26 18:26 19:26 20:26 21:26 22:27 23:27 24:27 25:27 26:28
+k=7 thresholds (value taken -> least n, maximizers with diameter n-1):
+  13 -> 7  count=1
+  15 -> 8  count=4
+  17 -> 9  count=8
+  19 -> 10  count=8
+  21 -> 11  count=2
+  22 -> 12  count=6
+  23 -> 13  count=9
+  25 -> 15  count=2
+  26 -> 17  count=2
+  27 -> 22  count=14
+  28 -> 26  count=10
+k=7 least diameter by loss L (|A+A| >= C(k+1,2) - L):
+  L0:25 L1:21 L2:16 L3:14 L4:14 L5:12 L6:11
+PASS k=7: saturates exactly at n = G(k)+1 = 26
+k=8: 28 witnesses checked, D = 7..34
+k=8 column s(k,n), n = 8..35:
+  8:15 9:17 10:19 11:21 12:23 13:25 14:27 15:27 16:29 17:30 18:31 19:31 20:33 21:33 22:33 23:33 24:33 25:33 26:34 27:34 28:34 29:35 30:35 31:35 32:35 33:35 34:35 35:36
+k=8 thresholds (value taken -> least n, maximizers with diameter n-1):
+  15 -> 8  count=1
+  17 -> 9  count=5
+  19 -> 10  count=13
+  21 -> 11  count=21
+  23 -> 12  count=20
+  25 -> 13  count=5
+  27 -> 14  count=2
+  29 -> 16  count=6
+  30 -> 17  count=2
+  31 -> 18  count=1
+  33 -> 20  count=3
+  34 -> 26  count=8
+  35 -> 29  count=2
+  36 -> 35  count=2
+k=8 least diameter by loss L (|A+A| >= C(k+1,2) - L):
+  L0:34 L1:28 L2:25 L3:19 L4:19 L5:17 L6:16
+PASS k=8: saturates exactly at n = G(k)+1 = 35
+k=9: 37 witnesses checked, D = 8..44
+k=9 column s(k,n), n = 9..45:
+  9:17 10:19 11:21 12:23 13:25 14:27 15:29 16:31 17:33 18:33 19:35 20:36 21:37 22:37 23:38 24:39 25:41 26:41 27:41 28:41 29:41 30:42 31:42 32:42 33:42 34:42 35:42 36:43 37:43 38:43 39:43 40:43 41:44 42:44 43:44 44:44 45:45
+k=9 thresholds (value taken -> least n, maximizers with diameter n-1):
+  17 -> 9  count=1
+  19 -> 10  count=6
+  21 -> 11  count=19
+  23 -> 12  count=40
+  25 -> 13  count=59
+  27 -> 14  count=56
+  29 -> 15  count=26
+  31 -> 16  count=10
+  33 -> 17  count=1
+  35 -> 19  count=3
+  36 -> 20  count=2
+  37 -> 21  count=9
+  38 -> 23  count=32
+  39 -> 24  count=8
+  41 -> 25  count=1
+  42 -> 30  count=16
+  43 -> 36  count=8
+  44 -> 41  count=10
+  45 -> 45  count=2
+k=9 least diameter by loss L (|A+A| >= C(k+1,2) - L):
+  L0:44 L1:40 L2:35 L3:29 L4:24 L5:24 L6:23
+PASS k=9: saturates exactly at n = G(k)+1 = 45
+k=10: 47 witnesses checked, D = 9..55
+k=10 column s(k,n), n = 10..56:
+  10:19 11:21 12:23 13:25 14:27 15:29 16:31 17:33 18:35 19:37 20:39 21:41 22:41 23:43 24:43 25:45 26:45 27:47 28:47 29:47 30:49 31:51 32:51 33:51 34:51 35:51 36:51 37:51 38:51 39:51 40:52 41:52 42:52 43:52 44:52 45:52 46:52 47:53 48:53 49:53 50:53 51:54 52:54 53:54 54:54 55:54 56:55
+k=10 thresholds (value taken -> least n, maximizers with diameter n-1):
+  19 -> 10  count=1
+  21 -> 11  count=7
+  23 -> 12  count=26
+  25 -> 13  count=66
+  27 -> 14  count=125
+  29 -> 15  count=178
+  31 -> 16  count=178
+  33 -> 17  count=116
+  35 -> 18  count=61
+  37 -> 19  count=15
+  39 -> 20  count=5
+  41 -> 21  count=1
+  43 -> 23  count=2
+  45 -> 25  count=4
+  47 -> 27  count=1
+  49 -> 30  count=2
+  51 -> 31  count=1
+  52 -> 40  count=2
+  53 -> 47  count=2
+  54 -> 51  count=2
+  55 -> 56  count=2
+k=10 least diameter by loss L (|A+A| >= C(k+1,2) - L):
+  L0:55 L1:50 L2:46 L3:39 L4:30 L5:30 L6:29
+PASS k=10: saturates exactly at n = G(k)+1 = 56
+PASS k=10: column matches the published values at 29 of 29 n
+PASS k=10: maximizer counts are 2 at n = 40, 47, 51, 56
+k=11: 63 witnesses checked, D = 10..72
+k=11 column s(k,n), n = 11..73:
+  11:21 12:23 13:25 14:27 15:29 16:31 17:33 18:35 19:37 20:39 21:41 22:43 23:45 24:46 25:48 26:50 27:51 28:51 29:53 30:53 31:54 32:55 33:56 34:56 35:57 36:57 37:59 38:59 39:61 40:61 41:61 42:61 43:61 44:61 45:62 46:62 47:62 48:62 49:62 50:62 51:62 52:62 53:63 54:63 55:63 56:63 57:63 58:64 59:64 60:64 61:64 62:64 63:64 64:64 65:64 66:65 67:65 68:65 69:65 70:65 71:65 72:65 73:66
+k=11 thresholds (value taken -> least n, maximizers with diameter n-1):
+  21 -> 11  count=1
+  23 -> 12  count=8
+  25 -> 13  count=34
+  27 -> 14  count=100
+  29 -> 15  count=225
+  31 -> 16  count=402
+  33 -> 17  count=572
+  35 -> 18  count=620
+  37 -> 19  count=497
+  39 -> 20  count=314
+  41 -> 21  count=131
+  43 -> 22  count=48
+  45 -> 23  count=8
+  46 -> 24  count=26
+  48 -> 25  count=6
+  50 -> 26  count=2
+  51 -> 27  count=1
+  53 -> 29  count=1
+  54 -> 31  count=12
+  55 -> 32  count=2
+  56 -> 33  count=6
+  57 -> 35  count=14
+  59 -> 37  count=1
+  61 -> 39  count=1
+  62 -> 45  count=2
+  63 -> 53  count=2
+  64 -> 58  count=2
+  65 -> 66  count=2
+  66 -> 73  count=4
+k=11 least diameter by loss L (|A+A| >= C(k+1,2) - L):
+  L0:72 L1:65 L2:57 L3:52 L4:44 L5:38 L6:38
+PASS k=11: saturates exactly at n = G(k)+1 = 73
+PASS k=11: s(11,37) = 59
+k=12: 75 witnesses checked, D = 11..85
+k=12 column s(k,n), n = 12..86:
+  12:23 13:25 14:27 15:29 16:31 17:33 18:35 19:37 20:39 21:41 22:43 23:45 24:47 25:49 26:51 27:53 28:55 29:56 30:57 31:59 32:59 33:61 34:61 35:63 36:63 37:64 38:65 39:67 40:67 41:69 42:69 43:69 44:69 45:69 46:71 47:71 48:71 49:73 50:73 51:73 52:73 53:73 54:73 55:73 56:73 57:73 58:73 59:73 60:74 61:74 62:74 63:74 64:74 65:74 66:74 67:74 68:74 69:75 70:75 71:75 72:75 73:75 74:75 75:75 76:76 77:76 78:76 79:76 80:76 81:76 82:76 83:77 84:77 85:77 86:78
+k=12 thresholds (value taken -> least n, maximizers with diameter n-1):
+  23 -> 12  count=1
+  25 -> 13  count=9
+  27 -> 14  count=43
+  29 -> 15  count=143
+  31 -> 16  count=368
+  33 -> 17  count=770
+  35 -> 18  count=1339
+  37 -> 19  count=1928
+  39 -> 20  count=2260
+  41 -> 21  count=2109
+  43 -> 22  count=1591
+  45 -> 23  count=910
+  47 -> 24  count=412
+  49 -> 25  count=132
+  51 -> 26  count=46
+  53 -> 27  count=13
+  55 -> 28  count=2
+  56 -> 29  count=4
+  57 -> 30  count=10
+  59 -> 31  count=2
+  61 -> 33  count=4
+  63 -> 35  count=1
+  64 -> 37  count=2
+  65 -> 38  count=2
+  67 -> 39  count=1
+  69 -> 41  count=1
+  71 -> 46  count=2
+  73 -> 49  count=8
+  74 -> 60  count=6
+  75 -> 69  count=4
+  76 -> 76  count=6
+  77 -> 83  count=2
+  78 -> 86  count=2
+k=12 least diameter by loss L (|A+A| >= C(k+1,2) - L):
+  L0:85 L1:82 L2:75 L3:68 L4:59 L5:48 L6:48
+PASS k=12: saturates exactly at n = G(k)+1 = 86
+PASS k=12: s(12,37) = 64
+k=13: 95 witnesses checked, D = 12..106
+k=13 column s(k,n), n = 13..107:
+  13:25 14:27 15:29 16:31 17:33 18:35 19:37 20:39 21:41 22:43 23:45 24:47 25:49 26:51 27:53 28:55 29:57 30:59 31:61 32:62 33:65 34:65 35:67 36:68 37:69 38:69 39:71 40:71 41:73 42:74 43:74 44:75 45:75 46:77 47:79 48:79 49:79 50:80 51:80 52:80 53:81 54:82 55:83 56:83 57:83 58:83 59:85 60:85 61:85 62:85 63:85 64:86 65:86 66:86 67:86 68:86 69:86 70:86 71:86 72:86 73:86 74:86 75:87 76:87 77:87 78:87 79:87 80:87 81:87 82:87 83:87 84:87 85:88 86:88 87:88 88:88 89:88 90:88 91:88 92:88 93:88 94:89 95:89 96:89 97:89 98:89 99:89 100:89 101:89 102:90 103:90 104:90 105:90 106:90 107:91
+k=13 thresholds (value taken -> least n, maximizers with diameter n-1):
+  25 -> 13  count=1
+  27 -> 14  count=10
+  29 -> 15  count=53
+  31 -> 16  count=196
+  33 -> 17  count=564
+  35 -> 18  count=1334
+  37 -> 19  count=2672
+  39 -> 20  count=4592
+  41 -> 21  count=6765
+  43 -> 22  count=8430
+  45 -> 23  count=8845
+  47 -> 24  count=7720
+  49 -> 25  count=5405
+  51 -> 26  count=3188
+  53 -> 27  count=1414
+  55 -> 28  count=536
+  57 -> 29  count=163
+  59 -> 30  count=36
+  61 -> 31  count=13
+  62 -> 32  count=32
+  65 -> 33  count=1
+  67 -> 35  count=2
+  68 -> 36  count=4
+  69 -> 37  count=4
+  71 -> 39  count=4
+  73 -> 41  count=5
+  74 -> 42  count=2
+  75 -> 44  count=6
+  77 -> 46  count=2
+  79 -> 47  count=2
+  80 -> 50  count=2
+  81 -> 53  count=18
+  82 -> 54  count=2
+  83 -> 55  count=1
+  85 -> 59  count=6
+  86 -> 64  count=2
+  87 -> 75  count=2
+  88 -> 85  count=6
+  89 -> 94  count=2
+  90 -> 102  count=6
+  91 -> 107  count=2
+k=13 least diameter by loss L (|A+A| >= C(k+1,2) - L):
+  L0:106 L1:101 L2:93 L3:84 L4:74 L5:63 L6:58
+PASS k=13: saturates exactly at n = G(k)+1 = 107
+PASS k=13: s(13,37) = 69
+RESULT PASS

@@ -1,0 +1,25 @@
+reproduce k12_n38_v66_D37_s8_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=0.00
+reproduce k13_n49_v80_D45_s7_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=0.01
+reproduce k13_n41_v74_D38_s17_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=0.00
+reproduce k13_n40_v72_D37_s12_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=0.00
+reproduce k13_n43_v75_D39_s12_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=0.00
+reproduce k12_n37_v65_D34_s4_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=0.00
+reproduce k12_n36_v64_D35_s3_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=0.03
+reproduce k12_n45_v70_D43_s10_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=0.01
+reproduce k11_n44_v62_D43_s13_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=0.01
+reproduce k12_n37_v65_D32_s12_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=0.00
+reproduce k13_n49_v80_D41_s16_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=0.00
+reproduce k11_n38_v60_D37_s5_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=0.17
+reproduce k12_n36_v64_D32_s13_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=0.00
+reproduce k12_n48_v72_D47_s22_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=0.01
+reproduce k13_n41_v74_D40_s17_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=0.00
+reproduce k12_n48_v72_D36_s2_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=0.00
+reproduce k11_n24_v47_D23_s11_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=0.00
+reproduce k10_n39_v52_D30_s1_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=0.33
+reproduce k13_n40_v72_D39_s16_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=0.00
+reproduce k13_n43_v75_D41_s6_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=0.00
+reproduce k13_n46_v78_D40_s3_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=0.00
+reproduce k13_n43_v75_D37_s17_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=0.00
+reproduce k12_n37_v65_D35_s9_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=0.00
+reproduce k12_n45_v70_D41_s19_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=0.01
+reproduced 24 cubes: 0 failures, 24 identical proof hashes

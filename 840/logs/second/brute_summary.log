@@ -1,0 +1,7 @@
+logs/brute_k10.log:summary compared_ok=24 mismatches=0 missing=0
+logs/brute_k11.log:summary compared_ok=22 mismatches=0 missing=0
+logs/brute_k12.log:summary compared_ok=20 mismatches=0 missing=0
+logs/brute_k13.log:summary compared_ok=18 mismatches=0 missing=0
+logs/brute_k2-7.log:summary compared_ok=165 mismatches=0 missing=0
+logs/brute_k8.log:summary compared_ok=34 mismatches=0 missing=0
+logs/brute_k9.log:summary compared_ok=31 mismatches=0 missing=0

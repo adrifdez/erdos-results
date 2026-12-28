@@ -1,0 +1,3 @@
+D loss g count nodes cpu_seconds wall_seconds
+2 1 5 1 1 0.000 0.000
+3 0 6 2 1 0.000 0.000

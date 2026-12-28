@@ -1,0 +1,31 @@
+PASS branch and bound computes columns k = 3..10
+PASS checker accepts the genuine columns and the published k = 10 values
+PASS checker rejects k=10 D=55 witness with a_3 changed to 2
+PASS checker rejects k=10 D=39 witness with a_4 changed from 8 to 9
+PASS checker rejects k=10 D=46 witness whose largest element is changed to 45
+PASS checker rejects k=10 D=50 row claiming g = 55
+PASS B&B finds nothing with |A+A| >= 53 at k=10 D=39
+PASS B&B finds 2 sets with |A+A| >= 52 at k=10 D=39 and the out-file witness
+PASS B&B finds nothing with |A+A| >= 54 at k=10 D=46
+PASS B&B finds 2 sets with |A+A| >= 53 at k=10 D=46 and the out-file witness
+PASS B&B finds nothing with |A+A| >= 55 at k=10 D=50
+PASS B&B finds 2 sets with |A+A| >= 54 at k=10 D=50 and the out-file witness
+PASS B&B finds 2 sets with |A+A| >= 55 at k=10 D=55 and the out-file witness
+PASS B&B finds no Golomb ruler with 10 marks and length 54
+PASS B&B finds nothing with |A+A| >= 66 at k=11 D=65 (run checkpoints)
+PASS B&B finds 2 sets with |A+A| >= 65 at k=11 D=65 and the out-file witness (run checkpoints)
+PASS B&B finds nothing with |A+A| >= 78 at k=12 D=82 (run checkpoints)
+PASS B&B finds 2 sets with |A+A| >= 77 at k=12 D=82 and the out-file witness (run checkpoints)
+PASS B&B finds nothing with |A+A| >= 91 at k=13 D=101 (run checkpoints)
+PASS B&B finds 6 sets with |A+A| >= 90 at k=13 D=101 and the out-file witness (run checkpoints)
+PASS brute force agrees with g and counts for k <= 7 and the small diameters of k = 8..10
+PASS CNF formulas (whole, fixed diameter, cubes) agree with brute force on small boxes
+PASS CNF k=10, A in [0,29], |A+A| >= s(10,30)+1 = 50 is UNSAT
+PASS drat-trim verifies that proof
+PASS CNF k=10, A in [0,30], |A+A| >= s(10,31) = 51 is SAT with a decoded witness
+PASS decoded witness {0 1 3 8 12 18 22 27 29 30} recomputed from the definition
+PASS CNF k=10, A in [0,29], |A+A| >= s(10,30) = 49 is SAT
+PASS drat-trim rejects the proof truncated to half its length
+PASS drat-trim rejects an empty proof
+PASS drat-trim rejects the proof against the satisfiable formula with box [0,30]
+CONTROLS PASS

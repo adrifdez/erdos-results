@@ -1,0 +1,8 @@
+logs/data/col10_b0s0.txt: k=10 compared 47 cells, mismatches 0, claimed cells not computed: 0
+logs/data/col10_b2s1.txt: k=10 compared 47 cells, mismatches 0, claimed cells not computed: 0
+logs/data/col11_b0s0.txt: k=11 compared 63 cells, mismatches 0, claimed cells not computed: 0
+logs/data/col11_b2s1.txt: k=11 compared 63 cells, mismatches 0, claimed cells not computed: 0
+logs/data/col12_b2s1.txt: k=12 compared 75 cells, mismatches 0, claimed cells not computed: 0
+logs/data/col13_b2s1.txt: k=13 compared 95 cells, mismatches 0, claimed cells not computed: 0
+brute force vs level-0 no-symmetry search (k=3..8): cells 64 mismatches (g, count, lexicographically smallest witness) 0
+level-0 no-symmetry vs level-2 symmetry (k=3..9): cells 112 mismatches (g, count) 0

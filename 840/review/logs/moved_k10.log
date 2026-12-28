@@ -1,0 +1,13 @@
+moved rulers=123
+moved k=10 D=51 sumset=52 set=0,1,4,9,11,24,29,43,45,51
+moved k=10 D=52 sumset=53 set=0,1,6,8,24,27,35,39,49,52
+moved k=10 D=53 sumset=53 set=0,1,6,10,23,26,34,39,41,53
+moved k=10 D=54 sumset=54 set=0,1,6,24,33,37,40,44,52,54
+moved k=10 D=55 sumset=54 set=0,1,4,11,20,25,38,47,53,55
+moved k=10 D=56 sumset=54 set=0,2,8,13,22,23,40,49,52,56
+moved k=10 D=57 sumset=54 set=0,2,6,8,19,35,42,47,56,57
+moved k=10 D=58 sumset=54 set=0,2,5,15,21,22,32,46,50,58
+moved k=10 D=59 sumset=54 set=0,2,8,22,23,40,47,52,56,59
+moved k=10 D=60 sumset=54 set=0,3,11,13,17,29,36,51,56,60
+moved k=10 D=61 sumset=54 set=0,1,4,10,18,27,39,46,59,61
+moved k=10 D=62 sumset=55 set=0,1,11,14,30,35,47,53,55,62

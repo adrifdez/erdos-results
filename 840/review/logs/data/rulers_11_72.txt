@@ -1,0 +1,5 @@
+set 0 0 1 4 13 28 33 47 54 64 70 72
+set 0 0 1 9 19 24 31 52 56 58 69 72
+cell k=11 D=72 limit=0 bound=2 sym=1 nodes=1696878 wall=0.17 cpu=0.30 result=found minloss=0 g=66 count=4 witness=0,1,4,13,28,33,47,54,64,70,72
+histogram 0:4
+verify leaves=0 failures=0

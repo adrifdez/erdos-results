@@ -1,0 +1,4 @@
+set 0 0 2 5 25 37 43 59 70 85 89 98 99 106
+cell k=13 D=106 limit=0 bound=2 sym=1 nodes=132707604 wall=10.31 cpu=28.90 result=found minloss=0 g=91 count=2 witness=0,2,5,25,37,43,59,70,85,89,98,99,106
+histogram 0:2
+verify leaves=0 failures=0

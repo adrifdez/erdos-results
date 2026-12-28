@@ -1,0 +1,20 @@
+none D<=23 E<=19: our max g = 46, needs < 47: agrees (tight)
+none D<=24 E<=17: our max g = 48, needs < 49: agrees (tight)
+none D<=25 E<=15: our max g = 50, needs < 51: agrees (tight)
+none D<=27 E<=14: our max g = 51, needs < 52: agrees (tight)
+none D<=29 E<=12: our max g = 53, needs < 54: agrees (tight)
+none D<=30 E<=11: our max g = 54, needs < 55: agrees (tight)
+none D<=31 E<=10: our max g = 55, needs < 56: agrees (tight)
+none D<=33 E<=9: our max g = 56, needs < 57: agrees (tight)
+none D<=35 E<=8: our max g = 57, needs < 58: agrees (tight)
+none D<=37 E<=6: our max g = 59, needs < 60: agrees (tight)
+none D<=43 E<=4: our max g = 61, needs < 62: agrees (tight)
+none D<=51 E<=3: our max g = 62, needs < 63: agrees (tight)
+none D<=56 E<=2: our max g = 63, needs < 64: agrees (tight)
+none D<=64 E<=1: our max g = 64, needs < 65: agrees (tight)
+none D<=71 E<=0: our max g = 65, needs < 66: agrees (tight)
+witness D=38 E=5: our g = 61: agrees
+witness D=44 E=4: our g = 62: agrees
+witness D=72 E=0: our g = 66: agrees
+problems: 0
+RESULT EQUAL

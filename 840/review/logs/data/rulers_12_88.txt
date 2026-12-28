@@ -1,0 +1,3 @@
+cell k=12 D=88 limit=0 bound=2 sym=1 nodes=14486534 wall=1.92 cpu=2.85 result=none g_upper=77
+histogram
+verify leaves=0 failures=0

@@ -1,0 +1,4 @@
+# python3 compare_published_k10.py data/first column.csv diameters.csv
+# column.csv and diameters.csv: checks/ of github.com/oscov11/sumsets-10, main branch, fetched 2026-12-28
+s(10, n) and its maximizers (A within [1, n], translates counted): 47 values of n compared, 0 differences
+least diameter with loss at most L: 28 pairs (k, L) compared, 0 differences

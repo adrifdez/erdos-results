@@ -1,0 +1,43 @@
+k=10 T=23 box=22 target=42: all 10 cubes UNSAT and VERIFIED
+k=10 T=25 box=24 target=44: all 22 cubes UNSAT and VERIFIED
+k=10 T=27 box=26 target=46: all 35 cubes UNSAT and VERIFIED
+k=10 T=30 box=29 target=48: all 64 cubes UNSAT and VERIFIED
+k=10 T=31 box=30 target=50: all 66 cubes UNSAT and VERIFIED
+k=10 T=40 box=39 target=52: all 205 cubes UNSAT and VERIFIED
+k=10: 17 thresholds up to T=40 checked, 402 cubes
+k=11 T=25 box=24 target=47: all 11 cubes UNSAT and VERIFIED
+k=11 T=26 box=25 target=49: all 12 cubes UNSAT and VERIFIED
+k=11 T=27 box=26 target=51: all 12 cubes UNSAT and VERIFIED
+k=11 T=29 box=28 target=52: all 26 cubes UNSAT and VERIFIED
+k=11 T=31 box=30 target=54: all 41 cubes UNSAT and VERIFIED
+k=11 T=32 box=31 target=55: all 56 cubes UNSAT and VERIFIED
+k=11 T=33 box=32 target=56: all 58 cubes UNSAT and VERIFIED
+k=11 T=35 box=34 target=57: all 90 cubes UNSAT and VERIFIED
+k=11 T=37 box=36 target=58: all 110 cubes UNSAT and VERIFIED
+k=11 T=39 box=38 target=60: all 132 cubes UNSAT and VERIFIED
+k=11 T=45 box=44 target=62: all 237 cubes UNSAT and VERIFIED
+k=11: 24 thresholds up to T=45 checked, 785 cubes
+k=12 T=30 box=29 target=57: all 14 cubes UNSAT and VERIFIED
+k=12 T=31 box=30 target=58: all 14 cubes UNSAT and VERIFIED
+k=12 T=33 box=32 target=60: all 30 cubes UNSAT and VERIFIED
+k=12 T=35 box=34 target=62: all 47 cubes UNSAT and VERIFIED
+k=12 T=37 box=36 target=64: all 66 cubes UNSAT and VERIFIED
+k=12 T=38 box=37 target=65: all 84 cubes UNSAT and VERIFIED
+k=12 T=39 box=38 target=66: all 86 cubes UNSAT and VERIFIED
+k=12 T=41 box=40 target=68: all 108 cubes UNSAT and VERIFIED
+k=12 T=46 box=45 target=70: all 195 cubes UNSAT and VERIFIED
+k=12 T=49 box=48 target=72: all 246 cubes UNSAT and VERIFIED
+k=12: 27 thresholds up to T=49 checked, 890 cubes
+k=13 T=33 box=32 target=63: all 15 cubes UNSAT and VERIFIED
+k=13 T=35 box=34 target=66: all 16 cubes UNSAT and VERIFIED
+k=13 T=36 box=35 target=68: all 17 cubes UNSAT and VERIFIED
+k=13 T=37 box=36 target=69: all 34 cubes UNSAT and VERIFIED
+k=13 T=39 box=38 target=70: all 53 cubes UNSAT and VERIFIED
+k=13 T=41 box=40 target=72: all 74 cubes UNSAT and VERIFIED
+k=13 T=42 box=41 target=74: all 76 cubes UNSAT and VERIFIED
+k=13 T=44 box=43 target=75: all 117 cubes UNSAT and VERIFIED
+k=13 T=46 box=45 target=76: all 142 cubes UNSAT and VERIFIED
+k=13 T=47 box=46 target=78: all 145 cubes UNSAT and VERIFIED
+k=13 T=50 box=49 target=80: all 196 cubes UNSAT and VERIFIED
+k=13: 30 thresholds up to T=50 checked, 885 cubes
+DRAT LOG CHECK PASS

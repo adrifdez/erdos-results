@@ -12,3 +12,4 @@ Submissions go to [Erdős Problem a Day](https://erdosproblemaday.com). To repor
 | [866](866) | Exact values of g_k(N) for k = 6 to 10 and N ≤ 23. New: g_6(21) to g_6(23) and every value for k ≥ 7 |
 | [627](627) | Every K₄-free graph on 22 vertices is 6-colourable, so 23 ≤ N(3,7) and f(27) = 5/2; a K₄-free circulant on 29 vertices with χ = 7 gives N(3,7) ≤ 29 |
 | [983](983) | Exact f(k, n) for every π(n) < k ≤ n and n ≤ 140, each with a witness and a DRAT-checked upper bound. New: every value with k ≥ π(n)+2 outside the range of the earlier table (12 ≤ n ≤ 80, k ≤ π(n)+4) |
+| [840](840) | s(k, n) = max \|A + A\| over k-subsets of {1, …, n}: the whole columns k = 12 and 13, with the number of maximizers at every threshold (k = 10 and 11 rechecked; their values were already published) |

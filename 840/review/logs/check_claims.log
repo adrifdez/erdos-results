@@ -1,0 +1,17 @@
+k=10 thresholds n>=38: 52->40, 53->47, 54->51, 55->56
+k=10 least diameter for L=0..6: 55 50 46 39 30 30 29
+k=10 maximizer counts at thresholds n>=38: {52: 2, 53: 2, 54: 2, 55: 2}
+k=10 s(k,37)=51 rows=47
+k=11 thresholds n>=38: 61->39, 62->45, 63->53, 64->58, 65->66, 66->73
+k=11 least diameter for L=0..6: 72 65 57 52 44 38 38
+k=11 maximizer counts at thresholds n>=38: {61: 1, 62: 2, 63: 2, 64: 2, 65: 2, 66: 4}
+k=11 s(k,37)=59 rows=63
+k=12 thresholds n>=38: 65->38, 67->39, 69->41, 71->46, 73->49, 74->60, 75->69, 76->76, 77->83, 78->86
+k=12 least diameter for L=0..6: 85 82 75 68 59 48 48
+k=12 maximizer counts at thresholds n>=38: {65: 2, 67: 1, 69: 1, 71: 2, 73: 8, 74: 6, 75: 4, 76: 6, 77: 2, 78: 2}
+k=12 s(k,37)=64 rows=75
+k=13 thresholds n>=38: 71->39, 73->41, 74->42, 75->44, 77->46, 79->47, 80->50, 81->53, 82->54, 83->55, 85->59, 86->64, 87->75, 88->85, 89->94, 90->102, 91->107
+k=13 least diameter for L=0..6: 106 101 93 84 74 63 58
+k=13 maximizer counts at thresholds n>=38: {71: 4, 73: 5, 74: 2, 75: 6, 77: 2, 79: 2, 80: 2, 81: 18, 82: 2, 83: 1, 85: 6, 86: 2, 87: 2, 88: 6, 89: 2, 90: 6, 91: 2}
+k=13 s(k,37)=69 rows=95
+ALL WITNESS AND DERIVATION CHECKS PASS

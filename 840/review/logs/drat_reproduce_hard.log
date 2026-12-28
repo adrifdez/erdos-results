@@ -1,0 +1,13 @@
+reproduce k11_n44_v62_D42_s3_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=24.59
+reproduce k13_n49_v80_D48_s3_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=15.73
+reproduce k11_n44_v62_D43_s4_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=22.85
+reproduce k12_n45_v70_D43_s3_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=8.49
+reproduce k13_n49_v80_D46_s2_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=10.37
+reproduce k12_n48_v72_D43_s1_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=18.42
+reproduce k12_n48_v72_D45_s3_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=14.96
+reproduce k11_n44_v62_D40_s1_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=34.59
+reproduce k10_n39_v52_D38_s3_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=24.16
+reproduce k11_n44_v62_D39_s1_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=17.60
+reproduce k12_n48_v72_D47_s4_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=21.42
+reproduce k11_n44_v62_D43_s5_pNone solve=UNSATISFIABLE drat=VERIFIED proof_identical=True logged_solve_s=8.99
+reproduced 12 cubes: 0 failures, 12 identical proof hashes
