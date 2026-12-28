@@ -1,0 +1,15 @@
+OK 694057 bases
+OK bases match their hash
+OK slices join to the bases
+OK every slice has a log and an output
+OK every slice read all its bases and wrote what its log counts
+OK all slice outputs are graph6 lines for 18 vertices
+OK joined output equals the slice outputs
+OK Ramsey part read 130046 graphs and wrote 106
+OK 19029 distinct M
+OK M list used by the last step is the same file
+OK closure has 2741335 graphs, all for 18 vertices
+OK closure contains every M
+OK last step read the whole closure and found nothing
+OK no 22-vertex graph written
+failures 0

@@ -1,0 +1,27 @@
+2026-12-28 12:24:55 pending slices: 7056 of 7056
+2026-12-28 14:11:34 finished slices: 7056 of 7056
+accepted 27065411604
+bases 694057
+blocked 5421837666
+completions 6024466146
+emitted 658462
+examined 27065411604
+generated 223759211018
+searched 21643573938
+without-neighbourhoods 0
+maximal K4-free graphs on 18 vertices with chi >= 6 and alpha 4: 19029
+round 0: 19029 new, 19029 total
+round 1: 126885 new, 145914 total
+round 2: 408039 new, 553953 total
+round 3: 768236 new, 1322189 total
+round 4: 834398 new, 2156587 total
+round 5: 465841 new, 2622428 total
+round 6: 109454 new, 2731882 total
+round 7: 8940 new, 2740822 total
+round 8: 471 new, 2741293 total
+round 9: 38 new, 2741331 total
+round 10: 4 new, 2741335 total
+closure: 2741335 graphs
+maximal 18: 19029
+closure 18: 2741335
+22 vertices, chi >= 7, alpha 4: 0

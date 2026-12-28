@@ -1,0 +1,9 @@
+accepted 27065411604
+bases 694057
+blocked 5421837666
+completions 6024466146
+emitted 658462
+examined 27065411604
+generated 223759211018
+searched 21643573938
+without-neighbourhoods 0

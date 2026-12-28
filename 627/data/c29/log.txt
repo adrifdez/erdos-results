@@ -1,0 +1,4 @@
+cadical -q c29_six.cnf c29_six.drat: exit 20 (UNSATISFIABLE)
+drat-trim c29_six.cnf c29_six.drat: exit 0, s VERIFIED
+cadical -q c29_seven.cnf: exit 10 (SATISFIABLE), colouring in c29_colouring.txt
+colouring of 29 vertices with 7 colours, monochromatic edges 0

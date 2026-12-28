@@ -1,0 +1,15 @@
+compare/compare.sh on the run files of the two programs, 28 December 2026
+J    first main18/bases.g6                 second lists/base10_a4.g6
+M    first main18/m18_all.g6               second run18/maximal18.g6
+K    first scratch627/g18.g6               second run18/closure18.g6
+M17  first scratch627/branches/m17.g6      second branches/maximal17_all.g6
+K17  first scratch627/branches/g17.g6      second branches/closure17_a5.g6
+M16  first scratch627/branches/g16.g6      second branches/closure16.g6   (the two graphs on 16 vertices are their own closure)
+exit status 0
+
+J: first 694057 second 694057 only-first 0 only-second 0 EQUAL
+M: first 19029 second 19029 only-first 0 only-second 0 EQUAL
+K: first 2741335 second 2741335 only-first 0 only-second 0 EQUAL
+M17: first 91 second 91 only-first 0 only-second 0 EQUAL
+K17: first 1300 second 1300 only-first 0 only-second 0 EQUAL
+M16: first 2 second 2 only-first 0 only-second 0 EQUAL

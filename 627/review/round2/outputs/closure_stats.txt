@@ -1,0 +1,6 @@
+2722306	n=18 k4free=1 alpha=4 chi=6 plus=1 maximal=0
+19029	n=18 k4free=1 alpha=4 chi=6 plus=1 maximal=1
+
+real	0m54,510s
+user	2m51,385s
+sys	0m0,147s

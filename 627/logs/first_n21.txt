@@ -1,0 +1,12 @@
+First program, 21-vertex validation run (28 December 2026, before the 18-vertex run). The run kept its files but wrote no log; these are the line counts of its files, taken on 28 December 2026 with wc -l.
+
+j9.g6                  14,359       K4-free graphs on 9 vertices with chi >= 4 and alpha <= 4 (filter 5 3)
+h13_unique.g6          27,246,049   graphs H on 13 vertices with alpha = 4, after nauty-labelg and sort -u
+r44_13_plus.g6         1,127,534    Ramsey (4,4;13) graphs with property (+), out of McKay's 1,184,231
+H on 13 vertices       28,373,583   = 27,246,049 + 1,127,534
+m17_unique.g6          14           maximal graphs on 17 vertices through H with alpha = 4
+m17_ramsey_unique.g6   74           maximal graphs on 17 vertices through the Ramsey part
+m17_all.g6             87           distinct maximal graphs on 17 vertices
+g17.g6                 1,292        their closure under edge removal
+
+The Zenodo record gives 14,359; 28,373,583; 87; 1,292.

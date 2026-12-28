@@ -1,0 +1,11 @@
+OK settings name 7000 base slices and 56 Ramsey slices
+OK base list unchanged since the start
+OK 694057 bases and 130816 Ramsey graphs
+OK 7056 finished slices, none failed, none left half done
+OK every slice read its share and kept what it emitted
+OK found graphs are graph6 lines for 18 vertices
+OK maximal18 is the union of the found graphs
+OK 19029 maximal graphs
+OK closure has 2741335 graphs for 18 vertices and contains every maximal graph
+OK no 22-vertex graph with alpha 4
+failures 0

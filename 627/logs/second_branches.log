@@ -1,0 +1,27 @@
+base7_a5.g6: 18
+base8_a4.g6: 407
+base8_any.g6: 407
+middle12_from7.g6: 1018
+middle12_from8.g6: 25940
+middle12_ramsey.g6: 7924
+middle11.g6: 56
+ 33864 second/branches/middle12_a4.g6
+ 34882 second/branches/middle12_a5.g6
+ 68746 total
+maximal17_a5.g6: 3
+maximal17_all: 91
+round 0: 91 new, 91 total
+round 1: 366 new, 457 total
+round 2: 552 new, 1009 total
+round 3: 265 new, 1274 total
+round 4: 26 new, 1300 total
+closure: 1300 graphs
+order22_alpha5.g6: 0
+maximal16_a4.g6: 0
+maximal16_a5.g6: 0
+maximal16_a3.g6: 2
+maximal16_all: 2
+round 0: 2 new, 2 total
+closure: 2 graphs
+order22_alpha6.g6: 0
+22 vertices, chi >= 7: alpha 5 gives 0, alpha 6 or more gives 0

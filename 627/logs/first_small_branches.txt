@@ -1,0 +1,5 @@
+first/finish on the first program's small-branch lists (scratch627/branches), rerun on 28 December 2026 with stderr saved
+arguments: list, smallest and largest size of the added independent set, target chromatic number, threads
+finish g17.g6 5 5 7: exit 0 output 0 stderr: bases 1300 nodes 44509645 most choices 459 found 0 
+finish g16.g6 6 6 7: exit 0 output 0 stderr: bases 2 nodes 6470 most choices 291 found 0 
+finish g16.g6 6 7 7: exit 0 output 0 stderr: bases 2 nodes 19954 most choices 291 found 0 
