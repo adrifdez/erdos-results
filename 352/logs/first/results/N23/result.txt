@@ -1,0 +1,16 @@
+N 23
+status EXACT
+f 45
+witness 45 0 0 6 4 6 3 6 2 6 1 6 0 5 5 5 4 5 3 5 2 5 1 5 0 5 -1 4 5 4 4 4 3 4 2 4 1 4 0 4 -1 3 5 3 4 3 3 3 2 3 1 3 0 3 -1 2 5 2 4 2 3 2 2 2 1 2 0 2 -1 1 5 1 4 1 3 1 2 1 1 1 0 1 -1 0 4 0 3 0 2 0 1
+mode full
+bvectors 225
+branches 40791
+nodes 41007
+deep_nodes 216
+discarded_search_nodes 85
+raw_bytes 2182599
+explicit_bytes 2096894
+zst_bytes 1135467
+cpu_seconds 0.279954
+wall_seconds_last_session 0.126115
+threads 28

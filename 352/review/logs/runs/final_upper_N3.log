@@ -1,0 +1,6 @@
+B=(2,1) D2=5 cand=2 method=- lowcap=-1 nodes=0 time=0.000 none
+B=(1,1) D2=2 cand=2 method=- lowcap=-1 nodes=0 time=0.000 none
+B=(1,0) D2=1 cand=0 method=- lowcap=-1 nodes=0 time=0.000 none
+B=(2,2) D2=8 cand=1 method=- lowcap=-1 nodes=0 time=0.000 none
+B=(2,0) D2=4 cand=1 method=- lowcap=-1 nodes=0 time=0.001 none
+RESULT N=3 target=5 NONE nodes=0 wall=0.00

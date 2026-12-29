@@ -1,0 +1,19 @@
+B=(1,0) D2=1 cand=0 method=- lowcap=-1 nodes=0 time=0.000 none
+B=(1,1) D2=2 cand=2 method=- lowcap=-1 nodes=0 time=0.000 none
+B=(2,0) D2=4 cand=3 method=- lowcap=-1 nodes=0 time=0.000 none
+B=(2,1) D2=5 cand=8 method=- lowcap=-1 nodes=0 time=0.000 none
+B=(2,2) D2=8 cand=7 method=- lowcap=-1 nodes=0 time=0.000 none
+B=(3,0) D2=9 cand=10 method=- lowcap=-1 nodes=0 time=0.000 none
+B=(3,1) D2=10 cand=14 method=- lowcap=-1 nodes=0 time=0.000 none
+B=(3,2) D2=13 cand=16 method=- lowcap=-1 nodes=0 time=0.000 none
+B=(4,0) D2=16 cand=17 method=- lowcap=-1 nodes=0 time=0.000 none
+B=(4,1) D2=17 cand=20 method=- lowcap=-1 nodes=0 time=0.000 none
+B=(3,3) D2=18 cand=24 method=- lowcap=-1 nodes=0 time=0.000 none
+B=(4,2) D2=20 cand=27 method=H lowcap=-1 nodes=1 time=0.000 none
+B=(4,3) D2=25 cand=28 method=H lowcap=-1 nodes=1 time=0.000 none
+B=(5,0) D2=25 cand=28 method=H lowcap=-1 nodes=1 time=0.000 none
+B=(5,1) D2=26 cand=34 method=H lowcap=-1 nodes=11 time=0.000 none
+B=(5,2) D2=29 cand=32 method=H lowcap=-1 nodes=11 time=0.000 none
+B=(4,4) D2=32 cand=31 method=H lowcap=-1 nodes=6 time=0.000 FOUND
+SET size=28 valid=1 : 0 0 4 4 2 -1 3 -1 5 1 5 2 4 0 0 1 0 2 0 3 1 0 1 1 1 2 1 3 1 4 2 0 2 1 2 2 2 3 2 4 3 0 3 1 3 2 3 3 3 4 4 1 4 2 4 3
+RESULT N=15 target=28 EXISTS nodes=31 wall=0.00

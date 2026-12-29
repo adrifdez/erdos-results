@@ -1,0 +1,71 @@
+N=1 claimed=1 method=1 | upper: RESULT N=1 target=2 NONE nodes=0 wall=0.00 | exists: RESULT N=1 target=1 EXISTS 
+N=1 claimed=1 method=2 | upper: RESULT N=1 target=2 NONE nodes=0 wall=0.00 | exists: RESULT N=1 target=1 EXISTS 
+N=2 claimed=4 method=1 | upper: RESULT N=2 target=5 NONE nodes=0 wall=0.00 | exists: SET size=4 valid=1 : RESULT N=2 target=4 EXISTS 
+N=2 claimed=4 method=2 | upper: RESULT N=2 target=5 NONE nodes=0 wall=0.02 | exists: SET size=4 valid=1 : RESULT N=2 target=4 EXISTS 
+N=3 claimed=4 method=1 | upper: RESULT N=3 target=5 NONE nodes=0 wall=0.02 | exists: SET size=4 valid=1 : RESULT N=3 target=4 EXISTS 
+N=3 claimed=4 method=2 | upper: RESULT N=3 target=5 NONE nodes=0 wall=0.01 | exists: SET size=4 valid=1 : RESULT N=3 target=4 EXISTS 
+N=4 claimed=7 method=1 | upper: RESULT N=4 target=8 NONE nodes=1 wall=0.00 | exists: SET size=7 valid=1 : RESULT N=4 target=7 EXISTS 
+N=4 claimed=7 method=2 | upper: RESULT N=4 target=8 NONE nodes=1 wall=0.02 | exists: SET size=7 valid=1 : RESULT N=4 target=7 EXISTS 
+N=5 claimed=9 method=1 | upper: RESULT N=5 target=10 NONE nodes=1 wall=0.00 | exists: SET size=9 valid=1 : RESULT N=5 target=9 EXISTS 
+N=5 claimed=9 method=2 | upper: RESULT N=5 target=10 NONE nodes=1 wall=0.01 | exists: SET size=9 valid=1 : RESULT N=5 target=9 EXISTS 
+N=6 claimed=10 method=1 | upper: RESULT N=6 target=11 NONE nodes=1 wall=0.01 | exists: SET size=10 valid=1 : RESULT N=6 target=10 EXISTS 
+N=6 claimed=10 method=2 | upper: RESULT N=6 target=11 NONE nodes=1 wall=0.02 | exists: SET size=10 valid=1 : RESULT N=6 target=10 EXISTS 
+N=7 claimed=12 method=1 | upper: RESULT N=7 target=13 NONE nodes=2 wall=0.01 | exists: SET size=12 valid=1 : RESULT N=7 target=12 EXISTS 
+N=7 claimed=12 method=2 | upper: RESULT N=7 target=13 NONE nodes=6 wall=0.00 | exists: SET size=12 valid=1 : RESULT N=7 target=12 EXISTS 
+N=8 claimed=14 method=1 | upper: RESULT N=8 target=15 NONE nodes=8 wall=0.03 | exists: SET size=14 valid=1 : RESULT N=8 target=14 EXISTS 
+N=8 claimed=14 method=2 | upper: RESULT N=8 target=15 NONE nodes=8 wall=0.01 | exists: SET size=14 valid=1 : RESULT N=8 target=14 EXISTS 
+N=9 claimed=16 method=1 | upper: RESULT N=9 target=17 NONE nodes=25 wall=0.02 | exists: SET size=16 valid=1 : RESULT N=9 target=16 EXISTS 
+N=9 claimed=16 method=2 | upper: RESULT N=9 target=17 NONE nodes=68 wall=0.04 | exists: SET size=16 valid=1 : RESULT N=9 target=16 EXISTS 
+N=10 claimed=18 method=1 | upper: RESULT N=10 target=19 NONE nodes=27 wall=0.01 | exists: SET size=18 valid=1 : RESULT N=10 target=18 EXISTS 
+N=10 claimed=18 method=2 | upper: RESULT N=10 target=19 NONE nodes=181 wall=0.11 | exists: SET size=18 valid=1 : RESULT N=10 target=18 EXISTS 
+N=11 claimed=21 method=1 | upper: RESULT N=11 target=22 NONE nodes=35 wall=0.02 | exists: SET size=21 valid=1 : RESULT N=11 target=21 EXISTS 
+N=11 claimed=21 method=2 | upper: RESULT N=11 target=22 NONE nodes=475 wall=0.42 | exists: SET size=21 valid=1 : RESULT N=11 target=21 EXISTS 
+N=12 claimed=23 method=1 | upper: RESULT N=12 target=24 NONE nodes=46 wall=0.04 | exists: SET size=23 valid=1 : RESULT N=12 target=23 EXISTS 
+N=12 claimed=23 method=2 | upper: RESULT N=12 target=24 NONE nodes=984 wall=0.38 | exists: SET size=23 valid=1 : RESULT N=12 target=23 EXISTS 
+N=13 claimed=24 method=1 | upper: RESULT N=13 target=25 NONE nodes=62 wall=0.02 | exists: SET size=24 valid=1 : RESULT N=13 target=24 EXISTS 
+N=13 claimed=24 method=2 | upper: RESULT N=13 target=25 NONE nodes=2146 wall=0.81 | exists: SET size=24 valid=1 : RESULT N=13 target=24 EXISTS 
+N=14 claimed=26 method=1 | upper: RESULT N=14 target=27 NONE nodes=110 wall=0.01 | exists: SET size=26 valid=1 : RESULT N=14 target=26 EXISTS 
+N=14 claimed=26 method=2 | upper: RESULT N=14 target=27 NONE nodes=3768 wall=2.35 | exists: SET size=26 valid=1 : RESULT N=14 target=26 EXISTS 
+N=15 claimed=28 method=1 | upper: RESULT N=15 target=29 NONE nodes=108 wall=0.01 | exists: SET size=28 valid=1 : RESULT N=15 target=28 EXISTS 
+N=15 claimed=28 method=2 | upper: RESULT N=15 target=29 NONE nodes=5797 wall=7.00 | exists: SET size=28 valid=1 : RESULT N=15 target=28 EXISTS 
+N=16 claimed=32 method=1 | upper: RESULT N=16 target=33 NONE nodes=97 wall=0.13 | exists: SET size=32 valid=1 : RESULT N=16 target=32 EXISTS 
+N=16 claimed=32 method=2 | upper: RESULT N=16 target=33 NONE nodes=8087 wall=17.12 | exists: SET size=32 valid=1 : RESULT N=16 target=32 EXISTS 
+N=17 claimed=32 method=1 | upper: RESULT N=17 target=33 NONE nodes=268 wall=0.07 | exists: SET size=32 valid=1 : RESULT N=17 target=32 EXISTS 
+N=17 claimed=32 method=2 | upper: RESULT N=17 target=33 NONE nodes=12223 wall=39.05 | exists: SET size=32 valid=1 : RESULT N=17 target=32 EXISTS 
+N=18 claimed=34 method=1 | upper: RESULT N=18 target=35 NONE nodes=925 wall=0.11 | exists: SET size=34 valid=1 : RESULT N=18 target=34 EXISTS 
+N=18 claimed=34 method=2 | upper: RESULT N=18 target=35 NONE nodes=16595 wall=85.12 | exists: SET size=34 valid=1 : RESULT N=18 target=34 EXISTS 
+N=19 claimed=38 method=1 | upper: RESULT N=19 target=39 NONE nodes=140 wall=0.08 | exists: SET size=38 valid=1 : RESULT N=19 target=38 EXISTS 
+N=19 claimed=38 method=2 | upper: RESULT N=19 target=39 NONE nodes=16156 wall=89.11 | exists: SET size=38 valid=1 : RESULT N=19 target=38 EXISTS 
+N=20 claimed=39 method=1 | upper: RESULT N=20 target=40 NONE nodes=203 wall=0.39 | exists: SET size=39 valid=1 : RESULT N=20 target=39 EXISTS 
+N=20 claimed=39 method=1 | upper: RESULT N=20 target=40 NONE nodes=203 wall=0.25
+N=21 claimed=41 method=1 | upper: RESULT N=21 target=42 NONE nodes=495 wall=0.25
+N=22 claimed=44 method=1 | upper: RESULT N=22 target=45 NONE nodes=189 wall=0.27
+N=23 claimed=45 method=1 | upper: RESULT N=23 target=46 NONE nodes=1764 wall=0.37
+N=24 claimed=48 method=1 | upper: RESULT N=24 target=49 NONE nodes=2790 wall=0.41
+N=25 claimed=52 method=1 | upper: RESULT N=25 target=53 NONE nodes=242 wall=0.51
+N=26 claimed=52 method=1 | upper: RESULT N=26 target=53 NONE nodes=4591 wall=0.70
+N=27 claimed=54 method=1 | upper: RESULT N=27 target=55 NONE nodes=15859 wall=0.98
+N=28 claimed=56 method=1 | upper: RESULT N=28 target=57 NONE nodes=39839 wall=1.41
+N=29 claimed=60 method=1 | upper: RESULT N=29 target=61 NONE nodes=1441 wall=1.32
+N=30 claimed=61 method=1 | upper: RESULT N=30 target=62 NONE nodes=24734 wall=1.83
+N=31 claimed=63 method=1 | upper: RESULT N=31 target=64 NONE nodes=182558 wall=3.23
+N=32 claimed=65 method=1 | upper: RESULT N=32 target=66 NONE nodes=268518 wall=4.51
+N=33 claimed=69 method=1 | upper: RESULT N=33 target=70 NONE nodes=4671 wall=3.58
+N=34 claimed=69 method=1 | upper: RESULT N=34 target=70 NONE nodes=1572419 wall=15.26
+N=35 claimed=72 method=1 | upper: RESULT N=35 target=73 NONE nodes=1890448 wall=21.05
+N=36 claimed=74 method=1 | upper: RESULT N=36 target=75 NONE nodes=1601430 wall=19.68
+BRUTE N=1 claimed=1 secs=0 N=1 f=1 nodes=1
+BRUTE N=2 claimed=4 secs=0 N=2 f=4 nodes=4
+BRUTE N=3 claimed=4 secs=0 N=3 f=4 nodes=18
+BRUTE N=4 claimed=7 secs=0 N=4 f=7 nodes=45
+BRUTE N=5 claimed=9 secs=0 N=5 f=9 nodes=94
+BRUTE N=6 claimed=10 secs=0 N=6 f=10 nodes=288
+BRUTE N=7 claimed=12 secs=0 N=7 f=12 nodes=605
+BRUTE N=8 claimed=14 secs=0 N=8 f=14 nodes=1674
+BRUTE N=9 claimed=16 secs=0 N=9 f=16 nodes=4061
+BRUTE N=10 claimed=18 secs=0 N=10 f=18 nodes=11150
+BRUTE N=11 claimed=21 secs=0 N=11 f=21 nodes=19327
+BRUTE N=12 claimed=23 secs=0 N=12 f=23 nodes=52747
+BRUTE N=13 claimed=24 secs=1 N=13 f=24 nodes=170675
+BRUTE N=14 claimed=26 secs=0 N=14 f=26 nodes=346825
+DONE

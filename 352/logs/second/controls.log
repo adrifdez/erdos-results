@@ -1,0 +1,19 @@
+PASS  N=26 search above f-1=51 finds a set of size f  -> 26 52 0,1 7,5 5,7 4,7 3,7 6,6 5,6 4,6 3,
+PASS  N=26 set found above f-1 passes check.py  -> 26 52 ok
+PASS  N=26 search above f=52 finds nothing  -> 26 none_above 52
+PASS  N=40 search above f-1=81 finds a set of size f  -> 40 82 0,4 10,5 7,9 6,9 5,9 4,9 8,8 7,8 6
+PASS  N=40 set found above f-1 passes check.py  -> 40 82 ok
+PASS  N=40 search above f=82 finds nothing  -> 40 none_above 82
+PASS  N=47 search above f-1=97 finds a set of size f  -> 47 98 0,2 10,7 7,10 6,10 5,10 4,10 9,9 8
+PASS  N=47 set found above f-1 passes check.py  -> 47 98 ok
+PASS  N=47 search above f=98 finds nothing  -> 47 none_above 98
+PASS  witness with a repeated point  -> 40 82 FAIL
+PASS  witness with a far point added  -> 40 83 FAIL
+PASS  witness with a point moved away  -> 40 82 FAIL
+PASS  witness one point short of its claimed size  -> 40 82 FAIL
+PASS  every one-point extension of the N=40 witness inside its enlarged box is rejected  -> 74 of 74
+PASS  self-test of the forbidden-triple table, N=30  -> selftest N=30 mismatches=0
+PASS  self-test of the forbidden-triple table, N=65  -> selftest N=65 mismatches=0
+PASS  self-test of the forbidden-triple table, N=100  -> selftest N=100 mismatches=0
+controls passed: 17, failed: 0
+exit=0

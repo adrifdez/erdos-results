@@ -1,0 +1,72 @@
+N=1 size=1 bbox=1x1 min_margin=4 OK
+N=2 size=4 bbox=2x2 min_margin=1 OK
+N=3 size=4 bbox=2x2 min_margin=17 OK
+N=4 size=7 bbox=3x3 min_margin=4 OK
+N=5 size=9 bbox=3x3 min_margin=4 OK
+N=6 size=10 bbox=4x3 min_margin=9 OK
+N=7 size=12 bbox=4x4 min_margin=28 OK
+N=8 size=14 bbox=4x4 min_margin=24 OK
+N=9 size=16 bbox=5x4 min_margin=29 OK
+N=10 size=18 bbox=5x4 min_margin=13 OK
+N=11 size=21 bbox=5x5 min_margin=28 OK
+N=12 size=23 bbox=5x5 min_margin=9 OK
+N=13 size=24 bbox=6x6 min_margin=21 OK
+N=14 size=26 bbox=6x5 min_margin=44 OK
+N=15 size=28 bbox=6x6 min_margin=17 OK
+N=16 size=32 bbox=6x6 min_margin=16 OK
+N=17 size=32 bbox=6x6 min_margin=68 OK
+N=18 size=34 bbox=7x6 min_margin=16 OK
+N=19 size=38 bbox=7x6 min_margin=5 OK
+N=20 size=39 bbox=7x7 min_margin=21 OK
+N=21 size=41 bbox=7x7 min_margin=5 OK
+N=22 size=44 bbox=8x7 min_margin=32 OK
+N=23 size=45 bbox=7x7 min_margin=56 OK
+N=24 size=48 bbox=8x8 min_margin=25 OK
+N=25 size=52 bbox=8x8 min_margin=25 OK
+N=26 size=52 bbox=8x8 min_margin=89 OK
+N=27 size=54 bbox=9x8 min_margin=25 OK
+N=28 size=56 bbox=9x8 min_margin=44 OK
+N=29 size=60 bbox=9x8 min_margin=12 OK
+N=30 size=61 bbox=9x9 min_margin=13 OK
+N=31 size=63 bbox=9x9 min_margin=29 OK
+N=32 size=65 bbox=9x9 min_margin=45 OK
+N=33 size=69 bbox=9x9 min_margin=36 OK
+N=34 size=69 bbox=9x9 min_margin=112 OK
+N=35 size=72 bbox=10x9 min_margin=29 OK
+N=36 size=74 bbox=10x9 min_margin=28 OK
+N=37 size=76 bbox=10x9 min_margin=21 OK
+N=38 size=78 bbox=10x10 min_margin=21 OK
+N=39 size=80 bbox=10x10 min_margin=36 OK
+N=40 size=82 bbox=10x10 min_margin=72 OK
+N=41 size=86 bbox=11x10 min_margin=21 OK
+N=42 size=88 bbox=10x10 min_margin=49 OK
+N=43 size=89 bbox=11x11 min_margin=60 OK
+N=44 size=93 bbox=11x11 min_margin=21 OK
+N=45 size=93 bbox=11x11 min_margin=8 OK
+N=46 size=97 bbox=11x11 min_margin=84 OK
+N=47 size=98 bbox=11x11 min_margin=1 OK
+N=48 size=100 bbox=12x10 min_margin=41 OK
+N=49 size=103 bbox=11x11 min_margin=37 OK
+N=50 size=104 bbox=12x10 min_margin=32 OK
+N=51 size=108 bbox=12x11 min_margin=32 OK
+N=52 size=109 bbox=12x11 min_margin=9 OK
+N=53 size=112 bbox=12x12 min_margin=68 OK
+N=54 size=114 bbox=12x12 min_margin=56 OK
+N=55 size=116 bbox=12x12 min_margin=77 OK
+N=56 size=120 bbox=12x12 min_margin=64 OK
+N=57 size=121 bbox=13x13 min_margin=29 OK
+N=58 size=124 bbox=13x12 min_margin=29 OK
+N=59 size=126 bbox=13x12 min_margin=5 OK
+N=60 size=128 bbox=13x12 min_margin=9 OK
+N=61 size=129 bbox=13x13 min_margin=56 OK
+N=62 size=132 bbox=13x12 min_margin=45 OK
+N=63 size=134 bbox=13x13 min_margin=76 OK
+N=64 size=137 bbox=13x13 min_margin=64 OK
+N=65 size=139 bbox=13x13 min_margin=13 OK
+N=66 size=141 bbox=13x13 min_margin=45 OK
+ALL_OK
+values 1 4 4 7 9 10 12 14 16 18 21 23 24 26 28 32 32 34 38 39 41 44 45 48 52 52 54 56 60 61 63 65 69 69 72 74 76 78 80 82 86 88 89 93 93 97 98 100 103 104 108 109 112 114 116 120 121 124 126 128 129 132 134 137 139 141
+
+real	0m36.852s
+user	0m36.836s
+sys	0m0.009s

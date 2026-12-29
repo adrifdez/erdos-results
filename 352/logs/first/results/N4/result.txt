@@ -1,0 +1,16 @@
+N 4
+status EXACT
+f 7
+witness 7 0 0 2 2 2 1 1 2 1 1 1 0 0 1
+mode full
+bvectors 8
+branches 8
+nodes 8
+deep_nodes 0
+discarded_search_nodes 14
+raw_bytes 44
+explicit_bytes 26
+zst_bytes 348
+cpu_seconds 0.00475607
+wall_seconds_last_session 0.0108048
+threads 28

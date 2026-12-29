@@ -1,0 +1,2 @@
+VERIFIED N=14 f=26 witness_triples=3276 diameter_cases=87 branches=3659 nodes=3661 explicit=3368 canonical=293 audited_pairs=35154
+check_wall_seconds 0

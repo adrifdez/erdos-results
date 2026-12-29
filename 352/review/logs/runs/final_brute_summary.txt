@@ -1,0 +1,8 @@
+BRUTE N=15 claimed=28 rc=0 secs=1 N=15 f=28 nodes=939921
+BRUTE N=16 claimed=32 rc=0 secs=3 N=16 f=32 nodes=1412072
+BRUTE N=17 claimed=32 rc=0 secs=9 N=17 f=32 nodes=5293449
+BRUTE N=18 claimed=34 rc=0 secs=24 N=18 f=34 nodes=13800049
+BRUTE N=19 claimed=38 rc=0 secs=36 N=19 f=38 nodes=18121679
+BRUTE N=20 claimed=39 rc=0 secs=129 N=20 f=39 nodes=59168576
+BRUTE N=21 claimed=41 rc=124 secs=300 
+DONE

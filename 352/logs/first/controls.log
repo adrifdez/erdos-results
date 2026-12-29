@@ -1,0 +1,16 @@
+N=20 f=39 witness branch B=(6,4) branch=L
+PASS  intact full certificate  -> VERIFIED N=20 f=39 witness_triples=10660 diameter_cases=172 branches=21294 nodes=21386 explicit=21208 canonical=178 audited_pairs=2729632
+PASS  intact compact certificate  -> VERIFIED N=20 f=39 witness_triples=10660 diameter_cases=172 branches=21294 nodes=21384 explicit=0 canonical=21384 audited_pairs=2729627
+PASS  witness with one point too many  -> REJECTED: witness triple (6,4) (1,4) (0,-1) is not N-avoiding
+PASS  witness with one bad triple  -> REJECTED: witness triple (0,0) (0,0) (20,1) is not N-avoiding
+PASS  claimed f-1 with a witness of f-1 points  -> REJECTED: certificates give f <= 39 but f = 38 is claimed
+PASS  certificate claiming no set of size f in the witness branch  -> REJECTED: 1 diameter cases fail; first: B=(6,4): children count mismatch
+PASS  compact certificate claiming no set of size f in the witness branch  -> REJECTED: 1 diameter cases fail; first: B=(6,4): children count mismatch
+PASS  certificate with one colour changed  -> REJECTED: 1 diameter cases fail; first: B=(6,4): same colour pair compatible
+PASS  certificate with a branch removed  -> REJECTED: 1 diameter cases fail; first: B=(19,0): branch header mismatch: wrong high point
+PASS  truncated certificate  -> REJECTED: 1 diameter cases fail; first: B=(6,4): unexpected end of certificate stream
+PASS  truncated compact certificate  -> REJECTED: 1 diameter cases fail; first: B=(6,4): unexpected end of certificate stream
+PASS  certificate with a diameter case removed  -> REJECTED: 1 diameter cases fail; first: B=(6,4): missing certificate file
+PASS  prover asked to certify f <= f-1 finds a set instead (exit 3)  -> N=20 FOUND size=39 set 0 0 6 4 6 3 6 2 6 1 5 5 5 4 5 3 5 2 5 1 5 0 4 5 4 4 4 3 4 2 4 1 4 0 3 5 3 4 3 3 3 2 3 1 3 0 3 -1 2 4 2 3 2 2 2 1 2 0 2 -1 1 4 1 3 1 2 1 1 1 0 1 -1 4 -1 0 2 0 1
+controls passed: 13, failed: 0
+exit=0

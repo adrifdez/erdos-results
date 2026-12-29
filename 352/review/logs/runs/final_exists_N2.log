@@ -1,0 +1,4 @@
+B=(1,0) D2=1 cand=0 method=- lowcap=-1 nodes=0 time=0.000 none
+B=(1,1) D2=2 cand=2 method=H lowcap=-1 nodes=1 time=0.000 FOUND
+SET size=4 valid=1 : 0 0 1 1 0 1 1 0
+RESULT N=2 target=4 EXISTS nodes=1 wall=0.01

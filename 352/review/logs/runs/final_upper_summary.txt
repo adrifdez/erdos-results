@@ -1,0 +1,63 @@
+N=1 claimed=1 rc=0 secs=0 RESULT N=1 target=2 NONE nodes=0 wall=0.01
+N=2 claimed=4 rc=0 secs=0 RESULT N=2 target=5 NONE nodes=0 wall=0.00
+N=3 claimed=4 rc=0 secs=0 RESULT N=3 target=5 NONE nodes=0 wall=0.00
+N=4 claimed=7 rc=0 secs=0 RESULT N=4 target=8 NONE nodes=1 wall=0.00
+N=5 claimed=9 rc=0 secs=0 RESULT N=5 target=10 NONE nodes=1 wall=0.01
+N=6 claimed=10 rc=0 secs=0 RESULT N=6 target=11 NONE nodes=1 wall=0.02
+N=7 claimed=12 rc=0 secs=0 RESULT N=7 target=13 NONE nodes=6 wall=0.01
+N=8 claimed=14 rc=0 secs=0 RESULT N=8 target=15 NONE nodes=8 wall=0.00
+N=9 claimed=16 rc=0 secs=0 RESULT N=9 target=17 NONE nodes=68 wall=0.01
+N=10 claimed=18 rc=0 secs=0 RESULT N=10 target=19 NONE nodes=181 wall=0.06
+N=11 claimed=21 rc=0 secs=0 RESULT N=11 target=22 NONE nodes=475 wall=0.20
+N=12 claimed=23 rc=0 secs=1 RESULT N=12 target=24 NONE nodes=984 wall=0.79
+N=13 claimed=24 rc=0 secs=2 RESULT N=13 target=25 NONE nodes=2146 wall=2.17
+N=14 claimed=26 rc=0 secs=4 RESULT N=14 target=27 NONE nodes=3444 wall=3.40
+N=15 claimed=28 rc=0 secs=2 RESULT N=15 target=29 NONE nodes=3199 wall=1.96
+N=16 claimed=32 rc=0 secs=2 RESULT N=16 target=33 NONE nodes=3185 wall=2.27
+N=17 claimed=32 rc=0 secs=2 RESULT N=17 target=33 NONE nodes=3517 wall=1.75
+N=18 claimed=34 rc=0 secs=2 RESULT N=18 target=35 NONE nodes=3565 wall=1.64
+N=19 claimed=38 rc=0 secs=2 RESULT N=19 target=39 NONE nodes=3302 wall=2.12
+N=20 claimed=39 rc=0 secs=2 RESULT N=20 target=40 NONE nodes=3377 wall=1.71
+N=21 claimed=41 rc=0 secs=1 RESULT N=21 target=42 NONE nodes=3457 wall=1.80
+N=22 claimed=44 rc=0 secs=2 RESULT N=22 target=45 NONE nodes=3219 wall=2.07
+N=23 claimed=45 rc=0 secs=2 RESULT N=23 target=46 NONE nodes=3764 wall=1.98
+N=24 claimed=48 rc=0 secs=2 RESULT N=24 target=49 NONE nodes=3579 wall=2.27
+N=25 claimed=52 rc=0 secs=2 RESULT N=25 target=53 NONE nodes=3114 wall=2.52
+N=26 claimed=52 rc=0 secs=2 RESULT N=26 target=53 NONE nodes=3946 wall=1.94
+N=27 claimed=54 rc=0 secs=2 RESULT N=27 target=55 NONE nodes=3797 wall=1.66
+N=28 claimed=56 rc=0 secs=2 RESULT N=28 target=57 NONE nodes=4192 wall=1.92
+N=29 claimed=60 rc=0 secs=2 RESULT N=29 target=61 NONE nodes=4019 wall=2.10
+N=30 claimed=61 rc=0 secs=2 RESULT N=30 target=62 NONE nodes=4536 wall=2.44
+N=31 claimed=63 rc=0 secs=3 RESULT N=31 target=64 NONE nodes=4638 wall=2.65
+N=32 claimed=65 rc=0 secs=2 RESULT N=32 target=66 NONE nodes=4737 wall=2.21
+N=33 claimed=69 rc=0 secs=3 RESULT N=33 target=70 NONE nodes=4256 wall=2.45
+N=34 claimed=69 rc=0 secs=3 RESULT N=34 target=70 NONE nodes=4841 wall=3.17
+N=35 claimed=72 rc=0 secs=5 RESULT N=35 target=73 NONE nodes=4934 wall=5.25
+N=36 claimed=74 rc=0 secs=5 RESULT N=36 target=75 NONE nodes=5369 wall=4.91
+N=37 claimed=76 rc=0 secs=11 RESULT N=37 target=77 NONE nodes=5588 wall=10.93
+N=38 claimed=78 rc=0 secs=6 RESULT N=38 target=79 NONE nodes=5723 wall=6.18
+N=39 claimed=80 rc=0 secs=11 RESULT N=39 target=81 NONE nodes=5966 wall=10.63
+N=40 claimed=82 rc=0 secs=8 RESULT N=40 target=83 NONE nodes=6792 wall=7.50
+N=41 claimed=86 rc=0 secs=8 RESULT N=41 target=87 NONE nodes=6618 wall=8.85
+N=42 claimed=88 rc=0 secs=12 RESULT N=42 target=89 NONE nodes=7169 wall=11.07
+N=43 claimed=89 rc=0 secs=16 RESULT N=43 target=90 NONE nodes=9526 wall=16.41
+N=44 claimed=93 rc=0 secs=12 RESULT N=44 target=94 NONE nodes=9339 wall=12.24
+N=45 claimed=93 rc=0 secs=21 RESULT N=45 target=94 NONE nodes=14705 wall=21.24
+N=46 claimed=97 rc=0 secs=30 RESULT N=46 target=98 NONE nodes=15480 wall=29.61
+N=47 claimed=98 rc=0 secs=19 RESULT N=47 target=99 NONE nodes=23982 wall=19.00
+N=48 claimed=100 rc=0 secs=28 RESULT N=48 target=101 NONE nodes=30808 wall=28.01
+N=49 claimed=103 rc=0 secs=33 RESULT N=49 target=104 NONE nodes=40725 wall=32.79
+N=50 claimed=104 rc=0 secs=50 RESULT N=50 target=105 NONE nodes=69334 wall=49.90
+N=51 claimed=108 rc=0 secs=55 RESULT N=51 target=109 NONE nodes=72401 wall=54.92
+N=52 claimed=109 rc=0 secs=79 RESULT N=52 target=110 NONE nodes=123210 wall=79.46
+N=53 claimed=112 rc=0 secs=124 RESULT N=53 target=113 NONE nodes=155788 wall=124.17
+N=54 claimed=114 rc=0 secs=227 RESULT N=54 target=115 NONE nodes=224919 wall=226.91
+N=55 claimed=116 rc=0 secs=356 RESULT N=55 target=117 NONE nodes=372986 wall=356.03
+N=56 claimed=120 rc=0 secs=256 RESULT N=56 target=121 NONE nodes=359835 wall=255.24
+N=57 claimed=121 rc=0 secs=360 RESULT N=57 target=122 NONE nodes=672731 wall=360.37
+STOPPED_BY_HAND at N=58 to relaunch with 4 threads
+N=58 claimed=124 rc=0 secs=481 threads=4 RESULT N=58 target=125 NONE nodes=849317 wall=481.58
+N=59 claimed=126 rc=0 secs=533 threads=4 RESULT N=59 target=127 NONE nodes=1293234 wall=532.39
+STOPPED_BY_HAND at N=60 to relaunch with a longer limit
+N=60 claimed=128 rc=0 secs=660 threads=4 RESULT N=60 target=129 NONE nodes=1930872 wall=660.32
+DONE

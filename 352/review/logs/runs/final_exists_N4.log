@@ -1,0 +1,7 @@
+B=(1,0) D2=1 cand=0 method=- lowcap=-1 nodes=0 time=0.000 none
+B=(1,1) D2=2 cand=2 method=- lowcap=-1 nodes=0 time=0.000 none
+B=(2,0) D2=4 cand=3 method=- lowcap=-1 nodes=0 time=0.000 none
+B=(2,1) D2=5 cand=6 method=H lowcap=-1 nodes=3 time=0.000 none
+B=(2,2) D2=8 cand=5 method=H lowcap=-1 nodes=1 time=0.000 FOUND
+SET size=7 valid=1 : 0 0 2 2 0 1 1 0 1 1 1 2 2 1
+RESULT N=4 target=7 EXISTS nodes=4 wall=0.00

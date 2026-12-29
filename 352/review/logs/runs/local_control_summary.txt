@@ -1,0 +1,8 @@
+start=55 FINAL N=30 claimed=55 best=61 valid=1 iterations=2238
+start=66 FINAL N=35 claimed=66 best=72 valid=1 iterations=2291
+start=76 FINAL N=40 claimed=76 best=82 valid=1 iterations=360
+start=87 FINAL N=45 claimed=87 best=93 valid=1 iterations=234
+start=98 FINAL N=50 claimed=98 best=104 valid=1 iterations=194
+start=110 FINAL N=55 claimed=110 best=116 valid=1 iterations=431
+start=122 FINAL N=60 claimed=122 best=128 valid=1 iterations=222
+start=133 FINAL N=65 claimed=133 best=138 valid=1 iterations=88

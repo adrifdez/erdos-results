@@ -1,0 +1,2 @@
+VERIFIED N=1 f=1 witness_triples=1 diameter_cases=0 branches=0 nodes=0 explicit=0 canonical=0 audited_pairs=0
+check_wall_seconds 0
