@@ -1,0 +1,3 @@
+{"n": 6, "k": 2, "m": 12, "d": 4, "index": 0, "g6": "CQ", "status": "EXCLUDED", "bound_basic": 10, "bound_strong": null, "solve_s": 0.0}
+{"n": 6, "k": 2, "m": 12, "d": 4, "index": 1, "g6": "CU", "status": "EXCLUDED", "bound_basic": 11, "bound_strong": null, "solve_s": 0.0}
+{"n": 6, "k": 2, "m": 12, "d": 4, "index": 2, "g6": "C]", "rule": "", "vars": 213, "clauses": 553, "aut_used": 0, "solve_s": 0.004, "solver_exit": 10, "status": "SAT", "graph_check": "CHECK OK", "edges": [[0, 1], [0, 2], [0, 3], [0, 4], [1, 3], [1, 4], [1, 5], [2, 3], [2, 4], [2, 5], [3, 5], [4, 5]]}

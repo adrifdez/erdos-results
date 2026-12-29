@@ -1,0 +1,44 @@
+d=2 k=2 classes=1 bad=0 orbit_sum=1 labeled_dp=1 labeled_brute=1 MATCH
+  duplicates_after_canonical_labelling=0
+d=3 k=2 classes=2 bad=0 orbit_sum=4 labeled_dp=4 labeled_brute=4 MATCH
+  duplicates_after_canonical_labelling=0
+d=4 k=2 classes=3 bad=0 orbit_sum=18 labeled_dp=18 labeled_brute=18 MATCH
+  duplicates_after_canonical_labelling=0
+d=5 k=2 classes=4 bad=0 orbit_sum=112 labeled_dp=112 labeled_brute=112 MATCH
+  duplicates_after_canonical_labelling=0
+d=6 k=2 classes=8 bad=0 orbit_sum=820 labeled_dp=820 labeled_brute=820 MATCH
+  duplicates_after_canonical_labelling=0
+d=7 k=2 classes=10 bad=0 orbit_sum=6912 labeled_dp=6912 labeled_brute=6912 MATCH
+  duplicates_after_canonical_labelling=0
+d=8 k=2 classes=17 bad=0 orbit_sum=66178 labeled_dp=66178 MATCH
+  duplicates_after_canonical_labelling=0
+d=9 k=2 classes=24 bad=0 orbit_sum=708256 labeled_dp=708256 MATCH
+  duplicates_after_canonical_labelling=0
+d=10 k=2 classes=36 bad=0 orbit_sum=8372754 labeled_dp=8372754 MATCH
+  duplicates_after_canonical_labelling=0
+d=11 k=2 classes=50 bad=0 orbit_sum=108306280 labeled_dp=108306280 MATCH
+  duplicates_after_canonical_labelling=0
+d=12 k=2 classes=76 bad=0 orbit_sum=1521077404 labeled_dp=1521077404 MATCH
+  duplicates_after_canonical_labelling=0
+d=2 k=3 classes=1 bad=0 orbit_sum=1 labeled_dp=1 labeled_brute=1 MATCH
+  duplicates_after_canonical_labelling=0
+d=3 k=3 classes=2 bad=0 orbit_sum=4 labeled_dp=4 labeled_brute=4 MATCH
+  duplicates_after_canonical_labelling=0
+d=4 k=3 classes=7 bad=0 orbit_sum=41 labeled_dp=41 labeled_brute=41 MATCH
+  duplicates_after_canonical_labelling=0
+d=5 k=3 classes=12 bad=0 orbit_sum=512 labeled_dp=512 labeled_brute=512 MATCH
+  duplicates_after_canonical_labelling=0
+d=6 k=3 classes=39 bad=0 orbit_sum=8285 labeled_dp=8285 labeled_brute=8285 MATCH
+  duplicates_after_canonical_labelling=0
+d=7 k=3 classes=88 bad=0 orbit_sum=166582 labeled_dp=166582 labeled_brute=166582 MATCH
+  duplicates_after_canonical_labelling=0
+d=8 k=3 classes=274 bad=0 orbit_sum=4054953 labeled_dp=4054953 MATCH
+  duplicates_after_canonical_labelling=0
+d=9 k=3 classes=741 bad=0 orbit_sum=116797432 labeled_dp=116797432 MATCH
+  duplicates_after_canonical_labelling=0
+d=10 k=3 classes=2382 bad=0 orbit_sum=3912076929 labeled_dp=3912076929 MATCH
+  duplicates_after_canonical_labelling=0
+d=11 k=3 classes=7399 bad=0 orbit_sum=150190759240 labeled_dp=150190759240 MATCH
+  duplicates_after_canonical_labelling=0
+d=12 k=3 classes=25381 bad=0 orbit_sum=6532014077809 labeled_dp=6532014077809 MATCH
+  duplicates_after_canonical_labelling=0

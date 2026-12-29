@@ -1,0 +1,6 @@
+ALL CUBES UNSAT_VERIFIED
+n17_k3_E72_D9_m12_j13	cnf_sha256=817b10037ca780038ccb46cb12310c47632e5036adde03d41d87e2f27a092608	cubes=64	variables=[116, 117, 118, 119, 120, 121]	solve_s=18713.9	drat_s=26703.3	proof_bytes=8504622342	slowest_solve_s=860.6
+n17_k3_E72_D9_m12_j14	cnf_sha256=5c2e8224d29fb113e4a45b01888f3fcaedd2a189ba386d5ff85df00d490821fa	cubes=64	variables=[116, 117, 118, 119, 120, 121]	solve_s=9767.8	drat_s=11017.0	proof_bytes=5013347588	slowest_solve_s=553.0
+n17_k3_E72_D9_m13_j13	cnf_sha256=4af88235a41329a1f756b0c65f8d6fbf401960e7412c847f6cedaf837fd979dc	cubes=64	variables=[116, 117, 118, 119, 120, 121]	solve_s=9788.4	drat_s=13554.8	proof_bytes=5416574148	slowest_solve_s=604.0
+n17_k3_E72_D9_m13_j14	cnf_sha256=ac8c73b7fbfb750ece8c70e6a855be6649ad09869062e872f4685af16af23254	cubes=64	variables=[116, 117, 118, 119, 120, 121]	solve_s=7287.1	drat_s=8856.2	proof_bytes=4122480365	slowest_solve_s=442.6
+total cubes=256 solve_seconds=45557.2 drat_seconds=60131.3 proof_bytes=23057024443

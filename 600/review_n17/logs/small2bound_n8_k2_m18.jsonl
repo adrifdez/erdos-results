@@ -1,0 +1,12 @@
+{"n": 8, "k": 2, "m": 18, "d": 5, "index": 0, "g6": "DCW", "status": "EXCLUDED", "bound_basic": 17, "bound_strong": null, "solve_s": 0.0}
+{"n": 8, "k": 2, "m": 18, "d": 5, "index": 1, "g6": "DQo", "status": "EXCLUDED", "bound_basic": 18, "bound_strong": 17, "solve_s": 0.0}
+{"n": 8, "k": 2, "m": 18, "d": 5, "index": 2, "g6": "DQg", "status": "EXCLUDED", "bound_basic": 15, "bound_strong": null, "solve_s": 0.0}
+{"n": 8, "k": 2, "m": 18, "d": 6, "index": 0, "g6": "E?oo", "status": "EXCLUDED", "bound_basic": 16, "bound_strong": null, "solve_s": 0.0}
+{"n": 8, "k": 2, "m": 18, "d": 6, "index": 1, "g6": "ECO_", "status": "EXCLUDED", "bound_basic": 15, "bound_strong": null, "solve_s": 0.0}
+{"n": 8, "k": 2, "m": 18, "d": 6, "index": 2, "g6": "ECQ_", "status": "EXCLUDED", "bound_basic": 16, "bound_strong": null, "solve_s": 0.0}
+{"n": 8, "k": 2, "m": 18, "d": 6, "index": 3, "g6": "ECZ?", "status": "EXCLUDED", "bound_basic": 17, "bound_strong": null, "solve_s": 0.0}
+{"n": 8, "k": 2, "m": 18, "d": 6, "index": 4, "g6": "ECX_", "status": "EXCLUDED", "bound_basic": 17, "bound_strong": null, "solve_s": 0.0}
+{"n": 8, "k": 2, "m": 18, "d": 6, "index": 5, "g6": "ECYO", "status": "EXCLUDED", "bound_basic": 15, "bound_strong": null, "solve_s": 0.0}
+{"n": 8, "k": 2, "m": 18, "d": 6, "index": 6, "g6": "EEh_", "rule": "", "vars": 754, "clauses": 2247, "aut_used": 0, "solve_s": 0.004, "solver_exit": 10, "status": "SAT", "graph_check": "CHECK OK", "edges": [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [1, 4], [1, 5], [1, 7], [2, 4], [2, 6], [2, 7], [3, 5], [3, 6], [3, 7], [4, 7], [5, 7], [6, 7]]}
+{"n": 8, "k": 2, "m": 18, "d": 6, "index": 7, "g6": "EQhO", "status": "EXCLUDED", "bound_basic": 14, "bound_strong": null, "solve_s": 0.0}
+{"n": 8, "k": 2, "m": 18, "d": 5, "index": 3, "g6": "DUW", "rule": "", "vars": 710, "clauses": 2167, "aut_used": 0, "solve_s": 0.005, "solver_exit": 10, "status": "SAT", "graph_check": "CHECK OK", "edges": [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [1, 3], [1, 4], [1, 6], [2, 4], [2, 5], [2, 7], [3, 5], [3, 6], [4, 6], [4, 7], [5, 6], [5, 7], [6, 7]]}

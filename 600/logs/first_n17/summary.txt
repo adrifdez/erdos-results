@@ -1,0 +1,3 @@
+INCOMPLETE: MISSING=4, UNSAT_VERIFIED=222
+cases=226 MISSING=4 UNSAT_VERIFIED=222
+solve_seconds_total=30020.0 drat_seconds_total=53362.5 proof_bytes_total=12077047670

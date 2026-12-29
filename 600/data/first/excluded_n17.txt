@@ -1,0 +1,40 @@
+D=1: L1: n*D = 17 < 2E = 144
+D=2: L1: n*D = 34 < 2E = 144
+D=3: L1: n*D = 51 < 2E = 144
+D=4: L1: n*D = 68 < 2E = 144
+D=5: L1: n*D = 85 < 2E = 144
+D=6: L1: n*D = 102 < 2E = 144
+D=7: L1: n*D = 119 < 2E = 144
+D=8: L1: n*D = 136 < 2E = 144
+D=9 m=0: L3: m = 0 < ceil(D/2) = 5
+D=9 m=1: L3: m = 1 < ceil(D/2) = 5
+D=9 m=2: L3: m = 2 < ceil(D/2) = 5
+D=9 m=3: L3: m = 3 < ceil(D/2) = 5
+D=9 m=4: L3: m = 4 < ceil(D/2) = 5
+D=9 m=14: L3: m = 14 > floor(min(k, D-1)*D/2) = 13
+D=9 m=15: L3: m = 15 > floor(min(k, D-1)*D/2) = 13
+D=9 m=16: L3: m = 16 > floor(min(k, D-1)*D/2) = 13
+D=9 m=17: L3: m = 17 > floor(min(k, D-1)*D/2) = 13
+D=9 m=18: L3: m = 18 > floor(min(k, D-1)*D/2) = 13
+D=9 m=19: L3: m = 19 > floor(min(k, D-1)*D/2) = 13
+D=9 m=20: L3: m = 20 > floor(min(k, D-1)*D/2) = 13
+D=9 m=21: L3: m = 21 > floor(min(k, D-1)*D/2) = 13
+D=9 m=22: L3: m = 22 > floor(min(k, D-1)*D/2) = 13
+D=9 m=23: L3: m = 23 > floor(min(k, D-1)*D/2) = 13
+D=9 m=24: L3: m = 24 > floor(min(k, D-1)*D/2) = 13
+D=9 m=25: L3: m = 25 > floor(min(k, D-1)*D/2) = 13
+D=9 m=26: L3: m = 26 > floor(min(k, D-1)*D/2) = 13
+D=9 m=27: L3: m = 27 > floor(min(k, D-1)*D/2) = 13
+D=9 m=28: L3: m = 28 > floor(min(k, D-1)*D/2) = 13
+D=9 m=29: L3: m = 29 > floor(min(k, D-1)*D/2) = 13
+D=9 m=30: L3: m = 30 > floor(min(k, D-1)*D/2) = 13
+D=9 m=31: L3: m = 31 > floor(min(k, D-1)*D/2) = 13
+D=9 m=32: L3: m = 32 > floor(min(k, D-1)*D/2) = 13
+D=9 m=33: L3: m = 33 > floor(min(k, D-1)*D/2) = 13
+D=9 m=34: L3: m = 34 > floor(min(k, D-1)*D/2) = 13
+D=9 m=35: L3: m = 35 > floor(min(k, D-1)*D/2) = 13
+D=9 m=36: L3: m = 36 > floor(min(k, D-1)*D/2) = 13
+D=13: L2: degree sum <= 13 + 13*7 + 3*13 = 143 < 2E = 144
+D=14: L2: degree sum <= 14 + 14*6 + 2*14 = 126 < 2E = 144
+D=15: L2: degree sum <= 15 + 15*5 + 1*15 = 105 < 2E = 144
+D=16: L2: degree sum <= 16 + 16*4 + 0*15 = 80 < 2E = 144

@@ -1,0 +1,2 @@
+{"header": {"n": 6, "k": 4, "m": 16, "deltas": "auto", "mode": "H", "workers": 8, "workdir": "work", "out": "logs/validate/n6_k4_m16.jsonl", "keep": false, "limit": 0, "stop_on_sat": false}, "minimum_delta": 6, "deltas": [], "cases": 0}
+{"summary": {"SAT": 0, "UNSAT": 0, "ERROR": 0, "unverified": 0}, "per_delta": {}, "wall_seconds": 0.0, "total_cases": 0}

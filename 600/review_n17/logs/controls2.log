@@ -1,0 +1,87 @@
+start 2026-12-29T16:24:07+01:00 workers=1
+tag=c2_n13_k3_m46 n=13 k=3 m>=46 degrees=[8, 9]
+  d=8: cases=274 done=274 {'EXCLUDED': 250, 'UNSAT': 24, 'verified': 24} solve_cpu=4s check_cpu=5s worst=(0.562, 258)
+  d=9: cases=741 done=741 {'EXCLUDED': 741} solve_cpu=0s check_cpu=0s worst=(0.0, 0)
+  total: cases=1015 done=1015 {'EXCLUDED': 991, 'UNSAT': 24, 'verified': 24} solve_cpu=4s check_cpu=5s
+  complete=True all_unsat_verified=True any_sat=False
+  [m>=45]   SAT case d=7 index=59 graph_check=CHECK OK
+  [m>=45]   complete=False all_unsat_verified=False any_sat=True
+step done n=13 k=3 2026-12-29T16:24:24+01:00
+tag=c2_n13_k2_m40 n=13 k=2 m>=40 degrees=[7, 8, 9, 10]
+  d=7: cases=10 done=10 {'UNSAT': 8, 'verified': 8, 'EXCLUDED': 2} solve_cpu=9s check_cpu=16s worst=(3.874, 8)
+  d=8: cases=17 done=17 {'EXCLUDED': 6, 'UNSAT': 11, 'verified': 11} solve_cpu=2s check_cpu=4s worst=(0.443, 12)
+  d=9: cases=24 done=24 {'EXCLUDED': 24} solve_cpu=0s check_cpu=0s worst=(0.0, 0)
+  d=10: cases=36 done=36 {'EXCLUDED': 36} solve_cpu=0s check_cpu=0s worst=(0.0, 0)
+  total: cases=87 done=87 {'UNSAT': 19, 'verified': 19, 'EXCLUDED': 68} solve_cpu=11s check_cpu=20s
+  complete=True all_unsat_verified=True any_sat=False
+  [m>=39]   SAT case d=6 index=6 graph_check=CHECK OK
+  [m>=39]   complete=False all_unsat_verified=False any_sat=True
+step done n=13 k=2 2026-12-29T16:24:57+01:00
+tag=c2_n14_k3_m53 n=14 k=3 m>=53 degrees=[8, 9, 10]
+  d=8: cases=274 done=274 {'EXCLUDED': 249, 'UNSAT': 25, 'verified': 25} solve_cpu=12s check_cpu=11s worst=(1.516, 258)
+  d=9: cases=741 done=741 {'EXCLUDED': 741} solve_cpu=0s check_cpu=0s worst=(0.0, 0)
+  d=10: cases=2382 done=2382 {'EXCLUDED': 2382} solve_cpu=0s check_cpu=0s worst=(0.0, 0)
+  total: cases=3397 done=3397 {'EXCLUDED': 3372, 'UNSAT': 25, 'verified': 25} solve_cpu=12s check_cpu=11s
+  complete=True all_unsat_verified=True any_sat=False
+  [m>=52]   SAT case d=8 index=186 graph_check=CHECK OK
+  [m>=52]   complete=False all_unsat_verified=False any_sat=True
+step done n=14 k=3 2026-12-29T16:25:55+01:00
+start 2026-12-29T16:38:43+01:00 workers=1
+tag=c2_n13_k3_m46 n=13 k=3 m>=46 degrees=[8, 9]
+  d=8: cases=274 done=274 {'EXCLUDED': 250, 'UNSAT': 24, 'verified': 24} solve_cpu=4s check_cpu=5s worst=(0.562, 258)
+  d=9: cases=741 done=741 {'EXCLUDED': 741} solve_cpu=0s check_cpu=0s worst=(0.0, 0)
+  total: cases=1015 done=1015 {'EXCLUDED': 991, 'UNSAT': 24, 'verified': 24} solve_cpu=4s check_cpu=5s
+  complete=True all_unsat_verified=True any_sat=False
+  [m>=45]   SAT case d=7 index=59 graph_check=CHECK OK
+  [m>=45]   SAT case d=7 index=64 graph_check=CHECK OK
+  [m>=45]   complete=False all_unsat_verified=False any_sat=True
+step done n=13 k=3 2026-12-29T16:38:44+01:00
+tag=c2_n13_k2_m40 n=13 k=2 m>=40 degrees=[7, 8, 9, 10]
+  d=7: cases=10 done=10 {'UNSAT': 8, 'verified': 8, 'EXCLUDED': 2} solve_cpu=9s check_cpu=16s worst=(3.874, 8)
+  d=8: cases=17 done=17 {'EXCLUDED': 6, 'UNSAT': 11, 'verified': 11} solve_cpu=2s check_cpu=4s worst=(0.443, 12)
+  d=9: cases=24 done=24 {'EXCLUDED': 24} solve_cpu=0s check_cpu=0s worst=(0.0, 0)
+  d=10: cases=36 done=36 {'EXCLUDED': 36} solve_cpu=0s check_cpu=0s worst=(0.0, 0)
+  total: cases=87 done=87 {'UNSAT': 19, 'verified': 19, 'EXCLUDED': 68} solve_cpu=11s check_cpu=20s
+  complete=True all_unsat_verified=True any_sat=False
+  [m>=39]   SAT case d=6 index=6 graph_check=CHECK OK
+  [m>=39]   SAT case d=7 index=8 graph_check=CHECK OK
+  [m>=39]   complete=False all_unsat_verified=False any_sat=True
+step done n=13 k=2 2026-12-29T16:39:19+01:00
+tag=c2_n14_k3_m53 n=14 k=3 m>=53 degrees=[8, 9, 10]
+  d=8: cases=274 done=274 {'EXCLUDED': 249, 'UNSAT': 25, 'verified': 25} solve_cpu=12s check_cpu=11s worst=(1.516, 258)
+  d=9: cases=741 done=741 {'EXCLUDED': 741} solve_cpu=0s check_cpu=0s worst=(0.0, 0)
+  d=10: cases=2382 done=2382 {'EXCLUDED': 2382} solve_cpu=0s check_cpu=0s worst=(0.0, 0)
+  total: cases=3397 done=3397 {'EXCLUDED': 3372, 'UNSAT': 25, 'verified': 25} solve_cpu=12s check_cpu=11s
+  complete=True all_unsat_verified=True any_sat=False
+  [m>=52]   SAT case d=8 index=186 graph_check=CHECK OK
+  [m>=52]   complete=True all_unsat_verified=False any_sat=True
+step done n=14 k=3 2026-12-29T16:39:54+01:00
+tag=c2_n14_k2_m45 n=14 k=2 m>=45 degrees=[7, 8, 9, 10]
+  d=7: cases=10 done=10 {'UNSAT': 8, 'verified': 8, 'EXCLUDED': 2} solve_cpu=46s check_cpu=66s worst=(24.107, 8)
+  d=8: cases=17 done=17 {'UNSAT': 15, 'verified': 15, 'EXCLUDED': 2} solve_cpu=72s check_cpu=99s worst=(17.409, 13)
+  d=9: cases=24 done=24 {'EXCLUDED': 21, 'UNSAT': 3, 'verified': 3} solve_cpu=1s check_cpu=1s worst=(0.275, 20)
+  d=10: cases=36 done=36 {'EXCLUDED': 36} solve_cpu=0s check_cpu=0s worst=(0.0, 0)
+  total: cases=87 done=87 {'UNSAT': 26, 'verified': 26, 'EXCLUDED': 61} solve_cpu=119s check_cpu=166s
+  complete=True all_unsat_verified=True any_sat=False
+  [m>=44]   SAT case d=7 index=2 graph_check=CHECK OK
+  [m>=44]   complete=False all_unsat_verified=False any_sat=True
+step done n=14 k=2 2026-12-29T16:42:47+01:00
+tag=c2_n15_k3_m61 n=15 k=3 m>=61 degrees=[9, 10]
+  d=9: cases=741 done=741 {'EXCLUDED': 741} solve_cpu=0s check_cpu=0s worst=(0.0, 0)
+  d=10: cases=2382 done=2382 {'EXCLUDED': 2382} solve_cpu=0s check_cpu=0s worst=(0.0, 0)
+  total: cases=3123 done=3123 {'EXCLUDED': 3123} solve_cpu=0s check_cpu=0s
+  complete=True all_unsat_verified=True any_sat=False
+  [m>=60]   SAT case d=8 index=186 graph_check=CHECK OK
+  [m>=60]   complete=False all_unsat_verified=False any_sat=True
+step done n=15 k=3 2026-12-29T16:43:27+01:00
+tag=c2_n15_k2_m52 n=15 k=2 m>=52 degrees=[7, 8, 9, 10, 11]
+  d=7: cases=10 done=10 {'EXCLUDED': 5, 'UNSAT': 5, 'verified': 5} solve_cpu=1s check_cpu=5s worst=(0.421, 2)
+  d=8: cases=17 done=17 {'UNSAT': 12, 'verified': 12, 'EXCLUDED': 5} solve_cpu=94s check_cpu=124s worst=(34.204, 12)
+  d=9: cases=24 done=24 {'EXCLUDED': 8, 'UNSAT': 16, 'verified': 16} solve_cpu=16s check_cpu=16s worst=(3.395, 20)
+  d=10: cases=36 done=36 {'EXCLUDED': 36} solve_cpu=0s check_cpu=0s worst=(0.0, 0)
+  d=11: cases=50 done=50 {'EXCLUDED': 50} solve_cpu=0s check_cpu=0s worst=(0.0, 0)
+  total: cases=137 done=137 {'EXCLUDED': 104, 'UNSAT': 33, 'verified': 33} solve_cpu=111s check_cpu=145s
+  complete=True all_unsat_verified=True any_sat=False
+  [m>=51]   SAT case d=7 index=2 graph_check=CHECK OK
+  [m>=51]   complete=False all_unsat_verified=False any_sat=True
+step done n=15 k=2 2026-12-29T16:47:49+01:00

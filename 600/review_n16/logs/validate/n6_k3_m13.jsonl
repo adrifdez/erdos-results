@@ -1,0 +1,14 @@
+{"header": {"n": 6, "k": 3, "m": 13, "deltas": "auto", "mode": "H", "workers": 8, "workdir": "work", "out": "logs/validate/n6_k3_m13.jsonl", "keep": false, "limit": 0, "stop_on_sat": false}, "minimum_delta": 5, "deltas": [5], "cases": 12}
+{"n": 6, "k": 3, "m": 13, "delta": 5, "H": "DCw", "vars": 0, "clauses": 1, "solve_seconds": 0.012, "status": "UNSAT", "drat": "s VERIFIED", "verified": true, "seconds": 0.062}
+{"n": 6, "k": 3, "m": 13, "delta": 5, "H": "DEw", "vars": 0, "clauses": 1, "solve_seconds": 0.005, "status": "UNSAT", "drat": "s VERIFIED", "verified": true, "seconds": 0.077}
+{"n": 6, "k": 3, "m": 13, "delta": 5, "H": "DUw", "vars": 0, "clauses": 1, "solve_seconds": 0.002, "status": "UNSAT", "drat": "s VERIFIED", "verified": true, "seconds": 0.051}
+{"n": 6, "k": 3, "m": 13, "delta": 5, "H": "DTw", "vars": 0, "clauses": 1, "solve_seconds": 0.002, "status": "UNSAT", "drat": "s VERIFIED", "verified": true, "seconds": 0.126}
+{"n": 6, "k": 3, "m": 13, "delta": 5, "H": "DFw", "vars": 0, "clauses": 1, "solve_seconds": 0.039, "status": "UNSAT", "drat": "s VERIFIED", "verified": true, "seconds": 0.349}
+{"n": 6, "k": 3, "m": 13, "delta": 5, "H": "DQg", "vars": 0, "clauses": 1, "solve_seconds": 0.003, "status": "UNSAT", "drat": "s VERIFIED", "verified": true, "seconds": 0.386}
+{"n": 6, "k": 3, "m": 13, "delta": 5, "H": "D]w", "vars": 0, "clauses": 1, "solve_seconds": 0.002, "status": "UNSAT", "drat": "s VERIFIED", "verified": true, "seconds": 0.142}
+{"n": 6, "k": 3, "m": 13, "delta": 5, "H": "DQw", "vars": 0, "clauses": 1, "solve_seconds": 0.032, "status": "UNSAT", "drat": "s VERIFIED", "verified": true, "seconds": 0.442}
+{"n": 6, "k": 3, "m": 13, "delta": 5, "H": "DCW", "vars": 0, "clauses": 1, "solve_seconds": 0.005, "status": "UNSAT", "drat": "s VERIFIED", "verified": true, "seconds": 0.529}
+{"n": 6, "k": 3, "m": 13, "delta": 5, "H": "DEk", "vars": 0, "clauses": 1, "solve_seconds": 0.026, "status": "UNSAT", "drat": "s VERIFIED", "verified": true, "seconds": 0.53}
+{"n": 6, "k": 3, "m": 13, "delta": 5, "H": "DQo", "vars": 0, "clauses": 1, "solve_seconds": 0.047, "status": "UNSAT", "drat": "s VERIFIED", "verified": true, "seconds": 0.563}
+{"n": 6, "k": 3, "m": 13, "delta": 5, "H": "DUW", "vars": 0, "clauses": 1, "solve_seconds": 0.194, "status": "UNSAT", "drat": "s VERIFIED", "verified": true, "seconds": 0.521}
+{"summary": {"SAT": 0, "UNSAT": 12, "ERROR": 0, "unverified": 0}, "per_delta": {"5": {"cases": 12, "SAT": 0, "UNSAT": 12, "ERROR": 0, "max_seconds": 0.563, "total_seconds": 3.778}}, "wall_seconds": 0.7, "total_cases": 12}

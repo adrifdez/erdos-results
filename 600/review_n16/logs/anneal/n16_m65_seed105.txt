@@ -1,0 +1,1 @@
+NOTFOUND n=16 m=65 k=3 restarts=721 steps=1442000000 best_penalty=2

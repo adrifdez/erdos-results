@@ -1,0 +1,18 @@
+
+c turning on binary mode checking
+
+c parsing input formula with 8424 variables and 46194 clauses
+
+c finished parsing, read 26585 bytes from proof file
+
+c UNSAT via unit propagation on the input instance
+
+c 29 of 46194 clauses in core                            
+
+c 1 of 1746 lemmas in core using 29 resolution steps
+
+c 0 RAT lemmas in core; 0 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 0.094 seconds

@@ -1,0 +1,6 @@
+n=16 header_m=64 distinct_edges=64 triangles=60
+degree sequence=[8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+triangles-per-edge histogram={2: 12, 3: 52}
+edges outside [1,3]: []
+problems: none
+OK

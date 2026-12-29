@@ -1,0 +1,19 @@
+{"n": 6, "k": 3, "m": 12, "d": 4, "index": 1, "g6": "CQ", "status": "EXCLUDED", "bound_basic": 10, "bound_strong": null, "solve_s": 0.0}
+{"n": 6, "k": 3, "m": 12, "d": 4, "index": 0, "g6": "CF", "status": "EXCLUDED", "bound_basic": 10, "bound_strong": null, "solve_s": 0.0}
+{"n": 6, "k": 3, "m": 12, "d": 4, "index": 2, "g6": "CU", "status": "EXCLUDED", "bound_basic": 11, "bound_strong": null, "solve_s": 0.0}
+{"n": 6, "k": 3, "m": 12, "d": 4, "index": 3, "g6": "CV", "status": "EXCLUDED", "bound_basic": 11, "bound_strong": null, "solve_s": 0.0}
+{"n": 6, "k": 3, "m": 12, "d": 4, "index": 5, "g6": "C^", "status": "EXCLUDED", "bound_basic": 11, "bound_strong": null, "solve_s": 0.0}
+{"n": 6, "k": 3, "m": 12, "d": 4, "index": 6, "g6": "C~", "status": "EXCLUDED", "bound_basic": 10, "bound_strong": null, "solve_s": 0.0}
+{"n": 6, "k": 3, "m": 12, "d": 5, "index": 0, "g6": "DCW", "status": "EXCLUDED", "bound_basic": 8, "bound_strong": null, "solve_s": 0.0}
+{"n": 6, "k": 3, "m": 12, "d": 5, "index": 1, "g6": "DCw", "status": "EXCLUDED", "bound_basic": 9, "bound_strong": null, "solve_s": 0.0}
+{"n": 6, "k": 3, "m": 12, "d": 5, "index": 2, "g6": "DEw", "status": "EXCLUDED", "bound_basic": 10, "bound_strong": null, "solve_s": 0.0}
+{"n": 6, "k": 3, "m": 12, "d": 5, "index": 3, "g6": "DEk", "status": "EXCLUDED", "bound_basic": 10, "bound_strong": null, "solve_s": 0.0}
+{"n": 6, "k": 3, "m": 12, "d": 5, "index": 4, "g6": "DFw", "status": "EXCLUDED", "bound_basic": 11, "bound_strong": null, "solve_s": 0.0}
+{"n": 6, "k": 3, "m": 12, "d": 5, "index": 5, "g6": "DQo", "status": "EXCLUDED", "bound_basic": 9, "bound_strong": null, "solve_s": 0.0}
+{"n": 6, "k": 3, "m": 12, "d": 5, "index": 6, "g6": "DQg", "status": "EXCLUDED", "bound_basic": 9, "bound_strong": null, "solve_s": 0.0}
+{"n": 6, "k": 3, "m": 12, "d": 5, "index": 7, "g6": "DQw", "status": "EXCLUDED", "bound_basic": 10, "bound_strong": null, "solve_s": 0.0}
+{"n": 6, "k": 3, "m": 12, "d": 5, "index": 8, "g6": "DUW", "status": "EXCLUDED", "bound_basic": 10, "bound_strong": null, "solve_s": 0.0}
+{"n": 6, "k": 3, "m": 12, "d": 5, "index": 9, "g6": "DUw", "status": "EXCLUDED", "bound_basic": 11, "bound_strong": null, "solve_s": 0.0}
+{"n": 6, "k": 3, "m": 12, "d": 5, "index": 10, "g6": "DTw", "status": "EXCLUDED", "bound_basic": 11, "bound_strong": null, "solve_s": 0.0}
+{"n": 6, "k": 3, "m": 12, "d": 5, "index": 11, "g6": "D]w", "rule": "", "vars": 117, "clauses": 320, "aut_used": 0, "solve_s": 0.003, "solver_exit": 10, "status": "SAT", "graph_check": "CHECK OK", "edges": [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [1, 3], [1, 4], [1, 5], [2, 3], [2, 4], [2, 5], [3, 5]]}
+{"n": 6, "k": 3, "m": 12, "d": 4, "index": 4, "g6": "C]", "rule": "", "vars": 213, "clauses": 508, "aut_used": 0, "solve_s": 0.005, "solver_exit": 10, "status": "SAT", "graph_check": "CHECK OK", "edges": [[0, 1], [0, 2], [0, 3], [0, 4], [1, 3], [1, 4], [1, 5], [2, 3], [2, 4], [2, 5], [3, 5], [4, 5]]}

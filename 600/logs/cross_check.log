@@ -1,0 +1,19 @@
+PASS data/witness_n17_e71.txt and data/witness_n17_e71.p1.txt list the same edges
+PASS data/witness_n16_e64.txt and data/witness_n16_e64.p1.txt list the same edges
+PASS program 1's checker accepts data/witness_n17_e71.txt (n = 17, program 2) with 71 edges claimed: vertices=17 edges=71 min_book=1 max_book=3 k=3 VALID
+PASS program 2's checker accepts data/witness_n17_e71.txt (n = 17, program 2) with 71 edges claimed: ACCEPT n=17 edges=71 book sizes in [1, 3]
+PASS both checkers reject data/witness_n17_e71.txt with its first edge removed and 71 edges claimed
+PASS both checkers reject all 65 graphs made by adding one non-edge to data/witness_n17_e71.txt (65 rejected)
+PASS program 1's checker accepts data/witness_n16_e64.txt (n = 16, program 2, 8-regular) with 64 edges claimed: vertices=16 edges=64 min_book=2 max_book=3 k=3 VALID
+PASS program 2's checker accepts data/witness_n16_e64.txt (n = 16, program 2, 8-regular) with 64 edges claimed: ACCEPT n=16 edges=64 book sizes in [2, 3]
+PASS both checkers reject data/witness_n16_e64.txt with its first edge removed and 64 edges claimed
+PASS both checkers reject all 56 graphs made by adding one non-edge to data/witness_n16_e64.txt (56 rejected)
+PASS program 1's checker accepts first/witness/n16_k3_E64.txt (n = 16, program 1, local search) with 64 edges claimed: vertices=16 edges=64 min_book=2 max_book=3 k=3 VALID
+PASS program 2's checker accepts first/witness/n16_k3_E64.txt (n = 16, program 1, local search) with 64 edges claimed: ACCEPT n=16 edges=64 book sizes in [2, 3]
+PASS both checkers reject first/witness/n16_k3_E64.txt with its first edge removed and 64 edges claimed
+PASS both checkers reject all 56 graphs made by adding one non-edge to first/witness/n16_k3_E64.txt (56 rejected)
+PASS program 1's checker accepts first/witness/n16_k3_E64_sat.txt (n = 16, program 1, SAT) with 64 edges claimed: vertices=16 edges=64 min_book=2 max_book=3 k=3 VALID
+PASS program 2's checker accepts first/witness/n16_k3_E64_sat.txt (n = 16, program 1, SAT) with 64 edges claimed: ACCEPT n=16 edges=64 book sizes in [2, 3]
+PASS both checkers reject first/witness/n16_k3_E64_sat.txt with its first edge removed and 64 edges claimed
+PASS both checkers reject all 56 graphs made by adding one non-edge to first/witness/n16_k3_E64_sat.txt (56 rejected)
+RESULT 18/18 checks as expected

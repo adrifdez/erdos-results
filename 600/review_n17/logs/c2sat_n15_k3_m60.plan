@@ -1,0 +1,1 @@
+{"n": 15, "k": 3, "m": 60, "degrees": [8, 9, 10, 11], "cases_per_degree": {"8": 274, "9": 741, "10": 2382, "11": 7399}, "total_cases": 10796, "already_done": 0, "to_run": 10796}

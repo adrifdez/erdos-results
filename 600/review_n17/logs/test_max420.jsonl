@@ -1,0 +1,1 @@
+{"n": 17, "k": 3, "m": 72, "d": 9, "index": 420, "g6": "H?bB@pg", "rule": "max", "vars": 37087, "clauses": 262773, "aut_used": 1, "solve_s": 201.392, "solver_exit": 20, "status": "UNSAT"}

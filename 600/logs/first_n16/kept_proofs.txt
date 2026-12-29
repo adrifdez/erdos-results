@@ -1,0 +1,5 @@
+Three proofs of program 1 were small enough to be kept by the run (binary DRAT, compressed with xz -9). They are not in this folder.
+Columns: SHA-256 of the .drat.xz file, file name, its size in bytes, size in bytes and SHA-256 of the uncompressed proof (as in table.tsv).
+d7cecf285905518a1e8f4de3c0af7db6a1f0e513b18b5ab53d88e8fa7abb1175  n16_k3_E65_D9_m5.drat.xz  448304  1232902  7d481781f493b25f2a076510a567d60b1cc1cf279c4b772b512d30d4f700b8bc
+28b3ebeb2f2aed144c4e2c3db970348dbffb3b38baa813c9a584d5a23d2f79cd  n16_k3_E65_D11.drat.xz  1355652  3492722  6e30d28bd54d62dfef6db767179a50ab57b83b82559e18fc7a0a8199a956d376
+3f24132b38c6ad61e681a27ccf9d52462ec385b8d2c537981d6fa9b143e202e0  n16_k3_E65_D12.drat.xz  289980  761808  eea076ed4b526d4098a9ee9ad148a97a997f7d15d68141d6a0e9ed6577f25b29

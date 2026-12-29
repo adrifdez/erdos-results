@@ -1,0 +1,49 @@
+bound n=5 k=2 m>=8 brute_M=8:   SAT case d=4 index=2 graph_check=CHECK OK   complete=True all_unsat_verified=False any_sat=True 
+profiles n=5 k=2 m>=8 brute_M=8:   SAT case d=4 index=2 graph_check=CHECK OK   complete=True all_unsat_verified=False any_sat=True 
+bound n=5 k=2 m>=9 brute_M=8:   total: cases=0 done=0 {} solve_cpu=0s check_cpu=0s   complete=True all_unsat_verified=True any_sat=False 
+profiles n=5 k=2 m>=9 brute_M=8:   total: cases=0 done=0 {} solve_cpu=0s check_cpu=0s   complete=True all_unsat_verified=True any_sat=False 
+bound n=5 k=3 m>=10 brute_M=10:   SAT case d=4 index=6 graph_check=CHECK OK   complete=True all_unsat_verified=False any_sat=True 
+profiles n=5 k=3 m>=10 brute_M=10:   SAT case d=4 index=6 graph_check=CHECK OK   complete=True all_unsat_verified=False any_sat=True 
+bound n=5 k=3 m>=11 brute_M=10:   total: cases=0 done=0 {} solve_cpu=0s check_cpu=0s   complete=True all_unsat_verified=True any_sat=False 
+profiles n=5 k=3 m>=11 brute_M=10:   total: cases=0 done=0 {} solve_cpu=0s check_cpu=0s   complete=True all_unsat_verified=True any_sat=False 
+bound n=6 k=2 m>=12 brute_M=12:   SAT case d=4 index=2 graph_check=CHECK OK   complete=True all_unsat_verified=False any_sat=True 
+profiles n=6 k=2 m>=12 brute_M=12:   SAT case d=4 index=2 graph_check=CHECK OK   complete=True all_unsat_verified=False any_sat=True 
+bound n=6 k=2 m>=13 brute_M=12:   total: cases=0 done=0 {} solve_cpu=0s check_cpu=0s   complete=True all_unsat_verified=True any_sat=False 
+profiles n=6 k=2 m>=13 brute_M=12:   total: cases=0 done=0 {} solve_cpu=0s check_cpu=0s   complete=True all_unsat_verified=True any_sat=False 
+bound n=6 k=3 m>=12 brute_M=12:   SAT case d=4 index=4 graph_check=CHECK OK   complete=True all_unsat_verified=False any_sat=True 
+profiles n=6 k=3 m>=12 brute_M=12:   SAT case d=5 index=11 graph_check=CHECK OK   complete=True all_unsat_verified=False any_sat=True 
+bound n=6 k=3 m>=13 brute_M=12:   total: cases=0 done=0 {} solve_cpu=0s check_cpu=0s   complete=True all_unsat_verified=True any_sat=False 
+profiles n=6 k=3 m>=13 brute_M=12:   total: cases=0 done=0 {} solve_cpu=0s check_cpu=0s   complete=True all_unsat_verified=True any_sat=False 
+bound n=7 k=2 m>=15 brute_M=15:   SAT case d=5 index=3 graph_check=CHECK OK   complete=True all_unsat_verified=False any_sat=True 
+profiles n=7 k=2 m>=15 brute_M=15:   SAT case d=5 index=3 graph_check=CHECK OK   complete=True all_unsat_verified=False any_sat=True 
+bound n=7 k=2 m>=16 brute_M=15:   total: cases=0 done=0 {} solve_cpu=0s check_cpu=0s   complete=True all_unsat_verified=True any_sat=False 
+profiles n=7 k=2 m>=16 brute_M=15:   total: cases=0 done=0 {} solve_cpu=0s check_cpu=0s   complete=True all_unsat_verified=True any_sat=False 
+bound n=7 k=3 m>=16 brute_M=16:   SAT case d=5 index=11 graph_check=CHECK OK   complete=True all_unsat_verified=False any_sat=True 
+profiles n=7 k=3 m>=16 brute_M=16:   SAT case d=5 index=11 graph_check=CHECK OK   complete=True all_unsat_verified=False any_sat=True 
+bound n=7 k=3 m>=17 brute_M=16:   total: cases=12 done=12 {'EXCLUDED': 11, 'UNSAT': 1, 'verified': 1} solve_cpu=0s check_cpu=0s   complete=True all_unsat_verified=True any_sat=False 
+profiles n=7 k=3 m>=17 brute_M=16:   total: cases=12 done=12 {'EXCLUDED': 11, 'UNSAT': 1, 'verified': 1} solve_cpu=0s check_cpu=0s   complete=True all_unsat_verified=True any_sat=False 
+bound n=8 k=2 m>=18 brute_M=18:   SAT case d=5 index=3 graph_check=CHECK OK   complete=True all_unsat_verified=False any_sat=True 
+profiles n=8 k=2 m>=18 brute_M=18:   SAT case d=5 index=3 graph_check=CHECK OK   complete=True all_unsat_verified=False any_sat=True 
+bound n=8 k=2 m>=19 brute_M=18:   total: cases=4 done=4 {'EXCLUDED': 4} solve_cpu=0s check_cpu=0s   complete=True all_unsat_verified=True any_sat=False 
+profiles n=8 k=2 m>=19 brute_M=18:   total: cases=4 done=4 {'EXCLUDED': 4} solve_cpu=0s check_cpu=0s   complete=True all_unsat_verified=True any_sat=False 
+bound n=8 k=3 m>=21 brute_M=21:   SAT case d=6 index=30 graph_check=CHECK OK   complete=True all_unsat_verified=False any_sat=True 
+profiles n=8 k=3 m>=21 brute_M=21:   SAT case d=6 index=30 graph_check=CHECK OK   complete=True all_unsat_verified=False any_sat=True 
+bound n=8 k=3 m>=22 brute_M=21:   total: cases=0 done=0 {} solve_cpu=0s check_cpu=0s   complete=True all_unsat_verified=True any_sat=False 
+profiles n=8 k=3 m>=22 brute_M=21:   total: cases=0 done=0 {} solve_cpu=0s check_cpu=0s   complete=True all_unsat_verified=True any_sat=False 
+bound n=9 k=2 m>=21 brute_M=21:   SAT case d=7 index=8 graph_check=CHECK OK   complete=True all_unsat_verified=False any_sat=True 
+profiles n=9 k=2 m>=21 brute_M=21:   SAT case d=7 index=8 graph_check=CHECK OK   complete=True all_unsat_verified=False any_sat=True 
+bound n=9 k=2 m>=22 brute_M=21:   total: cases=12 done=12 {'EXCLUDED': 10, 'UNSAT': 2, 'verified': 2} solve_cpu=0s check_cpu=0s   complete=True all_unsat_verified=True any_sat=False 
+profiles n=9 k=2 m>=22 brute_M=21:   total: cases=12 done=12 {'EXCLUDED': 10, 'UNSAT': 2, 'verified': 2} solve_cpu=0s check_cpu=0s   complete=True all_unsat_verified=True any_sat=False 
+bound n=9 k=3 m>=27 brute_M=27:   SAT case d=6 index=30 graph_check=CHECK OK   complete=True all_unsat_verified=False any_sat=True 
+profiles n=9 k=3 m>=27 brute_M=27:   SAT case d=6 index=30 graph_check=CHECK OK   complete=True all_unsat_verified=False any_sat=True 
+bound n=9 k=3 m>=28 brute_M=27:   total: cases=0 done=0 {} solve_cpu=0s check_cpu=0s   complete=True all_unsat_verified=True any_sat=False 
+profiles n=9 k=3 m>=28 brute_M=27:   total: cases=0 done=0 {} solve_cpu=0s check_cpu=0s   complete=True all_unsat_verified=True any_sat=False 
+bound n=10 k=2 m>=26 brute_M=26:   SAT case d=6 index=6 graph_check=CHECK OK   complete=True all_unsat_verified=False any_sat=True 
+profiles n=10 k=2 m>=26 brute_M=26:   SAT case d=6 index=6 graph_check=CHECK OK   complete=True all_unsat_verified=False any_sat=True 
+bound n=10 k=2 m>=27 brute_M=26:   total: cases=18 done=18 {'EXCLUDED': 17, 'UNSAT': 1, 'verified': 1} solve_cpu=0s check_cpu=0s   complete=True all_unsat_verified=True any_sat=False 
+profiles n=10 k=2 m>=27 brute_M=26:   total: cases=18 done=18 {'EXCLUDED': 17, 'UNSAT': 1, 'verified': 1} solve_cpu=0s check_cpu=0s   complete=True all_unsat_verified=True any_sat=False 
+bound n=10 k=3 m>=31 brute_M=31:   SAT case d=7 index=79 graph_check=CHECK OK   complete=True all_unsat_verified=False any_sat=True 
+profiles n=10 k=3 m>=31 brute_M=31:   SAT case d=7 index=79 graph_check=CHECK OK   complete=True all_unsat_verified=False any_sat=True 
+bound n=10 k=3 m>=32 brute_M=31:   total: cases=0 done=0 {} solve_cpu=0s check_cpu=0s   complete=True all_unsat_verified=True any_sat=False 
+profiles n=10 k=3 m>=32 brute_M=31:   total: cases=0 done=0 {} solve_cpu=0s check_cpu=0s   complete=True all_unsat_verified=True any_sat=False 
+done

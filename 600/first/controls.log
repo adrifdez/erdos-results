@@ -1,0 +1,135 @@
+PASS brute M_1(3) brute=3 published=3
+PASS brute M_1(4) brute=3 published=3
+PASS brute M_1(5) brute=6 published=6
+PASS brute M_1(6) brute=6 published=6
+PASS brute M_1(7) brute=9 published=9
+PASS brute M_1(8) brute=12 published=12
+PASS brute M_1(9) brute=18 published=18
+PASS brute M_1(10) brute=18 published=18
+PASS sat-vs-brute M_1(3)=3 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_1(4)=3 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_2(4)=6 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_1(5)=6 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_2(5)=8 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_3(5)=10 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_1(6)=6 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_2(6)=12 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_3(6)=12 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_4(6)=15 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_1(7)=9 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_2(7)=15 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_3(7)=16 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_4(7)=18 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_5(7)=21 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_1(8)=12 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_2(8)=18 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_3(8)=21 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_4(8)=24 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_5(8)=24 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_6(8)=28 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_1(9)=18 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_2(9)=21 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_3(9)=27 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_4(9)=28 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_5(9)=30 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_6(9)=32 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_7(9)=36 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_1(10)=18 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_2(10)=26 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_3(10)=31 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_4(10)=33 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_5(10)=36 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_6(10)=40 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_7(10)=40 upper:PROVED lower:witness accepted
+PASS sat-vs-brute M_8(10)=45 upper:PROVED lower:witness accepted
+PASS published M_1(11)=21: no graph with 22 edges cases=6 UNSAT_VERIFIED=6
+PASS published M_1(11)=21: witness with 21 edges sat; case D=4 m=2 E>=21; planted graph with 21 edges: sat
+PASS published M_1(12)=27: no graph with 28 edges cases=4 UNSAT_VERIFIED=4
+PASS published M_1(12)=27: witness with 27 edges sat; case D=6 m=3 E>=27; planted graph with 27 edges: sat
+PASS published M_1(13)=30: no graph with 31 edges cases=5 UNSAT_VERIFIED=5
+PASS published M_1(13)=30: witness with 30 edges sat; case D=6 m=3 E>=30; planted graph with 30 edges: sat
+PASS published M_1(14)=36: no graph with 37 edges cases=6 UNSAT_VERIFIED=6
+PASS published M_1(14)=36: witness with 36 edges sat; case D=6 m=3 E>=36; planted graph with 36 edges: sat
+PASS published M_2(13)=39: no graph with 40 edges cases=7 UNSAT_VERIFIED=7
+PASS published M_2(13)=39: witness with 39 edges local search; case D=7 m=7 E>=39; planted graph with 39 edges: sat
+PASS published M_2(14)=44: no graph with 45 edges cases=7 UNSAT_VERIFIED=7
+PASS published M_2(14)=44: witness with 44 edges local search; case D=7 m=7 E>=44; planted graph with 44 edges: sat
+PASS published M_2(15)=51: no graph with 52 edges cases=8 UNSAT_VERIFIED=8
+PASS published M_2(15)=51: witness with 51 edges local search; case D=7 m=6 E>=51; planted graph with 51 edges: sat
+PASS published M_3(13)=45: no graph with 46 edges cases=10 UNSAT_VERIFIED=10
+PASS published M_3(13)=45: witness with 45 edges local search; case D=8 m=12 E>=45; planted graph with 45 edges: sat
+PASS published M_3(14)=52: no graph with 53 edges cases=11 UNSAT_VERIFIED=11
+PASS published M_3(14)=52: witness with 52 edges local search; case D=8 m=12 E>=52; planted graph with 52 edges: sat
+PASS published M_3(15)=60: no graph with 61 edges cases=10 UNSAT_VERIFIED=10
+PASS published M_3(15)=60: witness with 60 edges local search; case D=8 m=12 E>=60; planted graph with 60 edges: sat
+PASS checker on all 55 one-edge toggles of n11_k1_E21_D4_m2.txt 55 break the property, all rejected; disagreements=[]
+PASS checker on all 66 one-edge toggles of n12_k1_E27_D6.txt 66 break the property, all rejected; disagreements=[]
+PASS checker on all 78 one-edge toggles of n13_k1_E30_D6.txt 78 break the property, all rejected; disagreements=[]
+PASS checker on all 78 one-edge toggles of n13_k2_E39.txt 39 break the property, all rejected; disagreements=[]
+PASS checker on all 78 one-edge toggles of n13_k3_E45.txt 33 break the property, all rejected; disagreements=[]
+PASS checker on all 91 one-edge toggles of n14_k1_E36_D6_m3.txt 91 break the property, all rejected; disagreements=[]
+PASS checker on all 91 one-edge toggles of n14_k2_E44.txt 55 break the property, all rejected; disagreements=[]
+PASS checker on all 91 one-edge toggles of n14_k3_E52.txt 39 break the property, all rejected; disagreements=[]
+PASS checker on all 105 one-edge toggles of n15_k2_E51.txt 69 break the property, all rejected; disagreements=[]
+PASS checker on all 105 one-edge toggles of n15_k3_E60.txt 45 break the property, all rejected; disagreements=[]
+PASS checker on all 120 one-edge toggles of n16_k3_E64.txt 56 break the property, all rejected; disagreements=[]
+PASS checker on all 136 one-edge toggles of n17_k3_E70.txt 66 break the property, all rejected; disagreements=[]
+PASS checker rejects loop
+PASS checker rejects repeated edge
+PASS checker rejects vertex out of range
+PASS checker rejects a witness one edge short of the claimed count
+PASS planted n11_k1_E21_D4_m2.txt in its case CNF at E=21 case D=4 m=2 E>=21; planted graph with 21 edges: sat
+PASS planted n11_k1_E21_D4_m2.txt at E=22 is refused case D=4 m=2 E>=22; planted graph with 21 edges: unsat
+NOTE planted n11_k1_E21_D4_m2.txt: no add toggle keeps the case structure and breaks a book
+PASS planted n11_k1_E21_D4_m2.txt with one edge toggled (remove) is refused toggled pair (3, 9) (remove): case structure kept, some book outside [1,1] case D=4 m=2 E>=20; planted graph with 20 edges: unsat
+PASS planted n12_k1_E27_D6.txt in its case CNF at E=27 case D=6 m=3 E>=27; planted graph with 27 edges: sat
+PASS planted n12_k1_E27_D6.txt at E=28 is refused case D=6 m=3 E>=28; planted graph with 27 edges: unsat
+NOTE planted n12_k1_E27_D6.txt: no add toggle keeps the case structure and breaks a book
+PASS planted n12_k1_E27_D6.txt with one edge toggled (remove) is refused toggled pair (3, 11) (remove): case structure kept, some book outside [1,1] case D=6 m=3 E>=26; planted graph with 26 edges: unsat
+PASS planted n13_k1_E30_D6.txt in its case CNF at E=30 case D=6 m=3 E>=30; planted graph with 30 edges: sat
+PASS planted n13_k1_E30_D6.txt at E=31 is refused case D=6 m=3 E>=31; planted graph with 30 edges: unsat
+PASS planted n13_k1_E30_D6.txt with one edge toggled (add) is refused toggled pair (5, 7) (add): case structure kept, some book outside [1,1] case D=6 m=3 E>=30; planted graph with 31 edges: unsat
+PASS planted n13_k1_E30_D6.txt with one edge toggled (remove) is refused toggled pair (2, 12) (remove): case structure kept, some book outside [1,1] case D=6 m=3 E>=29; planted graph with 29 edges: unsat
+PASS planted n13_k2_E39.txt in its case CNF at E=39 case D=7 m=7 E>=39; planted graph with 39 edges: sat
+PASS planted n13_k2_E39.txt at E=40 is refused case D=7 m=7 E>=40; planted graph with 39 edges: unsat
+NOTE planted n13_k2_E39.txt: no add toggle keeps the case structure and breaks a book
+NOTE planted n13_k2_E39.txt: no remove toggle keeps the case structure and breaks a book
+PASS planted n13_k3_E45.txt in its case CNF at E=45 case D=8 m=12 E>=45; planted graph with 45 edges: sat
+PASS planted n13_k3_E45.txt at E=46 is refused case D=8 m=12 E>=46; planted graph with 45 edges: unsat
+PASS planted n13_k3_E45.txt with one edge toggled (add) is refused toggled pair (2, 11) (add): case structure kept, some book outside [1,3] case D=8 m=12 E>=45; planted graph with 46 edges: unsat
+NOTE planted n13_k3_E45.txt: no remove toggle keeps the case structure and breaks a book
+PASS planted n14_k1_E36_D6_m3.txt in its case CNF at E=36 case D=6 m=3 E>=36; planted graph with 36 edges: sat
+PASS planted n14_k1_E36_D6_m3.txt at E=37 is refused case D=6 m=3 E>=37; planted graph with 36 edges: unsat
+NOTE planted n14_k1_E36_D6_m3.txt: no add toggle keeps the case structure and breaks a book
+PASS planted n14_k1_E36_D6_m3.txt with one edge toggled (remove) is refused toggled pair (3, 13) (remove): case structure kept, some book outside [1,1] case D=6 m=3 E>=35; planted graph with 35 edges: unsat
+PASS planted n14_k2_E44.txt in its case CNF at E=44 case D=7 m=7 E>=44; planted graph with 44 edges: sat
+PASS planted n14_k2_E44.txt at E=45 is refused case D=7 m=7 E>=45; planted graph with 44 edges: unsat
+NOTE planted n14_k2_E44.txt: no add toggle keeps the case structure and breaks a book
+PASS planted n14_k2_E44.txt with one edge toggled (remove) is refused toggled pair (3, 11) (remove): case structure kept, some book outside [1,2] case D=7 m=7 E>=43; planted graph with 43 edges: unsat
+PASS planted n14_k3_E52.txt in its case CNF at E=52 case D=8 m=12 E>=52; planted graph with 52 edges: sat
+PASS planted n14_k3_E52.txt at E=53 is refused case D=8 m=12 E>=53; planted graph with 52 edges: unsat
+NOTE planted n14_k3_E52.txt: no add toggle keeps the case structure and breaks a book
+NOTE planted n14_k3_E52.txt: no remove toggle keeps the case structure and breaks a book
+PASS planted n15_k2_E51.txt in its case CNF at E=51 case D=7 m=6 E>=51; planted graph with 51 edges: sat
+PASS planted n15_k2_E51.txt at E=52 is refused case D=7 m=6 E>=52; planted graph with 51 edges: unsat
+NOTE planted n15_k2_E51.txt: no add toggle keeps the case structure and breaks a book
+PASS planted n15_k2_E51.txt with one edge toggled (remove) is refused toggled pair (6, 10) (remove): case structure kept, some book outside [1,2] case D=7 m=6 E>=50; planted graph with 50 edges: unsat
+PASS planted n15_k3_E60.txt in its case CNF at E=60 case D=8 m=12 E>=60; planted graph with 60 edges: sat
+PASS planted n15_k3_E60.txt at E=61 is refused case D=8 m=12 E>=61; planted graph with 60 edges: unsat
+NOTE planted n15_k3_E60.txt: no add toggle keeps the case structure and breaks a book
+NOTE planted n15_k3_E60.txt: no remove toggle keeps the case structure and breaks a book
+PASS planted n16_k3_E64.txt in its case CNF at E=64 case D=9 m=13 E>=64; planted graph with 64 edges: sat
+PASS planted n16_k3_E64.txt at E=65 is refused case D=9 m=13 E>=65; planted graph with 64 edges: unsat
+PASS planted n16_k3_E64.txt with one edge toggled (add) is refused toggled pair (6, 12) (add): case structure kept, some book outside [1,3] case D=9 m=13 E>=64; planted graph with 65 edges: unsat
+NOTE planted n16_k3_E64.txt: no remove toggle keeps the case structure and breaks a book
+PASS planted n17_k3_E70.txt in its case CNF at E=70 case D=9 m=13 E>=70; planted graph with 70 edges: sat
+PASS planted n17_k3_E70.txt at E=71 is refused case D=9 m=13 E>=71; planted graph with 70 edges: unsat
+NOTE planted n17_k3_E70.txt: no add toggle keeps the case structure and breaks a book
+NOTE planted n17_k3_E70.txt: no remove toggle keeps the case structure and breaks a book
+PASS intact text proof is verified 332427 lines, 158333 additions
+PASS damaged proof rejected: second half of the proof removed s NOT VERIFIED
+PASS damaged proof rejected: last tenth of the proof removed s NOT VERIFIED
+PASS damaged proof rejected: every third added clause removed s NOT VERIFIED
+PASS damaged proof rejected: one literal negated in each of 50 random added clauses s NOT VERIFIED
+PASS damaged binary proof rejected: truncated to half s NOT VERIFIED
+TOTAL PASS=119 FAIL=0

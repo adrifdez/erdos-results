@@ -1,0 +1,6 @@
+n=16 k=2 E=57 cases=31261 decided=31261
+  SAT verified=True: 1
+  UNSAT verified=True: 31260
+  cpu seconds: encode 1661.3 solve 3824.8 drat-trim 5688.3
+  verified witnesses: 1, most edges 57
+RESULT M_2(16) = 57: witness 8-8-8-8-7-7-7-7-7-7-7-7-7-7-6-6, every case with more edges UNSAT

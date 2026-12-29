@@ -1,0 +1,4 @@
+{"n": 17, "k": 3, "m": 72, "d": 9, "index": 160, "g6": "H?BDAoU", "rule": "", "vars": 13159, "clauses": 214141, "aut_used": 0, "solve_s": 118.473, "solver_exit": 20, "status": "UNSAT"}
+{"n": 17, "k": 3, "m": 72, "d": 9, "index": 270, "g6": "H?`DBac", "rule": "", "vars": 13159, "clauses": 214141, "aut_used": 0, "solve_s": 108.78, "solver_exit": 20, "status": "UNSAT"}
+{"n": 17, "k": 3, "m": 72, "d": 9, "index": 420, "g6": "H?bB@pg", "rule": "", "vars": 13159, "clauses": 214141, "aut_used": 0, "solve_s": 179.387, "solver_exit": 20, "status": "UNSAT"}
+{"n": 17, "k": 3, "m": 72, "d": 9, "index": 440, "g6": "H?b@b`o", "rule": "", "vars": 13159, "clauses": 214141, "aut_used": 0, "solve_s": 173.136, "solver_exit": 20, "status": "UNSAT"}

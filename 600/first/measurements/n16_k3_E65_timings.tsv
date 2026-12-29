@@ -1,0 +1,22 @@
+case	encoder_arguments	solve_s	proof_bytes	drat_trim_s	drat_verdict	cnf_sha256	proof_sha256	source
+D9_m5	16 3 65 --max-degree 9 --inner-edges 5 --top-triangles	1.44	1.2M	-	-	-	-	manual timing run, proof deleted unchecked
+D9_m6	16 3 65 --max-degree 9 --inner-edges 6 --top-triangles	2.33	4.2M	-	-	-	-	manual timing run, proof deleted unchecked
+D9_m7	16 3 65 --max-degree 9 --inner-edges 7 --top-triangles	8.95	11M	-	-	-	-	manual timing run, proof deleted unchecked
+D9_m8	16 3 65 --max-degree 9 --inner-edges 8 --top-triangles	19.49	20M	-	-	-	-	manual timing run, proof deleted unchecked
+D9_m9	16 3 65 --max-degree 9 --inner-edges 9 --top-triangles	55.66	44M	-	-	-	-	manual timing run, proof deleted unchecked
+D9_m9	16 3 65 --max-degree 9 --inner-edges 9 --top-triangles	77.86	see json	93.42	s VERIFIED	see json	see json	solve_case.py, measurements/sample_n16_k3_E65/n16_k3_E65_D9_m9.json
+D9_m10	16 3 65 --max-degree 9 --inner-edges 10 --top-triangles	137.22	88M	240.59	s VERIFIED	-	-	manual timing run
+D9_m11	16 3 65 --max-degree 9 --inner-edges 11 --top-triangles	369.51	200160412	721.80	s VERIFIED	b869bb5ef362dfaae030d1ed33b8a5b3830b51ed9f0f4c294d5a77326b943d3c	9719af3ad0d8984f7f573fdb1ea1ebeef2f43460ee4a8c8a81140c4453df35aa	manual timing run
+D9_m12	16 3 65 --max-degree 9 --inner-edges 12 --top-triangles	593.48	317776359	1240.68	s VERIFIED	e647d5e2bb4dfcaefbbb2292981f047c822ec9233fc091a1207fdc669affcb6a	5d44d5d99613051e128faab6b6a60fd709a43bd674b6970d0d2061f5552538a7	manual timing run
+D9_m13	16 3 65 --max-degree 9 --inner-edges 13 --top-triangles	582.32	308096772	1167.17	s VERIFIED	e8e9246b6d7fa8ebc68f6a530dcac5aa566ad99d5c5b12d63fa792124ca54eb2	fa3da1f312090f7cd20c9aa56f89793ea1f4c9956bf077e5e2322c6924e6412f	manual timing run
+D10	16 3 65 --max-degree 10	37.54	42M	-	-	-	-	manual timing run, proof deleted unchecked
+D11	16 3 65 --max-degree 11	1.86	3.4M	-	-	-	-	manual timing run, proof deleted unchecked
+D12	16 3 65 --max-degree 12	0.36	744K	-	-	-	-	manual timing run, proof deleted unchecked
+D9_unsplit	16 3 65 --max-degree 9	>1200 (timeout)	>588M	-	-	-	-	manual timing run, stopped
+D10_m10	16 3 65 --max-degree 10 --inner-edges 10 --top-triangles	9.90	see json	9.55	s VERIFIED	see json	see json	solve_case.py
+D10_m13	16 3 65 --max-degree 10 --inner-edges 13 --top-triangles	63.12	see json	58.78	s VERIFIED	see json	see json	solve_case.py
+D10_m15	16 3 65 --max-degree 10 --inner-edges 15 --top-triangles	32.77	see json	31.28	s VERIFIED	see json	see json	solve_case.py
+D11_m16	16 3 65 --max-degree 11 --inner-edges 16 --top-triangles	7.77	see json	6.28	s VERIFIED	see json	see json	solve_case.py
+D12_m18	16 3 65 --max-degree 12 --inner-edges 18 --top-triangles	2.84	see json	1.21	s VERIFIED	see json	see json	solve_case.py
+D9_m11_j0..15	16 3 65 --max-degree 9 --inner-edges 11 --top-triangles --outer-edges j	390 summed, 126 max	-	-	-	-	-	manual timing run, proof to /dev/null
+E64_D9_m13	16 3 64 --max-degree 9 --inner-edges 13 --top-triangles	85.76	-	-	SAT, witness VALID	see json	-	solve_case.py, measurements/n16_k3_E64_D9_m13.json

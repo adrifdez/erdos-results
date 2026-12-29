@@ -1,0 +1,1 @@
+{"summary": {"SAT": 0, "UNSAT": 0, "ERROR": 1, "unverified": 1}, "per_delta": {"11": {"cases": 1, "SAT": 0, "UNSAT": 0, "ERROR": 1, "max_seconds": 1447.49, "total_seconds": 1447.49}}, "wall_seconds": 1447.7, "total_cases": 1}

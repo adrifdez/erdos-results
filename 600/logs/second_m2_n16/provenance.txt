@@ -1,0 +1,10 @@
+started 2026-12-29T05:13:47Z host-cores 8 workers 5
+cadical 1.9.5
+5cb7d2a93ddaa57d0ea560fb26a03fca04fdc27ff9baca8a415ca327cec65dde  seqgen.py
+9464f9709c822ff4c64ec4888e815a8f9e4d24b6bc03364c0a3ff4088e0a787b  encode.py
+256fffa145cfaa49fd2f20444a87bd61a1269b22d1783d11516609abe2c45bbb  solve_case.py
+3688e1de6a2295f3b9ed88021e2b30991b277d1b0b1739780a0d3a4c50f13456  driver.py
+04cf33fd9cec48374f66a27b04f2625a4bcfd24f2ac9168a3f6da3fdf5b20e46  summarize.py
+b070c0e2617708bb5e252eaffed2e9ec008bc291b8e60ade5792d100fef2a0cf  checker.py
+d9b8bd2aad3af4c48a47cc05d9bc4ada64106162b9ccfcb717d9d7f438a9cd77  run.sh
+a2e174abe54d818dbde5a5a4a75bf4bfbdb6e5c92b077259729e2442dfeee72f  runs/n16-k2-E57/cases.txt

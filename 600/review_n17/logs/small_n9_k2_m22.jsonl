@@ -1,0 +1,12 @@
+{"n": 9, "k": 2, "m": 22, "d": 5, "index": 1, "g6": "DQo", "vars": 1101, "clauses": 3745, "solve_s": 0.007, "solver_exit": 20, "status": "UNSAT", "proof_bytes": 5468, "check_s": 0.067, "drat": "s VERIFIED"}
+{"n": 9, "k": 2, "m": 22, "d": 5, "index": 3, "g6": "DUW", "vars": 1101, "clauses": 3745, "solve_s": 0.007, "solver_exit": 20, "status": "UNSAT", "proof_bytes": 5846, "check_s": 0.067, "drat": "s VERIFIED"}
+{"n": 9, "k": 2, "m": 22, "d": 5, "index": 2, "g6": "DQg", "vars": 1101, "clauses": 3745, "solve_s": 0.006, "solver_exit": 20, "status": "UNSAT", "proof_bytes": 3786, "check_s": 0.073, "drat": "s VERIFIED"}
+{"n": 9, "k": 2, "m": 22, "d": 6, "index": 1, "g6": "ECO_", "vars": 1161, "clauses": 3857, "solve_s": 0.005, "solver_exit": 20, "status": "UNSAT", "proof_bytes": 3944, "check_s": 0.08, "drat": "s VERIFIED"}
+{"n": 9, "k": 2, "m": 22, "d": 5, "index": 0, "g6": "DCW", "vars": 1101, "clauses": 3745, "solve_s": 0.006, "solver_exit": 20, "status": "UNSAT", "proof_bytes": 5657, "check_s": 0.084, "drat": "s VERIFIED"}
+{"n": 9, "k": 2, "m": 22, "d": 6, "index": 0, "g6": "E?oo", "vars": 1161, "clauses": 3857, "solve_s": 0.006, "solver_exit": 20, "status": "UNSAT", "proof_bytes": 4263, "check_s": 0.08, "drat": "s VERIFIED"}
+{"n": 9, "k": 2, "m": 22, "d": 6, "index": 2, "g6": "ECQ_", "vars": 1161, "clauses": 3857, "solve_s": 0.006, "solver_exit": 20, "status": "UNSAT", "proof_bytes": 4144, "check_s": 0.069, "drat": "s VERIFIED"}
+{"n": 9, "k": 2, "m": 22, "d": 6, "index": 7, "g6": "EQhO", "vars": 1161, "clauses": 3857, "solve_s": 0.004, "solver_exit": 20, "status": "UNSAT", "proof_bytes": 4217, "check_s": 0.069, "drat": "s VERIFIED"}
+{"n": 9, "k": 2, "m": 22, "d": 6, "index": 4, "g6": "ECX_", "vars": 1161, "clauses": 3857, "solve_s": 0.005, "solver_exit": 20, "status": "UNSAT", "proof_bytes": 4462, "check_s": 0.075, "drat": "s VERIFIED"}
+{"n": 9, "k": 2, "m": 22, "d": 6, "index": 3, "g6": "ECZ?", "vars": 1161, "clauses": 3857, "solve_s": 0.005, "solver_exit": 20, "status": "UNSAT", "proof_bytes": 4433, "check_s": 0.08, "drat": "s VERIFIED"}
+{"n": 9, "k": 2, "m": 22, "d": 6, "index": 5, "g6": "ECYO", "vars": 1161, "clauses": 3857, "solve_s": 0.006, "solver_exit": 20, "status": "UNSAT", "proof_bytes": 3953, "check_s": 0.076, "drat": "s VERIFIED"}
+{"n": 9, "k": 2, "m": 22, "d": 6, "index": 6, "g6": "EEh_", "vars": 1161, "clauses": 3857, "solve_s": 0.008, "solver_exit": 20, "status": "UNSAT", "proof_bytes": 4911, "check_s": 0.071, "drat": "s VERIFIED"}

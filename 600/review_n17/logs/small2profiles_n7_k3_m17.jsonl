@@ -1,0 +1,12 @@
+{"n": 7, "k": 3, "m": 17, "d": 5, "index": 0, "g6": "DCW", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 13}
+{"n": 7, "k": 3, "m": 17, "d": 5, "index": 1, "g6": "DCw", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 14}
+{"n": 7, "k": 3, "m": 17, "d": 5, "index": 2, "g6": "DEw", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 15}
+{"n": 7, "k": 3, "m": 17, "d": 5, "index": 4, "g6": "DFw", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 16}
+{"n": 7, "k": 3, "m": 17, "d": 5, "index": 3, "g6": "DEk", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 15}
+{"n": 7, "k": 3, "m": 17, "d": 5, "index": 5, "g6": "DQo", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 14}
+{"n": 7, "k": 3, "m": 17, "d": 5, "index": 6, "g6": "DQg", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 14}
+{"n": 7, "k": 3, "m": 17, "d": 5, "index": 7, "g6": "DQw", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 15}
+{"n": 7, "k": 3, "m": 17, "d": 5, "index": 9, "g6": "DUw", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 16}
+{"n": 7, "k": 3, "m": 17, "d": 5, "index": 8, "g6": "DUW", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 15}
+{"n": 7, "k": 3, "m": 17, "d": 5, "index": 10, "g6": "DTw", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 16}
+{"n": 7, "k": 3, "m": 17, "d": 5, "index": 11, "g6": "D]w", "profiles": 1, "solve_s": 0.004, "check_s": 0.059, "proof_bytes": 1385, "status": "UNSAT", "drat": "s VERIFIED", "mode": "profiles"}

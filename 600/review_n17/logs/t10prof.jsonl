@@ -1,0 +1,2 @@
+{"n": 17, "k": 3, "m": 72, "d": 10, "index": 1007, "g6": "I?ABbaK[?", "profiles": 23, "solve_s": 21.41, "check_s": 27.356, "proof_bytes": 71528461, "status": "UNSAT", "drat": "s VERIFIED", "mode": "profiles"}
+{"n": 17, "k": 3, "m": 72, "d": 10, "index": 1009, "g6": "I?ABeOsh?", "profiles": 23, "solve_s": 19.652, "check_s": 26.68, "proof_bytes": 64491558, "status": "UNSAT", "drat": "s VERIFIED", "mode": "profiles"}

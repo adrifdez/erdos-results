@@ -1,0 +1,3 @@
+{"header": {"n": 5, "k": 1, "m": 7, "deltas": "auto", "mode": "H", "workers": 8, "workdir": "work", "out": "logs/validate/n5_k1_m7.jsonl", "keep": false, "limit": 0, "stop_on_sat": false}, "minimum_delta": 3, "deltas": [3, 4], "cases": 1}
+{"n": 5, "k": 1, "m": 7, "delta": 4, "H": "CQ", "vars": 0, "clauses": 1, "solve_seconds": 0.004, "status": "UNSAT", "drat": "s VERIFIED", "verified": true, "seconds": 0.253}
+{"summary": {"SAT": 0, "UNSAT": 1, "ERROR": 0, "unverified": 0}, "per_delta": {"4": {"cases": 1, "SAT": 0, "UNSAT": 1, "ERROR": 0, "max_seconds": 0.253, "total_seconds": 0.253}}, "wall_seconds": 0.3, "total_cases": 1}

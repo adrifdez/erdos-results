@@ -1,0 +1,4 @@
+{"n": 8, "k": 2, "m": 19, "d": 5, "index": 0, "g6": "DCW", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 16}
+{"n": 8, "k": 2, "m": 19, "d": 5, "index": 1, "g6": "DQo", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 17}
+{"n": 8, "k": 2, "m": 19, "d": 5, "index": 3, "g6": "DUW", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 18}
+{"n": 8, "k": 2, "m": 19, "d": 5, "index": 2, "g6": "DQg", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 15}

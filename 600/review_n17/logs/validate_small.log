@@ -1,0 +1,72 @@
+split n=5 k=1 m>=6 brute_M=6:  complete=True all_unsat_verified=True any_sat=False
+brute_M=6 plain n=5 k=1 m=6 status=SAT time=0.00s CHECK OK ./work/plain/plain_n5_k1_m6.graph
+split n=5 k=1 m>=7 brute_M=6:  complete=True all_unsat_verified=True any_sat=False
+brute_M=6 plain n=5 k=1 m=7 status=UNSAT time=0.00s 
+split n=5 k=2 m>=8 brute_M=8:  complete=True all_unsat_verified=False any_sat=True
+brute_M=8 plain n=5 k=2 m=8 status=SAT time=0.00s CHECK OK ./work/plain/plain_n5_k2_m8.graph
+split n=5 k=2 m>=9 brute_M=8:  complete=True all_unsat_verified=True any_sat=False
+brute_M=8 plain n=5 k=2 m=9 status=UNSAT time=0.00s 
+split n=5 k=3 m>=10 brute_M=10:  complete=True all_unsat_verified=False any_sat=True
+brute_M=10 plain n=5 k=3 m=10 status=SAT time=0.00s CHECK OK ./work/plain/plain_n5_k3_m10.graph
+split n=5 k=3 m>=11 brute_M=10:  complete=True all_unsat_verified=True any_sat=False
+split n=6 k=1 m>=6 brute_M=6:  complete=True all_unsat_verified=True any_sat=False
+brute_M=6 plain n=6 k=1 m=6 status=SAT time=0.00s CHECK OK ./work/plain/plain_n6_k1_m6.graph
+split n=6 k=1 m>=7 brute_M=6:  complete=True all_unsat_verified=True any_sat=False
+brute_M=6 plain n=6 k=1 m=7 status=UNSAT time=0.01s 
+split n=6 k=2 m>=12 brute_M=12:  complete=True all_unsat_verified=False any_sat=True
+brute_M=12 plain n=6 k=2 m=12 status=SAT time=0.00s CHECK OK ./work/plain/plain_n6_k2_m12.graph
+split n=6 k=2 m>=13 brute_M=12:  complete=True all_unsat_verified=True any_sat=False
+brute_M=12 plain n=6 k=2 m=13 status=UNSAT time=0.00s 
+split n=6 k=3 m>=12 brute_M=12:  complete=True all_unsat_verified=False any_sat=True
+brute_M=12 plain n=6 k=3 m=12 status=SAT time=0.00s CHECK OK ./work/plain/plain_n6_k3_m12.graph
+split n=6 k=3 m>=13 brute_M=12:  complete=True all_unsat_verified=True any_sat=False
+brute_M=12 plain n=6 k=3 m=13 status=UNSAT time=0.00s 
+split n=7 k=1 m>=9 brute_M=9:  complete=True all_unsat_verified=True any_sat=False
+brute_M=9 plain n=7 k=1 m=9 status=SAT time=0.00s CHECK OK ./work/plain/plain_n7_k1_m9.graph
+split n=7 k=1 m>=10 brute_M=9:  complete=True all_unsat_verified=True any_sat=False
+brute_M=9 plain n=7 k=1 m=10 status=UNSAT time=0.03s 
+split n=7 k=2 m>=15 brute_M=15:  complete=True all_unsat_verified=False any_sat=True
+brute_M=15 plain n=7 k=2 m=15 status=SAT time=0.00s CHECK OK ./work/plain/plain_n7_k2_m15.graph
+split n=7 k=2 m>=16 brute_M=15:  complete=True all_unsat_verified=True any_sat=False
+brute_M=15 plain n=7 k=2 m=16 status=UNSAT time=0.01s 
+split n=7 k=3 m>=16 brute_M=16:  complete=True all_unsat_verified=False any_sat=True
+brute_M=16 plain n=7 k=3 m=16 status=SAT time=0.00s CHECK OK ./work/plain/plain_n7_k3_m16.graph
+split n=7 k=3 m>=17 brute_M=16:  complete=True all_unsat_verified=True any_sat=False
+brute_M=16 plain n=7 k=3 m=17 status=UNSAT time=0.01s 
+split n=8 k=1 m>=12 brute_M=12:  complete=True all_unsat_verified=True any_sat=False
+brute_M=12 plain n=8 k=1 m=12 status=SAT time=0.00s CHECK OK ./work/plain/plain_n8_k1_m12.graph
+split n=8 k=1 m>=13 brute_M=12:  complete=True all_unsat_verified=True any_sat=False
+brute_M=12 plain n=8 k=1 m=13 status=UNSAT time=0.29s 
+split n=8 k=2 m>=18 brute_M=18:  complete=True all_unsat_verified=False any_sat=True
+brute_M=18 plain n=8 k=2 m=18 status=SAT time=0.00s CHECK OK ./work/plain/plain_n8_k2_m18.graph
+split n=8 k=2 m>=19 brute_M=18:  complete=True all_unsat_verified=True any_sat=False
+brute_M=18 plain n=8 k=2 m=19 status=UNSAT time=0.23s 
+split n=8 k=3 m>=21 brute_M=21:  complete=True all_unsat_verified=False any_sat=True
+brute_M=21 plain n=8 k=3 m=21 status=SAT time=0.00s CHECK OK ./work/plain/plain_n8_k3_m21.graph
+split n=8 k=3 m>=22 brute_M=21:  complete=True all_unsat_verified=True any_sat=False
+brute_M=21 plain n=8 k=3 m=22 status=UNSAT time=0.03s 
+split n=9 k=1 m>=18 brute_M=18:  complete=True all_unsat_verified=True any_sat=False
+brute_M=18 plain n=9 k=1 m=18 status=SAT time=0.00s CHECK OK ./work/plain/plain_n9_k1_m18.graph
+split n=9 k=1 m>=19 brute_M=18:  complete=True all_unsat_verified=True any_sat=False
+brute_M=18 plain n=9 k=1 m=19 status=UNSAT time=1.08s 
+split n=9 k=2 m>=21 brute_M=21:  complete=True all_unsat_verified=False any_sat=True
+brute_M=21 plain n=9 k=2 m=21 status=SAT time=0.01s CHECK OK ./work/plain/plain_n9_k2_m21.graph
+split n=9 k=2 m>=22 brute_M=21:  complete=True all_unsat_verified=True any_sat=False
+brute_M=21 plain n=9 k=2 m=22 status=UNSAT time=31.15s 
+split n=9 k=3 m>=27 brute_M=27:  complete=True all_unsat_verified=False any_sat=True
+brute_M=27 plain n=9 k=3 m=27 status=SAT time=0.01s CHECK OK ./work/plain/plain_n9_k3_m27.graph
+split n=9 k=3 m>=28 brute_M=27:  complete=True all_unsat_verified=True any_sat=False
+brute_M=27 plain n=9 k=3 m=28 status=UNSAT time=0.08s 
+split n=10 k=1 m>=18 brute_M=18:  complete=True all_unsat_verified=True any_sat=False
+brute_M=18 plain n=10 k=1 m=18 status=SAT time=0.02s CHECK OK ./work/plain/plain_n10_k1_m18.graph
+split n=10 k=1 m>=19 brute_M=18:  complete=True all_unsat_verified=True any_sat=False
+brute_M=18 plain n=10 k=1 m=19 status=UNSAT time=213.00s 
+split n=10 k=2 m>=26 brute_M=26:  complete=True all_unsat_verified=False any_sat=True
+brute_M=26 plain n=10 k=2 m=26 status=SAT time=0.02s CHECK OK ./work/plain/plain_n10_k2_m26.graph
+split n=10 k=2 m>=27 brute_M=26:  complete=True all_unsat_verified=True any_sat=False
+brute_M=26 plain n=10 k=2 m=27 status=UNSAT time=233.26s 
+split n=10 k=3 m>=31 brute_M=31:  complete=True all_unsat_verified=False any_sat=True
+brute_M=31 plain n=10 k=3 m=31 status=SAT time=0.06s CHECK OK ./work/plain/plain_n10_k3_m31.graph
+split n=10 k=3 m>=32 brute_M=31:  complete=True all_unsat_verified=True any_sat=False
+brute_M=31 plain n=10 k=3 m=32 status=UNSAT time=7.86s 
+done

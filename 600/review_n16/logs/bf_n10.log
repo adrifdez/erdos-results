@@ -1,0 +1,9 @@
+graphs=12005168 n=10
+k=1 max_edges=18 extremal_classes=2 example=I?qbBYip_
+k=2 max_edges=26 extremal_classes=1 example=IEhbtj{ro
+k=3 max_edges=31 extremal_classes=1 example=ICxvF~}~_
+k=4 max_edges=33 extremal_classes=2 example=I?~vf~}~_
+
+real	0m8,320s
+user	0m8,052s
+sys	0m0,111s

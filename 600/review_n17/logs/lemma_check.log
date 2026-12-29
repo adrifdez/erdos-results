@@ -1,0 +1,10 @@
+n=9 k=2 min_edges=1 k=2 graphs_checked=1401 violations=0
+n=9 k=3 min_edges=1 k=3 graphs_checked=14867 violations=0
+n=10 k=2 min_edges=1 k=2 graphs_checked=12381 violations=0
+n=10 k=3 min_edges=27 k=3 graphs_checked=3488 violations=0
+n=6 k=2 min_edges=1 k=2 graphs_checked=18 violations=0
+n=6 k=3 min_edges=1 k=3 graphs_checked=31 violations=0
+n=7 k=2 min_edges=1 k=2 graphs_checked=55 violations=0
+n=7 k=3 min_edges=1 k=3 graphs_checked=154 violations=0
+n=8 k=2 min_edges=1 k=2 graphs_checked=234 violations=0
+n=8 k=3 min_edges=1 k=3 graphs_checked=1140 violations=0

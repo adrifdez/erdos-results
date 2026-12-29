@@ -1,0 +1,17 @@
+tags=['p9_n17_k3_m72', 'p10_n17_k3_m72', 'p11_n17_k3_m72', 'p12_n17_k3_m72']
+  d=9: cases=741/741 excluded=322 unsat_verified_cases=419 (profile-mode 403) verified_cnfs=12766 solve_cpu=8787s check_cpu=13634s
+  d=10: cases=2382/2382 excluded=1133 unsat_verified_cases=1249 (profile-mode 716) verified_cnfs=3858 solve_cpu=4162s check_cpu=4996s
+  d=11: cases=7399/7399 excluded=7284 unsat_verified_cases=115 (profile-mode 0) verified_cnfs=115 solve_cpu=79s check_cpu=73s
+  d=12: cases=25381/25381 excluded=25381 unsat_verified_cases=0 (profile-mode 0) verified_cnfs=0 solve_cpu=0s check_cpu=0s
+  total: cases=35903/35903 excluded=34120 unsat_verified_cases=1783 verified_cnfs=16739 solve_cpu=13028s check_cpu=18704s
+  problems=[] count=0 degrees_incomplete=[]
+  CLOSED
+degree_range(17,3,72) = [9, 10, 11, 12]
+13 3 46 [8, 9]
+14 3 53 [8, 9, 10]
+15 3 61 [9, 10]
+16 3 65 [9, 10, 11, 12]
+13 2 40 [7, 8, 9, 10]
+14 2 45 [7, 8, 9, 10]
+15 2 52 [7, 8, 9, 10, 11]
+16 2 58 [8, 9, 10, 11, 12]

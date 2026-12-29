@@ -1,0 +1,4 @@
+{"n": 8, "k": 2, "m": 19, "d": 5, "index": 3, "g6": "DUW", "vars": 683, "clauses": 2114, "solve_s": 0.004, "solver_exit": 20, "status": "UNSAT", "proof_bytes": 2839, "check_s": 0.064, "drat": "s VERIFIED"}
+{"n": 8, "k": 2, "m": 19, "d": 5, "index": 2, "g6": "DQg", "vars": 683, "clauses": 2114, "solve_s": 0.005, "solver_exit": 20, "status": "UNSAT", "proof_bytes": 2415, "check_s": 0.07, "drat": "s VERIFIED"}
+{"n": 8, "k": 2, "m": 19, "d": 5, "index": 0, "g6": "DCW", "vars": 683, "clauses": 2114, "solve_s": 0.005, "solver_exit": 20, "status": "UNSAT", "proof_bytes": 2370, "check_s": 0.07, "drat": "s VERIFIED"}
+{"n": 8, "k": 2, "m": 19, "d": 5, "index": 1, "g6": "DQo", "vars": 683, "clauses": 2114, "solve_s": 0.005, "solver_exit": 20, "status": "UNSAT", "proof_bytes": 2722, "check_s": 0.09, "drat": "s VERIFIED"}

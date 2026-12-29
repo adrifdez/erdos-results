@@ -1,0 +1,9 @@
+{"n": 16, "k": 2, "m": 57, "d": 8, "index": 0, "g6": "G?AB?o", "profiles": 160, "solve_s": 10.963, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 16, "k": 2, "m": 57, "d": 8, "index": 1, "g6": "G?`@?_", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 56}
+{"n": 16, "k": 2, "m": 57, "d": 8, "index": 2, "g6": "G?`@C_", "profiles": 14, "solve_s": 0.638, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 16, "k": 2, "m": 57, "d": 8, "index": 3, "g6": "G?`DA_", "profiles": 83, "solve_s": 18.557, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 16, "k": 2, "m": 57, "d": 8, "index": 4, "g6": "G?`@e?", "profiles": 213, "solve_s": 34.36, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 16, "k": 2, "m": 57, "d": 8, "index": 5, "g6": "G?`@d?", "profiles": 83, "solve_s": 16.479, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 16, "k": 2, "m": 57, "d": 8, "index": 6, "g6": "G?`@`_", "profiles": 83, "solve_s": 15.383, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 16, "k": 2, "m": 57, "d": 8, "index": 7, "g6": "G?`@cO", "profiles": 6, "solve_s": 0.15, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 16, "k": 2, "m": 57, "d": 8, "index": 8, "g6": "G?b@`_", "profiles": 131, "solve_s": 270.452, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}

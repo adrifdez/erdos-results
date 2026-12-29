@@ -1,0 +1,23 @@
+2026-12-29T17:19:28+01:00 seed=1 FOUND n=13 m=45 k=3 after 1 restarts 215762 moves 1s
+  checkgraph: n=13 edges=45 triangles=40 hist: t1=3 t2=9 t3=33 CHECK OK 
+2026-12-29T17:19:28+01:00 seed=1 FOUND n=16 m=64 k=3 after 1 restarts 213392 moves 0s
+  checkgraph: n=16 edges=64 triangles=57 hist: t2=21 t3=43 CHECK OK 
+2026-12-29T17:20:01+01:00 seed=1 FOUND n=17 m=71 k=3 after 32 restarts 84124876 moves 33s
+  checkgraph: n=17 edges=71 triangles=63 hist: t1=3 t2=18 t3=50 CHECK OK 
+2026-12-29T17:25:01+01:00 seed=1 NOT FOUND n=16 m=65 k=3 restarts=328 moves=799391775 best_penalty=1 seconds=300
+2026-12-29T17:45:01+01:00 seed=11 NOT FOUND n=17 m=72 k=3 restarts=1119 moves=3025133419 best_penalty=3 seconds=1200
+2026-12-29T18:05:01+01:00 seed=12 NOT FOUND n=17 m=72 k=3 restarts=1117 moves=3032421631 best_penalty=3 seconds=1200
+2026-12-29T18:05:01+01:00 anneal batch done
+2026-12-29T18:05:09+01:00 seed=21 NOT FOUND n=17 m=72 k=3 restarts=1671 moves=4544551087 best_penalty=3 seconds=1800
+2026-12-29T18:05:09+01:00 anneal batch done
+2026-12-29T18:17:16+01:00 seed=41 FOUND n=16 m=57 k=2 after 1 restarts 369792 moves 0s
+  checkgraph: n=16 edges=57 triangles=34 hist: t1=12 t2=45 CHECK OK 
+2026-12-29T18:17:16+01:00 anneal batch done
+2026-12-29T18:44:47+01:00 seed=34 NOT FOUND n=17 m=72 k=3 restarts=1676 moves=4538326356 best_penalty=3 seconds=1800
+2026-12-29T18:44:47+01:00 anneal batch done
+2026-12-29T18:44:47+01:00 seed=33 NOT FOUND n=17 m=72 k=3 restarts=1690 moves=4548386357 best_penalty=3 seconds=1800
+2026-12-29T18:44:47+01:00 anneal batch done
+2026-12-29T18:44:47+01:00 seed=32 NOT FOUND n=17 m=72 k=3 restarts=1693 moves=4551798099 best_penalty=3 seconds=1800
+2026-12-29T18:44:47+01:00 anneal batch done
+2026-12-29T18:44:47+01:00 seed=31 NOT FOUND n=17 m=72 k=3 restarts=1679 moves=4546042244 best_penalty=3 seconds=1800
+2026-12-29T18:44:47+01:00 anneal batch done

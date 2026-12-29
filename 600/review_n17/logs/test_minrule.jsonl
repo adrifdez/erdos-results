@@ -1,0 +1,3 @@
+{"n": 17, "k": 3, "m": 72, "d": 9, "index": 13, "g6": "H??FCpS", "vars": 33733, "clauses": 253980, "aut_used": 6, "solve_s": 67.718, "solver_exit": 20, "status": "UNSAT"}
+{"n": 17, "k": 3, "m": 72, "d": 9, "index": 700, "g6": "HCOebIg", "vars": 39369, "clauses": 265078, "aut_used": 4, "solve_s": 4.126, "solver_exit": 20, "status": "UNSAT"}
+{"n": 17, "k": 3, "m": 72, "d": 9, "index": 740, "g6": "HCdbCpc", "vars": 46993, "clauses": 286106, "aut_used": 96, "solve_s": 0.655, "solver_exit": 20, "status": "UNSAT"}

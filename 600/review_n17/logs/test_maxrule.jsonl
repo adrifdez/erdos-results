@@ -1,0 +1,6 @@
+{"n": 17, "k": 3, "m": 72, "d": 9, "index": 2, "g6": "H??CB`K", "rule": "max", "vars": 30401, "clauses": 250410, "aut_used": 16, "solve_s": 29.01, "solver_exit": 20, "status": "UNSAT"}
+{"n": 17, "k": 3, "m": 72, "d": 9, "index": 1, "g6": "H??CBaK", "rule": "max", "vars": 30153, "clauses": 249662, "aut_used": 12, "solve_s": 33.161, "solver_exit": 20, "status": "UNSAT"}
+{"n": 17, "k": 3, "m": 72, "d": 9, "index": 9, "g6": "H??E@rC", "rule": "max", "vars": 32057, "clauses": 253454, "aut_used": 12, "solve_s": 38.47, "solver_exit": 20, "status": "UNSAT"}
+{"n": 17, "k": 3, "m": 72, "d": 9, "index": 10, "g6": "H??E@qc", "rule": "max", "vars": 31437, "clauses": 251584, "aut_used": 2, "solve_s": 50.408, "solver_exit": 20, "status": "UNSAT"}
+{"n": 17, "k": 3, "m": 72, "d": 9, "index": 16, "g6": "H?AA@?W", "rule": "max", "vars": 31553, "clauses": 257786, "aut_used": 96, "solve_s": 9.094, "solver_exit": 20, "status": "UNSAT"}
+{"n": 17, "k": 3, "m": 72, "d": 9, "index": 13, "g6": "H??FCpS", "rule": "max", "vars": 33589, "clauses": 256124, "aut_used": 6, "solve_s": 59.718, "solver_exit": 20, "status": "UNSAT"}

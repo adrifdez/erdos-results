@@ -1,0 +1,4 @@
+{"n": 17, "k": 3, "m": 72, "degrees": [9], "cases_per_degree": {"9": 741}, "total_cases": 741, "already_done": 0, "to_run": 1}
+
+{"n": 17, "k": 3, "m": 72, "d": 9, "index": 13, "g6": "H??FCpS", "rule": "", "vars": 13159, "clauses": 214141, "aut_used": 0, "solve_s": 83.543, "solver_exit": 20, "status": "UNSAT_UNVERIFIED", "proof_bytes": 404054846, "check_s": 8.177, "drat": "NO VERDICT", "drat_tail": "c parsed a formula with 13159 variables and 214141 clauses\nc VERIFIED\nc allocated 1024 2168176 131590\nc Added clauses = 1441967.  Deleted clauses = 1381738.  Max live clauses = 220022\nc verification time = 8.17 secs\n"}
+finished 

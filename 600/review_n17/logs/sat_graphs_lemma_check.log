@@ -1,0 +1,15 @@
+work/anneal/n13_m45_k3_s1.graph k=3 m=45: ALL OK | CHECK OK
+work/anneal/n16_m64_k3_s1.graph k=3 m=64: ALL OK | CHECK OK
+work/anneal/n17_m71_k3_s1.graph k=3 m=71: ALL OK | CHECK OK
+work/c2sat_n13_k2_m39/n13k2m39d6_6_p11.graph k=2 m=39: ALL OK | CHECK OK
+work/c2sat_n13_k2_m39/n13k2m39d7_8_p34.graph k=2 m=39: ALL OK | CHECK OK
+work/c2sat_n13_k3_m45/n13k3m45d7_59_p20.graph k=3 m=45: ALL OK | CHECK OK
+work/c2sat_n13_k3_m45/n13k3m45d7_64_p23.graph k=3 m=45: ALL OK | CHECK OK
+work/c2sat_n14_k2_m44/n14k2m44d7_2_p105.graph k=2 m=44: ALL OK | CHECK OK
+work/c2sat_n14_k3_m52/n14k3m52d8_186.graph k=3 m=52: ALL OK | CHECK OK
+work/c2sat_n15_k2_m51/n15k2m51d7_2_p35.graph k=2 m=51: ALL OK | CHECK OK
+work/c2sat_n15_k3_m60/n15k3m60d8_186.graph k=3 m=60: ALL OK | CHECK OK
+work/c2sat_n16_k3_m64/n16k3m64d8_186.graph k=3 m=64: ALL OK | CHECK OK
+work/mustsat_witnesscase/n17k3m71d10_2373.graph k=3 m=71: ALL OK | CHECK OK
+logs/n16_m57_k2_s41.graph k=2 m=57: ALL OK | CHECK OK
+work/mustsat_n16_k2_m57_case/n16k2m57d8_12_p0.graph k=2 m=57: ALL OK | CHECK OK

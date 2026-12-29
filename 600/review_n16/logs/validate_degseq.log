@@ -1,0 +1,6 @@
+n=9 k=3 M=27 atM: {"summary": {"SAT": 1, "UNSAT": 12, "ERROR": 0, "unverified": 0}, "per_delta": { | atM+1: {"summary": {"SAT": 0, "UNSAT": 41, "ERROR": 0, "unverified": 0}, "per_delta": {
+n=10 k=3 M=31 atM: {"summary": {"SAT": 1, "UNSAT": 13, "ERROR": 0, "unverified": 0}, "per_delta": { | atM+1: {"summary": {"SAT": 0, "UNSAT": 66, "ERROR": 0, "unverified": 0}, "per_delta": {
+n=11 k=3 M=36 atM: {"summary": {"SAT": 1, "UNSAT": 38, "ERROR": 0, "unverified": 0}, "per_delta": { | atM+1: {"summary": {"SAT": 0, "UNSAT": 102, "ERROR": 0, "unverified": 0}, "per_delta": 
+n=10 k=2 M=26 atM: {"summary": {"SAT": 1, "UNSAT": 2, "ERROR": 0, "unverified": 0}, "per_delta": {" | atM+1: {"summary": {"SAT": 0, "UNSAT": 18, "ERROR": 0, "unverified": 0}, "per_delta": {
+n=11 k=2 M=30 atM: {"summary": {"SAT": 1, "UNSAT": 0, "ERROR": 0, "unverified": 0}, "per_delta": {" | atM+1: {"summary": {"SAT": 0, "UNSAT": 24, "ERROR": 0, "unverified": 0}, "per_delta": {
+n=9 k=4 M=28 atM: {"summary": {"SAT": 1, "UNSAT": 59, "ERROR": 0, "unverified": 0}, "per_delta": { | atM+1: {"summary": {"SAT": 0, "UNSAT": 145, "ERROR": 0, "unverified": 0}, "per_delta": 

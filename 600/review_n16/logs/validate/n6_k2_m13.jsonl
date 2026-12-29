@@ -1,0 +1,6 @@
+{"header": {"n": 6, "k": 2, "m": 13, "deltas": "auto", "mode": "H", "workers": 8, "workdir": "work", "out": "logs/validate/n6_k2_m13.jsonl", "keep": false, "limit": 0, "stop_on_sat": false}, "minimum_delta": 5, "deltas": [5], "cases": 4}
+{"n": 6, "k": 2, "m": 13, "delta": 5, "H": "DCW", "vars": 0, "clauses": 1, "solve_seconds": 0.004, "status": "UNSAT", "drat": "s VERIFIED", "verified": true, "seconds": 0.054}
+{"n": 6, "k": 2, "m": 13, "delta": 5, "H": "DUW", "vars": 0, "clauses": 1, "solve_seconds": 0.007, "status": "UNSAT", "drat": "s VERIFIED", "verified": true, "seconds": 0.058}
+{"n": 6, "k": 2, "m": 13, "delta": 5, "H": "DQg", "vars": 0, "clauses": 1, "solve_seconds": 0.003, "status": "UNSAT", "drat": "s VERIFIED", "verified": true, "seconds": 0.103}
+{"n": 6, "k": 2, "m": 13, "delta": 5, "H": "DQo", "vars": 0, "clauses": 1, "solve_seconds": 0.011, "status": "UNSAT", "drat": "s VERIFIED", "verified": true, "seconds": 0.246}
+{"summary": {"SAT": 0, "UNSAT": 4, "ERROR": 0, "unverified": 0}, "per_delta": {"5": {"cases": 4, "SAT": 0, "UNSAT": 4, "ERROR": 0, "max_seconds": 0.246, "total_seconds": 0.461}}, "wall_seconds": 0.3, "total_cases": 4}

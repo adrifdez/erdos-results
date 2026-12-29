@@ -1,0 +1,5 @@
+{"header": {"n": 5, "k": 2, "m": 9, "deltas": "auto", "mode": "H", "workers": 8, "workdir": "work", "out": "logs/validate/n5_k2_m9.jsonl", "keep": false, "limit": 0, "stop_on_sat": false}, "minimum_delta": 4, "deltas": [4], "cases": 3}
+{"n": 5, "k": 2, "m": 9, "delta": 4, "H": "CU", "vars": 0, "clauses": 1, "solve_seconds": 0.003, "status": "UNSAT", "drat": "s VERIFIED", "verified": true, "seconds": 0.091}
+{"n": 5, "k": 2, "m": 9, "delta": 4, "H": "CQ", "vars": 0, "clauses": 1, "solve_seconds": 0.017, "status": "UNSAT", "drat": "s VERIFIED", "verified": true, "seconds": 0.104}
+{"n": 5, "k": 2, "m": 9, "delta": 4, "H": "C]", "vars": 0, "clauses": 1, "solve_seconds": 0.03, "status": "UNSAT", "drat": "s VERIFIED", "verified": true, "seconds": 0.209}
+{"summary": {"SAT": 0, "UNSAT": 3, "ERROR": 0, "unverified": 0}, "per_delta": {"4": {"cases": 3, "SAT": 0, "UNSAT": 3, "ERROR": 0, "max_seconds": 0.209, "total_seconds": 0.404}}, "wall_seconds": 0.4, "total_cases": 3}

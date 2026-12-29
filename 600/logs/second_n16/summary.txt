@@ -1,0 +1,4 @@
+n=16 k=3 E=65 cases=5087 decided=5087
+  UNSAT verified=True: 5087
+  cpu seconds: encode 718.1 solve 1066.5 drat-trim 1376.2
+RESULT M_3(16) <= 64: no graph with at least 65 edges

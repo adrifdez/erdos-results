@@ -1,0 +1,18 @@
+{"n": 10, "k": 2, "m": 26, "d": 6, "index": 1, "g6": "ECO_", "status": "EXCLUDED", "bound_basic": 24, "bound_strong": null, "solve_s": 0.0}
+{"n": 10, "k": 2, "m": 26, "d": 6, "index": 2, "g6": "ECQ_", "status": "EXCLUDED", "bound_basic": 25, "bound_strong": null, "solve_s": 0.0}
+{"n": 10, "k": 2, "m": 26, "d": 6, "index": 0, "g6": "E?oo", "status": "EXCLUDED", "bound_basic": 26, "bound_strong": 25, "solve_s": 0.0}
+{"n": 10, "k": 2, "m": 26, "d": 6, "index": 4, "g6": "ECX_", "rule": "", "vars": 1731, "clauses": 6378, "aut_used": 0, "solve_s": 0.01, "solver_exit": 20, "status": "UNSAT", "proof_bytes": 9590, "check_s": 0.07, "drat": "s VERIFIED"}
+{"n": 10, "k": 2, "m": 26, "d": 6, "index": 5, "g6": "ECYO", "status": "EXCLUDED", "bound_basic": 25, "bound_strong": null, "solve_s": 0.0}
+{"n": 10, "k": 2, "m": 26, "d": 6, "index": 3, "g6": "ECZ?", "rule": "", "vars": 1731, "clauses": 6378, "aut_used": 0, "solve_s": 0.012, "solver_exit": 20, "status": "UNSAT", "proof_bytes": 50327, "check_s": 0.073, "drat": "s VERIFIED"}
+{"n": 10, "k": 2, "m": 26, "d": 6, "index": 7, "g6": "EQhO", "status": "EXCLUDED", "bound_basic": 21, "bound_strong": null, "solve_s": 0.0}
+{"n": 10, "k": 2, "m": 26, "d": 7, "index": 0, "g6": "F?`@_", "status": "EXCLUDED", "bound_basic": 24, "bound_strong": null, "solve_s": 0.0}
+{"n": 10, "k": 2, "m": 26, "d": 7, "index": 1, "g6": "F?`c_", "status": "EXCLUDED", "bound_basic": 24, "bound_strong": null, "solve_s": 0.0}
+{"n": 10, "k": 2, "m": 26, "d": 7, "index": 2, "g6": "F?ou?", "status": "EXCLUDED", "bound_basic": 25, "bound_strong": null, "solve_s": 0.0}
+{"n": 10, "k": 2, "m": 26, "d": 7, "index": 3, "g6": "FCOe?", "status": "EXCLUDED", "bound_basic": 24, "bound_strong": null, "solve_s": 0.0}
+{"n": 10, "k": 2, "m": 26, "d": 7, "index": 4, "g6": "FCOc_", "status": "EXCLUDED", "bound_basic": 21, "bound_strong": null, "solve_s": 0.0}
+{"n": 10, "k": 2, "m": 26, "d": 7, "index": 5, "g6": "FCQb?", "status": "EXCLUDED", "bound_basic": 25, "bound_strong": null, "solve_s": 0.0}
+{"n": 10, "k": 2, "m": 26, "d": 7, "index": 6, "g6": "FCQ`_", "status": "EXCLUDED", "bound_basic": 25, "bound_strong": null, "solve_s": 0.0}
+{"n": 10, "k": 2, "m": 26, "d": 7, "index": 7, "g6": "FCQaO", "status": "EXCLUDED", "bound_basic": 23, "bound_strong": null, "solve_s": 0.0}
+{"n": 10, "k": 2, "m": 26, "d": 7, "index": 8, "g6": "FCp`_", "status": "EXCLUDED", "bound_basic": 25, "bound_strong": null, "solve_s": 0.0}
+{"n": 10, "k": 2, "m": 26, "d": 7, "index": 9, "g6": "FCdb?", "status": "EXCLUDED", "bound_basic": 24, "bound_strong": null, "solve_s": 0.0}
+{"n": 10, "k": 2, "m": 26, "d": 6, "index": 6, "g6": "EEh_", "rule": "", "vars": 1731, "clauses": 6378, "aut_used": 0, "solve_s": 0.013, "solver_exit": 10, "status": "SAT", "graph_check": "CHECK OK", "edges": [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [1, 4], [1, 5], [1, 7], [1, 8], [2, 4], [2, 6], [2, 7], [2, 9], [3, 5], [3, 6], [3, 8], [3, 9], [4, 8], [4, 9], [5, 7], [5, 9], [6, 7], [6, 8], [7, 8], [7, 9]]}

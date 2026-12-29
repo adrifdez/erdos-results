@@ -1,0 +1,6 @@
+PASS first n16_k3_E65_D12: UNSAT_VERIFIED, s VERIFIED, CNF SHA-256 as recorded, proof SHA-256 as recorded (solve 0.84 s, drat-trim 0.78 s)
+PASS first n16_k3_E65_D11: UNSAT_VERIFIED, s VERIFIED, CNF SHA-256 as recorded, proof SHA-256 as recorded (solve 3.27 s, drat-trim 2.07 s)
+PASS first n16_k3_E65_D9_m5: UNSAT_VERIFIED, s VERIFIED, CNF SHA-256 as recorded, proof SHA-256 as recorded (solve 1.01 s, drat-trim 0.75 s)
+PASS first n16_k3_E65_D9_m6: UNSAT_VERIFIED, s VERIFIED, CNF SHA-256 as recorded, proof SHA-256 as recorded (solve 3.9 s, drat-trim 2.23 s)
+PASS first n16_k3_E65_D9_m7: UNSAT_VERIFIED, s VERIFIED, CNF SHA-256 as recorded, proof SHA-256 as recorded (solve 10.64 s, drat-trim 9.22 s)
+RESULT 5/5 cases UNSAT again, proof verified by drat-trim, CNF identical to the recorded one

@@ -1,0 +1,4 @@
+n=17 k=3 E=72 cases=14661 decided=14661
+  UNSAT verified=True: 14661
+  cpu seconds: encode 1248.5 solve 3502.0 drat-trim 3616.5
+RESULT M_3(17) <= 71: no graph with at least 72 edges

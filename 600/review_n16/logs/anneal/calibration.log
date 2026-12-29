@@ -1,0 +1,17 @@
+2026-12-29T06:01:39Z n=13 m=45 k=3 limit=120s: FOUND after restart 1 step 290528
+2026-12-29T06:01:40Z n=16 m=57 k=2 limit=120s: FOUND after restart 1 step 1360679
+2026-12-29T06:01:40Z n=15 m=60 k=3 limit=120s: FOUND after restart 1 step 711901
+2026-12-29T06:01:40Z n=16 m=64 k=3 limit=120s: FOUND after restart 1 step 974969
+2026-12-29T06:01:40Z n=13 m=39 k=2 limit=120s: FOUND after restart 1 step 1116917
+2026-12-29T06:01:40Z n=15 m=51 k=2 limit=120s: FOUND after restart 1 step 1373379
+2026-12-29T06:01:40Z n=14 m=52 k=3 limit=120s: FOUND after restart 1 step 1391485
+2026-12-29T06:01:40Z n=14 m=44 k=2 limit=120s: FOUND after restart 1 step 1392266
+2026-12-29T06:03:40Z n=14 m=45 k=2 limit=120s: NOTFOUND n=14 m=45 k=2 restarts=66 steps=132000000 best_penalty=4
+2026-12-29T06:03:40Z n=11 m=37 k=3 limit=120s: NOTFOUND n=11 m=37 k=3 restarts=80 steps=160000000 best_penalty=12
+2026-12-29T06:03:40Z n=16 m=58 k=2 limit=120s: NOTFOUND n=16 m=58 k=2 restarts=52 steps=104000000 best_penalty=12
+2026-12-29T06:03:40Z n=13 m=46 k=3 limit=120s: NOTFOUND n=13 m=46 k=3 restarts=64 steps=128000000 best_penalty=2
+2026-12-29T06:03:40Z n=15 m=61 k=3 limit=120s: NOTFOUND n=15 m=61 k=3 restarts=58 steps=116000000 best_penalty=18
+2026-12-29T06:03:40Z n=13 m=40 k=2 limit=120s: NOTFOUND n=13 m=40 k=2 restarts=67 steps=134000000 best_penalty=4
+2026-12-29T06:03:41Z n=14 m=53 k=3 limit=120s: NOTFOUND n=14 m=53 k=3 restarts=59 steps=118000000 best_penalty=10
+2026-12-29T06:03:41Z n=15 m=52 k=2 limit=120s: NOTFOUND n=15 m=52 k=2 restarts=53 steps=106000000 best_penalty=12
+2026-12-29T06:23:41Z ANNEAL DONE

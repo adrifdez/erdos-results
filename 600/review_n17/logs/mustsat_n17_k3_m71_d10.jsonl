@@ -1,0 +1,177 @@
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 0, "g6": "I???C@oB_", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 69}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 1, "g6": "I???E?oB_", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 68}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 2, "g6": "I???E?w`_", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 69}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 3, "g6": "I???E?wH_", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 69}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 4, "g6": "I???E?w@o", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 69}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 5, "g6": "I???F?[o_", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 6, "g6": "I???F?[c_", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 7, "g6": "I??CA?_F?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 67}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 8, "g6": "I??CAA_F?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 68}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 9, "g6": "I??CA?oB?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 67}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 10, "g6": "I??CA?ob?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 68}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 11, "g6": "I??CA?oJ?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 68}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 12, "g6": "I??CA?oBG", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 68}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 13, "g6": "I??CAAoR?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 69}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 14, "g6": "I??CAAoB_", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 69}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 15, "g6": "I??CA?wp?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 69}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 16, "g6": "I??CA?wh?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 69}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 17, "g6": "I??CA?wL?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 69}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 18, "g6": "I??CA?w`_", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 69}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 19, "g6": "I??CE@_F?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 69}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 20, "g6": "I??CE?oR?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 69}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 21, "g6": "I??CE?oJ?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 69}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 22, "g6": "I??CE?oBG", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 69}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 23, "g6": "I??CE@oB_", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 24, "g6": "I??CE?wp?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 25, "g6": "I??CE?wX?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 26, "g6": "I??CE?wL?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 27, "g6": "I??CE?wP_", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 28, "g6": "I??CE?w`O", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 29, "g6": "I??CB@_F?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 69}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 30, "g6": "I??CB@Ob?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 69}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 31, "g6": "I??CB@OJ?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 69}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 32, "g6": "I??CB?W`?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 68}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 33, "g6": "I??CB?Wp?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 69}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 34, "g6": "I??CB?WX?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 69}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 35, "g6": "I??CB?WT?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 69}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 36, "g6": "I??CB?W`_", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 69}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 37, "g6": "I??CB?W`O", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 69}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 38, "g6": "I??CB?WPO", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 69}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 39, "g6": "I??CB?WDO", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 69}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 40, "g6": "I??CB?W@W", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 69}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 41, "g6": "I??CBBOBO", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 42, "g6": "I??CB@oBO", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 43, "g6": "I??CBAWX?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 44, "g6": "I??CBAWP_", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 45, "g6": "I??CBAWD_", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 46, "g6": "I??CBAW`O", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 47, "g6": "I??CBAWPO", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 48, "g6": "I??CBAW@o", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 49, "g6": "I??CB@Wh?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 50, "g6": "I??CB@Wd?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 51, "g6": "I??CB@WL?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 52, "g6": "I??CB@W`_", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 53, "g6": "I??CB@W`O", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 54, "g6": "I??CB@WHO", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 55, "g6": "I??CB@WDO", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 56, "g6": "I??CB?[w?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 57, "g6": "I??CB?[s?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 58, "g6": "I??CB?[[?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 59, "g6": "I??CB?[e?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 60, "g6": "I??CB?[U?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 61, "g6": "I??CB?[F?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 62, "g6": "I??CB?[o_", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 63, "g6": "I??CB?[c_", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 64, "g6": "I??CB?[oO", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 65, "g6": "I??CB?[WO", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 66, "g6": "I??CB?[cO", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 67, "g6": "I??CB?[_o", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 68, "g6": "I??CBAQBO", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 69, "g6": "I??CCD_F?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 69}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 70, "g6": "I??CCDoR?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 71, "g6": "I??CBb_B_", "profiles": 2, "solve_s": 0.571, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 72, "g6": "I??CB`ob?", "profiles": 2, "solve_s": 0.54, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 73, "g6": "I??CBbGH_", "profiles": 2, "solve_s": 0.382, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 74, "g6": "I??CBbGB_", "profiles": 2, "solve_s": 0.504, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 75, "g6": "I??CB`gd?", "profiles": 2, "solve_s": 0.454, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 76, "g6": "I??CB`g`_", "profiles": 2, "solve_s": 0.083, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 77, "g6": "I??CBaKB_", "profiles": 2, "solve_s": 0.532, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 78, "g6": "I??CB`Kk?", "profiles": 2, "solve_s": 0.496, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 79, "g6": "I??CB`Ki?", "profiles": 2, "solve_s": 0.507, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 80, "g6": "I??CB`KM?", "profiles": 2, "solve_s": 0.504, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 81, "g6": "I??CB`Kg_", "profiles": 2, "solve_s": 0.076, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 82, "g6": "I??EE?oJ?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 83, "g6": "I??EE?oBG", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 84, "g6": "I??EE?wp?", "profiles": 2, "solve_s": 0.497, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 85, "g6": "I??EE?wL?", "profiles": 2, "solve_s": 0.395, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 86, "g6": "I??ED@_F?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 87, "g6": "I??ED@OJ?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 88, "g6": "I??ED?WX?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 89, "g6": "I??ED?WT?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 90, "g6": "I??ED?WF?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 91, "g6": "I??ED?WH_", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 92, "g6": "I??ED?WD_", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 93, "g6": "I??ED?W@o", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 94, "g6": "I??ED?W`G", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 95, "g6": "I??ED?WPG", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 96, "g6": "I??ED?WDG", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 97, "g6": "I??ED?W@g", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 98, "g6": "I??ED@Wp?", "profiles": 2, "solve_s": 0.242, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 99, "g6": "I??ED@WL?", "profiles": 2, "solve_s": 0.274, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 100, "g6": "I??ED@W@o", "profiles": 2, "solve_s": 0.249, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 101, "g6": "I??ED?[w?", "profiles": 2, "solve_s": 0.535, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 102, "g6": "I??ED?[[?", "profiles": 2, "solve_s": 0.322, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 103, "g6": "I??ED?[U?", "profiles": 2, "solve_s": 0.295, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 104, "g6": "I??ED?[F?", "profiles": 2, "solve_s": 0.283, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 105, "g6": "I??ED?[g_", "profiles": 2, "solve_s": 0.075, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 106, "g6": "I??ED?[W_", "profiles": 2, "solve_s": 0.086, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 107, "g6": "I??ED?[K_", "profiles": 2, "solve_s": 0.305, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 108, "g6": "I??ED?[_o", "profiles": 1, "solve_s": 0.019, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 109, "g6": "I??ED?[Oo", "profiles": 2, "solve_s": 0.076, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 110, "g6": "I??ED?[Co", "profiles": 2, "solve_s": 0.543, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 111, "g6": "I??E@_Ko?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 69}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 112, "g6": "I??E@_Kw?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 113, "g6": "I??E@_Ki?", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 114, "g6": "I??E@_Ko_", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 69}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 115, "g6": "I??E@_Kg_", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 116, "g6": "I??E@_KK_", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 117, "g6": "I??E@_KI_", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 118, "g6": "I??E@_K_o", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 119, "g6": "I??E@_KAo", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 120, "g6": "I??E@_K?w", "profiles": 0, "solve_s": 0.0, "check_s": 0.0, "proof_bytes": 0, "status": "EXCLUDED", "drat": null, "mode": "profiles", "bound_strong": 70}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 121, "g6": "I??E@b_B_", "profiles": 2, "solve_s": 0.331, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 122, "g6": "I??E@b_BO", "profiles": 2, "solve_s": 0.372, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 123, "g6": "I??E@bGp?", "profiles": 2, "solve_s": 0.236, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 124, "g6": "I??E@bGL?", "profiles": 2, "solve_s": 0.282, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 125, "g6": "I??E@bGH_", "profiles": 2, "solve_s": 0.257, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 126, "g6": "I??E@bGHO", "profiles": 2, "solve_s": 0.062, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 127, "g6": "I??E@bG@o", "profiles": 2, "solve_s": 0.25, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 128, "g6": "I??E@agT?", "profiles": 2, "solve_s": 0.281, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 129, "g6": "I??E@agP_", "profiles": 2, "solve_s": 0.075, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 130, "g6": "I??E@agD_", "profiles": 2, "solve_s": 0.227, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 131, "g6": "I??E@agB_", "profiles": 2, "solve_s": 0.29, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 132, "g6": "I??E@ag@o", "profiles": 2, "solve_s": 0.256, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 133, "g6": "I??E@aK[?", "profiles": 2, "solve_s": 0.281, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 134, "g6": "I??E@aKY?", "profiles": 2, "solve_s": 0.289, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 135, "g6": "I??E@aKM?", "profiles": 2, "solve_s": 0.289, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 136, "g6": "I??E@aKR?", "profiles": 2, "solve_s": 0.3, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 137, "g6": "I??E@aKJ?", "profiles": 2, "solve_s": 0.309, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 138, "g6": "I??E@aKW_", "profiles": 2, "solve_s": 0.08, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 139, "g6": "I??E@aKK_", "profiles": 2, "solve_s": 0.524, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 140, "g6": "I??E@aKQ_", "profiles": 2, "solve_s": 0.07, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 141, "g6": "I??E@aKI_", "profiles": 2, "solve_s": 0.282, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 142, "g6": "I??E@aKB_", "profiles": 2, "solve_s": 0.321, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 143, "g6": "I??E@aKoO", "profiles": 2, "solve_s": 0.537, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 144, "g6": "I??E@aKWO", "profiles": 2, "solve_s": 0.063, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 145, "g6": "I??E@aKKO", "profiles": 1, "solve_s": 0.017, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 146, "g6": "I??E@aKQO", "profiles": 2, "solve_s": 0.29, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 147, "g6": "I??E@aK_o", "profiles": 2, "solve_s": 0.061, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 148, "g6": "I??E@aKOo", "profiles": 2, "solve_s": 0.063, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 149, "g6": "I??E@aKGo", "profiles": 2, "solve_s": 0.061, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 150, "g6": "I??E@aKAo", "profiles": 2, "solve_s": 0.258, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 151, "g6": "I??E@aIHO", "profiles": 1, "solve_s": 0.025, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 152, "g6": "I??E@_i`O", "profiles": 2, "solve_s": 0.271, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 153, "g6": "I??E@_MoO", "profiles": 2, "solve_s": 0.522, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 154, "g6": "I??E@_MgO", "profiles": 2, "solve_s": 0.075, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 155, "g6": "I??E@_MKO", "profiles": 1, "solve_s": 0.019, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 156, "g6": "I??E@_MaO", "profiles": 2, "solve_s": 0.282, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 157, "g6": "I??ED`KK_", "profiles": 11, "solve_s": 4.32, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 158, "g6": "I??ED`KI_", "profiles": 11, "solve_s": 3.621, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 159, "g6": "I??E@r_p?", "profiles": 11, "solve_s": 3.091, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 160, "g6": "I??E@qoB_", "profiles": 11, "solve_s": 3.124, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 161, "g6": "I??E@owp?", "profiles": 11, "solve_s": 3.711, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 162, "g6": "I??E@ow`_", "profiles": 7, "solve_s": 0.627, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 163, "g6": "I??E@rCp?", "profiles": 11, "solve_s": 4.298, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 164, "g6": "I??E@rCo_", "profiles": 5, "solve_s": 0.145, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 165, "g6": "I??E@rCK_", "profiles": 11, "solve_s": 3.481, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 166, "g6": "I??E@qcU?", "profiles": 11, "solve_s": 3.384, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 167, "g6": "I??E@qcT?", "profiles": 11, "solve_s": 3.336, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 168, "g6": "I??E@qcS_", "profiles": 7, "solve_s": 0.714, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 169, "g6": "I??E@qcE_", "profiles": 11, "solve_s": 3.702, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 170, "g6": "I??E@qcP_", "profiles": 7, "solve_s": 0.769, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 171, "g6": "I??E@qcD_", "profiles": 11, "solve_s": 3.608, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 172, "g6": "I??E@osq?", "profiles": 11, "solve_s": 3.406, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 173, "g6": "I??E@osb?", "profiles": 11, "solve_s": 3.378, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 174, "g6": "I??E@oso_", "profiles": 5, "solve_s": 0.13, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 175, "g6": "I??E@osa_", "profiles": 7, "solve_s": 0.534, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}
+{"n": 17, "k": 3, "m": 71, "d": 10, "index": 176, "g6": "I??E@osB_", "profiles": 11, "solve_s": 3.762, "check_s": 0.0, "proof_bytes": 0, "status": "UNSAT", "drat": null, "mode": "profiles"}

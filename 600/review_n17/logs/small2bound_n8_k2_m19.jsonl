@@ -1,0 +1,4 @@
+{"n": 8, "k": 2, "m": 19, "d": 5, "index": 1, "g6": "DQo", "status": "EXCLUDED", "bound_basic": 18, "bound_strong": null, "solve_s": 0.0}
+{"n": 8, "k": 2, "m": 19, "d": 5, "index": 0, "g6": "DCW", "status": "EXCLUDED", "bound_basic": 17, "bound_strong": null, "solve_s": 0.0}
+{"n": 8, "k": 2, "m": 19, "d": 5, "index": 2, "g6": "DQg", "status": "EXCLUDED", "bound_basic": 15, "bound_strong": null, "solve_s": 0.0}
+{"n": 8, "k": 2, "m": 19, "d": 5, "index": 3, "g6": "DUW", "status": "EXCLUDED", "bound_basic": 18, "bound_strong": null, "solve_s": 0.0}
