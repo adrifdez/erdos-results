@@ -1,0 +1,30 @@
+chain p=5 q=6: m2:7 m3:10 m4:13 m5:16 m6:19 m7:22 | stop m=8 proof_too_large
+chain p=5 q=7: m2:5 m3:7 m4:9 m5:11 m6:13 m7:15 m8:17 m9:19 m10:21 m11:23 | stop m=12 too_large
+chain p=5 q=3: m2:9 m3:14 | stop m=4 proof_too_large
+chain p=5 q=5: m2:7 m3:10 m4:14 m5:17 | stop m=6 proof_too_large
+chain p=5 q=4: m2:9 m3:13 m4:17 | stop m=5 proof_too_large
+chain p=6 q=4: m2:11 | stop m=3 proof_too_large
+chain p=6 q=3: m2:12 | stop m=3 solver_limit
+chain p=6 q=5: m2:11 m3:16 | stop m=4 solver_limit
+chain p=6 q=11: m2:6 m3:8 m4:10 m5:12 m6:14 m7:16 m8:18 m9:20 m10:22 | stop m=11 proof_too_large
+chain p=7 q=3: m2:17 | stop m=3 too_large
+chain p=7 q=4: m2:14 | stop m=3 proof_too_large
+chain p=7 q=5: m2:13 | stop m=3 proof_too_large
+chain p=6 q=6: m2:9 m3:14 | stop m=4 solver_limit
+chain p=6 q=10: m2:6 m3:9 m4:11 m5:14 m6:16 m7:19 m8:21 | stop m=9 proof_too_large
+chain p=7 q=7: m2:11 | stop m=3 proof_too_large
+chain p=7 q=6: m2:13 | stop m=3 proof_too_large
+chain p=7 q=10: m2:11 m3:16 | stop m=4 too_large
+chain p=7 q=9: m2:11 m3:16 | stop m=4 too_large
+chain p=7 q=12: m2:9 m3:13 m4:17 | stop m=5 too_large
+chain p=6 q=7: m2:9 m3:13 m4:17 | stop m=5 solver_limit
+chain p=6 q=8: m2:9 m3:13 m4:17 m5:21 | stop m=6 proof_too_large
+chain p=6 q=9: m2:7 m3:10 m4:13 m5:16 m6:19 | stop m=7 solver_limit
+chain p=7 q=8: m2:11 | stop m=3 solver_limit
+chain p=7 q=15: m2:7 m3:10 m4:13 m5:16 m6:19 | stop m=7 too_large
+chain p=7 q=16: m2:7 m3:8 m4:10 m5:12 m6:14 m7:16 m8:18 m9:20 | stop m=10 proof_too_large
+chain p=7 q=14: m2:7 m3:10 m4:13 m5:16 m6:19 | stop m=7 too_large
+chain p=7 q=13: m2:7 m3:10 m4:13 m5:16 | stop m=6 solver_limit
+chain p=7 q=11: m2:9 m3:13 | stop m=4 check_limit
+certified cells: 96, undecided: 28, errors: 0
+run.sh exit status 0

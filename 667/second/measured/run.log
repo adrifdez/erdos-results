@@ -1,0 +1,225 @@
+[0s] start: PROCS=8 PASSES=1000000:120 8000000:600 LEVEL_SECONDS=3600 BUDGET_SECONDS=840
+[0s] pass with SIZE_LIMIT=1000000 CELL_SECONDS=120
+[1s] cell 5 3 2 decided N=9 extremal=6
+[1s] cell 5 4 2 decided N=9 extremal=1
+[2s] cell 5 5 2 decided N=7 extremal=2
+[2s] cell 5 6 2 decided N=7 extremal=1
+[2s] cell 5 7 2 decided N=5 extremal=7
+[3s] cell 6 3 2 decided N=12 extremal=2
+[3s] cell 6 4 2 decided N=11 extremal=7
+[3s] cell 6 5 2 decided N=11 extremal=1
+[4s] cell 6 6 2 decided N=9 extremal=7
+[4s] cell 6 7 2 decided N=9 extremal=2
+[5s] cell 6 8 2 decided N=9 extremal=1
+[5s] cell 6 9 2 decided N=7 extremal=1
+[5s] cell 6 10 2 decided N=6 extremal=14
+[6s] cell 6 11 2 decided N=6 extremal=14
+[8s] cell 7 3 2 decided N=17 extremal=1
+[9s] cell 7 4 2 decided N=14 extremal=9
+[9s] cell 7 5 2 decided N=13 extremal=10
+[10s] cell 7 6 2 decided N=13 extremal=1
+[10s] cell 7 7 2 decided N=11 extremal=22
+[11s] cell 7 8 2 decided N=11 extremal=8
+[11s] cell 7 9 2 decided N=11 extremal=2
+[12s] cell 7 10 2 decided N=11 extremal=1
+[12s] cell 7 11 2 decided N=9 extremal=2
+[12s] cell 7 12 2 decided N=9 extremal=1
+[13s] cell 7 13 2 decided N=7 extremal=38
+[13s] cell 7 14 2 decided N=7 extremal=38
+[13s] cell 7 15 2 decided N=7 extremal=38
+[13s] cell 7 16 2 decided N=7 extremal=38
+[15s] cell 5 3 3 decided N=14 extremal=20
+[15s] cell 5 4 3 decided N=13 extremal=1
+[16s] cell 5 5 3 decided N=10 extremal=7
+[16s] cell 5 6 3 decided N=10 extremal=1
+[17s] cell 5 7 3 decided N=7 extremal=2
+[18s] cell 6 3 3 undecided (level n=10 passed the size limit) with 74544 graphs on 9 vertices
+[21s] cell 6 4 3 undecided (level n=11 passed the size limit) with 614956 graphs on 10 vertices
+[27s] cell 6 5 3 undecided (level n=12 passed the size limit) with 573570 graphs on 11 vertices
+[28s] cell 6 6 3 decided N=14 extremal=2
+[29s] cell 6 7 3 decided N=13 extremal=6
+[29s] cell 6 8 3 decided N=13 extremal=1
+[30s] cell 6 9 3 decided N=10 extremal=1
+[30s] cell 6 10 3 decided N=9 extremal=1
+[31s] cell 6 11 3 decided N=8 extremal=1
+[33s] cell 7 3 3 undecided (level n=10 passed the size limit) with 101098 graphs on 9 vertices
+[34s] cell 7 4 3 undecided (level n=10 passed the size limit) with 96816 graphs on 9 vertices
+[36s] cell 7 5 3 undecided (level n=10 passed the size limit) with 86987 graphs on 9 vertices
+[38s] cell 7 6 3 undecided (level n=10 passed the size limit) with 69717 graphs on 9 vertices
+[41s] cell 7 7 3 undecided (level n=11 passed the size limit) with 597363 graphs on 10 vertices
+[44s] cell 7 8 3 undecided (level n=11 passed the size limit) with 182650 graphs on 10 vertices
+[47s] cell 7 9 3 decided N=16 extremal=6
+[47s] cell 7 10 3 decided N=16 extremal=1
+[48s] cell 7 11 3 decided N=13 extremal=8
+[49s] cell 7 12 3 decided N=13 extremal=1
+[49s] cell 7 13 3 decided N=10 extremal=9
+[50s] cell 7 14 3 decided N=10 extremal=2
+[50s] cell 7 15 3 decided N=10 extremal=1
+[50s] cell 7 16 3 decided N=8 extremal=1
+[54s] cell 5 3 4 undecided (level n=11 passed the size limit) with 830502 graphs on 10 vertices
+[58s] cell 5 4 4 undecided (level n=12 passed the size limit) with 302404 graphs on 11 vertices
+[59s] cell 5 5 4 decided N=14 extremal=2
+[59s] cell 5 6 4 decided N=13 extremal=1
+[60s] cell 5 7 4 decided N=9 extremal=3
+[62s] cell 6 6 4 undecided (level n=11 passed the size limit) with 463968 graphs on 10 vertices
+[75s] cell 6 7 4 undecided (level n=13 passed the size limit) with 960089 graphs on 12 vertices
+[76s] cell 6 8 4 decided N=17 extremal=1
+[76s] cell 6 9 4 decided N=13 extremal=1
+[77s] cell 6 10 4 decided N=11 extremal=4
+[77s] cell 6 11 4 decided N=10 extremal=1
+[79s] cell 7 9 4 undecided (level n=10 passed the size limit) with 65453 graphs on 9 vertices
+[82s] cell 7 10 4 undecided (level n=11 passed the size limit) with 313466 graphs on 10 vertices
+[101s] cell 7 11 4 decided N=17 extremal=99
+[102s] cell 7 12 4 decided N=17 extremal=1
+[103s] cell 7 13 4 decided N=13 extremal=38
+[103s] cell 7 14 4 decided N=13 extremal=3
+[104s] cell 7 15 4 decided N=13 extremal=1
+[104s] cell 7 16 4 decided N=10 extremal=1
+[112s] cell 5 5 5 decided N=17 extremal=389
+[113s] cell 5 6 5 decided N=16 extremal=1
+[113s] cell 5 7 5 decided N=11 extremal=3
+[120s] cell 6 8 5 undecided (level n=13 passed the size limit) with 665386 graphs on 12 vertices
+[121s] cell 6 9 5 decided N=16 extremal=1
+[121s] cell 6 10 5 decided N=14 extremal=1
+[122s] cell 6 11 5 decided N=12 extremal=1
+[124s] cell 7 11 5 undecided (level n=11 passed the size limit) with 194858 graphs on 10 vertices
+[128s] cell 7 12 5 undecided (level n=12 passed the size limit) with 291054 graphs on 11 vertices
+[131s] cell 7 13 5 decided N=16 extremal=266
+[133s] cell 7 14 5 decided N=16 extremal=3
+[134s] cell 7 15 5 decided N=16 extremal=1
+[135s] cell 7 16 5 decided N=12 extremal=1
+[139s] cell 5 5 6 undecided (level n=13 passed the size limit) with 415830 graphs on 12 vertices
+[140s] cell 5 6 6 decided N=19 extremal=1
+[141s] cell 5 7 6 decided N=13 extremal=4
+[152s] cell 6 9 6 decided N=19 extremal=1
+[153s] cell 6 10 6 decided N=16 extremal=5
+[154s] cell 6 11 6 decided N=14 extremal=1
+[158s] cell 7 13 6 undecided (level n=13 passed the size limit) with 295808 graphs on 12 vertices
+[161s] cell 7 14 6 decided N=19 extremal=4
+[162s] cell 7 15 6 decided N=19 extremal=1
+[163s] cell 7 16 6 decided N=14 extremal=1
+[166s] cell 5 6 7 decided N=22 extremal=1
+[167s] cell 5 7 7 decided N=15 extremal=4
+[171s] cell 6 9 7 undecided (level n=14 passed the size limit) with 336090 graphs on 13 vertices
+[173s] cell 6 10 7 decided N=19 extremal=1
+[174s] cell 6 11 7 decided N=16 extremal=1
+[227s] cell 7 14 7 decided N=22 extremal=4
+[228s] cell 7 15 7 decided N=22 extremal=1
+[230s] cell 7 16 7 decided N=16 extremal=1
+[246s] cell 5 6 8 decided N=25 extremal=1
+[247s] cell 5 7 8 decided N=17 extremal=5
+[251s] cell 6 10 8 decided N=21 extremal=6
+[252s] cell 6 11 8 decided N=18 extremal=1
+[259s] cell 7 14 8 undecided (level n=15 passed the size limit) with 428801 graphs on 14 vertices
+[262s] cell 7 15 8 decided N=25 extremal=1
+[263s] cell 7 16 8 decided N=18 extremal=1
+[275s] cell 5 6 9 undecided (level n=17 passed the size limit) with 512887 graphs on 16 vertices
+[276s] cell 5 7 9 decided N=19 extremal=5
+[311s] cell 6 10 9 decided N=24 extremal=1
+[313s] cell 6 11 9 decided N=20 extremal=1
+[321s] cell 7 15 9 decided N=28 extremal=1
+[322s] cell 7 16 9 decided N=20 extremal=1
+[324s] cell 5 7 10 decided N=21 extremal=6
+[336s] cell 6 10 10 undecided (level n=18 passed the size limit) with 382814 graphs on 17 vertices
+[338s] cell 6 11 10 decided N=22 extremal=1
+[422s] cell 7 15 10 decided N=31 extremal=1
+[424s] cell 7 16 10 decided N=22 extremal=1
+[426s] cell 5 7 11 decided N=23 extremal=6
+[428s] cell 6 11 11 decided N=24 extremal=1
+[452s] cell 7 15 11 undecided (level n=19 passed the size limit) with 592782 graphs on 18 vertices
+[454s] cell 7 16 11 decided N=24 extremal=1
+[456s] cell 5 7 12 decided N=25 extremal=7
+[458s] cell 6 11 12 decided N=26 extremal=1
+[461s] cell 7 16 12 decided N=26 extremal=1
+[463s] cell 5 7 13 decided N=27 extremal=7
+[466s] cell 6 11 13 decided N=28 extremal=1
+[469s] cell 7 16 13 decided N=28 extremal=1
+[471s] cell 5 7 14 decided N=29 extremal=8
+[473s] cell 6 11 14 decided N=30 extremal=1
+[477s] cell 7 16 14 decided N=30 extremal=1
+[479s] cell 5 7 15 decided N=31 extremal=8
+[482s] cell 6 11 15 decided N=32 extremal=1
+[487s] cell 7 16 15 decided N=32 extremal=1
+[490s] cell 5 7 16 decided N=33 extremal=9
+[494s] cell 6 11 16 decided N=34 extremal=1
+[500s] cell 7 16 16 decided N=34 extremal=1
+[503s] cell 5 7 17 decided N=35 extremal=9
+[508s] cell 6 11 17 decided N=36 extremal=1
+[516s] cell 7 16 17 decided N=36 extremal=1
+[520s] cell 5 7 18 decided N=37 extremal=10
+[525s] cell 6 11 18 decided N=38 extremal=1
+[540s] cell 7 16 18 decided N=38 extremal=1
+[544s] cell 5 7 19 decided N=39 extremal=10
+[551s] cell 6 11 19 decided N=40 extremal=1
+[573s] cell 7 16 19 decided N=40 extremal=1
+[578s] cell 5 7 20 decided N=41 extremal=11
+[587s] cell 6 11 20 decided N=42 extremal=1
+[624s] cell 7 16 20 decided N=42 extremal=1
+[630s] cell 5 7 21 decided N=43 extremal=11
+[643s] cell 6 11 21 decided N=44 extremal=1
+[708s] cell 7 16 21 decided N=44 extremal=1
+[717s] cell 5 7 22 decided N=45 extremal=12
+[738s] cell 6 11 22 decided N=46 extremal=1
+[829s] cell 7 16 22 decided N=46 extremal=1
+[835s] cell 5 7 23 paused at n=41: budget used
+[836s] table written: 136 decided cells, 26 undecided
+[0s] start: PROCS=8 PASSES=8000000:600:20 LEVEL_SECONDS=3600 BUDGET_SECONDS=840
+[0s] pass with SIZE_LIMIT=8000000 CELL_SECONDS=600 m<=20
+[0s] cell 6 3 3 resumed with SIZE_LIMIT=8000000 CELL_SECONDS=600
+[15s] cell 6 3 3 undecided (level n=11 passed the size limit) with 1561997 graphs on 10 vertices
+[15s] cell 6 4 3 resumed with SIZE_LIMIT=8000000 CELL_SECONDS=600
+[25s] cell 6 4 3 undecided (level n=11 passed the size limit) with 614956 graphs on 10 vertices
+[25s] cell 6 5 3 resumed with SIZE_LIMIT=8000000 CELL_SECONDS=600
+[61s] cell 6 5 3 decided N=16 extremal=2
+[61s] cell 7 3 3 resumed with SIZE_LIMIT=8000000 CELL_SECONDS=600
+[79s] cell 7 3 3 undecided (level n=11 passed the size limit) with 2780278 graphs on 10 vertices
+[79s] cell 7 4 3 resumed with SIZE_LIMIT=8000000 CELL_SECONDS=600
+[90s] cell 7 4 3 undecided (level n=11 passed the size limit) with 2525533 graphs on 10 vertices
+[90s] cell 7 5 3 resumed with SIZE_LIMIT=8000000 CELL_SECONDS=600
+[102s] cell 7 5 3 undecided (level n=11 passed the size limit) with 2006768 graphs on 10 vertices
+[102s] cell 7 6 3 resumed with SIZE_LIMIT=8000000 CELL_SECONDS=600
+[111s] cell 7 6 3 undecided (level n=11 passed the size limit) with 1282945 graphs on 10 vertices
+[111s] cell 7 7 3 resumed with SIZE_LIMIT=8000000 CELL_SECONDS=600
+[147s] cell 7 7 3 undecided (level n=12 passed the size limit) with 7748705 graphs on 11 vertices
+[147s] cell 7 8 3 resumed with SIZE_LIMIT=8000000 CELL_SECONDS=600
+[253s] cell 7 8 3 decided N=16 extremal=2516
+[253s] cell 5 3 4 resumed with SIZE_LIMIT=8000000 CELL_SECONDS=600
+[263s] cell 5 3 4 undecided (level n=11 passed the size limit) with 830502 graphs on 10 vertices
+[263s] cell 5 4 4 resumed with SIZE_LIMIT=8000000 CELL_SECONDS=600
+[307s] cell 5 4 4 decided N=17 extremal=3
+[318s] cell 6 5 4 undecided (level n=11 passed the size limit) with 1871847 graphs on 10 vertices
+[318s] cell 6 6 4 resumed with SIZE_LIMIT=8000000 CELL_SECONDS=600
+[340s] cell 6 6 4 undecided (level n=12 passed the size limit) with 6958687 graphs on 11 vertices
+[340s] cell 6 7 4 resumed with SIZE_LIMIT=8000000 CELL_SECONDS=600
+[386s] cell 6 7 4 decided N=17 extremal=57
+[403s] cell 7 8 4 undecided (level n=11 passed the size limit) with 2517150 graphs on 10 vertices
+[403s] cell 7 9 4 resumed with SIZE_LIMIT=8000000 CELL_SECONDS=600
+[418s] cell 7 9 4 undecided (level n=11 passed the size limit) with 1043310 graphs on 10 vertices
+[418s] cell 7 10 4 resumed with SIZE_LIMIT=8000000 CELL_SECONDS=600
+[442s] cell 7 10 4 undecided (level n=12 passed the size limit) with 3272289 graphs on 11 vertices
+[464s] cell 5 4 5 undecided (level n=12 passed the size limit) with 2188036 graphs on 11 vertices
+[488s] cell 6 7 5 undecided (level n=12 passed the size limit) with 2429440 graphs on 11 vertices
+[488s] cell 6 8 5 resumed with SIZE_LIMIT=8000000 CELL_SECONDS=600
+[660s] cell 6 8 5 decided N=21 extremal=1
+[660s] cell 7 11 5 resumed with SIZE_LIMIT=8000000 CELL_SECONDS=600
+[678s] cell 7 11 5 undecided (level n=12 passed the size limit) with 2416685 graphs on 11 vertices
+[678s] cell 7 12 5 resumed with SIZE_LIMIT=8000000 CELL_SECONDS=600
+[717s] cell 7 12 5 undecided (level n=13 passed the size limit) with 1818471 graphs on 12 vertices
+[717s] cell 5 5 6 resumed with SIZE_LIMIT=8000000 CELL_SECONDS=600
+[751s] cell 5 5 6 undecided (level n=14 passed the size limit) with 3191500 graphs on 13 vertices
+[783s] cell 6 8 6 undecided (level n=13 passed the size limit) with 2403118 graphs on 12 vertices
+[783s] cell 7 13 6 resumed with SIZE_LIMIT=8000000 CELL_SECONDS=600
+[843s] cell 7 13 6 paused during n=15: budget used
+[843s] table written: 141 decided cells, 26 undecided
+[0s] start: PROCS=8 PASSES=30000000:800:4 LEVEL_SECONDS=3600 BUDGET_SECONDS=840
+[0s] pass with SIZE_LIMIT=30000000 CELL_SECONDS=800 m<=4
+[0s] cell 7 7 3 resumed with SIZE_LIMIT=30000000 CELL_SECONDS=800
+[82s] cell 7 7 3 undecided (level n=12 passed the size limit) with 7748705 graphs on 11 vertices
+[82s] cell 6 6 4 resumed with SIZE_LIMIT=30000000 CELL_SECONDS=800
+[155s] cell 6 6 4 undecided (level n=12 passed the size limit) with 6958687 graphs on 11 vertices
+[155s] cell 7 10 4 resumed with SIZE_LIMIT=30000000 CELL_SECONDS=800
+[1235s] check.py: 141 rows checked, 0 with failures
+[1235s] stopped because the time budget was used; rerun to continue
+[360s] cell 7 10 4 undecided (level n=13 passed the size limit) with 26899989 graphs on 12 vertices
+[361s] table written: 141 decided cells, 26 undecided
+[702s] check.py: 141 rows checked, 0 with failures

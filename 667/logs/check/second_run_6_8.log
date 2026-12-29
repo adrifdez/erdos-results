@@ -1,0 +1,8 @@
+[0s] start: PROCS=4 PASSES=30000000:3600 LEVEL_SECONDS=3600 BUDGET_SECONDS=9000
+[0s] pass with SIZE_LIMIT=30000000 CELL_SECONDS=3600 m<=5
+[0s] cell 6 8 2 decided N=9 extremal=1
+[1s] cell 6 8 3 decided N=13 extremal=1
+[4s] cell 6 8 4 decided N=17 extremal=1
+[224s] cell 6 8 5 decided N=21 extremal=1
+[224s] table written: 4 decided cells, 0 undecided
+[224s] check.py: 4 rows checked, 0 with failures

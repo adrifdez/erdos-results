@@ -1,0 +1,17 @@
+sa p=6 q=8 m=5 n=20 iters=937856 best_cost=35 final_cost=36 recomputed=36
+sa p=6 q=8 m=5 n=20 iters=936640 best_cost=46 final_cost=55 recomputed=55
+sa p=6 q=8 m=5 n=20 iters=936320 best_cost=48 final_cost=55 recomputed=55
+sa p=6 q=8 m=5 n=20 iters=924544 best_cost=38 final_cost=47 recomputed=47
+sa p=6 q=8 m=5 n=20 iters=925824 best_cost=38 final_cost=38 recomputed=38
+sa p=6 q=8 m=5 n=20 iters=926720 best_cost=46 final_cost=51 recomputed=51
+sa p=7 q=12 m=5 n=20 iters=295296 best_cost=59 final_cost=78 recomputed=78
+sa p=7 q=12 m=5 n=20 iters=299328 best_cost=52 final_cost=55 recomputed=55
+sa p=7 q=12 m=5 n=20 iters=300096 best_cost=55 final_cost=55 recomputed=55
+sa p=7 q=12 m=5 n=20 iters=300096 best_cost=55 final_cost=71 recomputed=71
+sa p=7 q=12 m=5 n=20 iters=299712 best_cost=57 final_cost=60 recomputed=60
+sa p=7 q=12 m=5 n=20 iters=300928 best_cost=50 final_cost=50 recomputed=50
+sa p=7 q=14 m=7 n=21 iters=222720 best_cost=42 final_cost=43 recomputed=43
+sa p=7 q=14 m=7 n=21 iters=222528 best_cost=39 final_cost=46 recomputed=46
+sa p=7 q=14 m=7 n=21 iters=222336 best_cost=42 final_cost=43 recomputed=43
+sa p=7 q=14 m=7 n=21 iters=223168 best_cost=43 final_cost=46 recomputed=46
+sa p=7 q=14 m=7 n=21 iters=222656 best_cost=43 final_cost=44 recomputed=44

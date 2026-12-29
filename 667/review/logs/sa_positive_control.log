@@ -1,0 +1,5 @@
+Positive control, 2026-12-29: ./sa2 5 5 3 9 5 seed for seeds 1,2,3 (cell p=5 q=5 m=3 has N=10, so 9 vertices admit solutions). Each run printed FOUND with recomputed cost 0. Graphs found (graph6), then the number of distinct isomorphism classes among them (nauty labelg):
+HzW}lv\
+H|Um}Xr
+H}phk}y
+3

@@ -1,0 +1,8 @@
+cell p=5 q=6 m=5 N=16 cnf: p cnf 157408 344484
+cadical rc=20 (s UNSATISFIABLE) secs=.676624031
+proof bytes 646988
+drat-trim rc=0: 
+  drat| c 316 of 36838 lemmas in core using 11916 resolution steps
+  drat| c 0 RAT lemmas in core; 97 redundant literals in core lemmas
+  drat| s VERIFIED
+  drat| c verification time: 0.683 seconds

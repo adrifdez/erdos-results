@@ -1,0 +1,2 @@
+cell p=7 q=13 m=5 N=16 cnf: p cnf 1830560 3806228
+cadical rc=124 () secs=600.069646384

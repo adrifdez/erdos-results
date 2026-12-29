@@ -1,0 +1,57 @@
+cell p=7 q=15 m=9
+level 1 classes 1
+extend: graphs_in=1 children_out=2
+level 2 classes 2
+extend: graphs_in=2 children_out=5
+level 3 classes 4
+extend: graphs_in=4 children_out=16
+level 4 classes 11
+extend: graphs_in=11 children_out=70
+level 5 classes 34
+extend: graphs_in=34 children_out=348
+level 6 classes 156
+extend: graphs_in=156 children_out=142
+level 7 classes 81
+extend: graphs_in=81 children_out=302
+level 8 classes 153
+extend: graphs_in=153 children_out=670
+level 9 classes 285
+extend: graphs_in=285 children_out=1443
+level 10 classes 585
+extend: graphs_in=585 children_out=3416
+level 11 classes 1199
+extend: graphs_in=1199 children_out=7763
+level 12 classes 2571
+extend: graphs_in=2571 children_out=18434
+level 13 classes 5385
+extend: graphs_in=5385 children_out=42067
+level 14 classes 11250
+extend: graphs_in=11250 children_out=91270
+level 15 classes 21953
+extend: graphs_in=21953 children_out=170174
+level 16 classes 38698
+extend: graphs_in=38698 children_out=253695
+level 17 classes 55781
+extend: graphs_in=55781 children_out=242622
+level 18 classes 55950
+extend: graphs_in=55950 children_out=82420
+level 19 classes 22879
+extend: graphs_in=22879 children_out=13107
+level 20 classes 3307
+extend: graphs_in=3307 children_out=1713
+level 21 classes 490
+extend: graphs_in=490 children_out=348
+level 22 classes 116
+extend: graphs_in=116 children_out=96
+level 23 classes 38
+extend: graphs_in=38 children_out=29
+level 24 classes 15
+extend: graphs_in=15 children_out=7
+level 25 classes 5
+extend: graphs_in=5 children_out=3
+level 26 classes 2
+extend: graphs_in=2 children_out=1
+level 27 classes 1
+extend: graphs_in=1 children_out=0
+level 28 classes 0
+RESULT p=7 q=15 m=9 N=28 count_at_N-1=1

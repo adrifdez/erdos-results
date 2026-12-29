@@ -1,0 +1,51 @@
+cell p=5 q=4 m=4
+level 1 classes 1
+extend: graphs_in=1 children_out=2
+extend: graphs_in=0 children_out=0
+level 2 classes 2
+extend: graphs_in=1 children_out=4
+extend: graphs_in=1 children_out=1
+level 3 classes 4
+extend: graphs_in=2 children_out=13
+extend: graphs_in=2 children_out=3
+level 4 classes 11
+extend: graphs_in=6 children_out=23
+extend: graphs_in=5 children_out=23
+level 5 classes 25
+extend: graphs_in=13 children_out=95
+extend: graphs_in=12 children_out=69
+level 6 classes 81
+extend: graphs_in=41 children_out=314
+extend: graphs_in=40 children_out=448
+level 7 classes 294
+extend: graphs_in=147 children_out=1515
+extend: graphs_in=147 children_out=2119
+level 8 classes 1417
+extend: graphs_in=709 children_out=9151
+extend: graphs_in=708 children_out=12591
+level 9 classes 8084
+extend: graphs_in=4042 children_out=77580
+extend: graphs_in=4042 children_out=57443
+level 10 classes 52359
+extend: graphs_in=26180 children_out=339687
+extend: graphs_in=26179 children_out=452790
+level 11 classes 302404
+extend: graphs_in=151202 children_out=1484319
+extend: graphs_in=151202 children_out=1681429
+level 12 classes 1102188
+extend: graphs_in=551094 children_out=2075137
+extend: graphs_in=551094 children_out=2164191
+level 13 classes 1435937
+extend: graphs_in=717969 children_out=443657
+extend: graphs_in=717968 children_out=439072
+level 14 classes 245902
+extend: graphs_in=122951 children_out=143
+extend: graphs_in=122951 children_out=235
+level 15 classes 125
+extend: graphs_in=63 children_out=2
+extend: graphs_in=62 children_out=1
+level 16 classes 3
+extend: graphs_in=2 children_out=0
+extend: graphs_in=1 children_out=0
+level 17 classes 0
+RESULT p=5 q=4 m=4 N=17 count_at_N-1=3

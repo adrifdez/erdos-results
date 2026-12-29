@@ -1,0 +1,21 @@
+{
+ "check_limit": 10800,
+ "cnf_bytes": 773079445,
+ "cnf_clauses": 36452100,
+ "cnf_sha256": "5cc143729e7f938764d2d7e1076816da00393a92cb45b4d8d9fb82839cab9469",
+ "cnf_vars": 17362700,
+ "encode_seconds": 45.151,
+ "encoding": "seqfalse",
+ "estimated_clauses": 36452100,
+ "estimated_literals": 94808800,
+ "limit": 10800,
+ "m": 6,
+ "n": 25,
+ "p": 6,
+ "q": 8,
+ "reason": "proof_too_large",
+ "solve_seconds": 4873.933,
+ "solver_returncode": -9,
+ "status": "UNKNOWN",
+ "symmetry": "all"
+}

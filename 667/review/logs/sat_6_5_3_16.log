@@ -1,0 +1,4 @@
+cell p=6 q=5 m=3 N=16 cnf: p cnf 600744 1058963
+cadical rc=20 (s UNSATISFIABLE) secs=395.496690071
+proof bytes 159131847
+drat-trim rc=143: 

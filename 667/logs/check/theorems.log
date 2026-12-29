@@ -1,0 +1,82 @@
+PASS 5 7 2 N=5 count=7 [Theorem 0]: N = p = 5, 7 graphs = all triangle-free graphs on 4 vertices (41 labelled)
+PASS 5 7 3 N=7 count=2 [Theorem 1]: N = 2m+1 = 7, complements of aP4 + bK2 with 2a+b = m, 2 graphs
+PASS 5 7 4 N=9 count=3 [Theorem 1]: N = 2m+1 = 9, complements of aP4 + bK2 with 2a+b = m, 3 graphs
+PASS 5 7 5 N=11 count=3 [Theorem 1]: N = 2m+1 = 11, complements of aP4 + bK2 with 2a+b = m, 3 graphs
+PASS 5 7 6 N=13 count=4 [Theorem 1]: N = 2m+1 = 13, complements of aP4 + bK2 with 2a+b = m, 4 graphs
+PASS 5 7 7 N=15 count=4 [Theorem 1]: N = 2m+1 = 15, complements of aP4 + bK2 with 2a+b = m, 4 graphs
+PASS 5 7 8 N=17 count=5 [Theorem 1]: N = 2m+1 = 17, complements of aP4 + bK2 with 2a+b = m, 5 graphs
+PASS 5 7 9 N=19 count=5 [Theorem 1]: N = 2m+1 = 19, complements of aP4 + bK2 with 2a+b = m, 5 graphs
+PASS 5 7 10 N=21 count=6 [Theorem 1]: N = 2m+1 = 21, complements of aP4 + bK2 with 2a+b = m, 6 graphs
+PASS 5 7 11 N=23 count=6 [Theorem 1]: N = 2m+1 = 23, complements of aP4 + bK2 with 2a+b = m, 6 graphs
+PASS 5 7 12 N=25 count=7 [Theorem 1]: N = 2m+1 = 25, complements of aP4 + bK2 with 2a+b = m, 7 graphs
+PASS 5 7 13 N=27 count=7 [Theorem 1]: N = 2m+1 = 27, complements of aP4 + bK2 with 2a+b = m, 7 graphs
+PASS 5 7 14 N=29 count=8 [Theorem 1]: N = 2m+1 = 29, complements of aP4 + bK2 with 2a+b = m, 8 graphs
+PASS 5 7 15 N=31 count=8 [Theorem 1]: N = 2m+1 = 31, complements of aP4 + bK2 with 2a+b = m, 8 graphs
+PASS 5 7 16 N=33 count=9 [Theorem 1]: N = 2m+1 = 33, complements of aP4 + bK2 with 2a+b = m, 9 graphs
+PASS 5 7 17 N=35 count=9 [Theorem 1]: N = 2m+1 = 35, complements of aP4 + bK2 with 2a+b = m, 9 graphs
+PASS 5 7 18 N=37 count=10 [Theorem 1]: N = 2m+1 = 37, complements of aP4 + bK2 with 2a+b = m, 10 graphs
+PASS 5 7 19 N=39 count=10 [Theorem 1]: N = 2m+1 = 39, complements of aP4 + bK2 with 2a+b = m, 10 graphs
+PASS 5 7 20 N=41 count=11 [Theorem 1]: N = 2m+1 = 41, complements of aP4 + bK2 with 2a+b = m, 11 graphs
+PASS 5 7 21 N=43 count=11 [Theorem 1]: N = 2m+1 = 43, complements of aP4 + bK2 with 2a+b = m, 11 graphs
+PASS 5 7 22 N=45 count=12 [Theorem 1]: N = 2m+1 = 45, complements of aP4 + bK2 with 2a+b = m, 12 graphs
+PASS 5 7 23 N=47 count=12 [Theorem 1]: N = 2m+1 = 47, complements of aP4 + bK2 with 2a+b = m, 12 graphs
+PASS 5 7 24 N=49 count=13 [Theorem 1]: N = 2m+1 = 49, complements of aP4 + bK2 with 2a+b = m, 13 graphs
+PASS 5 7 25 N=51 count=13 [Theorem 1]: N = 2m+1 = 51, complements of aP4 + bK2 with 2a+b = m, 13 graphs
+PASS 5 7 26 N=53 count=14 [Theorem 1]: N = 2m+1 = 53, complements of aP4 + bK2 with 2a+b = m, 14 graphs
+PASS 5 7 27 N=55 count=14 [Theorem 1]: N = 2m+1 = 55, complements of aP4 + bK2 with 2a+b = m, 14 graphs
+PASS 6 10 2 N=6 count=14 [Theorem 0]: N = p = 6, 14 graphs = all triangle-free graphs on 5 vertices (388 labelled)
+PASS 6 11 2 N=6 count=14 [Theorem 0]: N = p = 6, 14 graphs = all triangle-free graphs on 5 vertices (388 labelled)
+PASS 6 11 3 N=8 count=1 [Theorem 1]: N = 2m+2 = 8, complement of K3 + 2K2, 1 graph
+PASS 6 11 4 N=10 count=1 [Theorem 1]: N = 2m+2 = 10, complement of K3 + 3K2, 1 graph
+PASS 6 11 5 N=12 count=1 [Theorem 1]: N = 2m+2 = 12, complement of K3 + 4K2, 1 graph
+PASS 6 11 6 N=14 count=1 [Theorem 1]: N = 2m+2 = 14, complement of K3 + 5K2, 1 graph
+PASS 6 11 7 N=16 count=1 [Theorem 1]: N = 2m+2 = 16, complement of K3 + 6K2, 1 graph
+PASS 6 11 8 N=18 count=1 [Theorem 1]: N = 2m+2 = 18, complement of K3 + 7K2, 1 graph
+PASS 6 11 9 N=20 count=1 [Theorem 1]: N = 2m+2 = 20, complement of K3 + 8K2, 1 graph
+PASS 6 11 10 N=22 count=1 [Theorem 1]: N = 2m+2 = 22, complement of K3 + 9K2, 1 graph
+PASS 6 11 11 N=24 count=1 [Theorem 1]: N = 2m+2 = 24, complement of K3 + 10K2, 1 graph
+PASS 6 11 12 N=26 count=1 [Theorem 1]: N = 2m+2 = 26, complement of K3 + 11K2, 1 graph
+PASS 6 11 13 N=28 count=1 [Theorem 1]: N = 2m+2 = 28, complement of K3 + 12K2, 1 graph
+PASS 6 11 14 N=30 count=1 [Theorem 1]: N = 2m+2 = 30, complement of K3 + 13K2, 1 graph
+PASS 6 11 15 N=32 count=1 [Theorem 1]: N = 2m+2 = 32, complement of K3 + 14K2, 1 graph
+PASS 6 11 16 N=34 count=1 [Theorem 1]: N = 2m+2 = 34, complement of K3 + 15K2, 1 graph
+PASS 6 11 17 N=36 count=1 [Theorem 1]: N = 2m+2 = 36, complement of K3 + 16K2, 1 graph
+PASS 6 11 18 N=38 count=1 [Theorem 1]: N = 2m+2 = 38, complement of K3 + 17K2, 1 graph
+PASS 6 11 19 N=40 count=1 [Theorem 1]: N = 2m+2 = 40, complement of K3 + 18K2, 1 graph
+PASS 6 11 20 N=42 count=1 [Theorem 1]: N = 2m+2 = 42, complement of K3 + 19K2, 1 graph
+PASS 6 11 21 N=44 count=1 [Theorem 1]: N = 2m+2 = 44, complement of K3 + 20K2, 1 graph
+PASS 6 11 22 N=46 count=1 [Theorem 1]: N = 2m+2 = 46, complement of K3 + 21K2, 1 graph
+PASS 6 11 23 N=48 count=1 [Theorem 1]: N = 2m+2 = 48, complement of K3 + 22K2, 1 graph
+PASS 6 11 24 N=50 count=1 [Theorem 1]: N = 2m+2 = 50, complement of K3 + 23K2, 1 graph
+PASS 6 11 25 N=52 count=1 [Theorem 1]: N = 2m+2 = 52, complement of K3 + 24K2, 1 graph
+PASS 6 11 26 N=54 count=1 [Theorem 1]: N = 2m+2 = 54, complement of K3 + 25K2, 1 graph
+PASS 6 11 27 N=56 count=1 [Theorem 1]: N = 2m+2 = 56, complement of K3 + 26K2, 1 graph
+PASS 7 13 2 N=7 count=38 [Theorem 0]: N = p = 7, 38 graphs = all triangle-free graphs on 6 vertices (5789 labelled)
+PASS 7 14 2 N=7 count=38 [Theorem 0]: N = p = 7, 38 graphs = all triangle-free graphs on 6 vertices (5789 labelled)
+PASS 7 15 2 N=7 count=38 [Theorem 0]: N = p = 7, 38 graphs = all triangle-free graphs on 6 vertices (5789 labelled)
+PASS 7 16 2 N=7 count=38 [Theorem 0]: N = p = 7, 38 graphs = all triangle-free graphs on 6 vertices (5789 labelled)
+PASS 7 16 3 N=8 count=1 [Theorem 1]: N = 2m+2 = 8, complement of K3 + 2K2, 1 graph
+PASS 7 16 4 N=10 count=1 [Theorem 1]: N = 2m+2 = 10, complement of K3 + 3K2, 1 graph
+PASS 7 16 5 N=12 count=1 [Theorem 1]: N = 2m+2 = 12, complement of K3 + 4K2, 1 graph
+PASS 7 16 6 N=14 count=1 [Theorem 1]: N = 2m+2 = 14, complement of K3 + 5K2, 1 graph
+PASS 7 16 7 N=16 count=1 [Theorem 1]: N = 2m+2 = 16, complement of K3 + 6K2, 1 graph
+PASS 7 16 8 N=18 count=1 [Theorem 1]: N = 2m+2 = 18, complement of K3 + 7K2, 1 graph
+PASS 7 16 9 N=20 count=1 [Theorem 1]: N = 2m+2 = 20, complement of K3 + 8K2, 1 graph
+PASS 7 16 10 N=22 count=1 [Theorem 1]: N = 2m+2 = 22, complement of K3 + 9K2, 1 graph
+PASS 7 16 11 N=24 count=1 [Theorem 1]: N = 2m+2 = 24, complement of K3 + 10K2, 1 graph
+PASS 7 16 12 N=26 count=1 [Theorem 1]: N = 2m+2 = 26, complement of K3 + 11K2, 1 graph
+PASS 7 16 13 N=28 count=1 [Theorem 1]: N = 2m+2 = 28, complement of K3 + 12K2, 1 graph
+PASS 7 16 14 N=30 count=1 [Theorem 1]: N = 2m+2 = 30, complement of K3 + 13K2, 1 graph
+PASS 7 16 15 N=32 count=1 [Theorem 1]: N = 2m+2 = 32, complement of K3 + 14K2, 1 graph
+PASS 7 16 16 N=34 count=1 [Theorem 1]: N = 2m+2 = 34, complement of K3 + 15K2, 1 graph
+PASS 7 16 17 N=36 count=1 [Theorem 1]: N = 2m+2 = 36, complement of K3 + 16K2, 1 graph
+PASS 7 16 18 N=38 count=1 [Theorem 1]: N = 2m+2 = 38, complement of K3 + 17K2, 1 graph
+PASS 7 16 19 N=40 count=1 [Theorem 1]: N = 2m+2 = 40, complement of K3 + 18K2, 1 graph
+PASS 7 16 20 N=42 count=1 [Theorem 1]: N = 2m+2 = 42, complement of K3 + 19K2, 1 graph
+PASS 7 16 21 N=44 count=1 [Theorem 1]: N = 2m+2 = 44, complement of K3 + 20K2, 1 graph
+PASS 7 16 22 N=46 count=1 [Theorem 1]: N = 2m+2 = 46, complement of K3 + 21K2, 1 graph
+PASS 7 16 23 N=48 count=1 [Theorem 1]: N = 2m+2 = 48, complement of K3 + 22K2, 1 graph
+PASS 7 16 24 N=50 count=1 [Theorem 1]: N = 2m+2 = 50, complement of K3 + 23K2, 1 graph
+PASS 7 16 25 N=52 count=1 [Theorem 1]: N = 2m+2 = 52, complement of K3 + 24K2, 1 graph
+PASS 7 16 26 N=54 count=1 [Theorem 1]: N = 2m+2 = 54, complement of K3 + 25K2, 1 graph
+RESULT 81/81 cells agree with Theorems 0 and 1, values, counts and extremal graphs

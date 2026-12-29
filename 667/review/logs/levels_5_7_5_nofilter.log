@@ -1,0 +1,33 @@
+cell p=5 q=7 m=5
+level 1 classes 1
+extend: graphs_in=0 children_out=0
+extend: graphs_in=1 children_out=2
+level 2 classes 2
+extend: graphs_in=1 children_out=4
+extend: graphs_in=1 children_out=4
+level 3 classes 4
+extend: graphs_in=2 children_out=16
+extend: graphs_in=2 children_out=16
+level 4 classes 11
+extend: graphs_in=5 children_out=32
+extend: graphs_in=6 children_out=7
+level 5 classes 8
+extend: graphs_in=4 children_out=12
+extend: graphs_in=4 children_out=58
+level 6 classes 11
+extend: graphs_in=6 children_out=43
+extend: graphs_in=5 children_out=42
+level 7 classes 11
+extend: graphs_in=6 children_out=22
+extend: graphs_in=5 children_out=55
+level 8 classes 10
+extend: graphs_in=5 children_out=20
+extend: graphs_in=5 children_out=31
+level 9 classes 5
+extend: graphs_in=2 children_out=11
+extend: graphs_in=3 children_out=8
+level 10 classes 3
+extend: graphs_in=1 children_out=0
+extend: graphs_in=2 children_out=0
+level 11 classes 0
+RESULT p=5 q=7 m=5 N=11 count_at_N-1=3

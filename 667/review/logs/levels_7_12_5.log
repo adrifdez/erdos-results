@@ -1,0 +1,22 @@
+cell p=7 q=12 m=5
+level 1 classes 1
+extend: graphs_in=1 children_out=2
+level 2 classes 2
+extend: graphs_in=2 children_out=5
+level 3 classes 4
+extend: graphs_in=4 children_out=16
+level 4 classes 11
+extend: graphs_in=11 children_out=70
+level 5 classes 34
+extend: graphs_in=34 children_out=347
+level 6 classes 155
+extend: graphs_in=155 children_out=738
+level 7 classes 367
+extend: graphs_in=367 children_out=3574
+level 8 classes 1514
+extend: graphs_in=1514 children_out=18789
+level 9 classes 7400
+extend: graphs_in=7400 children_out=116074
+level 10 classes 44233
+extend: graphs_in=44233 children_out=795603
+level 11 classes 291054

@@ -1,0 +1,20 @@
+Run of 2026-12-29 ~05:03 CET in a scratch folder (deleted). For each cell: header of the CNF at N, cadical answer at N, drat-trim verification time (its "s VERIFIED" line starts with a carriage return and was not captured by this grep), cadical answer for the same encoding at N-1. Cells in order: 5 5 3 10, 6 5 2 11, 7 8 2 11, 7 3 2 17. For 7 3 2 17 cadical gave no answer at N within its 300 s limit; at N-1 it answered SAT.
+p cnf 11397 23943
+s UNSATISFIABLE
+
+c verification time: 0.357 seconds
+s SATISFIABLE
+p cnf 34713 61182
+s UNSATISFIABLE
+
+c verification time: 0.320 seconds
+s SATISFIABLE
+p cnf 55503 102168
+s UNSATISFIABLE
+
+c verification time: 1.021 seconds
+s SATISFIABLE
+p cnf 150 4084817
+s SATISFIABLE
+
+[exited with code 0]

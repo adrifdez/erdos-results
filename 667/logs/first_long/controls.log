@@ -1,0 +1,112 @@
+PASS validation R(5,3)=14: n=13 SAT, n=14 UNSAT verified=True
+PASS validation R(K5-e,K3)=11: n=10 SAT, n=11 UNSAT verified=True
+PASS validation R(K6-e,K3)=17: n=16 SAT, n=17 UNSAT verified=True
+PASS validation N_{4,3}(1)=4: n=3 SAT, n=4 UNSAT verified=True
+PASS validation N_{4,3}(2)=7: n=6 SAT, n=7 UNSAT verified=True
+PASS validation N_{4,3}(3)=10: n=9 SAT, n=10 UNSAT verified=True
+PASS validation N_{4,3}(4)=13: n=12 SAT, n=13 UNSAT verified=True
+PASS intact witness p=4 q=3 m=1 accepted: ACCEPT n=3 complement=K3
+PASS flip (0, 1) creating K2 in p=4 q=3 m=1 witness rejected: REJECT clique K_2 on [0, 1]
+PASS intact witness p=4 q=3 m=2 accepted: ACCEPT n=6 complement=K3 + K3
+PASS flip (0, 1) creating K3 in p=4 q=3 m=2 witness rejected: REJECT clique K_3 on [0, 1, 5]
+PASS flip (0, 3) breaking density in p=4 q=3 m=2 witness rejected: REJECT sparse p-set [0, 1, 2, 3] with 2 < 3 edges
+PASS intact witness p=4 q=3 m=3 accepted: ACCEPT n=9 complement=K3 + K3 + K3
+PASS flip (0, 1) creating K4 in p=4 q=3 m=3 witness rejected: REJECT clique K_4 on [0, 1, 5, 8]
+PASS flip (0, 3) breaking density in p=4 q=3 m=3 witness rejected: REJECT sparse p-set [0, 1, 2, 3] with 2 < 3 edges
+PASS intact witness p=4 q=3 m=4 accepted: ACCEPT n=12 complement=K3 + K3 + K3 + K3
+PASS flip (0, 1) creating K5 in p=4 q=3 m=4 witness rejected: REJECT clique K_5 on [0, 1, 5, 8, 11]
+PASS flip (0, 3) breaking density in p=4 q=3 m=4 witness rejected: REJECT sparse p-set [0, 1, 2, 3] with 2 < 3 edges
+PASS intact witness p=5 q=1 m=2 accepted: ACCEPT n=13 complement=other
+PASS flip (0, 1) creating K3 in p=5 q=1 m=2 witness rejected: REJECT clique K_3 on [0, 1, 12]
+PASS flip (3, 4) breaking density in p=5 q=1 m=2 witness rejected: REJECT sparse p-set [0, 1, 2, 3, 4] with 0 < 1 edges
+PASS intact witness p=5 q=2 m=2 accepted: ACCEPT n=10 complement=other
+PASS flip (0, 1) creating K3 in p=5 q=2 m=2 witness rejected: REJECT clique K_3 on [0, 1, 9]
+PASS flip (2, 4) breaking density in p=5 q=2 m=2 witness rejected: REJECT sparse p-set [0, 1, 2, 3, 4] with 1 < 2 edges
+PASS intact witness p=6 q=2 m=2 accepted: ACCEPT n=16 complement=other
+PASS flip (0, 1) creating K3 in p=6 q=2 m=2 witness rejected: REJECT clique K_3 on [0, 1, 15]
+PASS flip (3, 5) breaking density in p=6 q=2 m=2 witness rejected: REJECT sparse p-set [0, 1, 2, 3, 4, 5] with 1 < 2 edges
+PASS intact witness p=5 q=6 m=7 accepted: ACCEPT n=21 complement=K3 + K3 + K3 + K3 + K3 + K3 + K3
+PASS flip (0, 1) creating K8 in p=5 q=6 m=7 witness rejected: REJECT clique K_8 on [0, 1, 5, 8, 11, 14, 17, 20]
+PASS flip (0, 3) breaking density in p=5 q=6 m=7 witness rejected: REJECT sparse p-set [0, 1, 2, 3, 4] with 5 < 6 edges
+PASS intact witness p=5 q=7 m=10 accepted: ACCEPT n=20 complement=K2 + K2 + K2 + K2 + K2 + K2 + K2 + K2 + K2 + K2
+PASS flip (0, 1) creating K11 in p=5 q=7 m=10 witness rejected: REJECT clique K_11 on [0, 1, 3, 5, 7, 9, 11, 13, 15, 17, 19]
+PASS intact witness p=5 q=7 m=11 accepted: ACCEPT n=22 complement=K2 + K2 + K2 + K2 + K2 + K2 + K2 + K2 + K2 + K2 + K2
+PASS flip (0, 1) creating K12 in p=5 q=7 m=11 witness rejected: REJECT clique K_12 on [0, 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21]
+PASS intact witness p=6 q=8 m=5 accepted: ACCEPT n=20 complement=K4 + K4 + K4 + K4 + K4
+PASS flip (0, 1) creating K6 in p=6 q=8 m=5 witness rejected: REJECT clique K_6 on [0, 1, 7, 11, 15, 19]
+PASS flip (0, 4) breaking density in p=6 q=8 m=5 witness rejected: REJECT sparse p-set [0, 1, 2, 3, 4, 5] with 7 < 8 edges
+PASS intact witness p=6 q=10 m=8 accepted: ACCEPT n=20 complement=other
+PASS flip (0, 1) creating K9 in p=6 q=10 m=8 witness rejected: REJECT clique K_9 on [0, 1, 4, 6, 9, 11, 14, 16, 19]
+PASS flip (0, 4) breaking density in p=6 q=10 m=8 witness rejected: REJECT sparse p-set [0, 1, 2, 3, 4, 5] with 9 < 10 edges
+PASS intact witness p=6 q=11 m=10 accepted: ACCEPT n=21 complement=K3 + K2 + K2 + K2 + K2 + K2 + K2 + K2 + K2 + K2
+PASS flip (0, 1) creating K11 in p=6 q=11 m=10 witness rejected: REJECT clique K_11 on [0, 1, 3, 5, 7, 9, 11, 13, 15, 18, 20]
+PASS flip (0, 2) breaking density in p=6 q=11 m=10 witness rejected: REJECT sparse p-set [0, 1, 2, 16, 17, 18] with 10 < 11 edges
+PASS intact witness p=7 q=14 m=6 accepted: ACCEPT n=18 complement=other
+PASS flip (0, 1) creating K7 in p=7 q=14 m=6 witness rejected: REJECT clique K_7 on [0, 1, 5, 8, 11, 14, 17]
+PASS flip (0, 3) breaking density in p=7 q=14 m=6 witness rejected: REJECT sparse p-set [0, 1, 2, 3, 4, 5, 6] with 13 < 14 edges
+PASS intact witness p=7 q=15 m=6 accepted: ACCEPT n=18 complement=K3 + K3 + K3 + K3 + K3 + K3
+PASS flip (0, 1) creating K7 in p=7 q=15 m=6 witness rejected: REJECT clique K_7 on [0, 1, 5, 8, 11, 14, 17]
+PASS flip (0, 3) breaking density in p=7 q=15 m=6 witness rejected: REJECT sparse p-set [0, 1, 2, 3, 4, 5, 6] with 14 < 15 edges
+PASS intact witness p=7 q=16 m=9 accepted: ACCEPT n=19 complement=K3 + K2 + K2 + K2 + K2 + K2 + K2 + K2 + K2
+PASS flip (0, 1) creating K10 in p=7 q=16 m=9 witness rejected: REJECT clique K_10 on [0, 1, 3, 5, 8, 10, 12, 14, 16, 18]
+PASS flip (0, 2) breaking density in p=7 q=16 m=9 witness rejected: REJECT sparse p-set [0, 1, 2, 3, 6, 7, 8] with 15 < 16 edges
+PASS clique flips tested on at least 3 witnesses: 16 tested
+PASS density flips tested on at least 3 witnesses: 13 tested
+PASS R(5,3) n=14 solved UNSAT with binary and text proofs
+PASS full binary proof verified
+PASS full text proof verified
+PASS formula alone has no unit-propagation conflict
+PASS binary proof cut to 2709 of 5418 bytes rejected for lack of a conflict: cut lemmas give no propagation conflict: True
+PASS text proof cut to 184 of 369 lines rejected for lack of a conflict: cut lemmas give no propagation conflict: True
+PASS empty proof rejected for lack of a conflict: cut lemmas give no propagation conflict: True
+PASS n=14 proof rejected against the satisfiable n=13 CNF
+PASS p=4 q=3 m=2 n=6 with symmetry breaking has exactly one model, K33 on {0,1,2}|{3,4,5}: models=1
+PASS p=4 q=3 m=2 n=6 without symmetry breaking has exactly 10 labeled models: models=10
+PASS unit x01 (violated by the unique model) with symmetry breaking is UNSAT, proof verified
+PASS unit x01 without symmetry breaking is SAT, model has edge 01 and passes the checker
+PASS R(5,3) n=13 witness with unit removing its edge (0, 9), no symmetry breaking: SAT and checker accepts
+PASS symmetry breaking keeps a member of every class p=4 q=3 m=2 n=6: classes=1 labeled=10 symmetric=1
+PASS models equal definition p=4 q=3 m=2 n=6 direct none: expected=10 got=10
+PASS models equal definition p=4 q=3 m=2 n=6 direct all: expected=1 got=1
+PASS models equal definition p=4 q=3 m=2 n=6 seqtrue none: expected=10 got=10
+PASS models equal definition p=4 q=3 m=2 n=6 seqtrue all: expected=1 got=1
+PASS models equal definition p=4 q=3 m=2 n=6 seqfalse none: expected=10 got=10
+PASS models equal definition p=4 q=3 m=2 n=6 seqfalse all: expected=1 got=1
+PASS symmetry breaking keeps a member of every class p=5 q=3 m=2 n=6: classes=16 labeled=2632 symmetric=31
+PASS models equal definition p=5 q=3 m=2 n=6 direct all: expected=31 got=31
+PASS models equal definition p=5 q=3 m=2 n=6 seqtrue all: expected=31 got=31
+PASS models equal definition p=5 q=3 m=2 n=6 seqfalse all: expected=31 got=31
+PASS symmetry breaking keeps a member of every class p=5 q=6 m=2 n=6: classes=1 labeled=10 symmetric=1
+PASS models equal definition p=5 q=6 m=2 n=6 direct none: expected=10 got=10
+PASS models equal definition p=5 q=6 m=2 n=6 direct all: expected=1 got=1
+PASS models equal definition p=5 q=6 m=2 n=6 seqtrue none: expected=10 got=10
+PASS models equal definition p=5 q=6 m=2 n=6 seqtrue all: expected=1 got=1
+PASS models equal definition p=5 q=6 m=2 n=6 seqfalse none: expected=10 got=10
+PASS models equal definition p=5 q=6 m=2 n=6 seqfalse all: expected=1 got=1
+PASS symmetry breaking keeps a member of every class p=5 q=7 m=3 n=6: classes=2 labeled=195 symmetric=3
+PASS models equal definition p=5 q=7 m=3 n=6 direct none: expected=195 got=195
+PASS models equal definition p=5 q=7 m=3 n=6 direct all: expected=3 got=3
+PASS models equal definition p=5 q=7 m=3 n=6 seqtrue none: expected=195 got=195
+PASS models equal definition p=5 q=7 m=3 n=6 seqtrue all: expected=3 got=3
+PASS models equal definition p=5 q=7 m=3 n=6 seqfalse none: expected=195 got=195
+PASS models equal definition p=5 q=7 m=3 n=6 seqfalse all: expected=3 got=3
+PASS symmetry breaking keeps a member of every class p=6 q=10 m=3 n=6: classes=10 labeled=1692 symmetric=19
+PASS models equal definition p=6 q=10 m=3 n=6 direct all: expected=19 got=19
+PASS models equal definition p=6 q=10 m=3 n=6 seqtrue all: expected=19 got=19
+PASS models equal definition p=6 q=10 m=3 n=6 seqfalse all: expected=19 got=19
+PASS symmetry breaking keeps a member of every class p=6 q=5 m=3 n=6: classes=102 labeled=25685 symmetric=201
+PASS models equal definition p=6 q=5 m=3 n=6 direct all: expected=201 got=201
+PASS models equal definition p=6 q=5 m=3 n=6 seqtrue all: expected=201 got=201
+PASS models equal definition p=6 q=5 m=3 n=6 seqfalse all: expected=201 got=201
+PASS symmetry breaking keeps a member of every class p=5 q=4 m=3 n=6: classes=54 labeled=13592 symmetric=114
+PASS models equal definition p=5 q=4 m=3 n=6 direct all: expected=114 got=114
+PASS models equal definition p=5 q=4 m=3 n=6 seqtrue all: expected=114 got=114
+PASS models equal definition p=5 q=4 m=3 n=6 seqfalse all: expected=114 got=114
+PASS fixed graphs agree with definition p=5 q=3 m=3 n=12: 36/36 agree, 18 satisfy the definition
+PASS fixed graphs agree with definition p=5 q=6 m=4 n=12: 36/36 agree, 9 satisfy the definition
+PASS fixed graphs agree with definition p=6 q=7 m=3 n=12: 24/24 agree, 6 satisfy the definition
+PASS fixed graphs agree with definition p=6 q=10 m=4 n=10: 24/24 agree, 6 satisfy the definition
+PASS fixed graphs agree with definition p=7 q=11 m=3 n=12: 24/24 agree, 10 satisfy the definition
+PASS fixed graphs agree with definition p=7 q=15 m=4 n=12: 24/24 agree, 2 satisfy the definition
+PASS fixed graphs agree with definition p=7 q=6 m=2 n=12: 24/24 agree, 2 satisfy the definition
+controls failed: 0

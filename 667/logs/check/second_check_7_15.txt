@@ -1,0 +1,10 @@
+7 15 2 N=7 graphs=38 pairwise non-isomorphic complement_of_cliques_and_C5=4 ok
+7 15 3 N=10 graphs=1 pairwise non-isomorphic complement_of_cliques_and_C5=1 ok
+7 15 4 N=13 graphs=1 pairwise non-isomorphic complement_of_cliques_and_C5=1 ok
+7 15 5 N=16 graphs=1 pairwise non-isomorphic complement_of_cliques_and_C5=1 ok
+7 15 6 N=19 graphs=1 pairwise non-isomorphic complement_of_cliques_and_C5=1 ok
+7 15 7 N=22 graphs=1 pairwise non-isomorphic complement_of_cliques_and_C5=1 ok
+7 15 8 N=25 graphs=1 pairwise non-isomorphic complement_of_cliques_and_C5=1 ok
+7 15 9 N=28 graphs=1 pairwise non-isomorphic complement_of_cliques_and_C5=1 ok
+7 15 10 N=31 graphs=1 pairwise non-isomorphic complement_of_cliques_and_C5=1 ok
+9 rows checked, 0 with failures

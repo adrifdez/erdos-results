@@ -1,0 +1,50 @@
+ok canonical forms equal nauty-labelg and are invariant under relabelling (6000 graphs)
+ok clique search k=2 agrees with brute force
+ok clique search k=3 agrees with brute force
+ok clique search k=4 agrees with brute force
+ok clique search k=5 agrees with brute force
+ok sparse-set listing k,theta=6 0 agrees with brute force
+ok sparse-set listing k,theta=6 3 agrees with brute force
+ok sparse-set listing k,theta=6 8 agrees with brute force
+ok sparse-set listing k,theta=4 1 agrees with brute force
+ok sparse-set listing k,theta=5 6 agrees with brute force
+ok all graphs n<=9 mode s: 1 2 4 11 34 156 1044 12346 274668
+ok triangle-free n<=11 mode s: 1 2 3 7 14 38 107 410 1897 12172 105071
+ok all graphs n<=9 mode a: 1 2 4 11 34 156 1044 12346 274668
+ok triangle-free n<=11 mode a: 1 2 3 7 14 38 107 410 1897 12172 105071
+ok all graphs n<=9 mode S: 1 2 4 11 34 156 1044 12346 274668
+ok triangle-free n<=11 mode S: 1 2 3 7 14 38 107 410 1897 12172 105071
+ok all graphs n<=9 mode A: 1 2 4 11 34 156 1044 12346 274668
+ok triangle-free n<=11 mode A: 1 2 3 7 14 38 107 410 1897 12172 105071
+ok K4-free n<=10 mode s (nauty-geng -k): 1 2 4 10 29 120 685 6431 103164 2894632
+ok K4-free n<=10 mode a (nauty-geng -k): 1 2 4 10 29 120 685 6431 103164 2894632
+ok R(3,4)=9 with (3,4)-graph counts, mode s: 1 2 3 6 9 15 9 3 0
+ok R(5,3)=14 with (3,5)-graph counts, mode s: 1 2 3 7 13 32 71 179 290 313 105 12 1 0
+ok R(K5-e,K3)=11 (first empty level), mode s: 11
+ok R(K6-e,K3)=17 (first empty level), mode s: 17
+ok N_{4,3}(2)=3m+1, mode s: 7
+ok N_{4,3}(3)=3m+1, mode s: 10
+ok N_{4,3}(4)=3m+1, mode s: 13
+ok R(3,4)=9 with (3,4)-graph counts, mode a: 1 2 3 6 9 15 9 3 0
+ok R(5,3)=14 with (3,5)-graph counts, mode a: 1 2 3 7 13 32 71 179 290 313 105 12 1 0
+ok R(K5-e,K3)=11 (first empty level), mode a: 11
+ok R(K6-e,K3)=17 (first empty level), mode a: 17
+ok N_{4,3}(2)=3m+1, mode a: 7
+ok N_{4,3}(3)=3m+1, mode a: 10
+ok N_{4,3}(4)=3m+1, mode a: 13
+ok brute force over all labelled graphs, n<=7: 270 of 270 (p,q,m,mode) combinations
+ok modes s and a give identical classes for p=5 q=3 m=3: 1 2 4 10 25 83 311 1445 6867 24785 35191 6336 20 0
+ok modes s and a give identical classes for p=5 q=4 m=4: 1 2 4 11 25 81 294 1417 8084 52359 302404 1102188 1435937 245902 125 3 0
+ok modes s and a give identical classes for p=5 q=5 m=4: 1 2 4 11 19 47 108 273 541 805 541 126 2 0
+ok modes s and a give identical classes for p=6 q=5 m=3: 1 2 4 10 29 102 446 2570 17669 119819 573570 1154016 280851 200 2 0
+ok modes s and a give identical classes for p=6 q=6 m=3: 1 2 4 10 29 87 299 1146 3962 9088 8230 1220 2 0
+ok modes s and a give identical classes for p=6 q=7 m=3: 1 2 4 10 29 67 162 335 403 196 26 6 0
+ok modes s and a give identical classes for p=7 q=9 m=3: 1 2 4 10 29 120 451 2115 9647 32719 52232 25793 2916 31 6 0
+ok modes s and a give identical classes for p=7 q=10 m=3: 1 2 4 10 29 120 335 1084 2637 2986 917 176 6 1 1 0
+ok modes s and a give identical classes for p=6 q=11 m=5: 1 2 4 11 34 17 20 16 11 4 1 0
+ok modes s and a give identical classes for p=7 q=16 m=5: 1 2 4 11 34 155 34 31 19 11 1 0
+ok canonical augmentation equals all-children dedup by sort -u for p=5 q=3 m=3: 1 2 4 10 25 83 311 1445 6867 24785 35191 6336 20 0
+ok canonical augmentation equals all-children dedup by sort -u for p=6 q=6 m=3: 1 2 4 10 29 87 299 1146 3962 9088 8230 1220 2 0
+ok canonical augmentation equals all-children dedup by sort -u for p=7 q=16 m=5: 1 2 4 11 34 155 34 31 19 11 1 0
+ok self-test passed on 3000 random graphs
+ALL TESTS PASSED

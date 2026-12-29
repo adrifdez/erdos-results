@@ -1,0 +1,11 @@
+p=6 t=5 q=10 library=63 kmax=8 extra=24
+m=1 best_union_order=3
+m=2 best_union_order=5
+m=3 best_union_order=8
+m=4 best_union_order=10
+m=5 best_union_order=13
+m=6 best_union_order=15
+m=7 best_union_order=18
+m=8 best_union_order=20
+m=9 best_union_order=23
+m=10 best_union_order=26

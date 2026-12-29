@@ -1,0 +1,14 @@
+{
+ "check_limit": 3600,
+ "encoding": "direct",
+ "estimated_clauses": 10593735,
+ "estimated_literals": 201096513,
+ "limit": 1200,
+ "m": 3,
+ "n": 19,
+ "p": 7,
+ "q": 3,
+ "reason": "too_large",
+ "status": "UNKNOWN",
+ "symmetry": "all"
+}

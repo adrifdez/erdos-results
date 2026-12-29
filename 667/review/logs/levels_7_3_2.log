@@ -1,0 +1,35 @@
+cell p=7 q=3 m=2
+level 1 classes 1
+extend: graphs_in=1 children_out=2
+level 2 classes 2
+extend: graphs_in=2 children_out=4
+level 3 classes 3
+extend: graphs_in=3 children_out=12
+level 4 classes 7
+extend: graphs_in=7 children_out=35
+level 5 classes 14
+extend: graphs_in=14 children_out=105
+level 6 classes 38
+extend: graphs_in=38 children_out=352
+level 7 classes 103
+extend: graphs_in=103 children_out=1085
+level 8 classes 368
+extend: graphs_in=368 children_out=4291
+level 9 classes 1418
+extend: graphs_in=1418 children_out=16654
+level 10 classes 6160
+extend: graphs_in=6160 children_out=61163
+level 11 classes 22165
+extend: graphs_in=22165 children_out=112549
+level 12 classes 39104
+extend: graphs_in=39104 children_out=39521
+level 13 classes 12127
+extend: graphs_in=12127 children_out=1543
+level 14 classes 385
+extend: graphs_in=385 children_out=4
+level 15 classes 3
+extend: graphs_in=3 children_out=1
+level 16 classes 1
+extend: graphs_in=1 children_out=0
+level 17 classes 0
+RESULT p=7 q=3 m=2 N=17 count_at_N-1=1

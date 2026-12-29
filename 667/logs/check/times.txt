@@ -1,0 +1,19 @@
+The "How to check" commands, run from a clean copy of this folder on 2026-12-29 (times UTC) on a shared server, with at most 4 processes at a time.
+
+start     time    command                                                                  output
+06:43:07   23 s   gcc -O2 -march=native -o wcheck review/src/wcheck.c                      wcheck.log: 160 PASS
+                  ./wcheck --brute < data/table.txt
+06:43:30    1 s   python3 theorems.py                                                      theorems.log: 81/81
+06:43:31  200 s   python3 recheck.py --all --max-seconds 60 --workers 4                    recheck_max60s.log: 66/66
+06:46:51  321 s   python3 recheck.py 5 5 5 6 9 5 6 10 6 7 15 5 --workers 4                 recheck_four.log: 4/4
+06:52:12  225 s   second/run.sh with PAIRS="6:8" MMAX=5 PROCS=4 PASSES=30000000:3600       second_run_6_8.log, second_check_6_8.txt
+06:55:57  136 s   second/run.sh with PAIRS="7:15" MMAX=10 PROCS=4 PASSES=30000000:3600     second_run_7_15.log, second_check_7_15.txt
+07:01      <1 s   python3 compare_second.py re/out68, then re/out715                       compare_6_8.log: 4/4, compare_7_15.log: 9/9
+06:58:13  102 s   (cd first && bash controls.sh)                                           controls_first.log: 86 PASS, 0 FAIL
+07:08      17 s   (cd first && CONTROLS_ONLY=flips bash controls.sh --table ../logs/first/table.txt)
+                                                                                           controls_first_flips_with_table.log: 55 PASS, 0 FAIL
+06:59:55  445 s   (cd second && JOBS=4 bash tests.sh)                                      tests_second.log: ALL TESTS PASSED
+
+Without --table, controls.sh looks for first/out/table.txt, which a clean copy does not have, and skips the 26 flip controls on the run's
+own witnesses; the flips run with --table supply them (48 flip and intact-witness controls, as in logs/first/controls.log), so the two
+parts together give the 112 controls of the original run.

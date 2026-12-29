@@ -1,0 +1,27 @@
+p=7 t=5 q=16 library=23 kmax=8 extra=24
+m=1 best_union_order=3
+m=2 best_union_order=6
+m=3 best_union_order=7
+m=4 best_union_order=9
+m=5 best_union_order=11
+m=6 best_union_order=13
+m=7 best_union_order=15
+m=8 best_union_order=17
+m=9 best_union_order=19
+m=10 best_union_order=21
+m=11 best_union_order=23
+m=12 best_union_order=25
+m=13 best_union_order=27
+m=14 best_union_order=29
+m=15 best_union_order=31
+m=16 best_union_order=33
+m=17 best_union_order=35
+m=18 best_union_order=37
+m=19 best_union_order=39
+m=20 best_union_order=41
+m=21 best_union_order=43
+m=22 best_union_order=45
+m=23 best_union_order=47
+m=24 best_union_order=49
+m=25 best_union_order=51
+m=26 best_union_order=53

@@ -1,0 +1,4 @@
+p=7 t=12 q=9 library=6468 kmax=8 extra=24
+m=1 best_union_order=5
+m=2 best_union_order=10
+m=3 best_union_order=15

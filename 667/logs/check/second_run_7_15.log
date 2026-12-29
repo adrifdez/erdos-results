@@ -1,0 +1,13 @@
+[0s] start: PROCS=4 PASSES=30000000:3600 LEVEL_SECONDS=3600 BUDGET_SECONDS=9000
+[0s] pass with SIZE_LIMIT=30000000 CELL_SECONDS=3600 m<=10
+[1s] cell 7 15 2 decided N=7 extremal=38
+[1s] cell 7 15 3 decided N=10 extremal=1
+[2s] cell 7 15 4 decided N=13 extremal=1
+[4s] cell 7 15 5 decided N=16 extremal=1
+[6s] cell 7 15 6 decided N=19 extremal=1
+[7s] cell 7 15 7 decided N=22 extremal=1
+[11s] cell 7 15 8 decided N=25 extremal=1
+[23s] cell 7 15 9 decided N=28 extremal=1
+[136s] cell 7 15 10 decided N=31 extremal=1
+[136s] table written: 9 decided cells, 0 undecided
+[136s] check.py: 9 rows checked, 0 with failures
