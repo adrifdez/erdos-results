@@ -1,0 +1,32 @@
+set00 n=8 style=0 search_conv=155 recount_conv=155 ck_equal=True canonical_equal(relabel+mirror, C++ vs canon.py)=True OK
+set01 n=9 style=1 search_conv=200 recount_conv=200 ck_equal=True canonical_equal(relabel, C++ vs canon.py)=True OK
+set02 n=10 style=2 search_conv=292 recount_conv=292 ck_equal=True canonical_equal(relabel+mirror, C++ vs canon.py)=True OK
+set03 n=11 style=0 search_conv=982 recount_conv=982 ck_equal=True canonical_equal(relabel+mirror, C++ vs canon.py)=True OK
+set04 n=12 style=1 search_conv=592 recount_conv=592 ck_equal=True canonical_equal(relabel, C++ vs canon.py)=True OK
+set05 n=13 style=2 search_conv=783 recount_conv=783 ck_equal=True canonical_equal(relabel+mirror, C++ vs canon.py)=True OK
+set06 n=14 style=0 search_conv=1480 recount_conv=1480 ck_equal=True canonical_equal(relabel+mirror, C++ vs canon.py)=True OK
+set07 n=15 style=1 search_conv=1835 recount_conv=1835 ck_equal=True canonical_equal(relabel+mirror, C++ vs canon.py)=True OK
+set08 n=8 style=2 search_conv=124 recount_conv=124 ck_equal=True canonical_equal(relabel+mirror, C++ vs canon.py)=True OK
+set09 n=9 style=0 search_conv=235 recount_conv=235 ck_equal=True canonical_equal(relabel, C++ vs canon.py)=True OK
+set10 n=10 style=1 search_conv=285 recount_conv=285 ck_equal=True canonical_equal(relabel, C++ vs canon.py)=True OK
+set11 n=11 style=2 search_conv=430 recount_conv=430 ck_equal=True canonical_equal(relabel+mirror, C++ vs canon.py)=True OK
+set12 n=12 style=0 search_conv=894 recount_conv=894 ck_equal=True canonical_equal(relabel, C++ vs canon.py)=True OK
+set13 n=13 style=1 search_conv=950 recount_conv=950 ck_equal=True canonical_equal(relabel+mirror, C++ vs canon.py)=True OK
+set14 n=14 style=2 search_conv=1157 recount_conv=1157 ck_equal=True canonical_equal(relabel+mirror, C++ vs canon.py)=True OK
+set15 n=15 style=0 search_conv=4077 recount_conv=4077 ck_equal=True canonical_equal(relabel+mirror, C++ vs canon.py)=True OK
+set16 n=8 style=1 search_conv=123 recount_conv=123 ck_equal=True canonical_equal(relabel+mirror, C++ vs canon.py)=True OK
+set17 n=9 style=2 search_conv=187 recount_conv=187 ck_equal=True canonical_equal(relabel+mirror, C++ vs canon.py)=True OK
+set18 n=10 style=0 search_conv=617 recount_conv=617 ck_equal=True canonical_equal(relabel, C++ vs canon.py)=True OK
+set19 n=11 style=1 search_conv=534 recount_conv=534 ck_equal=True canonical_equal(relabel, C++ vs canon.py)=True OK
+set20 n=12 style=2 search_conv=536 recount_conv=536 ck_equal=True canonical_equal(relabel, C++ vs canon.py)=True OK
+set21 n=13 style=0 search_conv=1149 recount_conv=1149 ck_equal=True canonical_equal(relabel, C++ vs canon.py)=True OK
+set22 n=14 style=1 search_conv=1265 recount_conv=1265 ck_equal=True canonical_equal(relabel, C++ vs canon.py)=True OK
+set23 n=15 style=2 search_conv=1461 recount_conv=1461 ck_equal=True canonical_equal(relabel+mirror, C++ vs canon.py)=True OK
+set24 n=8 style=0 search_conv=176 recount_conv=176 ck_equal=True canonical_equal(relabel, C++ vs canon.py)=True OK
+set25 n=9 style=1 search_conv=183 recount_conv=183 ck_equal=True canonical_equal(relabel+mirror, C++ vs canon.py)=True OK
+set26 n=10 style=2 search_conv=282 recount_conv=282 ck_equal=True canonical_equal(relabel, C++ vs canon.py)=True OK
+set27 n=11 style=0 search_conv=875 recount_conv=875 ck_equal=True canonical_equal(relabel, C++ vs canon.py)=True OK
+set28 n=12 style=1 search_conv=669 recount_conv=669 ck_equal=True canonical_equal(relabel, C++ vs canon.py)=True OK
+set29 n=13 style=2 search_conv=855 recount_conv=855 ck_equal=True canonical_equal(relabel, C++ vs canon.py)=True OK
+collinear set: search says [fatal: three collinear points], recount says [../results/controls/recount_sets/collinear.txt: rejected, three collinear points] -> OK
+30 random sets, 0 failures

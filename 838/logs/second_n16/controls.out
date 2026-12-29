@@ -1,0 +1,38 @@
+PASS  unrestricted counts n=4..9: got [2 3 16 135 3315 158830]
+PASS  scalar and bitmask checks give the same table (n=9, no threshold): got [5ccb8996326817830afe4057eec2fc0d  -]
+PASS  sector lemma holds at every leaf (n=9, no threshold): got [0 158830]
+PASS  N=10 T=244 leaves nothing: got [0]
+PASS  N=10 T=245 leaves something: 2 classes, conv histogram 245:2 
+PASS  N=11 T=349 leaves nothing: got [0]
+PASS  N=11 T=350 leaves something: 5 classes, conv histogram 350:5 
+PASS  N=12 T=486 survivors (conv histogram at size 12): got [486:6 ]
+PASS  scalar and bitmask checks give the same table (N=12, T=486): got [6b1cf2d9ee37fcb3fcd64aa4ecaa7b78  -]
+PASS  lookahead on/off give the same kept classes, extensions and passed counts (N=12, T=486): got [4eb71476c35b55ef13a020f8fd579e0c  -]
+PASS  lookahead on/off give the same kept classes, extensions and passed counts (N=13, T=662): got [301b1ca539ebebfbcd59fd52855623ce  -]
+PASS  sector lemma holds at every leaf (N=13, T=662): got [0]
+INFO  N=13 T=662 conv histogram at size 13: 661:1 662:10 
+PASS  N=14 T=886 conv histogram at size 14: got [884:1 885:3 886:13 ]
+--- controls that must fail (each must change some control above) ---
+PASS  broken weight changes N=10 T=245: [245:2 ] -> []
+PASS  broken weight changes N=11 T=350: [350:5 ] -> []
+PASS  broken weight changes N=12 T=486: [486:6 ] -> []
+PASS  broken threshold changes N=10 T=245: [245:2 ] -> []
+PASS  broken threshold changes N=11 T=350: [350:5 ] -> []
+PASS  broken threshold changes N=12 T=486: [486:6 ] -> []
+PASS  broken extension changes the unrestricted counts: [1 1 6 49 1178 55239] 
+same  broken extension leaves N=10 T=245 unchanged: [245:2 ]
+same  broken extension-first-pair leaves the unrestricted counts unchanged
+same  broken extension-first-pair leaves N=10 T=245 unchanged: [245:2 ]
+PASS  broken extension-last-pair changes the unrestricted counts: [2 3 15 133 3272 157527] 
+PASS  broken extension-last-pair changes N=10 T=245: [245:2 ] -> [245:1 ] 
+same  broken relations leaves the unrestricted counts unchanged
+same  broken relations leaves N=10 T=245 unchanged: [245:2 ]
+--- recount script against the search's own count ---
+collinear set: search says [fatal: three collinear points], recount says [../results/controls/recount_sets/collinear.txt: rejected, three collinear points] -> OK 30 random sets, 0 failures  (exit 0)
+--- canon.py on the program's lists ---
+../results/controls/all9/kept_8.txt: 3315 lines, checked 3315, canon.py fixes 3315, relabelled copies mapped back 3315 (1689 reflected), all distinct True -> OK
+../results/controls/all9/kept_9.txt: 158830 lines, checked 158830, canon.py fixes 158830, relabelled copies mapped back 158830 (79284 reflected), all distinct True -> OK
+../results/controls/n11_t350/kept_10.txt: 315 lines, checked 315, canon.py fixes 315, relabelled copies mapped back 315 (166 reflected), all distinct True -> OK
+../results/controls/n11_t350/kept_11.txt: 5 lines, checked 5, canon.py fixes 5, relabelled copies mapped back 5 (4 reflected), all distinct True -> OK
+../results/controls/n12_t486/kept_11.txt: 1897 lines, checked 1897, canon.py fixes 1897, relabelled copies mapped back 1897 (926 reflected), all distinct True -> OK
+../results/controls/n12_t486/kept_12.txt: 6 lines, checked 6, canon.py fixes 6, relabelled copies mapped back 6 (2 reflected), all distinct True -> OK

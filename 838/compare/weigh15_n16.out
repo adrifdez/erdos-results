@@ -1,0 +1,8 @@
+N=16 T=1500 X=803; classes read 550, conv recounted on every line
+conv 1167: 3 with W_15 <= X
+conv 1168: 23 with W_15 <= X
+conv 1169: 19 with W_15 > X
+conv 1170: 157 with W_15 > X
+conv 1171: 348 with W_15 > X
+largest W_15 among the light ones 802.9818, smallest among the others 803.2242
+light classes 26, kept classes in data/kept15_n16_T1500.txt 26, same set True

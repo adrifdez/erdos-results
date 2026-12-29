@@ -1,0 +1,11 @@
+N=16 T=1500 X=803 noprune=0
+m=3 kept=1
+m=4 kept=1 parents=1 extensions_reached=4 survivors=4 nodes=17 sec=0.0
+m=5 kept=1 parents=1 extensions_reached=12 survivors=12 nodes=59 sec=0.0
+m=6 kept=5 parents=1 extensions_reached=31 survivors=26 nodes=172 sec=0.0
+m=7 kept=31 parents=5 extensions_reached=385 survivors=258 nodes=2301 sec=0.0
+m=8 kept=262 parents=31 extensions_reached=4203 survivors=1803 nodes=32695 sec=0.0
+m=9 kept=3268 parents=262 extensions_reached=77995 survivors=21300 nodes=627626 sec=0.0
+m=10 kept=43185 parents=3268 extensions_reached=1855074 survivors=292115 nodes=16697698 sec=0.8
+m=11 kept=454029 parents=43185 extensions_reached=47663354 survivors=3286048 nodes=457342230 sec=21.0
+m=12 kept=2374151 parents=454029 extensions_reached=942388366 survivors=18174433 nodes=9673360612 sec=441.5

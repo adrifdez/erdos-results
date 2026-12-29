@@ -1,0 +1,18 @@
+control: witness
+REALIZED restarts=1
+control: sa1522
+REALIZED restarts=1
+n12 conv486 class 1
+NOT_REALIZED_HEURISTIC restarts=118 bestViolations=1
+n12 conv486 class 2
+NOT_REALIZED_HEURISTIC restarts=117 bestViolations=2
+n12 conv486 class 3
+NOT_REALIZED_HEURISTIC restarts=117 bestViolations=1
+n12 conv486 class 4
+NOT_REALIZED_HEURISTIC restarts=120 bestViolations=1
+n12 conv486 class 5
+NOT_REALIZED_HEURISTIC restarts=118 bestViolations=2
+n12 conv486 class 6
+NOT_REALIZED_HEURISTIC restarts=117 bestViolations=1
+n13 conv661 class 1
+NOT_REALIZED_HEURISTIC restarts=157 bestViolations=1

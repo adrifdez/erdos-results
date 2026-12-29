@@ -1,0 +1,24 @@
+search N=12 T=486 X=187 threads=6 break=none checks=scalar
+lookahead=on sector-lemma-check=off
+  m         kept            nodes     extensions         passed    seconds    rssMB
+  3            1                -              -              -          -        -
+  4            1               11              4              4        0.0        4
+  5            1               45             12             12        0.0        4
+  6            4              152             25             25        0.0        4
+  7           19             1548            156            156        0.0        4
+  8          131            14363            832            832        0.0        4
+  9          809           196945           5211           5211        0.0        4
+ 10         2776          2244902          18645          18645        0.1        6
+ 11         1897         12870485          13123          13123        0.6        7
+ 12            6         15344504             36             36        0.8        7
+histogram of conv at size 11 (1897 classes; each verified: axioms, canonical, conv recount)
+  conv 350 : 5
+  conv 351 : 55
+  conv 352 : 119
+  conv 353 : 412
+  conv 354 : 864
+  conv 355 : 442
+histogram of conv at size 12 (6 classes; each verified: axioms, canonical, conv recount)
+  conv 486 : 6
+result: 6 classes at size 12; total 2.4 s; peak RSS 7 MB
+exit 0

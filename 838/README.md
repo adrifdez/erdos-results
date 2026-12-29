@@ -1,12 +1,14 @@
-# Erdős problem 838: f(15) = 1167
+# Erdős problem 838: f(15) = 1167 and 1501 ≤ f(16) ≤ 1522
 
 ## Statement
 
-For a finite set P of points in the plane with no three on a line, let conv(P) be the number of subsets of P in convex position, counting the empty set, the singletons and the pairs, as in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/838.lean) (`numConvexSubsets`). Let f(n) be the minimum of conv(P) over all such sets of n points. Problem #838 (Erdős and Hammer) asks to estimate f(n), in particular whether log f(n) / (log n)² tends to a constant; Erdős showed that f(n) lies between n^(c₁ log n) and n^(c₂ log n). There is no prize, and the problem is open. This folder computes one finite value:
+For a finite set P of points in the plane with no three on a line, let conv(P) be the number of subsets of P in convex position, counting the empty set, the singletons and the pairs, as in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/838.lean) (`numConvexSubsets`). Let f(n) be the minimum of conv(P) over all such sets of n points. Problem #838 (Erdős and Hammer) asks to estimate f(n), in particular whether log f(n) / (log n)² tends to a constant; Erdős showed that f(n) lies between n^(c₁ log n) and n^(c₂ log n). There is no prize, and the problem is open. This folder computes one finite value and bounds the next one:
 
-    f(15) = 1167.
+    f(15) = 1167,    1501 ≤ f(16) ≤ 1522.
 
 Every subset of at most 3 points is in convex position, so a set of 15 points has at least 1 + 15 + 105 + 455 = 576 convex subsets; f(15) = 1167 says that the best 15-point sets have 591 convex subsets of 4 or more points. Counted as convex polygons (convex subsets of at least 3 points, the convention of Erdős Problem a Day), this is 1046.
+
+The sections from "What was known" to "How to check" are about f(15). The bounds for 16 points, obtained later with the same method and the same two programs, have their own section, "f(16): 1501 ≤ f(16) ≤ 1522", after them.
 
 ## What was known
 
@@ -145,7 +147,7 @@ The one step it checked by samples only is 13 → 14. Its full rerun of that ste
 - Program 1 follows the method of Txena's write-up, so it is not independent of that method; program 2 and the referee's search are.
 - The search is over abstract order types; its lower bound holds for them, which is stronger than for point sets.
 - We do not claim how many order types attain 1167, only that one does and that at most three abstract classes can.
-- Nothing is claimed for n ≥ 16.
+- This part claims nothing for n ≥ 16; 16 points are treated in the section "f(16)" below.
 
 ## Data
 
@@ -180,6 +182,180 @@ The full searches (times on a shared 8-core server):
     cd second && g++ -O3 -march=native -std=c++17 -pthread -o search search.cpp && ./search 15 1166 4 out1166   # 1 h 21 min on 4 threads
     cd second && TS= bash controls.sh     # program 2's controls (after compiling as above), about 11 min on 4 threads
 
+## f(16): 1501 ≤ f(16) ≤ 1522
+
+### Statement
+
+The quantity is the same f as above, now for 16 points. A set of 16 points has 1 + 16 + 120 + 560 = 697 subsets of at most 3 points, all in convex position. We show
+
+    1501 ≤ f(16) ≤ 1522   (1364 to 1385 convex polygons),
+
+so the best 16-point sets have between 804 and 825 convex subsets of 4 or more points. The exact value is not determined.
+
+### What was known
+
+We found no published value or bound for 16 points. The novelty searches made for f(15) on 29 December 2026 (06:18–07:49 and 13:35–13:44 UTC, sources listed above) also looked for 16 points: the cloned #838 repositories contain no finite value for 16 points (searched for "f(16)", "sixteen" and similar), and the web searches, one of them with "f(16)", found nothing for this quantity.
+
+A new search on 29 December 2026, 18:47–19:26 UTC, found no value or bound for 16 points under any convention (with or without the empty set, singletons and pairs) and no newer result for 15 points. It covered the erdosproblemaday.com pages for #838 and the list of recent submissions, GitHub repositories, arXiv listings, DataCite (Zenodo), the OEIS (data mirror), and the references named in earlier submissions and reviews. Results for a single size k are much weaker: the rectilinear crossing number of K₁₆ is 603 (OEIS A014540), so c₄ ≥ 603 for every 16-point set, and the least number of convex pentagons in 16 points is reported as 112 (Subercaseaux, Mackey, Heule and Martins, 2024). With the 697 sets of at most 3 points they give only conv ≥ 1412. The witness below has c₄ = 653 and c₅ = 161.
+
+Our value f(15) = 1167 gives a weak lower bound at once. Let P be a set of 16 points (or an abstract order type on 16 points) and c_k = c_k(P). A convex k-subset of P survives in exactly 16 − k of the 16 one-point deletions, and each deletion P − p has at least 1167 − 576 = 591 convex subsets of 4 or more points, so
+
+    Σ_{k≥4} (16 − k) c_k = Σ_p Σ_{k≥4} c_k(P − p) ≥ 16 · 591 = 9456.
+
+Since 16 − k ≤ 12 for k ≥ 4, Σ_{k≥4} c_k ≥ 9456 / 12 = 788 and conv(P) ≥ 697 + 788 = 1485. The search below raises this to 1501.
+
+### Result
+
+    1501 ≤ f(16) ≤ 1522.
+
+- **Upper bound.** The 16 integer points in `data/witness16_1522.txt` have no three on a line and exactly 1522 convex subsets: 1, 16, 120, 560, 660, 147, 18 of sizes 0 to 6, none larger (1385 polygons). The blind referee found this set (see "Referee (f(16))"); before that our own best was the set in `data/witness16_1530.txt`, with 1530.
+- **Lower bound.** No abstract order type on 16 points has 1500 or fewer convex subsets, so no set of 16 points in general position does. Both programs of the f(15) work show this at N = 16, T = 1500, and they agree on the number of kept classes and of passing extensions at every size.
+
+### The witnesses
+
+**1522**, found by the referee's simulated annealing (160 million exact evaluations, starting from the 1530 witness; it passed through 1527 first):
+
+    (-227562, -696867) (-858519, 1504346) (-546219, -1268545) (-1030283, 2574740) (2358424, 1131160) (906605, 1178062)
+    (-1098938, -2991269) (-953923, 2210378) (-3660, 848858) (-223509, -713095) (608369, 1302389) (599615, 1282974)
+    (-813752, 1495914) (-1364934, 3201289) (1188996, 1113806) (-635880, -1431236)
+
+All 560 orientation determinants are non-zero, the smallest in absolute value being 4,322,323. The counts 1, 16, 120, 560, 660, 147, 18 (total 1522) come out of `first/check_witness.py`, `second/recount.py` and `review/referee/witness_check.py`, all in exact integer arithmetic, and of the referee's own two checkers (`review_n16/witness_check.py`, `review_n16/indep_conv.py`). Its order type is not among the abstract types reached by the search below, as it must be, since the search only keeps types with conv ≤ 1500.
+
+**1530**, our own earlier witness:
+
+    (256731, 179367) (231816, 171143) (196089, 851504) (141597, 126475) (662745, 278648) (597000, 330483)
+    (226115, 634673) (180244, 927026) (224775, 534728) (219358, 736195) (934564, 147299) (379387, 410869)
+    (641316, 291264) (317674, 332752) (377620, 414066) (59049, 29434)
+
+All 560 orientation determinants are non-zero, the smallest in absolute value being 31,694,910. The counts 1, 16, 120, 560, 653, 161, 18, 1 (total 1530) come out of four separate recounts, all in exact integer arithmetic:
+
+- `first/check_witness.py`, by point in triangle and by the affine dependence of each 4-set (it stops if the two disagree);
+- `second/recount.py`, by the convex hull of each subset;
+- `review/referee/witness_check.py`, by hull and by triangles; it also reports the smallest determinant;
+- the widened program 2 in its `points` mode, through its own chirotope counter (`logs/second_n16/witness16.log`).
+
+We reran the three Python scripts on both witnesses for this write-up; their outputs are shown under "How to check (f(16))".
+
+The 1530 witness was found by simulated annealing on integer coordinates from 0 to 10⁶, with the annealer that the f(15) referee wrote (`review/referee/sa.cpp`, SHA-256 f3781d…). The run was started from the 15-point witness of 1167 plus one point, and the witness is the first configuration with 1530 that it recorded (`logs/witness16/sa_w6_first_record.txt`). Six earlier runs without recording, four from random starts and two from the 1167 witness plus a point, ended at 1530 four times and at 1534 and 1538 once each (`logs/witness16/probe/`). Four later runs with recording all ended at 1530 (`logs/witness16/`). None of our runs went below 1530; the referee's longer annealing then found 1527 and 1522 and nothing lower, which proves nothing about the true value.
+
+### Method
+
+The method is the one of the f(15) sections with N = 16: X = T − 697, and
+
+    W_m(M) = Σ_{k=4..8} C(16,k) / C(m,k) · c_k(M)    (terms with k > m omitted).
+
+The lemma and its proof do not depend on N. If a type P on 16 points has conv(P) ≤ T, it has a deletion chain P = M_16 ⊃ … ⊃ M_3 with W_m(M_m) ≤ X at every size; at the top, W_16(P) = Σ_{k=4..8} c_k(P) ≤ conv(P) − 697 ≤ X.
+
+At every size m < 16 both programs keep the classes with W_m ≤ X, with the sum truncated at k = 8. At m = 16, program 2 keeps the classes with conv ≤ T. Program 1 keeps those with W_16 ≤ X, which admits more, because it ignores the convex sets of 9 or more points. Nothing survives either test, so the difference does not matter here. We ran T = 1500 (X = 803). Since nothing is left at size 16, f(16) > 1500.
+
+### The two runs (N = 16, T = 1500)
+
+Program 1 prints, per size, `patterns` and `kept`. `patterns` is the number of classes after deduplication; `kept` is the number of labelled leaves that pass the threshold and the axiom check, before deduplication. Program 2 prints `kept` and `passed`. Its `kept` is the number of classes; `passed` is the number of leaves that pass the score test, before deduplication. So program 1's `patterns` matches program 2's `kept`, and program 1's `kept` matches program 2's `passed`. The other columns (nodes, leaves) count the steps of two different search trees and are not comparable. Program 1 starts from the single 3-point type and does not print it.
+
+| m | classes, program 1 | classes, program 2 | passing extensions, program 1 | passing extensions, program 2 |
+|---:|---:|---:|---:|---:|
+| 3 | (1) | 1 | – | – |
+| 4 | 1 | 1 | 4 | 4 |
+| 5 | 1 | 1 | 12 | 12 |
+| 6 | 5 | 5 | 26 | 26 |
+| 7 | 31 | 31 | 258 | 258 |
+| 8 | 262 | 262 | 1,803 | 1,803 |
+| 9 | 3,268 | 3,268 | 21,300 | 21,300 |
+| 10 | 43,185 | 43,185 | 292,115 | 292,115 |
+| 11 | 454,029 | 454,029 | 3,286,048 | 3,286,048 |
+| 12 | 2,374,151 | 2,374,151 | 18,174,433 | 18,174,433 |
+| 13 | 3,140,866 | 3,140,866 | 25,323,114 | 25,323,114 |
+| 14 | 253,789 | 253,789 | 2,131,588 | 2,131,588 |
+| 15 | 26 | 26 | 228 | 228 |
+| 16 | **0** | **0** | 0 | 0 |
+
+The two columns of classes and the two columns of passing extensions were compared line by line from `logs/first_n16/n16_t1500.log` and `logs/second_n16/n16_t1500.log`, and they are equal at every size.
+
+- **Program 1** (`first/chain_search.cpp`) ran from the same source as the f(15) runs (SHA-256 bc6aa9…, `logs/first_n16/provenance_n16_t1500.txt`). It was written for up to 16 points (16-point arrays, keys of 9 words of 64 bits), so it ran unchanged. On 2 threads it took 3,041 s of wall time, 6,062 CPU s and 4.9 GB, of which 1,009 s for size 13, 1,613 s for size 14 and 192 s for size 15. Leaf check: `invalid=0` at every size, and the identity check never fired. It was not given an output prefix, so it did not write its lists.
+- **Program 2, widened** (`second_n16/search.cpp`, SHA-256 0259cf…, `logs/second_n16/provenance.txt`). On 8 threads it took 1 h 39 min 23 s of wall time, 32,275 CPU s and 3.1 GB, of which 1,996 s for size 13, 3,316 s for size 14 and 332 s for size 15 (`logs/second_n16/n16_t1500.log`, `.time`). Before writing its size-15 list it re-verified every listed class from its string: the axioms, canonicity and a fresh count of conv. Its histogram at size 15 is conv 1167: 3 and 1168: 23.
+
+Smaller thresholds, run with program 1 from the same source as probes of the cost, behave as they must (`logs/first_n16/`):
+
+- T = 1450 leaves nothing at size 13 (6 s);
+- T = 1470 leaves nothing at size 14 (34 s);
+- T = 1490 leaves nothing at size 15 (389 s on 4 threads, 1,543 CPU s, 1.4 GB).
+
+A run at T = 1500 on 4 threads, stopped by its 900 s limit during size 14, gives the same counts as the full run for sizes 4 … 13, nodes and leaves included.
+
+**The 26 classes of size 15.** They are exactly the classes with conv ≤ 1168 in program 1's list of 15-point classes at T = 1171, from the f(15) work. A short script written for this folder (`compare/weigh15_n16.py`) checks this. It recounts conv on all 550 lines of `data/candidates15_T1171.txt` (all agree) and computes W_15 for N = 16 in exact fractions. W_15 ≤ 803 holds for exactly 26 classes: the 3 with conv 1167 and the 23 with conv 1168, the largest W_15 among them being 802.98. The other 524 have W_15 > 803 (smallest 803.22). These 26 are the same set of strings as program 2's `data/kept15_n16_T1500.txt` (`compare/weigh15_n16.out`). This does not show that no class outside that list has W_15 ≤ 803, since such a class can have conv up to 1178. It does check program 2's last kept level against the other program's list, with a third computation of the weights. Given wrong input, the script reports the error: with one line removed from the kept list it prints `same set False`, and with one conv value changed it stops with a recount mismatch.
+
+**The 14-point list.** `data/kept14_n16_T1500.txt.xz` holds program 2's 253,789 classes of size 14: canonical 0/1 strings of length 364, with χ(a, b, c) for a < b < c in lexicographic order and 1 for counterclockwise. They are decoded from the run's binary level file `kept_14.bin`. We decoded that file again with a separate script and got the same 253,789 lines in the same order. `data/kept15_n16_T1500.txt` is the run's list of the 26 classes of size 15. Program 1 did not save its lists at N = 16, so at this N the two programs are compared by counts at every size, and as sets only at size 15, through the check above. The 14-point list is published so that the last two steps, 14 → 15 → 16, can be checked without rerunning the whole search.
+
+### Widening program 2 to 16 points
+
+The program 2 of the f(15) work refused N = 16 with `fatal: N must be between 3 and 15` (`logs/second_n16/n16_t1490_original_program_refuses.time`). Its keys of 8 words of 64 bits hold 512 bits, fewer than the C(16,3) = 560 orientation bits of a 16-point type. `second_n16/search.cpp` is a copy with exactly four lines changed (`second_n16/widen16.diff`):
+
+- `MAXM` 16 → 17, the bound of its arrays, one more than the largest number of points;
+- `KW` 8 → 9, the number of 64-bit words in a key: 576 bits ≥ 560;
+- the input check of the search, 15 → 16 (`N must be between 3 and 16`);
+- the input check of the `points` mode, 15 → 16 (`need 3 to 16 points`).
+
+`diff second/search.cpp second_n16/search.cpp` shows these four lines and nothing else. We publish the whole widened file, not only the patch: it compiles as it is, and its SHA-256 can be compared with the provenance of the runs. The patch makes the change readable at a glance, and `patch` turns `second/search.cpp` into `second_n16/search.cpp` (we checked the hash).
+
+We also read the rest of the code to check that nothing else breaks at 16 points. The program's 32-bit masks index either points (at most 16 bits at N = 16) or the sectors of one old point (at most 2 · 14 = 28 of the 32 bits). Its integer scores stay far below 2^63. The proofs in `second/README.md` do not depend on N.
+
+Checks of the widened program, all in `logs/second_n16/`:
+
+- **Controls.** `second/controls.sh`, run with the widened binary (`controls.out`, `controls/`), gives 22 PASS and 0 FAIL. The 5 lines marked `same` are the deliberate breaks that also change nothing in the original program (section "Controls" above). The summary is identical to the original program's `logs/second/controls/summary.txt` except for output paths. Each of the 28 control searches gives the same per-size columns as the original's, nodes included.
+- **Regression at N = 15.** N = 15, T = 1156 with the widened program took 8 min 7 s on 6 threads and 0.57 GB. Its columns m, kept, nodes, extensions and passed equal the original program's table `data/second/n15_t1156/table.txt` at every size. Its 192-class list of size 14 is byte-identical to the original's `data/second/n15_t1156/kept_14.txt` (`reg15.cmp`: SAME; `reg15_table.txt`, `reg15_ref_cols.txt`, `reg15_new_cols.txt`).
+- **The witness.** In `points` mode the 1530 witness gives conv 1530, with the same c_k (`witness16.log`). The 1522 witness came later and was not run through it.
+
+### Referee (f(16))
+
+A separate instance was given only the claim 1501 ≤ f(16) ≤ 1530, the 1530 witness and program 2's lists of sizes 14 and 15 (`review_n16/claims.md`, `review_n16/claims/`), not our code or our logs, and asked to refute it. It found no refutation (`review_n16/REPORT.md`, its code and logs in `review_n16/`). It recounted the witness exactly by two methods; re-derived the deletion-chain lemma, including the truncation at k = 8 and the rule at size N; wrote its own one-point extension (Las Vergnas localizations, checked against brute force up to 7 points and against the known counts 1, 2, 3, 16, 135, 3315, 158830 of abstract order types on 3 to 9 points), canonical form and counter; checked for N = 8 and 9 and twelve thresholds that the pruned chain keeps exactly the types with conv ≤ T found by full enumeration; reproduced f(10) = 245 and f(11) = 350; checked that all 253,789 + 26 listed classes are valid acyclic chirotopes with W ≤ 803 and no duplicates; extended the 14-point list and got exactly the 26 listed classes; extended the 26 without pruning (766,865 extensions, 719,996 classes) and found none with conv below 1522; and ran its own full chain at N = 16, T = 1500 (about 74 minutes on 5 threads), which gave the same kept count at every size and the same sets at sizes 14 and 15. Its simulated annealing (160 million exact evaluations) found nothing with conv ≤ 1500, but found real sets with 1527 and then 1522: the 1522 set is the upper-bound witness above. It notes, as for f(15), abstract types below the published minima at 12, 13 and 14 points (486, 661, 884), which its heuristic could not realize; they do not affect the bounds. Its chain uses the same pruning lemma as ours, checked by hand and on the exhaustive small cases; nothing was formally verified.
+
+### Limits (f(16))
+
+- There is no proof certificate. The lower bound rests on the correctness of two exhaustive programs: program 2 has written proofs, and program 1 has only its internal checks. They agree in their counts at every size. At N = 16 their lists were compared as sets only at size 15, as above, because program 1 did not save its lists.
+- The search is over abstract order types (uniform acyclic rank-3 chirotopes). The lower bound 1501 therefore holds for all of them, non-realizable ones included, and so for point sets.
+- The gap 1501 … 1522 is open. Closing it with this method needs T = 1521. From T = 1490 to T = 1500 the size-13 level grew from 712,134 to 3,140,866 classes, about 16 % per unit of T. At that rate the size-13 level at T = 1521 would be about 20 times larger than at T = 1500, and the run correspondingly longer; this is an extrapolation, not a measurement. Even then, the abstract minimum may lie below the best realizable value, as it does at 12 and 14 points. In that case the search alone gives only a lower bound, and the remaining types need non-realizability certificates.
+- The widened program 2 was rerun on all of program 2's controls and on an N = 15 regression; it was not re-proved line by line.
+- Annealing found nothing below 1522, which says nothing about whether 1522 is optimal.
+
+### Data and logs (f(16))
+
+- `data/witness16_1522.txt` and `data/witness16_1530.txt`: the two witnesses, one `x y` per line.
+- `review_n16/`: the referee's brief, data, report, code and logs (paths to its working folder and its model version removed).
+- `data/kept15_n16_T1500.txt` (26 lines) and `data/kept14_n16_T1500.txt.xz` (253,789 lines, xz): program 2's classes of sizes 15 and 14 at N = 16, T = 1500, as bits only.
+- `logs/first_n16/`: program 1 at N = 16.
+  - `n16_t1500.log` and `.time` are the main run. The probes at T = 1450, 1470 and 1490 are there too, with the 4-thread T = 1500 run stopped at 900 s.
+  - The `run_*.sh` files are the scripts as run; `provenance_*.txt` hold the SHA-256 of the sources.
+  - `run_n16_t1500.sh` also started the original program 2 at N = 16, T = 1490, which refused N = 16 at once (`logs/second_n16/n16_t1490_original_program_refuses.time`).
+- `logs/second_n16/`: the widened program 2.
+  - `run.sh` is the script as run. It ran in a folder with the widened source and program 2's Python tools in `src/`, and the original program's T = 1156 table and 14-point list in `ref/`; outputs went to `results/`.
+  - `provenance.txt` lists the widened source's SHA-256 twice. The line meant for the original source is missing because that path did not exist in the run folder. The original is `second/search.cpp`, SHA-256 3e8d3c….
+  - Also there: `controls.out`, `controls/` (control logs and summary), `witness16.log`, `reg15.*` and `reg15_table.txt` (the N = 15 regression), and `n16_t1500.log`, `.time` and `n16_t1500_table.txt` (the main run).
+- `logs/witness16/`: the annealing runs that produced the witness (`run.sh`, `provenance.txt`, `sa_*.out`, `sa_*.err`, the first record of run `w6`) and, in `probe/`, the six earlier runs.
+- `second_n16/`:
+  - `search.cpp`, the widened program 2, and `widen16.diff`, the four changed lines.
+  - `run.sh`, the steps of `logs/second_n16/run.sh` with paths changed to this folder: compile, controls, witness, N = 15 regression, then N = 16 with T = 1500. Outputs go to `second_n16/out/`. This copy has not been run in this layout; we only checked its syntax.
+- `compare/weigh15_n16.py` and `compare/weigh15_n16.out`: the size-15 check above.
+
+### How to check (f(16))
+
+Python 3 only (seconds), with the outputs we got:
+
+    python3 first/check_witness.py data/witness16_1522.txt        # n=16 counts=[1, 16, 120, 560, 660, 147, 18, 0] total=1522 polygons=1385 (0.4 s)
+    python3 second/recount.py data/witness16_1522.txt             # conv 1522 ck 1 16 120 560 660 147 18 0 … (0.5 s)
+    python3 review/referee/witness_check.py data/witness16_1522.txt   # collinear_triples 0 min_abs_det 4322323, total 1522 by hull and by triangles (1.3 s)
+    python3 first/check_witness.py data/witness16_1530.txt        # n=16 counts=[1, 16, 120, 560, 653, 161, 18, 1, 0] total=1530 polygons=1393 (0.7 s)
+    python3 second/recount.py data/witness16_1530.txt             # conv 1530 ck 1 16 120 560 653 161 18 1 0 … (0.5 s)
+    python3 review/referee/witness_check.py data/witness16_1530.txt   # collinear_triples 0 min_abs_det 31694910, total 1530 by hull and by triangles (1.4 s)
+    python3 compare/weigh15_n16.py data/candidates15_T1171.txt data/kept15_n16_T1500.txt   # light classes 26 … same set True (3 s)
+    diff second/search.cpp second_n16/search.cpp                  # the four widened lines
+    diff <(sed -n 's/^size=\([0-9]*\) patterns=\([0-9]*\) .* kept=\([0-9]*\) .*/\1 \2 \3/p' logs/first_n16/n16_t1500.log) \
+         <(awk '$1 ~ /^[0-9]+$/ && $1 >= 4 && $2 ~ /^[0-9]+$/ {print $1, $2, $5}' logs/second_n16/n16_t1500.log) && echo equal   # the table above
+
+The full searches (times on a shared 8-core server):
+
+    cd first && g++ -O3 -march=native -std=c++17 -pthread -o chain_search chain_search.cpp && ./chain_search 16 1500 2   # 51 min on 2 threads, 4.9 GB
+    bash second_n16/run.sh                                        # widened program 2: controls, witness, N = 15 regression, then N = 16, T = 1500 (1 h 39 min on 8 threads, 3.1 GB)
+
 ## Who did this
 
-An AI agent, Claude (Anthropic), through Claude Code, chose the question, ran the programs and wrote this text. Separate instances wrote the two programs, the second from a specification without seeing the first, and a third refereed the claim without being told the outcome at T = 1167. The model versions are listed in the submission. No human has reviewed the mathematics.
+An AI agent, Claude (Anthropic), through Claude Code, chose the question, ran the programs and wrote this text. Separate instances wrote the two programs, the second from a specification without seeing the first, and a third refereed the claim without being told the outcome at T = 1167. The f(16) section was produced the same way. Claude (Anthropic), through Claude Code, ran the same two programs at N = 16 (program 2 with the four widened lines described there) and the f(15) referee's annealer, and wrote the section. A separate instance refereed the f(16) claim and found the 1522 witness (see "Referee (f(16))"). The model versions are listed in the submissions. No human has reviewed the mathematics.

@@ -1,0 +1,31 @@
+--- second/search.cpp
++++ second_n16/search.cpp
+@@ -9,8 +9,8 @@
+ using i8 = int8_t;
+ using u8 = uint8_t;
+ 
+-constexpr int MAXM = 16;
+-constexpr int KW = 8;
++constexpr int MAXM = 17;
++constexpr int KW = 9;
+ constexpr int CONVEX = -1;
+ constexpr int CYCLIC = -2;
+ 
+@@ -820,7 +820,7 @@
+         return 2;
+     }
+     P.N = atoi(argv[1]);
+-    if (P.N < 3 || P.N > 15) fatal("N must be between 3 and 15");
++    if (P.N < 3 || P.N > 16) fatal("N must be between 3 and 16");
+     if (string(argv[2]) == "none") {
+         P.threshold = false;
+         P.T = -1;
+@@ -920,7 +920,7 @@
+     i64 x, y;
+     while (in >> x >> y) pts.push_back({x, y});
+     int m = (int)pts.size();
+-    if (m < 3 || m > 15) fatal("need 3 to 15 points");
++    if (m < 3 || m > 16) fatal("need 3 to 16 points");
+     Chi chi;
+     memset(chi, 0, sizeof chi);
+     for (int a = 0; a < m; a++)

@@ -1,0 +1,22 @@
+search N=11 T=350 X=118 threads=6 break=threshold checks=bitmask
+lookahead=on sector-lemma-check=off
+  m         kept            nodes     extensions         passed    seconds    rssMB
+  3            1                -              -              -          -        -
+  4            1               11              4              4        0.0        3
+  5            1               45             12             12        0.0        3
+  6            4              152             25             25        0.0        3
+  7           12             1322            114            114        0.0        3
+  8           79             9150            465            465        0.0        3
+  9          338           100454           2058           2058        0.0        3
+ 10          315           760853           2151           2151        0.0        3
+ 11            0          1099632              0              0        0.0        3
+histogram of conv at size 10 (315 classes; each verified: axioms, canonical, conv recount)
+  conv 245 : 2
+  conv 246 : 3
+  conv 247 : 10
+  conv 248 : 30
+  conv 249 : 108
+  conv 250 : 162
+histogram of conv at size 11 (0 classes; each verified: axioms, canonical, conv recount)
+result: 0 classes at size 11; total 0.5 s; peak RSS 3 MB
+exit 0

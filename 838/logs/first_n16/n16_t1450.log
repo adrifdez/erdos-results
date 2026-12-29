@@ -1,0 +1,10 @@
+size=4 patterns=1 nodes=15 leaves=4 over=0 invalid=0 kept=4 time=0.0s
+size=5 patterns=1 nodes=46 leaves=12 over=0 invalid=0 kept=12 time=0.0s
+size=6 patterns=5 nodes=113 leaves=26 over=0 invalid=0 kept=26 time=0.0s
+size=7 patterns=19 nodes=1106 leaves=180 over=0 invalid=0 kept=180 time=0.0s
+size=8 patterns=170 nodes=7842 leaves=1032 over=0 invalid=0 kept=1032 time=0.0s
+size=9 patterns=1508 nodes=115907 leaves=9615 over=0 invalid=0 kept=9615 time=0.0s
+size=10 patterns=8588 nodes=1616975 leaves=60915 over=2197 invalid=0 kept=58718 time=0.2s
+size=11 patterns=23339 nodes=15074214 leaves=186205 over=27868 invalid=0 kept=158337 time=1.2s
+size=12 patterns=7321 nodes=63487257 leaves=91269 over=38297 invalid=0 kept=52972 time=3.1s
+size=13 patterns=0 nodes=30614992 leaves=323 over=323 invalid=0 kept=0 time=1.2s
