@@ -1,0 +1,16 @@
+repro/n4_q12_p0_s0/r0.txt: OK cell by cell, dimension 4 side 15 size 435
+repro/n4_q12_p0_s0/r1.txt: OK cell by cell, dimension 4 side 1 size 1
+repro/n4_q12_p0_s0/r2.txt: OK cell by cell, dimension 4 side 9 size 602
+repro/n4_q12_p0_s0/r3.txt: OK cell by cell, dimension 4 side 10 size 723
+repro/n4_q12_p0_s0/r4.txt: OK cell by cell, dimension 4 side 10 size 499
+repro/n4_q12_p0_s0/r5.txt: OK cell by cell, dimension 4 side 5 size 320
+repro/n4_q12_p0_s0/r6.txt: OK cell by cell, dimension 4 side 3 size 66
+repro/n4_q12_p0_s0/r7.txt: OK cell by cell, dimension 4 side 12 size 517
+repro/n4_q12_p0_s0/r8.txt: OK cell by cell, dimension 4 side 10 size 728
+repro/n4_q12_p0_s0/r9.txt: OK cell by cell, dimension 4 side 10 size 534
+repro/n4_q12_p0_s0/r10.txt: OK cell by cell, dimension 4 side 5 size 370
+repro/n4_q12_p0_s0/r11.txt: OK cell by cell, dimension 4 side 9 size 131
+repro/n4_q12_p0_s0/r12.txt: OK cell by cell, dimension 4 side 9 size 552
+repro/n4_q12_p0_s0/r13.txt: OK cell by cell, dimension 4 side 12 size 733
+repro/n4_q12_p0_s0/r14.txt: OK cell by cell, dimension 4 side 30 size 599
+ALL OK: dimension 4, 15 classes (0 without the cell check), worst size 733, c(4) <= 719

@@ -1,0 +1,8 @@
+round 1 improved 46 classes worst 188597
+round 2 improved 17 classes worst 188212
+round 3 improved 17 classes worst 188212
+round 4 improved 15 classes worst 188023
+round 5 improved 12 classes worst 187897
+round 6 improved 10 classes worst 187841
+round 7 improved 7 classes worst 187841
+round 8 improved 2 classes worst 187841

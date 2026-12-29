@@ -1,0 +1,5 @@
+dimension 4, modulus 15, max side 12, pinwheels up to side 0, cubes share dissections, 1365 boxes, 8 threads
+pass 1: 0.0 s, worst class 13 with 733 cubes, bound 719
+pass 2: 0.0 s, worst class 13 with 733 cubes, bound 719, stable
+table done in 0.0 s
+dissections written in 0.0 s; worst size 733, bound c(4) <= 719

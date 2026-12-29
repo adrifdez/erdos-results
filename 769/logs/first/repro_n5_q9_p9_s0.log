@@ -1,0 +1,5 @@
+dimension 5, modulus 31, max side 9, pinwheels up to side 9, cubes share dissections, 1287 boxes, 8 threads
+pass 1: 0.5 s, worst class 6 with 1773 cubes, bound 1743
+pass 2: 0.5 s, worst class 6 with 1773 cubes, bound 1743, stable
+table done in 1.0 s
+dissections written in 0.1 s; worst size 1773, bound c(5) <= 1743

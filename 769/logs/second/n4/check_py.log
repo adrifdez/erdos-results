@@ -1,0 +1,16 @@
+OK r=0 size=435 s=15
+OK r=1 size=1 s=1
+OK r=2 size=497 s=12
+OK r=3 size=693 s=10
+OK r=4 size=499 s=10
+OK r=5 size=320 s=5
+OK r=6 size=66 s=3
+OK r=7 size=502 s=9
+OK r=8 size=653 s=12
+OK r=9 size=534 s=10
+OK r=10 size=370 s=5
+OK r=11 size=131 s=6
+OK r=12 size=447 s=12
+OK r=13 size=703 s=12
+OK r=14 size=584 s=15
+RESULT OK n=4 worst=703 bound=689

@@ -1,0 +1,24 @@
+control n=4 original.txt expected=pass got: pass pass
+control n=4 shifted.txt expected=fail got: fail fail
+control n=4 missing.txt expected=fail got: fail fail
+control n=4 missing_keep_header.txt expected=fail got: fail fail
+control n=4 wrong_residue.txt expected=fail got: fail fail
+control n=4 duplicated.txt expected=fail got: fail fail
+control n=4 outside.txt expected=fail got: fail fail
+control n=4 moved_onto_twin.txt expected=fail got: fail fail
+control n=5 original.txt expected=pass got: pass pass
+control n=5 shifted.txt expected=fail got: fail fail
+control n=5 missing.txt expected=fail got: fail fail
+control n=5 missing_keep_header.txt expected=fail got: fail fail
+control n=5 wrong_residue.txt expected=fail got: fail fail
+control n=5 duplicated.txt expected=fail got: fail fail
+control n=5 outside.txt expected=fail got: fail fail
+control n=5 moved_onto_twin.txt expected=fail got: fail fail
+control n=6 original.txt expected=pass got: pass
+control n=6 shifted.txt expected=fail got: fail
+control n=6 missing.txt expected=fail got: fail
+control n=6 missing_keep_header.txt expected=fail got: fail
+control n=6 wrong_residue.txt expected=fail got: fail
+control n=6 duplicated.txt expected=fail got: fail
+control n=6 outside.txt expected=fail got: fail
+control n=6 moved_onto_twin.txt expected=fail got: fail

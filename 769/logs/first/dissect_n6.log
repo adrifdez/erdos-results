@@ -1,0 +1,8 @@
+dimension 6, modulus 63, max side 16, pinwheels up to side 16, proportional boxes share dissections, 54264 boxes, 8 threads
+pass 1: 44.0 s, worst class 3 with 192783 cubes, bound 192721
+pass 2: 45.6 s, worst class 3 with 192783 cubes, bound 192721
+pass 3: 47.0 s, worst class 3 with 192783 cubes, bound 192721
+pass 4: 46.0 s, worst class 3 with 192783 cubes, bound 192721, stable
+table done in 182.6 s
+dissections written in 5.9 s; worst size 192783, bound c(6) <= 192721
+n=6: search and writing took 188 s

@@ -1,0 +1,324 @@
+OK	cellcount	expect=PASS	got=PASS	PASS controls/n5r6_identity.txt n=5 s=8 header_size=1742 cubes=1742 residue=6 expected=6 volume=32768 cells=32768 zero=0 multi=0
+OK	pairwise	expect=PASS	got=PASS	PASS controls/n5r6_identity.txt n=5 s=8 header_size=1742 cubes=1742 residue=6 expected=6 volume_ok=1 pair_tests=19599 largest_bucket=32
+OK	greedy	expect=PASS	got=PASS	PASS controls/n5r6_identity.txt n=5 s=8 size=1742 residue=6
+OK	cellcount	expect=PASS	got=PASS	PASS controls/n5r6_positive_split_into_2n.txt n=5 s=8 header_size=1773 cubes=1773 residue=6 expected=6 volume=32768 cells=32768 zero=0 multi=0
+OK	pairwise	expect=PASS	got=PASS	PASS controls/n5r6_positive_split_into_2n.txt n=5 s=8 header_size=1773 cubes=1773 residue=6 expected=6 volume_ok=1 pair_tests=19599 largest_bucket=32
+OK	greedy	expect=PASS	got=PASS	PASS controls/n5r6_positive_split_into_2n.txt n=5 s=8 size=1773 residue=6
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r6_shift_x1_by_one.txt n=5 s=8 header_size=1742 cubes=1742 residue=6 expected=6 volume=32768 cells=32768 zero=1 multi=1 overlap gap
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r6_shift_x1_by_one.txt n=5 s=8 header_size=1742 cubes=1742 residue=6 expected=6 volume_ok=1 pair_tests=19596 largest_bucket=32 overlapping_pairs=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r6_shift_x1_by_one.txt n=5 s=8 size=1742 residue=6 greedy order broken at (5, 0, 3, 4, 4, 1): first free cell 20707
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r6_shift_last_axis_by_one.txt n=5 s=8 header_size=1742 cubes=1742 residue=6 expected=6 volume=32768 cells=32768 zero=1 multi=1 overlap gap
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r6_shift_last_axis_by_one.txt n=5 s=8 header_size=1742 cubes=1742 residue=6 expected=6 volume_ok=1 pair_tests=19592 largest_bucket=32 overlapping_pairs=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r6_shift_last_axis_by_one.txt n=5 s=8 size=1742 residue=6 greedy order broken at (7, 0, 7, 3, 6, 1): first free cell 29149
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r6_duplicate_replaces_same_size_cube.txt n=5 s=8 header_size=1742 cubes=1742 residue=6 expected=6 volume=32768 cells=32768 zero=1 multi=1 overlap gap
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r6_duplicate_replaces_same_size_cube.txt n=5 s=8 header_size=1742 cubes=1742 residue=6 expected=6 volume_ok=1 pair_tests=19604 largest_bucket=32 overlapping_pairs=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r6_duplicate_replaces_same_size_cube.txt n=5 s=8 size=1742 residue=6 greedy order broken at (4, 1, 6, 4, 2, 1): first free cell 17315
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r6_duplicate_appended_header_plus_one.txt n=5 s=8 header_size=1743 cubes=1743 residue=7 expected=7 volume=32769 cells=32768 zero=0 multi=1 overlap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r6_duplicate_appended_header_plus_one.txt n=5 s=8 header_size=1743 cubes=1743 residue=7 expected=7 volume_ok=0 pair_tests=19628 largest_bucket=32 volume_mismatch overlapping_pairs=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r6_duplicate_appended_header_plus_one.txt n=5 s=8 size=1743 residue=7 greedy order broken at (4, 1, 6, 4, 2, 1): first free cell 17315
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r6_removed_header_minus_one.txt n=5 s=8 header_size=1741 cubes=1741 residue=5 expected=5 volume=32767 cells=32768 zero=1 multi=0 gap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r6_removed_header_minus_one.txt n=5 s=8 header_size=1741 cubes=1741 residue=5 expected=5 volume_ok=0 pair_tests=19582 largest_bucket=32 volume_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r6_removed_header_minus_one.txt n=5 s=8 size=1741 residue=5 greedy order broken at (4, 3, 5, 6, 3, 1): first free cell 18290
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r6_removed_header_unchanged.txt n=5 s=8 header_size=1742 cubes=1741 residue=6 expected=6 volume=32767 cells=32768 zero=1 multi=0 count_mismatch gap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r6_removed_header_unchanged.txt n=5 s=8 header_size=1742 cubes=1741 residue=6 expected=6 volume_ok=0 pair_tests=19582 largest_bucket=32 count_mismatch volume_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r6_removed_header_unchanged.txt n=5 s=8 size=1742 residue=6 count 1741 != header 1742; greedy order broken at (4, 3, 5, 6, 3, 1): first free cell 18290
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r6_cube_sticks_out.txt line=673 cube outside [0,s)^n
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r6_cube_sticks_out.txt n=5 s=8 header_size=1742 cubes=1742 residue=6 expected=6 volume_ok=1 pair_tests=0 largest_bucket=0 outside=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r6_cube_sticks_out.txt n=5 s=8 size=1742 residue=6 outside (8, 0, 4, 3, 4, 1)
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r6_negative_coordinate.txt line=2 cube outside [0,s)^n
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r6_negative_coordinate.txt n=5 s=8 header_size=1742 cubes=1742 residue=6 expected=6 volume_ok=1 pair_tests=0 largest_bucket=0 outside=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r6_negative_coordinate.txt n=5 s=8 size=1742 residue=6 outside (0, -1, 0, 0, 0, 4)
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r6_zero_side_cube_added.txt line=1744 nonpositive cube side
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r6_zero_side_cube_added.txt n=5 s=8 header_size=1743 cubes=1743 residue=7 expected=7 volume_ok=1 pair_tests=0 largest_bucket=0 outside=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r6_zero_side_cube_added.txt n=5 s=8 size=1743 residue=7 outside (0, 0, 0, 0, 0, 0)
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r6_header_size_plus_m.txt n=5 s=8 header_size=1773 cubes=1742 residue=6 expected=6 volume=32768 cells=32768 zero=0 multi=0 count_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r6_header_size_plus_m.txt n=5 s=8 header_size=1773 cubes=1742 residue=6 expected=6 volume_ok=1 pair_tests=19599 largest_bucket=32 count_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r6_header_size_plus_m.txt n=5 s=8 size=1773 residue=6 count 1742 != header 1773
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r6_wrong_expected_residue.txt n=5 s=8 header_size=1742 cubes=1742 residue=6 expected=7 volume=32768 cells=32768 zero=0 multi=0 residue_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r6_wrong_expected_residue.txt n=5 s=8 header_size=1742 cubes=1742 residue=6 expected=7 volume_ok=1 pair_tests=19599 largest_bucket=32 residue_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r6_wrong_expected_residue.txt n=5 s=8 size=1742 residue=6 residue 6 != 7
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r6_header_box_plus_one.txt n=5 s=9 header_size=1742 cubes=1742 residue=6 expected=6 volume=32768 cells=59049 zero=26281 multi=0 gap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r6_header_box_plus_one.txt n=5 s=9 header_size=1742 cubes=1742 residue=6 expected=6 volume_ok=0 pair_tests=19599 largest_bucket=32 volume_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r6_header_box_plus_one.txt n=5 s=9 size=1742 residue=6 greedy order broken at (0, 0, 0, 4, 0, 4): first free cell 8
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r6_cube_grown_by_one.txt n=5 s=8 header_size=1742 cubes=1742 residue=6 expected=6 volume=32799 cells=32768 zero=0 multi=31 overlap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r6_cube_grown_by_one.txt n=5 s=8 header_size=1742 cubes=1742 residue=6 expected=6 volume_ok=0 pair_tests=19616 largest_bucket=32 volume_mismatch overlapping_pairs=17
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r6_cube_grown_by_one.txt n=5 s=8 size=1742 residue=6 greedy order broken at (4, 2, 5, 6, 7, 1): first free cell 17786
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r6_small_and_large_corners_swapped.txt n=5 s=8 header_size=1742 cubes=1742 residue=6 expected=6 volume=32768 cells=32768 zero=31 multi=31 overlap gap
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r6_small_and_large_corners_swapped.txt n=5 s=8 header_size=1742 cubes=1742 residue=6 expected=6 volume_ok=1 pair_tests=19746 largest_bucket=32 overlapping_pairs=23
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r6_small_and_large_corners_swapped.txt n=5 s=8 size=1742 residue=6 greedy order broken at (4, 2, 5, 3, 6, 1): first free cell 17759
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r6_trailing_garbage_line.txt line=1744 wrong number of fields
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r6_trailing_garbage_line.txt wrong_field_count_line_1744
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r6_trailing_garbage_line.txt parse: line 1744: 3 fields
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r6_extra_field_on_line.txt line=2 wrong number of fields
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r6_extra_field_on_line.txt wrong_field_count_line_2
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r6_extra_field_on_line.txt parse: line 2: 7 fields
+OK	cellcount	expect=PASS	got=PASS	PASS controls/n5r30_identity.txt n=5 s=18 header_size=1456 cubes=1456 residue=30 expected=30 volume=1889568 cells=1889568 zero=0 multi=0
+OK	pairwise	expect=PASS	got=PASS	PASS controls/n5r30_identity.txt n=5 s=18 header_size=1456 cubes=1456 residue=30 expected=30 volume_ok=1 pair_tests=124075 largest_bucket=32
+OK	greedy	expect=PASS	got=PASS	PASS controls/n5r30_identity.txt n=5 s=18 size=1456 residue=30
+OK	cellcount	expect=PASS	got=PASS	PASS controls/n5r30_positive_split_into_2n.txt n=5 s=18 header_size=1487 cubes=1487 residue=30 expected=30 volume=1889568 cells=1889568 zero=0 multi=0
+OK	pairwise	expect=PASS	got=PASS	PASS controls/n5r30_positive_split_into_2n.txt n=5 s=18 header_size=1487 cubes=1487 residue=30 expected=30 volume_ok=1 pair_tests=124257 largest_bucket=32
+OK	greedy	expect=PASS	got=PASS	PASS controls/n5r30_positive_split_into_2n.txt n=5 s=18 size=1487 residue=30
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r30_shift_x1_by_one.txt n=5 s=18 header_size=1456 cubes=1456 residue=30 expected=30 volume=1889568 cells=1889568 zero=81 multi=81 overlap gap
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r30_shift_x1_by_one.txt n=5 s=18 header_size=1456 cubes=1456 residue=30 expected=30 volume_ok=1 pair_tests=124075 largest_bucket=32 overlapping_pairs=16
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r30_shift_x1_by_one.txt n=5 s=18 size=1456 residue=30 greedy order broken at (12, 9, 6, 6, 15, 3): first free cell 1314264
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r30_shift_last_axis_by_one.txt n=5 s=18 header_size=1456 cubes=1456 residue=30 expected=30 volume=1889568 cells=1889568 zero=1 multi=1 overlap gap
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r30_shift_last_axis_by_one.txt n=5 s=18 header_size=1456 cubes=1456 residue=30 expected=30 volume_ok=1 pair_tests=124075 largest_bucket=32 overlapping_pairs=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r30_shift_last_axis_by_one.txt n=5 s=18 size=1456 residue=30 greedy order broken at (11, 12, 8, 16, 17, 1): first free cell 1227616
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r30_duplicate_replaces_same_size_cube.txt n=5 s=18 header_size=1456 cubes=1456 residue=30 expected=30 volume=1889568 cells=1889568 zero=1 multi=1 overlap gap
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r30_duplicate_replaces_same_size_cube.txt n=5 s=18 header_size=1456 cubes=1456 residue=30 expected=30 volume_ok=1 pair_tests=124076 largest_bucket=32 overlapping_pairs=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r30_duplicate_replaces_same_size_cube.txt n=5 s=18 size=1456 residue=30 greedy order broken at (11, 12, 3, 13, 12, 1): first free cell 1225925
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r30_duplicate_appended_header_plus_one.txt n=5 s=18 header_size=1457 cubes=1457 residue=0 expected=0 volume=1889569 cells=1889568 zero=0 multi=1 overlap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r30_duplicate_appended_header_plus_one.txt n=5 s=18 header_size=1457 cubes=1457 residue=0 expected=0 volume_ok=0 pair_tests=124082 largest_bucket=32 volume_mismatch overlapping_pairs=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r30_duplicate_appended_header_plus_one.txt n=5 s=18 size=1457 residue=0 greedy order broken at (11, 12, 8, 17, 16, 1): first free cell 1227635
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r30_removed_header_minus_one.txt n=5 s=18 header_size=1455 cubes=1455 residue=29 expected=29 volume=1889325 cells=1889568 zero=243 multi=0 gap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r30_removed_header_minus_one.txt n=5 s=18 header_size=1455 cubes=1455 residue=29 expected=29 volume_ok=0 pair_tests=123959 largest_bucket=32 volume_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r30_removed_header_minus_one.txt n=5 s=18 size=1455 residue=29 greedy order broken at (9, 9, 0, 15, 3, 3): first free cell 997542
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r30_removed_header_unchanged.txt n=5 s=18 header_size=1456 cubes=1455 residue=30 expected=30 volume=1889325 cells=1889568 zero=243 multi=0 count_mismatch gap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r30_removed_header_unchanged.txt n=5 s=18 header_size=1456 cubes=1455 residue=30 expected=30 volume_ok=0 pair_tests=123959 largest_bucket=32 count_mismatch volume_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r30_removed_header_unchanged.txt n=5 s=18 size=1456 residue=30 count 1455 != header 1456; greedy order broken at (9, 9, 0, 15, 3, 3): first free cell 997542
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r30_cube_sticks_out.txt line=445 cube outside [0,s)^n
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r30_cube_sticks_out.txt n=5 s=18 header_size=1456 cubes=1456 residue=30 expected=30 volume_ok=1 pair_tests=0 largest_bucket=0 outside=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r30_cube_sticks_out.txt n=5 s=18 size=1456 residue=30 outside (16, 9, 3, 3, 15, 3)
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r30_negative_coordinate.txt line=3 cube outside [0,s)^n
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r30_negative_coordinate.txt n=5 s=18 header_size=1456 cubes=1456 residue=30 expected=30 volume_ok=1 pair_tests=0 largest_bucket=0 outside=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r30_negative_coordinate.txt n=5 s=18 size=1456 residue=30 outside (0, -1, 0, 0, 9, 9)
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r30_zero_side_cube_added.txt line=1458 nonpositive cube side
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r30_zero_side_cube_added.txt n=5 s=18 header_size=1457 cubes=1457 residue=0 expected=0 volume_ok=1 pair_tests=0 largest_bucket=0 outside=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r30_zero_side_cube_added.txt n=5 s=18 size=1457 residue=0 outside (0, 0, 0, 0, 0, 0)
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r30_header_size_plus_m.txt n=5 s=18 header_size=1487 cubes=1456 residue=30 expected=30 volume=1889568 cells=1889568 zero=0 multi=0 count_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r30_header_size_plus_m.txt n=5 s=18 header_size=1487 cubes=1456 residue=30 expected=30 volume_ok=1 pair_tests=124075 largest_bucket=32 count_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r30_header_size_plus_m.txt n=5 s=18 size=1487 residue=30 count 1456 != header 1487
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r30_wrong_expected_residue.txt n=5 s=18 header_size=1456 cubes=1456 residue=30 expected=0 volume=1889568 cells=1889568 zero=0 multi=0 residue_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r30_wrong_expected_residue.txt n=5 s=18 header_size=1456 cubes=1456 residue=30 expected=0 volume_ok=1 pair_tests=124075 largest_bucket=32 residue_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r30_wrong_expected_residue.txt n=5 s=18 size=1456 residue=30 residue 30 != 0
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r30_header_box_plus_one.txt n=5 s=19 header_size=1456 cubes=1456 residue=30 expected=30 volume=1889568 cells=2476099 zero=586531 multi=0 gap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r30_header_box_plus_one.txt n=5 s=19 header_size=1456 cubes=1456 residue=30 expected=30 volume_ok=0 pair_tests=124075 largest_bucket=32 volume_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r30_header_box_plus_one.txt n=5 s=19 size=1456 residue=30 greedy order broken at (0, 0, 0, 9, 0, 9): first free cell 18
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r30_cube_grown_by_one.txt n=5 s=18 header_size=1456 cubes=1456 residue=30 expected=30 volume=1889599 cells=1889568 zero=0 multi=31 overlap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r30_cube_grown_by_one.txt n=5 s=18 header_size=1456 cubes=1456 residue=30 expected=30 volume_ok=0 pair_tests=124093 largest_bucket=32 volume_mismatch overlapping_pairs=15
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r30_cube_grown_by_one.txt n=5 s=18 size=1456 residue=30 overlap at (14, 15, 6, 15, 12, 2)
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r30_small_and_large_corners_swapped.txt n=5 s=18 header_size=1456 cubes=1456 residue=30 expected=30 volume=1889568 cells=1889568 zero=31 multi=31 overlap gap
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r30_small_and_large_corners_swapped.txt n=5 s=18 header_size=1456 cubes=1456 residue=30 expected=30 volume_ok=1 pair_tests=124082 largest_bucket=32 overlapping_pairs=13
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r30_small_and_large_corners_swapped.txt n=5 s=18 size=1456 residue=30 greedy order broken at (9, 16, 3, 14, 16, 2): first free cell 1039335
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r30_trailing_garbage_line.txt line=1458 wrong number of fields
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r30_trailing_garbage_line.txt wrong_field_count_line_1458
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r30_trailing_garbage_line.txt parse: line 1458: 3 fields
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n5r30_extra_field_on_line.txt line=2 wrong number of fields
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n5r30_extra_field_on_line.txt wrong_field_count_line_2
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n5r30_extra_field_on_line.txt parse: line 2: 7 fields
+OK	cellcount	expect=PASS	got=PASS	PASS controls/n6r38_identity.txt n=6 s=14 header_size=187841 cubes=187841 residue=38 expected=38 volume=7529536 cells=7529536 zero=0 multi=0
+OK	pairwise	expect=PASS	got=PASS	PASS controls/n6r38_identity.txt n=6 s=14 header_size=187841 cubes=187841 residue=38 expected=38 volume_ok=1 pair_tests=3270261 largest_bucket=64
+OK	greedy	expect=PASS	got=PASS	PASS controls/n6r38_identity.txt n=6 s=14 size=187841 residue=38
+OK	cellcount	expect=PASS	got=PASS	PASS controls/n6r38_positive_split_into_2n.txt n=6 s=14 header_size=187904 cubes=187904 residue=38 expected=38 volume=7529536 cells=7529536 zero=0 multi=0
+OK	pairwise	expect=PASS	got=PASS	PASS controls/n6r38_positive_split_into_2n.txt n=6 s=14 header_size=187904 cubes=187904 residue=38 expected=38 volume_ok=1 pair_tests=3270951 largest_bucket=64
+OK	greedy	expect=PASS	got=PASS	PASS controls/n6r38_positive_split_into_2n.txt n=6 s=14 size=187904 residue=38
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r38_shift_x1_by_one.txt n=6 s=14 header_size=187841 cubes=187841 residue=38 expected=38 volume=7529536 cells=7529536 zero=1 multi=1 overlap gap
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r38_shift_x1_by_one.txt n=6 s=14 header_size=187841 cubes=187841 residue=38 expected=38 volume_ok=1 pair_tests=3270261 largest_bucket=64 overlapping_pairs=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r38_shift_x1_by_one.txt n=6 s=14 size=187841 residue=38 greedy order broken at (2, 6, 6, 2, 2, 8, 1): first free cell 1323035
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r38_shift_last_axis_by_one.txt n=6 s=14 header_size=187841 cubes=187841 residue=38 expected=38 volume=7529536 cells=7529536 zero=1 multi=1 overlap gap
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r38_shift_last_axis_by_one.txt n=6 s=14 header_size=187841 cubes=187841 residue=38 expected=38 volume_ok=1 pair_tests=3270262 largest_bucket=64 overlapping_pairs=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r38_shift_last_axis_by_one.txt n=6 s=14 size=187841 residue=38 greedy order broken at (0, 1, 6, 6, 7, 12, 1): first free cell 56165
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r38_duplicate_replaces_same_size_cube.txt n=6 s=14 header_size=187841 cubes=187841 residue=38 expected=38 volume=7529536 cells=7529536 zero=1 multi=1 overlap gap
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r38_duplicate_replaces_same_size_cube.txt n=6 s=14 header_size=187841 cubes=187841 residue=38 expected=38 volume_ok=1 pair_tests=3270268 largest_bucket=64 overlapping_pairs=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r38_duplicate_replaces_same_size_cube.txt n=6 s=14 size=187841 residue=38 greedy order broken at (0, 2, 0, 6, 6, 4, 1): first free cell 78095
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r38_duplicate_appended_header_plus_one.txt n=6 s=14 header_size=187842 cubes=187842 residue=39 expected=39 volume=7529537 cells=7529536 zero=0 multi=1 overlap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r38_duplicate_appended_header_plus_one.txt n=6 s=14 header_size=187842 cubes=187842 residue=39 expected=39 volume_ok=0 pair_tests=3270288 largest_bucket=64 volume_mismatch overlapping_pairs=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r38_duplicate_appended_header_plus_one.txt n=6 s=14 size=187842 residue=39 greedy order broken at (3, 0, 3, 4, 2, 7, 1): first free cell 1622524
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r38_removed_header_minus_one.txt n=6 s=14 header_size=187840 cubes=187840 residue=37 expected=37 volume=7529535 cells=7529536 zero=1 multi=0 gap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r38_removed_header_minus_one.txt n=6 s=14 header_size=187840 cubes=187840 residue=37 expected=37 volume_ok=0 pair_tests=3270214 largest_bucket=64 volume_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r38_removed_header_minus_one.txt n=6 s=14 size=187840 residue=37 greedy order broken at (0, 1, 2, 12, 11, 3, 1): first free cell 46399
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r38_removed_header_unchanged.txt n=6 s=14 header_size=187841 cubes=187840 residue=38 expected=38 volume=7529535 cells=7529536 zero=1 multi=0 count_mismatch gap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r38_removed_header_unchanged.txt n=6 s=14 header_size=187841 cubes=187840 residue=38 expected=38 volume_ok=0 pair_tests=3270214 largest_bucket=64 count_mismatch volume_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r38_removed_header_unchanged.txt n=6 s=14 size=187841 residue=38 count 187840 != header 187841; greedy order broken at (0, 1, 2, 12, 11, 3, 1): first free cell 46399
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r38_cube_sticks_out.txt line=283 cube outside [0,s)^n
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r38_cube_sticks_out.txt n=6 s=14 header_size=187841 cubes=187841 residue=38 expected=38 volume_ok=1 pair_tests=0 largest_bucket=0 outside=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r38_cube_sticks_out.txt n=6 s=14 size=187841 residue=38 outside (8, 7, 0, 0, 0, 7, 7)
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r38_negative_coordinate.txt line=137689 cube outside [0,s)^n
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r38_negative_coordinate.txt n=6 s=14 header_size=187841 cubes=187841 residue=38 expected=38 volume_ok=1 pair_tests=0 largest_bucket=0 outside=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r38_negative_coordinate.txt n=6 s=14 size=187841 residue=38 outside (3, -1, 0, 3, 3, 2, 1)
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r38_zero_side_cube_added.txt line=187843 nonpositive cube side
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r38_zero_side_cube_added.txt n=6 s=14 header_size=187842 cubes=187842 residue=39 expected=39 volume_ok=1 pair_tests=0 largest_bucket=0 outside=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r38_zero_side_cube_added.txt n=6 s=14 size=187842 residue=39 outside (0, 0, 0, 0, 0, 0, 0)
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r38_header_size_plus_m.txt n=6 s=14 header_size=187904 cubes=187841 residue=38 expected=38 volume=7529536 cells=7529536 zero=0 multi=0 count_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r38_header_size_plus_m.txt n=6 s=14 header_size=187904 cubes=187841 residue=38 expected=38 volume_ok=1 pair_tests=3270261 largest_bucket=64 count_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r38_header_size_plus_m.txt n=6 s=14 size=187904 residue=38 count 187841 != header 187904
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r38_wrong_expected_residue.txt n=6 s=14 header_size=187841 cubes=187841 residue=38 expected=39 volume=7529536 cells=7529536 zero=0 multi=0 residue_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r38_wrong_expected_residue.txt n=6 s=14 header_size=187841 cubes=187841 residue=38 expected=39 volume_ok=1 pair_tests=3270261 largest_bucket=64 residue_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r38_wrong_expected_residue.txt n=6 s=14 size=187841 residue=38 residue 38 != 39
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r38_header_box_plus_one.txt n=6 s=15 header_size=187841 cubes=187841 residue=38 expected=38 volume=7529536 cells=11390625 zero=3861089 multi=0 gap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r38_header_box_plus_one.txt n=6 s=15 header_size=187841 cubes=187841 residue=38 expected=38 volume_ok=0 pair_tests=3270261 largest_bucket=64 volume_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r38_header_box_plus_one.txt n=6 s=15 size=187841 residue=38 greedy order broken at (0, 0, 0, 0, 1, 0, 1): first free cell 14
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r38_cube_grown_by_one.txt n=6 s=14 header_size=187841 cubes=187841 residue=38 expected=38 volume=7529599 cells=7529536 zero=0 multi=63 overlap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r38_cube_grown_by_one.txt n=6 s=14 header_size=187841 cubes=187841 residue=38 expected=38 volume_ok=0 pair_tests=3270320 largest_bucket=64 volume_mismatch overlapping_pairs=28
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r38_cube_grown_by_one.txt n=6 s=14 size=187841 residue=38 overlap at (2, 3, 6, 0, 7, 4, 2)
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r38_small_and_large_corners_swapped.txt n=6 s=14 header_size=187841 cubes=187841 residue=38 expected=38 volume=7529536 cells=7529536 zero=63 multi=63 overlap gap
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r38_small_and_large_corners_swapped.txt n=6 s=14 header_size=187841 cubes=187841 residue=38 expected=38 volume_ok=1 pair_tests=3270427 largest_bucket=64 overlapping_pairs=39
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r38_small_and_large_corners_swapped.txt n=6 s=14 size=187841 residue=38 overlap at (2, 3, 3, 8, 12, 5, 2)
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r38_trailing_garbage_line.txt line=187843 wrong number of fields
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r38_trailing_garbage_line.txt wrong_field_count_line_187843
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r38_trailing_garbage_line.txt parse: line 187843: 3 fields
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r38_extra_field_on_line.txt line=2 wrong number of fields
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r38_extra_field_on_line.txt wrong_field_count_line_2
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r38_extra_field_on_line.txt parse: line 2: 8 fields
+OK	cellcount	expect=PASS	got=PASS	PASS controls/n6r2_identity.txt n=6 s=16 header_size=132806 cubes=132806 residue=2 expected=2 volume=16777216 cells=16777216 zero=0 multi=0
+OK	pairwise	expect=PASS	got=PASS	PASS controls/n6r2_identity.txt n=6 s=16 header_size=132806 cubes=132806 residue=2 expected=2 volume_ok=1 pair_tests=2294913 largest_bucket=61
+OK	greedy	expect=PASS	got=PASS	PASS controls/n6r2_identity.txt n=6 s=16 size=132806 residue=2
+OK	cellcount	expect=PASS	got=PASS	PASS controls/n6r2_positive_split_into_2n.txt n=6 s=16 header_size=132869 cubes=132869 residue=2 expected=2 volume=16777216 cells=16777216 zero=0 multi=0
+OK	pairwise	expect=PASS	got=PASS	PASS controls/n6r2_positive_split_into_2n.txt n=6 s=16 header_size=132869 cubes=132869 residue=2 expected=2 volume_ok=1 pair_tests=2297424 largest_bucket=64
+OK	greedy	expect=PASS	got=PASS	PASS controls/n6r2_positive_split_into_2n.txt n=6 s=16 size=132869 residue=2
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r2_shift_x1_by_one.txt n=6 s=16 header_size=132806 cubes=132806 residue=2 expected=2 volume=16777216 cells=16777216 zero=1 multi=1 overlap gap
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r2_shift_x1_by_one.txt n=6 s=16 header_size=132806 cubes=132806 residue=2 expected=2 volume_ok=1 pair_tests=2294913 largest_bucket=61 overlapping_pairs=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r2_shift_x1_by_one.txt n=6 s=16 size=132806 residue=2 greedy order broken at (0, 5, 7, 6, 12, 11, 1): first free cell 358090
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r2_shift_last_axis_by_one.txt n=6 s=16 header_size=132806 cubes=132806 residue=2 expected=2 volume=16777216 cells=16777216 zero=1 multi=1 overlap gap
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r2_shift_last_axis_by_one.txt n=6 s=16 header_size=132806 cubes=132806 residue=2 expected=2 volume_ok=1 pair_tests=2294929 largest_bucket=61 overlapping_pairs=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r2_shift_last_axis_by_one.txt n=6 s=16 size=132806 residue=2 greedy order broken at (0, 7, 6, 2, 13, 10, 1): first free cell 484057
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r2_duplicate_replaces_same_size_cube.txt n=6 s=16 header_size=132806 cubes=132806 residue=2 expected=2 volume=16777216 cells=16777216 zero=1 multi=1 overlap gap
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r2_duplicate_replaces_same_size_cube.txt n=6 s=16 header_size=132806 cubes=132806 residue=2 expected=2 volume_ok=1 pair_tests=2294907 largest_bucket=61 overlapping_pairs=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r2_duplicate_replaces_same_size_cube.txt n=6 s=16 size=132806 residue=2 greedy order broken at (0, 5, 7, 1, 9, 13, 1): first free cell 356766
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r2_duplicate_appended_header_plus_one.txt n=6 s=16 header_size=132807 cubes=132807 residue=3 expected=3 volume=16777217 cells=16777216 zero=0 multi=1 overlap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r2_duplicate_appended_header_plus_one.txt n=6 s=16 header_size=132807 cubes=132807 residue=3 expected=3 volume_ok=0 pair_tests=2294939 largest_bucket=61 volume_mismatch overlapping_pairs=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r2_duplicate_appended_header_plus_one.txt n=6 s=16 size=132807 residue=3 greedy order broken at (0, 5, 7, 1, 9, 13, 1): first free cell 356766
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r2_removed_header_minus_one.txt n=6 s=16 header_size=132805 cubes=132805 residue=1 expected=1 volume=16777215 cells=16777216 zero=1 multi=0 gap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r2_removed_header_minus_one.txt n=6 s=16 header_size=132805 cubes=132805 residue=1 expected=1 volume_ok=0 pair_tests=2294881 largest_bucket=61 volume_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r2_removed_header_minus_one.txt n=6 s=16 size=132805 residue=1 greedy order broken at (7, 2, 1, 1, 8, 9, 1): first free cell 7475590
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r2_removed_header_unchanged.txt n=6 s=16 header_size=132806 cubes=132805 residue=2 expected=2 volume=16777215 cells=16777216 zero=1 multi=0 count_mismatch gap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r2_removed_header_unchanged.txt n=6 s=16 header_size=132806 cubes=132805 residue=2 expected=2 volume_ok=0 pair_tests=2294881 largest_bucket=61 count_mismatch volume_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r2_removed_header_unchanged.txt n=6 s=16 size=132806 residue=2 count 132805 != header 132806; greedy order broken at (7, 2, 1, 1, 8, 9, 1): first free cell 7475590
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r2_cube_sticks_out.txt line=132805 cube outside [0,s)^n
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r2_cube_sticks_out.txt n=6 s=16 header_size=132806 cubes=132806 residue=2 expected=2 volume_ok=1 pair_tests=0 largest_bucket=0 outside=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r2_cube_sticks_out.txt n=6 s=16 size=132806 residue=2 outside (9, 8, 8, 8, 0, 8, 8)
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r2_negative_coordinate.txt line=52058 cube outside [0,s)^n
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r2_negative_coordinate.txt n=6 s=16 header_size=132806 cubes=132806 residue=2 expected=2 volume_ok=1 pair_tests=0 largest_bucket=0 outside=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r2_negative_coordinate.txt n=6 s=16 size=132806 residue=2 outside (1, -1, 1, 3, 11, 11, 1)
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r2_zero_side_cube_added.txt line=132808 nonpositive cube side
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r2_zero_side_cube_added.txt n=6 s=16 header_size=132807 cubes=132807 residue=3 expected=3 volume_ok=1 pair_tests=0 largest_bucket=0 outside=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r2_zero_side_cube_added.txt n=6 s=16 size=132807 residue=3 outside (0, 0, 0, 0, 0, 0, 0)
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r2_header_size_plus_m.txt n=6 s=16 header_size=132869 cubes=132806 residue=2 expected=2 volume=16777216 cells=16777216 zero=0 multi=0 count_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r2_header_size_plus_m.txt n=6 s=16 header_size=132869 cubes=132806 residue=2 expected=2 volume_ok=1 pair_tests=2294913 largest_bucket=61 count_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r2_header_size_plus_m.txt n=6 s=16 size=132869 residue=2 count 132806 != header 132869
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r2_wrong_expected_residue.txt n=6 s=16 header_size=132806 cubes=132806 residue=2 expected=3 volume=16777216 cells=16777216 zero=0 multi=0 residue_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r2_wrong_expected_residue.txt n=6 s=16 header_size=132806 cubes=132806 residue=2 expected=3 volume_ok=1 pair_tests=2294913 largest_bucket=61 residue_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r2_wrong_expected_residue.txt n=6 s=16 size=132806 residue=2 residue 2 != 3
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r2_header_box_plus_one.txt n=6 s=17 header_size=132806 cubes=132806 residue=2 expected=2 volume=16777216 cells=24137569 zero=7360353 multi=0 gap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r2_header_box_plus_one.txt n=6 s=17 header_size=132806 cubes=132806 residue=2 expected=2 volume_ok=0 pair_tests=2294913 largest_bucket=61 volume_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r2_header_box_plus_one.txt n=6 s=17 size=132806 residue=2 greedy order broken at (0, 0, 0, 0, 4, 0, 2): first free cell 16
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r2_cube_grown_by_one.txt n=6 s=16 header_size=132806 cubes=132806 residue=2 expected=2 volume=16777279 cells=16777216 zero=0 multi=63 overlap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r2_cube_grown_by_one.txt n=6 s=16 header_size=132806 cubes=132806 residue=2 expected=2 volume_ok=0 pair_tests=2295012 largest_bucket=61 volume_mismatch overlapping_pairs=35
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r2_cube_grown_by_one.txt n=6 s=16 size=132806 residue=2 overlap at (5, 0, 1, 4, 6, 10, 2)
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r2_small_and_large_corners_swapped.txt n=6 s=16 header_size=132806 cubes=132806 residue=2 expected=2 volume=16777216 cells=16777216 zero=63 multi=63 overlap gap
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r2_small_and_large_corners_swapped.txt n=6 s=16 header_size=132806 cubes=132806 residue=2 expected=2 volume_ok=1 pair_tests=2294946 largest_bucket=61 overlapping_pairs=33
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r2_small_and_large_corners_swapped.txt n=6 s=16 size=132806 residue=2 overlap at (2, 3, 0, 2, 14, 10, 2)
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r2_trailing_garbage_line.txt line=132808 wrong number of fields
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r2_trailing_garbage_line.txt wrong_field_count_line_132808
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r2_trailing_garbage_line.txt parse: line 132808: 3 fields
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r2_extra_field_on_line.txt line=2 wrong number of fields
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r2_extra_field_on_line.txt wrong_field_count_line_2
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r2_extra_field_on_line.txt parse: line 2: 8 fields
+OK	cellcount	expect=PASS	got=PASS	PASS controls/n6r36_identity.txt n=6 s=3 header_size=666 cubes=666 residue=36 expected=36 volume=729 cells=729 zero=0 multi=0
+OK	pairwise	expect=PASS	got=PASS	PASS controls/n6r36_identity.txt n=6 s=3 header_size=666 cubes=666 residue=36 expected=36 volume_ok=1 pair_tests=7448 largest_bucket=64
+OK	greedy	expect=PASS	got=PASS	PASS controls/n6r36_identity.txt n=6 s=3 size=666 residue=36
+OK	cellcount	expect=PASS	got=PASS	PASS controls/n6r36_positive_split_into_2n.txt n=6 s=3 header_size=729 cubes=729 residue=36 expected=36 volume=729 cells=729 zero=0 multi=0
+OK	pairwise	expect=PASS	got=PASS	PASS controls/n6r36_positive_split_into_2n.txt n=6 s=3 header_size=729 cubes=729 residue=36 expected=36 volume_ok=1 pair_tests=7448 largest_bucket=64
+OK	greedy	expect=PASS	got=PASS	PASS controls/n6r36_positive_split_into_2n.txt n=6 s=3 size=729 residue=36
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r36_shift_x1_by_one.txt n=6 s=3 header_size=666 cubes=666 residue=36 expected=36 volume=729 cells=729 zero=1 multi=1 overlap gap
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r36_shift_x1_by_one.txt n=6 s=3 header_size=666 cubes=666 residue=36 expected=36 volume_ok=1 pair_tests=7448 largest_bucket=64 overlapping_pairs=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r36_shift_x1_by_one.txt n=6 s=3 size=666 residue=36 greedy order broken at (0, 1, 1, 1, 1, 0, 1): first free cell 119
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r36_shift_last_axis_by_one.txt n=6 s=3 header_size=666 cubes=666 residue=36 expected=36 volume=729 cells=729 zero=1 multi=1 overlap gap
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r36_shift_last_axis_by_one.txt n=6 s=3 header_size=666 cubes=666 residue=36 expected=36 volume_ok=1 pair_tests=7448 largest_bucket=64 overlapping_pairs=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r36_shift_last_axis_by_one.txt n=6 s=3 size=666 residue=36 greedy order broken at (2, 0, 0, 2, 2, 1, 1): first free cell 510
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r36_duplicate_replaces_same_size_cube.txt n=6 s=3 header_size=666 cubes=666 residue=36 expected=36 volume=729 cells=729 zero=1 multi=1 overlap gap
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r36_duplicate_replaces_same_size_cube.txt n=6 s=3 header_size=666 cubes=666 residue=36 expected=36 volume_ok=1 pair_tests=7449 largest_bucket=64 overlapping_pairs=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r36_duplicate_replaces_same_size_cube.txt n=6 s=3 size=666 residue=36 greedy order broken at (0, 2, 0, 1, 1, 2, 1): first free cell 175
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r36_duplicate_appended_header_plus_one.txt n=6 s=3 header_size=667 cubes=667 residue=37 expected=37 volume=730 cells=729 zero=0 multi=1 overlap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r36_duplicate_appended_header_plus_one.txt n=6 s=3 header_size=667 cubes=667 residue=37 expected=37 volume_ok=0 pair_tests=7480 largest_bucket=64 volume_mismatch overlapping_pairs=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r36_duplicate_appended_header_plus_one.txt n=6 s=3 size=667 residue=37 greedy order broken at (1, 0, 1, 1, 1, 2, 1): first free cell 285
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r36_removed_header_minus_one.txt n=6 s=3 header_size=665 cubes=665 residue=35 expected=35 volume=728 cells=729 zero=1 multi=0 gap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r36_removed_header_minus_one.txt n=6 s=3 header_size=665 cubes=665 residue=35 expected=35 volume_ok=0 pair_tests=7441 largest_bucket=64 volume_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r36_removed_header_minus_one.txt n=6 s=3 size=665 residue=35 greedy order broken at (0, 2, 1, 2, 2, 0, 1): first free cell 212
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r36_removed_header_unchanged.txt n=6 s=3 header_size=666 cubes=665 residue=36 expected=36 volume=728 cells=729 zero=1 multi=0 count_mismatch gap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r36_removed_header_unchanged.txt n=6 s=3 header_size=666 cubes=665 residue=36 expected=36 volume_ok=0 pair_tests=7441 largest_bucket=64 count_mismatch volume_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r36_removed_header_unchanged.txt n=6 s=3 size=666 residue=36 count 665 != header 666; greedy order broken at (0, 2, 1, 2, 2, 0, 1): first free cell 212
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r36_cube_sticks_out.txt line=481 cube outside [0,s)^n
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r36_cube_sticks_out.txt n=6 s=3 header_size=666 cubes=666 residue=36 expected=36 volume_ok=1 pair_tests=0 largest_bucket=0 outside=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r36_cube_sticks_out.txt n=6 s=3 size=666 residue=36 outside (3, 1, 0, 2, 0, 2, 1)
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r36_negative_coordinate.txt line=67 cube outside [0,s)^n
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r36_negative_coordinate.txt n=6 s=3 header_size=666 cubes=666 residue=36 expected=36 volume_ok=1 pair_tests=0 largest_bucket=0 outside=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r36_negative_coordinate.txt n=6 s=3 size=666 residue=36 outside (0, -1, 2, 1, 0, 2, 1)
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r36_zero_side_cube_added.txt line=668 nonpositive cube side
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r36_zero_side_cube_added.txt n=6 s=3 header_size=667 cubes=667 residue=37 expected=37 volume_ok=1 pair_tests=0 largest_bucket=0 outside=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r36_zero_side_cube_added.txt n=6 s=3 size=667 residue=37 outside (0, 0, 0, 0, 0, 0, 0)
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r36_header_size_plus_m.txt n=6 s=3 header_size=729 cubes=666 residue=36 expected=36 volume=729 cells=729 zero=0 multi=0 count_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r36_header_size_plus_m.txt n=6 s=3 header_size=729 cubes=666 residue=36 expected=36 volume_ok=1 pair_tests=7448 largest_bucket=64 count_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r36_header_size_plus_m.txt n=6 s=3 size=729 residue=36 count 666 != header 729
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r36_wrong_expected_residue.txt n=6 s=3 header_size=666 cubes=666 residue=36 expected=37 volume=729 cells=729 zero=0 multi=0 residue_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r36_wrong_expected_residue.txt n=6 s=3 header_size=666 cubes=666 residue=36 expected=37 volume_ok=1 pair_tests=7448 largest_bucket=64 residue_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r36_wrong_expected_residue.txt n=6 s=3 size=666 residue=36 residue 36 != 37
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r36_header_box_plus_one.txt n=6 s=4 header_size=666 cubes=666 residue=36 expected=36 volume=729 cells=4096 zero=3367 multi=0 gap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r36_header_box_plus_one.txt n=6 s=4 header_size=666 cubes=666 residue=36 expected=36 volume_ok=0 pair_tests=7448 largest_bucket=64 volume_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r36_header_box_plus_one.txt n=6 s=4 size=666 residue=36 greedy order broken at (0, 0, 0, 0, 1, 0, 1): first free cell 3
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r36_cube_grown_by_one.txt n=6 s=3 header_size=666 cubes=666 residue=36 expected=36 volume=792 cells=729 zero=0 multi=63 overlap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r36_cube_grown_by_one.txt n=6 s=3 header_size=666 cubes=666 residue=36 expected=36 volume_ok=0 pair_tests=7708 largest_bucket=64 volume_mismatch overlapping_pairs=63
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r36_cube_grown_by_one.txt n=6 s=3 size=666 residue=36 greedy order broken at (0, 0, 1, 1, 1, 2, 1): first free cell 42
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r36_small_and_large_corners_swapped.txt n=6 s=3 header_size=666 cubes=666 residue=36 expected=36 volume=729 cells=729 zero=56 multi=56 overlap gap
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r36_small_and_large_corners_swapped.txt n=6 s=3 header_size=666 cubes=666 residue=36 expected=36 volume_ok=1 pair_tests=7048 largest_bucket=65 overlapping_pairs=56
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r36_small_and_large_corners_swapped.txt n=6 s=3 size=666 residue=36 greedy order broken at (1, 0, 0, 1, 0, 1, 2): first free cell 254
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r36_trailing_garbage_line.txt line=668 wrong number of fields
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r36_trailing_garbage_line.txt wrong_field_count_line_668
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r36_trailing_garbage_line.txt parse: line 668: 3 fields
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r36_extra_field_on_line.txt line=2 wrong number of fields
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r36_extra_field_on_line.txt wrong_field_count_line_2
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r36_extra_field_on_line.txt parse: line 2: 8 fields
+OK	cellcount	expect=PASS	got=PASS	PASS controls/n6r0_identity.txt n=6 s=7 header_size=50589 cubes=50589 residue=0 expected=0 volume=117649 cells=117649 zero=0 multi=0
+OK	pairwise	expect=PASS	got=PASS	PASS controls/n6r0_identity.txt n=6 s=7 header_size=50589 cubes=50589 residue=0 expected=0 volume_ok=1 pair_tests=709549 largest_bucket=63
+OK	greedy	expect=PASS	got=PASS	PASS controls/n6r0_identity.txt n=6 s=7 size=50589 residue=0
+OK	cellcount	expect=PASS	got=PASS	PASS controls/n6r0_positive_split_into_2n.txt n=6 s=7 header_size=50652 cubes=50652 residue=0 expected=0 volume=117649 cells=117649 zero=0 multi=0
+OK	pairwise	expect=PASS	got=PASS	PASS controls/n6r0_positive_split_into_2n.txt n=6 s=7 header_size=50652 cubes=50652 residue=0 expected=0 volume_ok=1 pair_tests=710506 largest_bucket=63
+OK	greedy	expect=PASS	got=PASS	PASS controls/n6r0_positive_split_into_2n.txt n=6 s=7 size=50652 residue=0
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r0_shift_x1_by_one.txt n=6 s=7 header_size=50589 cubes=50589 residue=0 expected=0 volume=117649 cells=117649 zero=1 multi=1 overlap gap
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r0_shift_x1_by_one.txt n=6 s=7 header_size=50589 cubes=50589 residue=0 expected=0 volume_ok=1 pair_tests=709550 largest_bucket=63 overlapping_pairs=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r0_shift_x1_by_one.txt n=6 s=7 size=50589 residue=0 greedy order broken at (3, 5, 3, 6, 6, 2, 1): first free cell 63792
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r0_shift_last_axis_by_one.txt n=6 s=7 header_size=50589 cubes=50589 residue=0 expected=0 volume=117649 cells=117649 zero=1 multi=1 overlap gap
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r0_shift_last_axis_by_one.txt n=6 s=7 header_size=50589 cubes=50589 residue=0 expected=0 volume_ok=1 pair_tests=709556 largest_bucket=63 overlapping_pairs=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r0_shift_last_axis_by_one.txt n=6 s=7 size=50589 residue=0 greedy order broken at (2, 6, 3, 1, 4, 4, 1): first free cell 49129
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r0_duplicate_replaces_same_size_cube.txt n=6 s=7 header_size=50589 cubes=50589 residue=0 expected=0 volume=117649 cells=117649 zero=1 multi=1 overlap gap
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r0_duplicate_replaces_same_size_cube.txt n=6 s=7 header_size=50589 cubes=50589 residue=0 expected=0 volume_ok=1 pair_tests=709544 largest_bucket=63 overlapping_pairs=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r0_duplicate_replaces_same_size_cube.txt n=6 s=7 size=50589 residue=0 greedy order broken at (1, 5, 4, 0, 0, 0, 1): first free cell 30191
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r0_duplicate_appended_header_plus_one.txt n=6 s=7 header_size=50590 cubes=50590 residue=1 expected=1 volume=117650 cells=117649 zero=0 multi=1 overlap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r0_duplicate_appended_header_plus_one.txt n=6 s=7 header_size=50590 cubes=50590 residue=1 expected=1 volume_ok=0 pair_tests=709582 largest_bucket=63 volume_mismatch overlapping_pairs=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r0_duplicate_appended_header_plus_one.txt n=6 s=7 size=50590 residue=1 greedy order broken at (1, 5, 4, 0, 0, 0, 1): first free cell 30191
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r0_removed_header_minus_one.txt n=6 s=7 header_size=50588 cubes=50588 residue=62 expected=62 volume=117648 cells=117649 zero=1 multi=0 gap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r0_removed_header_minus_one.txt n=6 s=7 header_size=50588 cubes=50588 residue=62 expected=62 volume_ok=0 pair_tests=709537 largest_bucket=63 volume_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r0_removed_header_minus_one.txt n=6 s=7 size=50588 residue=62 greedy order broken at (5, 2, 3, 6, 6, 6, 1): first free cell 90207
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r0_removed_header_unchanged.txt n=6 s=7 header_size=50589 cubes=50588 residue=0 expected=0 volume=117648 cells=117649 zero=1 multi=0 count_mismatch gap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r0_removed_header_unchanged.txt n=6 s=7 header_size=50589 cubes=50588 residue=0 expected=0 volume_ok=0 pair_tests=709537 largest_bucket=63 count_mismatch volume_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r0_removed_header_unchanged.txt n=6 s=7 size=50589 residue=0 count 50588 != header 50589; greedy order broken at (5, 2, 3, 6, 6, 6, 1): first free cell 90207
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r0_cube_sticks_out.txt line=24554 cube outside [0,s)^n
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r0_cube_sticks_out.txt n=6 s=7 header_size=50589 cubes=50589 residue=0 expected=0 volume_ok=1 pair_tests=0 largest_bucket=0 outside=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r0_cube_sticks_out.txt n=6 s=7 size=50589 residue=0 outside (7, 3, 3, 1, 2, 0, 1)
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r0_negative_coordinate.txt line=383 cube outside [0,s)^n
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r0_negative_coordinate.txt n=6 s=7 header_size=50589 cubes=50589 residue=0 expected=0 volume_ok=1 pair_tests=0 largest_bucket=0 outside=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r0_negative_coordinate.txt n=6 s=7 size=50589 residue=0 outside (5, -1, 6, 0, 0, 5, 1)
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r0_zero_side_cube_added.txt line=50591 nonpositive cube side
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r0_zero_side_cube_added.txt n=6 s=7 header_size=50590 cubes=50590 residue=1 expected=1 volume_ok=1 pair_tests=0 largest_bucket=0 outside=1
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r0_zero_side_cube_added.txt n=6 s=7 size=50590 residue=1 outside (0, 0, 0, 0, 0, 0, 0)
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r0_header_size_plus_m.txt n=6 s=7 header_size=50652 cubes=50589 residue=0 expected=0 volume=117649 cells=117649 zero=0 multi=0 count_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r0_header_size_plus_m.txt n=6 s=7 header_size=50652 cubes=50589 residue=0 expected=0 volume_ok=1 pair_tests=709549 largest_bucket=63 count_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r0_header_size_plus_m.txt n=6 s=7 size=50652 residue=0 count 50589 != header 50652
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r0_wrong_expected_residue.txt n=6 s=7 header_size=50589 cubes=50589 residue=0 expected=1 volume=117649 cells=117649 zero=0 multi=0 residue_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r0_wrong_expected_residue.txt n=6 s=7 header_size=50589 cubes=50589 residue=0 expected=1 volume_ok=1 pair_tests=709549 largest_bucket=63 residue_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r0_wrong_expected_residue.txt n=6 s=7 size=50589 residue=0 residue 0 != 1
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r0_header_box_plus_one.txt n=6 s=8 header_size=50589 cubes=50589 residue=0 expected=0 volume=117649 cells=262144 zero=144495 multi=0 gap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r0_header_box_plus_one.txt n=6 s=8 header_size=50589 cubes=50589 residue=0 expected=0 volume_ok=0 pair_tests=709549 largest_bucket=63 volume_mismatch
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r0_header_box_plus_one.txt n=6 s=8 size=50589 residue=0 greedy order broken at (0, 0, 0, 0, 1, 0, 1): first free cell 7
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r0_cube_grown_by_one.txt n=6 s=7 header_size=50589 cubes=50589 residue=0 expected=0 volume=117712 cells=117649 zero=0 multi=63 overlap volume_mismatch
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r0_cube_grown_by_one.txt n=6 s=7 header_size=50589 cubes=50589 residue=0 expected=0 volume_ok=0 pair_tests=709901 largest_bucket=63 volume_mismatch overlapping_pairs=55
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r0_cube_grown_by_one.txt n=6 s=7 size=50589 residue=0 overlap at (4, 1, 5, 0, 5, 1, 2)
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r0_small_and_large_corners_swapped.txt n=6 s=7 header_size=50589 cubes=50589 residue=0 expected=0 volume=117649 cells=117649 zero=63 multi=63 overlap gap
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r0_small_and_large_corners_swapped.txt n=6 s=7 header_size=50589 cubes=50589 residue=0 expected=0 volume_ok=1 pair_tests=709734 largest_bucket=63 overlapping_pairs=51
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r0_small_and_large_corners_swapped.txt n=6 s=7 size=50589 residue=0 overlap at (4, 2, 1, 3, 3, 0, 2)
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r0_trailing_garbage_line.txt line=50591 wrong number of fields
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r0_trailing_garbage_line.txt wrong_field_count_line_50591
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r0_trailing_garbage_line.txt parse: line 50591: 3 fields
+OK	cellcount	expect=FAIL	got=FAIL	FAIL controls/n6r0_extra_field_on_line.txt line=2 wrong number of fields
+OK	pairwise	expect=FAIL	got=FAIL	FAIL controls/n6r0_extra_field_on_line.txt wrong_field_count_line_2
+OK	greedy	expect=FAIL	got=FAIL	FAIL controls/n6r0_extra_field_on_line.txt parse: line 2: 8 fields

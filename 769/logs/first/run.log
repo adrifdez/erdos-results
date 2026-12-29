@@ -1,0 +1,76 @@
+n=5: dissect 5 16 16 1
+dimension 5, modulus 31, max side 16, pinwheels up to side 16, proportional boxes share dissections, 15504 boxes, 8 threads
+pass 1: 5.8 s, worst class 6 with 1773 cubes, bound 1743
+pass 2: 5.0 s, worst class 6 with 1773 cubes, bound 1743
+pass 3: 5.1 s, worst class 6 with 1773 cubes, bound 1743
+pass 4: 5.1 s, worst class 6 with 1773 cubes, bound 1743, stable
+table done in 21.1 s
+dissections written in 0.1 s; worst size 1773, bound c(5) <= 1743
+n=5: search and writing took 21 s
+n=6: dissect 6 16 16 1
+dimension 6, modulus 63, max side 16, pinwheels up to side 16, proportional boxes share dissections, 54264 boxes, 8 threads
+pass 1: 44.0 s, worst class 3 with 192783 cubes, bound 192721
+pass 2: 45.6 s, worst class 3 with 192783 cubes, bound 192721
+pass 3: 47.0 s, worst class 3 with 192783 cubes, bound 192721
+pass 4: 46.0 s, worst class 3 with 192783 cubes, bound 192721, stable
+table done in 182.6 s
+dissections written in 5.9 s; worst size 192783, bound c(6) <= 192721
+n=6: search and writing took 188 s
+verify_n5 (0 s): ALL OK: dimension 5, 31 classes, worst size 1773, every k >= 1743 is a size, c(5) <= 1743
+cells_n5 (0 s): ALL OK: dimension 5, 31 classes (0 without the cell check), worst size 1773, c(5) <= 1743
+cellgrid_n5 (3 s): ALL OK: dimension 5, 31 classes (0 without the cell check), worst size 1773, c(5) <= 1743
+verify_n6 (57 s): ALL OK: dimension 6, 63 classes, worst size 192783, every k >= 192721 is a size, c(6) <= 192721
+cells_n6 (5 s): ALL OK: dimension 6, 63 classes (0 without the cell check), worst size 192783, c(6) <= 192721
+cellgrid_n6 (209 s): ALL OK: dimension 6, 63 classes (0 without the cell check), worst size 192783, c(6) <= 192721
+PASS untouched dissections (n=5 class 6) are accepted: verify: accepted; cells: accepted; cellgrid: accepted
+PASS cut shifted by one unit (n=5 class 6) is rejected as an overlap: verify: work/controls/n5/shifted_cut/r6.txt: FAIL overlap: two cubes share interior points (or a gap); cells: work/controls/n5/shifted_cut/r6.txt: FAIL overlap: a cell is covered twice; cellgrid: work/controls/n5/shifted_cut/r6.txt: FAIL overlap: a cell is covered twice
+PASS one cube shifted by one unit (n=5 class 6) is rejected as an overlap: verify: work/controls/n5/shifted_cube/r6.txt: FAIL overlap: two cubes share interior points (or a gap); cells: work/controls/n5/shifted_cube/r6.txt: FAIL overlap: a cell is covered twice; cellgrid: work/controls/n5/shifted_cube/r6.txt: FAIL overlap: a cell is covered twice
+PASS one cube moved onto another of the same side (n=5 class 6) is rejected as an overlap: verify: work/controls/n5/stacked_cube/r6.txt: FAIL overlap: two cubes share interior points (or a gap); cells: work/controls/n5/stacked_cube/r6.txt: FAIL overlap: a cell is covered twice; cellgrid: work/controls/n5/stacked_cube/r6.txt: FAIL overlap: a cell is covered twice
+PASS last cube line deleted, header unchanged (n=5 class 6) is rejected for its size: verify: work/controls/n5/missing_cube/r6.txt: FAIL size: line 1773 of cubes is missing or malformed; cells: work/controls/n5/missing_cube/r6.txt: FAIL size: fewer cube lines than stated; cellgrid: work/controls/n5/missing_cube/r6.txt: FAIL size: 1772 cube lines, header says 1773
+PASS last 2^n-1 cubes deleted, header and summary adjusted so the residue still agrees (n=5 class 6) is rejected for its volume: verify: work/controls/n5/missing_cubes/r6.txt: FAIL volume: the cubes' volumes do not sum to s^n; cells: work/controls/n5/missing_cubes/r6.txt: FAIL volume: the cubes' volumes do not sum to s^n; cellgrid: work/controls/n5/missing_cubes/r6.txt: FAIL volume: the cubes' volumes do not sum to s^n
+PASS cube moved outside (n=5 class 6) is rejected: verify: work/controls/n5/outside_cube/r6.txt: FAIL outside: cube 16 leaves [0, s)^n; cells: work/controls/n5/outside_cube/r6.txt: FAIL outside: cube leaves [0, s)^n; cellgrid: work/controls/n5/outside_cube/r6.txt: FAIL outside: cube leaves [0, s)^n
+PASS 2^n-1 copies of a cube added, header and summary adjusted (n=5 class 6) is rejected for its volume: verify: work/controls/n5/duplicated_cubes/r6.txt: FAIL volume: the cubes' volumes do not sum to s^n; cells: work/controls/n5/duplicated_cubes/r6.txt: FAIL overlap: a cell is covered twice; cellgrid: work/controls/n5/duplicated_cubes/r6.txt: FAIL volume: the cubes' volumes do not sum to s^n
+PASS file stated as class 7 (n=5 class 6) is rejected for its residue: verify: work/controls/n5/wrong_residue/r7.txt: FAIL residue: size 1773 is 6 mod 31, stated 7; cells: work/controls/n5/wrong_residue/r7.txt: FAIL residue: size 1773 is 6 mod 31, stated 7; cellgrid: work/controls/n5/wrong_residue/r7.txt: FAIL residue: size 1773 is 6 mod 31, stated 7
+PASS class 6 missing from the summary (n=5 class 6) is rejected: verify: work/controls/n5/missing_class: FAIL missing class 6; cells: work/controls/n5/missing_class: FAIL missing class 6; cellgrid: work/controls/n5/missing_class: FAIL missing class 6
+PASS untouched file (n=6 class 3) is accepted: verify: accepted; cells: accepted; cellgrid: accepted
+PASS cut shifted by one unit (n=6 class 3) is rejected as an overlap: verify: work/controls/n6_worst/shifted_cut.txt: FAIL overlap: two cubes share interior points (or a gap); cells: work/controls/n6_worst/shifted_cut.txt: FAIL overlap: a cell is covered twice; cellgrid: work/controls/n6_worst/shifted_cut.txt: FAIL overlap: a cell is covered twice
+PASS one cube moved onto another of the same side (n=6 class 3) is rejected as an overlap: verify: work/controls/n6_worst/stacked_cube.txt: FAIL overlap: two cubes share interior points (or a gap); cells: work/controls/n6_worst/stacked_cube.txt: FAIL overlap: a cell is covered twice; cellgrid: work/controls/n6_worst/stacked_cube.txt: FAIL overlap: a cell is covered twice
+PASS last 2^n-1 cubes deleted with the header adjusted (n=6 class 3) is rejected for its volume: verify: work/controls/n6_worst/missing_cubes.txt: FAIL volume: the cubes' volumes do not sum to s^n; cells: work/controls/n6_worst/missing_cubes.txt: FAIL volume: the cubes' volumes do not sum to s^n; cellgrid: work/controls/n6_worst/missing_cubes.txt: FAIL volume: the cubes' volumes do not sum to s^n
+PASS cube moved outside (n=6 class 3) is rejected: verify: work/controls/n6_worst/outside_cube.txt: FAIL outside: cube 32 leaves [0, s)^n; cells: work/controls/n6_worst/outside_cube.txt: FAIL outside: cube leaves [0, s)^n; cellgrid: work/controls/n6_worst/outside_cube.txt: FAIL outside: cube leaves [0, s)^n
+PASS file stated as class 4 (n=6 class 3) is rejected for its residue: verify: out/n6/r3.txt: FAIL residue: size 192783 is 3 mod 63, stated 4; cells: out/n6/r3.txt: FAIL residue: size 192783 is 3 mod 63, stated 4; cellgrid: out/n6/r3.txt: FAIL residue: size 192783 is 3 mod 63, stated 4
+PASS untouched file (n=6 class 9) is accepted: verify: accepted; cells: accepted
+PASS cut shifted by one unit (n=6 class 9) is rejected as an overlap: verify: work/controls/n6_finest/shifted_cut.txt: FAIL overlap: two cubes share interior points (or a gap); cells: work/controls/n6_finest/shifted_cut.txt: FAIL overlap: a cell is covered twice
+PASS one cube moved onto another of the same side (n=6 class 9) is rejected as an overlap: verify: work/controls/n6_finest/stacked_cube.txt: FAIL overlap: two cubes share interior points (or a gap); cells: work/controls/n6_finest/stacked_cube.txt: FAIL overlap: a cell is covered twice
+PASS last 2^n-1 cubes deleted with the header adjusted (n=6 class 9) is rejected for its volume: verify: work/controls/n6_finest/missing_cubes.txt: FAIL volume: the cubes' volumes do not sum to s^n; cells: work/controls/n6_finest/missing_cubes.txt: FAIL volume: the cubes' volumes do not sum to s^n
+PASS cube moved outside (n=6 class 9) is rejected: verify: work/controls/n6_finest/outside_cube.txt: FAIL outside: cube 32 leaves [0, s)^n; cells: work/controls/n6_finest/outside_cube.txt: FAIL outside: cube leaves [0, s)^n
+PASS file stated as class 10 (n=6 class 9) is rejected for its residue: verify: out/n6/r9.txt: FAIL residue: size 133884 is 9 mod 63, stated 10; cells: out/n6/r9.txt: FAIL residue: size 133884 is 9 mod 63, stated 10
+controls: all PASS
+PASS n4_q12_p0_s0: worst class 733, as published or as the scout found
+  verify:   ALL OK: dimension 4, 15 classes, worst size 733, every k >= 719 is a size, c(4) <= 719
+  cells:    ALL OK: dimension 4, 15 classes (0 without the cell check), worst size 733, c(4) <= 719
+  cellgrid: ALL OK: dimension 4, 15 classes (0 without the cell check), worst size 733, c(4) <= 719
+PASS n4_q12_p12_s0: worst class 703, as published or as the scout found
+  verify:   ALL OK: dimension 4, 15 classes, worst size 703, every k >= 689 is a size, c(4) <= 689
+  cells:    ALL OK: dimension 4, 15 classes (0 without the cell check), worst size 703, c(4) <= 689
+  cellgrid: ALL OK: dimension 4, 15 classes (0 without the cell check), worst size 703, c(4) <= 689
+PASS n5_q9_p0_s0: worst class 1921, as published or as the scout found
+  verify:   ALL OK: dimension 5, 31 classes, worst size 1921, every k >= 1891 is a size, c(5) <= 1891
+  cells:    ALL OK: dimension 5, 31 classes (0 without the cell check), worst size 1921, c(5) <= 1891
+  cellgrid: ALL OK: dimension 5, 31 classes (0 without the cell check), worst size 1921, c(5) <= 1891
+PASS n5_q8_p8_s0: worst class 1921, as published or as the scout found
+  verify:   ALL OK: dimension 5, 31 classes, worst size 1921, every k >= 1891 is a size, c(5) <= 1891
+  cells:    ALL OK: dimension 5, 31 classes (0 without the cell check), worst size 1921, c(5) <= 1891
+  cellgrid: ALL OK: dimension 5, 31 classes (0 without the cell check), worst size 1921, c(5) <= 1891
+PASS n5_q9_p9_s0: worst class 1773, as published or as the scout found
+  verify:   ALL OK: dimension 5, 31 classes, worst size 1773, every k >= 1743 is a size, c(5) <= 1743
+  cells:    ALL OK: dimension 5, 31 classes (0 without the cell check), worst size 1773, c(5) <= 1743
+  cellgrid: ALL OK: dimension 5, 31 classes (0 without the cell check), worst size 1773, c(5) <= 1743
+PASS n6_q16_p0_s0: worst class 216149, as published or as the scout found
+  verify:   ALL OK: dimension 6, 63 classes, worst size 216149, every k >= 216087 is a size, c(6) <= 216087
+  cells:    ALL OK: dimension 6, 63 classes (0 without the cell check), worst size 216149, c(6) <= 216087
+  cellgrid: ALL OK: dimension 6, 63 classes (2 without the cell check), worst size 216149, c(6) <= 216087
+PASS n5_q9_p9: every class minimum equals the scout's
+PASS n6_q16_p0: every class minimum equals the scout's
+unpacked archive n5: ALL OK: dimension 5, 31 classes, worst size 1773, every k >= 1743 is a size, c(5) <= 1743
+unpacked archive n6: ALL OK: dimension 6, 63 classes, worst size 192783, every k >= 192721 is a size, c(6) <= 192721
+run.sh exit status 0

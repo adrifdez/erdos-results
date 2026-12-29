@@ -1,0 +1,25 @@
+## control: missing_class_file (expect FAIL)
+FAIL dir=missing n=5 M=31 classes=30 W=1742 at r=6 W-M+1=1712 brute=1816 claimed=1712 sum_sizes=36160 extra_files=['round.txt']
+  problem: residue files present: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+  problem: no dissection for residues [17]: no finite bound follows
+  problem: brute-force bound 1816 != claimed 1712
+## control: swapped_class_files (expect FAIL)
+FAIL dir=swapped n=5 M=31 classes=31 W=1742 at r=5 W-M+1=1712 brute=1742 claimed=1712 sum_sizes=37107 extra_files=['round.txt']
+  problem: r=5 size 1742 has residue 6
+  problem: r=5 summary (1307, 12) != header (1742, 8)
+  problem: r=6 size 1307 has residue 5
+  problem: r=6 summary (1742, 8) != header (1307, 12)
+  problem: brute-force bound 1742 != claimed 1712
+## control: summary_row_edited (expect FAIL)
+FAIL dir=summary n=5 M=31 classes=31 W=1742 at r=6 W-M+1=1712 brute=1712 claimed=1712 sum_sizes=37107 extra_files=['round.txt']
+  problem: r=6 summary (1741, 8) != header (1742, 8)
+## control: claimed_bound_too_small (expect FAIL)
+FAIL dir=claims/n5 n=5 M=31 classes=31 W=1742 at r=6 W-M+1=1712 brute=1712 claimed=1711 sum_sizes=37107 extra_files=['round.txt']
+  problem: formula bound 1712 != claimed 1711
+  problem: brute-force bound 1712 != claimed 1711
+## control: claimed_bound_too_large (expect FAIL)
+FAIL dir=claims/n5 n=5 M=31 classes=31 W=1742 at r=6 W-M+1=1712 brute=1712 claimed=1713 sum_sizes=37107 extra_files=['round.txt']
+  problem: formula bound 1712 != claimed 1713
+  problem: brute-force bound 1712 != claimed 1713
+## control: genuine (expect PASS)
+PASS dir=claims/n5 n=5 M=31 classes=31 W=1742 at r=6 W-M+1=1712 brute=1712 claimed=1712 sum_sizes=37107 extra_files=['round.txt']

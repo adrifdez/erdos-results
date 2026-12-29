@@ -1,0 +1,1 @@
+PASS dir=review/claims/n5 n=5 M=31 classes=31 W=1742 at r=6 W-M+1=1712 brute=1712 claimed=1712 sum_sizes=37107 extra_files=['round.txt']

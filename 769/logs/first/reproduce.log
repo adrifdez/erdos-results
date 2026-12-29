@@ -1,0 +1,26 @@
+PASS n4_q12_p0_s0: worst class 733, as published or as the scout found
+  verify:   ALL OK: dimension 4, 15 classes, worst size 733, every k >= 719 is a size, c(4) <= 719
+  cells:    ALL OK: dimension 4, 15 classes (0 without the cell check), worst size 733, c(4) <= 719
+  cellgrid: ALL OK: dimension 4, 15 classes (0 without the cell check), worst size 733, c(4) <= 719
+PASS n4_q12_p12_s0: worst class 703, as published or as the scout found
+  verify:   ALL OK: dimension 4, 15 classes, worst size 703, every k >= 689 is a size, c(4) <= 689
+  cells:    ALL OK: dimension 4, 15 classes (0 without the cell check), worst size 703, c(4) <= 689
+  cellgrid: ALL OK: dimension 4, 15 classes (0 without the cell check), worst size 703, c(4) <= 689
+PASS n5_q9_p0_s0: worst class 1921, as published or as the scout found
+  verify:   ALL OK: dimension 5, 31 classes, worst size 1921, every k >= 1891 is a size, c(5) <= 1891
+  cells:    ALL OK: dimension 5, 31 classes (0 without the cell check), worst size 1921, c(5) <= 1891
+  cellgrid: ALL OK: dimension 5, 31 classes (0 without the cell check), worst size 1921, c(5) <= 1891
+PASS n5_q8_p8_s0: worst class 1921, as published or as the scout found
+  verify:   ALL OK: dimension 5, 31 classes, worst size 1921, every k >= 1891 is a size, c(5) <= 1891
+  cells:    ALL OK: dimension 5, 31 classes (0 without the cell check), worst size 1921, c(5) <= 1891
+  cellgrid: ALL OK: dimension 5, 31 classes (0 without the cell check), worst size 1921, c(5) <= 1891
+PASS n5_q9_p9_s0: worst class 1773, as published or as the scout found
+  verify:   ALL OK: dimension 5, 31 classes, worst size 1773, every k >= 1743 is a size, c(5) <= 1743
+  cells:    ALL OK: dimension 5, 31 classes (0 without the cell check), worst size 1773, c(5) <= 1743
+  cellgrid: ALL OK: dimension 5, 31 classes (0 without the cell check), worst size 1773, c(5) <= 1743
+PASS n6_q16_p0_s0: worst class 216149, as published or as the scout found
+  verify:   ALL OK: dimension 6, 63 classes, worst size 216149, every k >= 216087 is a size, c(6) <= 216087
+  cells:    ALL OK: dimension 6, 63 classes (0 without the cell check), worst size 216149, c(6) <= 216087
+  cellgrid: ALL OK: dimension 6, 63 classes (2 without the cell check), worst size 216149, c(6) <= 216087
+PASS n5_q9_p9: every class minimum equals the scout's
+PASS n6_q16_p0: every class minimum equals the scout's

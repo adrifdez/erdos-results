@@ -1,0 +1,1 @@
+PASS dir=(extracted n6.tar.xz)/n6 n=6 M=63 classes=63 W=187841 at r=38 W-M+1=187779 brute=187779 claimed=187779 sum_sizes=6606936 extra_files=['check.log', 'cost.txt', 'history.txt', 'round.txt', 'verified']

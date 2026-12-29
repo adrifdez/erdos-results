@@ -1,0 +1,66 @@
+n 4 maxSide 24 pinwheel 0 cyclic 0 boxes 17550 dpSeconds 2.7 worst 733 bound 719 totalSeconds 2.7
+RESULT OK n=4 worst=733 bound=719
+RESULT OK n=4 worst=733 bound=719
+n 5 maxSide 30 pinwheel 0 cyclic 0 boxes 278256 dpSeconds 2.2 worst 1921 bound 1891 totalSeconds 2.3
+RESULT OK n=5 worst=1921 bound=1891
+RESULT OK n=5 worst=1921 bound=1891
+n 6 maxSide 28 pinwheel 0 cyclic 0 boxes 1107568 dpSeconds 8.2 worst 215771 bound 215709 totalSeconds 14.8
+RESULT OK n=6 worst=215771 bound=215709
+n 4 maxSide 20 pinwheel 20 cyclic 12 boxes 8855 dpSeconds 4.4 worst 703 bound 689 totalSeconds 4.4
+RESULT OK n=4 worst=703 bound=689
+RESULT OK n=4 worst=703 bound=689
+n 5 maxSide 20 pinwheel 20 cyclic 12 boxes 42504 dpSeconds 33.0 worst 1773 bound 1743 totalSeconds 33.1
+RESULT OK n=5 worst=1773 bound=1743
+RESULT OK n=5 worst=1773 bound=1743
+n 6 maxSide 28 pinwheel 14 cyclic 10 boxes 1107568 dpSeconds 45.8 worst 192783 bound 192721 totalSeconds 52.2
+RESULT OK n=6 worst=192783 bound=192721
+round 1: improved 0 classes, worst 703
+RESULT OK n=4 worst=703 bound=689
+RESULT OK n=4 worst=703 bound=689
+round 1: improved 2 classes, worst 1742
+round 2: improved 0 classes, worst 1742
+RESULT OK n=5 worst=1742 bound=1712
+RESULT OK n=5 worst=1742 bound=1712
+round 1: improved 46 classes, worst 188597
+round 2: improved 17 classes, worst 188212
+round 3: improved 17 classes, worst 188212
+round 4: improved 15 classes, worst 188023
+round 5: improved 12 classes, worst 187897
+round 6: improved 10 classes, worst 187841
+round 7: improved 7 classes, worst 187841
+round 8: improved 2 classes, worst 187841
+RESULT OK n=6 worst=187841 bound=187779
+control n=4 original.txt expected=pass got: pass pass
+control n=4 shifted.txt expected=fail got: fail fail
+control n=4 missing.txt expected=fail got: fail fail
+control n=4 missing_keep_header.txt expected=fail got: fail fail
+control n=4 wrong_residue.txt expected=fail got: fail fail
+control n=4 duplicated.txt expected=fail got: fail fail
+control n=4 outside.txt expected=fail got: fail fail
+control n=4 moved_onto_twin.txt expected=fail got: fail fail
+control n=5 original.txt expected=pass got: pass pass
+control n=5 shifted.txt expected=fail got: fail fail
+control n=5 missing.txt expected=fail got: fail fail
+control n=5 missing_keep_header.txt expected=fail got: fail fail
+control n=5 wrong_residue.txt expected=fail got: fail fail
+control n=5 duplicated.txt expected=fail got: fail fail
+control n=5 outside.txt expected=fail got: fail fail
+control n=5 moved_onto_twin.txt expected=fail got: fail fail
+control n=6 original.txt expected=pass got: pass
+control n=6 shifted.txt expected=fail got: fail
+control n=6 missing.txt expected=fail got: fail
+control n=6 missing_keep_header.txt expected=fail got: fail
+control n=6 wrong_residue.txt expected=fail got: fail
+control n=6 duplicated.txt expected=fail got: fail
+control n=6 outside.txt expected=fail got: fail
+control n=6 moved_onto_twin.txt expected=fail got: fail
+guillotine n=4: RESULT OK n=4 worst=733 bound=719
+dp         n=4: RESULT OK n=4 worst=703 bound=689
+final      n=4: RESULT OK n=4 worst=703 bound=689
+guillotine n=5: RESULT OK n=5 worst=1921 bound=1891
+dp         n=5: RESULT OK n=5 worst=1773 bound=1743
+final      n=5: RESULT OK n=5 worst=1742 bound=1712
+guillotine n=6: RESULT OK n=6 worst=215771 bound=215709
+dp         n=6: RESULT OK n=6 worst=192783 bound=192721
+final      n=6: RESULT OK n=6 worst=187841 bound=187779
+ALL OK

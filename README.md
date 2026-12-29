@@ -13,3 +13,4 @@ Submissions go to [Erdős Problem a Day](https://erdosproblemaday.com). To repor
 | [627](627) | Every K₄-free graph on 22 vertices is 6-colourable, so 23 ≤ N(3,7) and f(27) = 5/2; a K₄-free circulant on 29 vertices with χ = 7 gives N(3,7) ≤ 29 |
 | [983](983) | Exact f(k, n) for every π(n) < k ≤ n and n ≤ 140, each with a witness and a DRAT-checked upper bound. New: every value with k ≥ π(n)+2 outside the range of the earlier table (12 ≤ n ≤ 80, k ≤ π(n)+4) |
 | [840](840) | s(k, n) = max \|A + A\| over k-subsets of {1, …, n}: the whole columns k = 12 and 13, with the number of maximizers at every threshold (k = 10 and 11 rechecked; their values were already published) |
+| [769](769) | c(5) ≤ 1712 and c(6) ≤ 187779 (h(5) ≤ 1711, refuting the conjecture h(5) = 1890; h(6) ≤ 187778), with an explicit dissection of the cube for every residue class |
