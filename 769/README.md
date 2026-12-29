@@ -14,11 +14,11 @@ This folder gives, for n = 5 (M = 31) and n = 6 (M = 63), one explicit dissectio
 
 - c(5) ≤ 1891, that is h(5) ≤ 1890: Hudelson (J. Combin. Theory Ser. A 81, 1998), as quoted by Prather, [arXiv:1910.06206](https://arxiv.org/abs/1910.06206). Prather's Table 1 lists a dissection for every class mod 31; its worst class is r = 30 with 1921 cubes. Prather conjectures h(5) = 1890.
 - h(6) ≤ 246963 (Prather, same paper), with no table by class.
-- c(4) ≤ 689: Josepho, Erdős Problem a Day submission [6ag3es](https://erdosproblemaday.com/submission/6ag3es) (VERIFIED). c(5) ≤ 1891 again: Balsa, [nyly7l](https://erdosproblemaday.com/submission/nyly7l) (marked as already known).
+- c(4) ≤ 689: Josepho, Erdős Problem a Day submission [6ag3es](https://erdosproblemaday.com/submission/6ag3es) (VERIFIED). c(5) ≤ 1891 again: Balsa, [nyly7l](https://erdosproblemaday.com/submission/nyly7l) (marked as already known). In dimension 3, c(3) = 48: Ivaj, [vvun13](https://erdosproblemaday.com/submission/vvun13) (29 December, PARTIAL).
 - In dimension 6, dissections of the 7-cube into 44,632 to 46,004 cubes for the nine classes r ≡ 0 (mod 7): the `research` branch of [1337isnot1337/solved-conjectures](https://github.com/1337isnot1337/solved-conjectures) (issue [#1225](https://github.com/1337isnot1337/solved-conjectures/issues/1225), 3 December 2026). They are better than ours in those classes (50,477 to 51,086 below), but they do not affect the bound: our worst class is r = 38.
 - Weaker general upper bounds (Burgess–Erdős, Hudelson, Connor–Marmorino, Davis, and c(5) ≤ 30,691 by Plasma AI) and lower bounds (for example c(d) ≥ ⌈3^d/18⌉, submission [b59afa](https://erdosproblemaday.com/submission/b59afa)). None contradicts the bounds here.
 
-Novelty search on 28–29 December 2026, 23:53–00:08 UTC: Erdős Problem a Day (the problem page, its three submissions, /submissions, the report of 28 December), teorth/erdosproblems, Formal Conjectures, arXiv, DataCite, OEIS, the erdosproblems.ai wiki, OpenAlex, the repositories above and a GitHub and web search for the values. It found no upper bound for c(5) below 1891 or for c(6) below 246964, and no earlier refutation of h(5) = 1890.
+Novelty searches on 28–29 December 2026, 23:53–00:08 UTC, and again on 29 December, 06:45–07:12 UTC: Erdős Problem a Day (the problem page and its submissions, /submissions, the report of 28 December), teorth/erdosproblems, Formal Conjectures, arXiv, DataCite, OEIS, the erdosproblems.ai wiki, OpenAlex, the repositories above and a GitHub and web search for the values. It found no upper bound for c(5) below 1891 or for c(6) below 246964, and no earlier refutation of h(5) = 1890.
 
 ## Result
 
