@@ -1,0 +1,7 @@
+size=4 patterns=2 nodes=19 leaves=7 over=0 invalid=0 kept=7 time=0.0s
+size=5 patterns=3 nodes=118 leaves=38 over=0 invalid=0 kept=38 time=0.0s
+size=6 patterns=16 nodes=481 leaves=140 over=0 invalid=0 kept=140 time=0.0s
+size=7 patterns=135 nodes=6116 leaves=1657 over=0 invalid=0 kept=1657 time=0.0s
+size=8 patterns=3315 nodes=113555 leaves=29254 over=0 invalid=0 kept=29254 time=0.0s
+size=9 patterns=158830 nodes=5893806 leaves=1482180 over=0 invalid=0 kept=1482180 time=2.2s
+histogram size=9: 169:1 170:5 171:27 172:57 173:164 174:197 175:274 176:352 177:441 178:585 179:923 180:1087 181:1244 182:1515 183:1546 184:1833 185:2128 186:2237 187:2210 188:2664

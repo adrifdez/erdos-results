@@ -1,0 +1,10 @@
+chain N=15 T=1166 X=590 noPrune=0 upto=15
+level 3 kept 1
+level 4 kept 1 leaves 4 passed 4 minConvAmongLeaves 15 time 0.0s
+level 5 kept 1 leaves 12 passed 12 minConvAmongLeaves 27 time 0.0s
+level 6 kept 5 leaves 31 passed 26 minConvAmongLeaves 45 time 0.0s
+level 7 kept 31 leaves 385 passed 258 minConvAmongLeaves 73 time 0.0s
+level 8 kept 265 leaves 4203 passed 1822 minConvAmongLeaves 114 time 0.0s
+level 9 kept 2873 leaves 78534 passed 19374 minConvAmongLeaves 169 time 0.1s
+level 10 kept 39716 leaves 1577367 passed 262068 minConvAmongLeaves 245 time 1.6s
+level 11 kept 381478 leaves 41594300 passed 2771641 minConvAmongLeaves 350 time 51.6s

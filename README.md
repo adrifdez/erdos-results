@@ -14,3 +14,4 @@ Submissions go to [Erdős Problem a Day](https://erdosproblemaday.com). To repor
 | [983](983) | Exact f(k, n) for every π(n) < k ≤ n and n ≤ 140, each with a witness and a DRAT-checked upper bound. New: every value with k ≥ π(n)+2 outside the range of the earlier table (12 ≤ n ≤ 80, k ≤ π(n)+4) |
 | [840](840) | s(k, n) = max \|A + A\| over k-subsets of {1, …, n}: the whole columns k = 12 and 13, with the number of maximizers at every threshold (k = 10 and 11 rechecked; their values were already published) |
 | [769](769) | c(5) ≤ 1712 and c(6) ≤ 187779 (h(5) ≤ 1711, refuting the conjecture h(5) = 1890; h(6) ≤ 187778), with an explicit dissection of the cube for every residue class |
+| [838](838) | f(15) = 1167: the least number of convex-position subsets (empty set, singletons and pairs included) of 15 points in the plane with no three collinear, improving 1157 ≤ f(15) ≤ 1171; an integer witness and two exhaustive searches over abstract order types |

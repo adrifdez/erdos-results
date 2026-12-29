@@ -1,0 +1,21 @@
+lines 89380 invalid 0 convMismatch 0 W>X 0 duplicates 0 distinct 89380
+max W = 14174160/24024 = 590.0000 (X=590)
+  conv 884 : 1
+  conv 885 : 3
+  conv 886 : 13
+  conv 887 : 56
+  conv 888 : 121
+  conv 889 : 539
+  conv 890 : 1197
+  conv 891 : 2448
+  conv 892 : 6282
+  conv 893 : 12376
+  conv 894 : 24475
+  conv 895 : 30465
+  conv 896 : 10827
+  conv 897 : 577
+extension to 15 with conv <= 1168: classes 26 leaves(after pruning) 22985 passed 166 time 691.3s
+  ext conv 1167 : 14 labeled extensions
+  ext conv 1168 : 152 labeled extensions
+  ext classes conv 1167 : 3
+  ext classes conv 1168 : 23

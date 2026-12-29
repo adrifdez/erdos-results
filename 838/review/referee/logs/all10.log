@@ -1,0 +1,4 @@
+chain N=15 T=-1 X=-577 noPrune=1 upto=10
+level 9 kept 158830
+level 10 kept 14320182 leaves 143555857 passed 143555857 minConvAmongLeaves 245 time 253.2s
+  min conv among kept classes at level 10: 245

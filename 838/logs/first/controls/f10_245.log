@@ -1,0 +1,8 @@
+size=4 patterns=1 nodes=15 leaves=4 over=0 invalid=0 kept=4 time=0.0s
+size=5 patterns=1 nodes=42 leaves=12 over=0 invalid=0 kept=12 time=0.0s
+size=6 patterns=3 nodes=90 leaves=17 over=0 invalid=0 kept=17 time=0.0s
+size=7 patterns=12 nodes=637 leaves=100 over=0 invalid=0 kept=100 time=0.0s
+size=8 patterns=27 nodes=3426 leaves=192 over=0 invalid=0 kept=192 time=0.0s
+size=9 patterns=17 nodes=12456 leaves=100 over=0 invalid=0 kept=100 time=0.0s
+size=10 patterns=2 nodes=12326 leaves=6 over=0 invalid=0 kept=6 time=0.0s
+histogram size=10: 245:2

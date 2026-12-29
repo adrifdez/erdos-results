@@ -1,0 +1,20 @@
+set 1 n=15 conv=1167 c4..c8=495,87,9,0,0 W=591.0000 Wok=0 inList=1
+sets 1 Wok 0 inList 1 distinctWokClasses 0
+set 1 n=14 conv=907 c4..c8=376,57,4,0,0 W=604.8939 Wok=0 inList=0
+set 2 n=14 conv=907 c4..c8=376,57,4,0,0 W=604.8939 Wok=0 inList=0
+set 3 n=14 conv=898 c4..c8=367,57,4,0,0 W=592.6212 Wok=0 inList=0
+set 4 n=14 conv=894 c4..c8=368,52,4,0,0 W=586.4848 Wok=1 inList=1
+set 5 n=14 conv=894 c4..c8=356,62,6,0,0 W=588.4545 Wok=1 inList=1
+set 6 n=14 conv=894 c4..c8=356,62,6,0,0 W=588.4545 Wok=1 inList=1
+set 7 n=14 conv=894 c4..c8=368,52,4,0,0 W=586.4848 Wok=1 inList=1
+set 8 n=14 conv=889 c4..c8=348,62,9,0,0 W=582.5455 Wok=1 inList=1
+set 9 n=14 conv=898 c4..c8=367,57,4,0,0 W=592.6212 Wok=0 inList=0
+set 10 n=14 conv=889 c4..c8=348,62,9,0,0 W=582.5455 Wok=1 inList=1
+set 11 n=14 conv=889 c4..c8=348,62,9,0,0 W=582.5455 Wok=1 inList=1
+set 12 n=14 conv=894 c4..c8=356,62,6,0,0 W=588.4545 Wok=1 inList=1
+set 13 n=14 conv=894 c4..c8=368,52,4,0,0 W=586.4848 Wok=1 inList=1
+set 14 n=14 conv=898 c4..c8=367,57,4,0,0 W=592.6212 Wok=0 inList=0
+set 15 n=14 conv=907 c4..c8=376,57,4,0,0 W=604.8939 Wok=0 inList=0
+sets 15 Wok 9 inList 9 distinctWokClasses 3
+test5: valid(GP+acyclic) 264 realizable(sampled) 264 common 264
+test4: acyclic labeled 4-point chirotopes 14 (expected 14)

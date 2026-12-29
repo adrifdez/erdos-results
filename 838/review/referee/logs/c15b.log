@@ -1,0 +1,4 @@
+chain N=15 T=1166 X=590 noPrune=0 upto=13
+level 11 kept 381478
+level 12 kept 1775076 leaves 17492362 passed 13578805 minConvAmongLeaves 486 time 381.2s
+level 13 kept 1971764 leaves 28134172 passed 15705097 minConvAmongLeaves 661 time 3472.7s

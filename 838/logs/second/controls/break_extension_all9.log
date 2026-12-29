@@ -1,0 +1,146 @@
+search N=9 T=none X=-1 threads=4 break=extension checks=bitmask
+lookahead=on sector-lemma-check=off
+  m         kept            nodes     extensions         passed    seconds    rssMB
+  3            1                -              -              -          -        -
+  4            1               14              7              1        0.0        3
+  5            1               57             18              6        0.0        3
+  6            6              193             42             20        0.0        3
+  7           49             3457            566            326        0.0        3
+  8         1178            76119           9776           6296        0.0        4
+  9        55239          4643063         488918         339884        0.4       29
+histogram of conv at size 8 (1178 classes; each verified: axioms, canonical, conv recount)
+  conv 114 : 12
+  conv 115 : 15
+  conv 116 : 12
+  conv 117 : 38
+  conv 118 : 67
+  conv 119 : 62
+  conv 120 : 76
+  conv 121 : 109
+  conv 122 : 76
+  conv 123 : 69
+  conv 124 : 99
+  conv 125 : 100
+  conv 126 : 62
+  conv 127 : 66
+  conv 128 : 50
+  conv 129 : 52
+  conv 130 : 27
+  conv 131 : 46
+  conv 132 : 27
+  conv 133 : 24
+  conv 134 : 17
+  conv 135 : 17
+  conv 136 : 9
+  conv 137 : 7
+  conv 138 : 9
+  conv 139 : 8
+  conv 140 : 2
+  conv 141 : 4
+  conv 142 : 3
+  conv 143 : 5
+  conv 144 : 1
+  conv 145 : 1
+  conv 146 : 3
+  conv 149 : 1
+  conv 150 : 1
+  conv 157 : 1
+histogram of conv at size 9 (55239 classes; each verified: axioms, canonical, conv recount)
+  conv 169 : 1
+  conv 170 : 5
+  conv 171 : 27
+  conv 172 : 57
+  conv 173 : 164
+  conv 174 : 197
+  conv 175 : 274
+  conv 176 : 352
+  conv 177 : 441
+  conv 178 : 585
+  conv 179 : 923
+  conv 180 : 1087
+  conv 181 : 1244
+  conv 182 : 1515
+  conv 183 : 1543
+  conv 184 : 1791
+  conv 185 : 2019
+  conv 186 : 2067
+  conv 187 : 1998
+  conv 188 : 2293
+  conv 189 : 2008
+  conv 190 : 2383
+  conv 191 : 2225
+  conv 192 : 2342
+  conv 193 : 1993
+  conv 194 : 2185
+  conv 195 : 1757
+  conv 196 : 1870
+  conv 197 : 1713
+  conv 198 : 1686
+  conv 199 : 1455
+  conv 200 : 1510
+  conv 201 : 1238
+  conv 202 : 1227
+  conv 203 : 1065
+  conv 204 : 1066
+  conv 205 : 818
+  conv 206 : 901
+  conv 207 : 719
+  conv 208 : 734
+  conv 209 : 529
+  conv 210 : 587
+  conv 211 : 479
+  conv 212 : 504
+  conv 213 : 347
+  conv 214 : 390
+  conv 215 : 309
+  conv 216 : 314
+  conv 217 : 221
+  conv 218 : 245
+  conv 219 : 205
+  conv 220 : 183
+  conv 221 : 158
+  conv 222 : 162
+  conv 223 : 129
+  conv 224 : 124
+  conv 225 : 96
+  conv 226 : 69
+  conv 227 : 92
+  conv 228 : 75
+  conv 229 : 50
+  conv 230 : 63
+  conv 231 : 53
+  conv 232 : 43
+  conv 233 : 39
+  conv 234 : 39
+  conv 235 : 32
+  conv 236 : 31
+  conv 237 : 23
+  conv 238 : 17
+  conv 239 : 14
+  conv 240 : 16
+  conv 241 : 25
+  conv 242 : 4
+  conv 243 : 7
+  conv 244 : 4
+  conv 245 : 13
+  conv 246 : 3
+  conv 247 : 12
+  conv 248 : 3
+  conv 249 : 8
+  conv 250 : 9
+  conv 251 : 5
+  conv 252 : 3
+  conv 253 : 3
+  conv 254 : 4
+  conv 255 : 3
+  conv 256 : 3
+  conv 257 : 1
+  conv 258 : 3
+  conv 259 : 2
+  conv 263 : 3
+  conv 267 : 2
+  conv 271 : 1
+  conv 273 : 1
+  conv 293 : 1
+result: 55239 classes at size 9; total 0.9 s; peak RSS 29 MB
+exit 0

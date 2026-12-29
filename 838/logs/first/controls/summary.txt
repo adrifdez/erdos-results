@@ -1,0 +1,50 @@
+== results/broken_f10_245.log
+size=4 patterns=1 nodes=15 leaves=4 over=0 invalid=0 kept=4 time=0.0s
+size=5 patterns=1 nodes=42 leaves=12 over=0 invalid=0 kept=12 time=0.0s
+size=6 patterns=1 nodes=49 leaves=2 over=0 invalid=0 kept=2 time=0.0s
+size=7 patterns=0 nodes=86 leaves=0 over=0 invalid=0 kept=0 time=0.0s
+== results/broken_f11_350.log
+size=4 patterns=1 nodes=15 leaves=4 over=0 invalid=0 kept=4 time=0.0s
+size=5 patterns=1 nodes=42 leaves=12 over=0 invalid=0 kept=12 time=0.0s
+size=6 patterns=1 nodes=49 leaves=2 over=0 invalid=0 kept=2 time=0.0s
+size=7 patterns=0 nodes=99 leaves=0 over=0 invalid=0 kept=0 time=0.0s
+== results/broken_n12_487.log
+size=5 patterns=1 nodes=42 leaves=12 over=0 invalid=0 kept=12 time=0.0s
+size=6 patterns=1 nodes=49 leaves=2 over=0 invalid=0 kept=2 time=0.0s
+size=7 patterns=2 nodes=145 leaves=14 over=0 invalid=0 kept=14 time=0.0s
+size=8 patterns=0 nodes=354 leaves=0 over=0 invalid=0 kept=0 time=0.0s
+== results/f10_244.log
+size=8 patterns=24 nodes=3207 leaves=174 over=0 invalid=0 kept=174 time=0.0s
+size=9 patterns=6 nodes=10318 leaves=39 over=0 invalid=0 kept=39 time=0.0s
+size=10 patterns=0 nodes=4454 leaves=0 over=0 invalid=0 kept=0 time=0.0s
+histogram size=10:
+== results/f10_245.log
+size=8 patterns=27 nodes=3426 leaves=192 over=0 invalid=0 kept=192 time=0.0s
+size=9 patterns=17 nodes=12456 leaves=100 over=0 invalid=0 kept=100 time=0.0s
+size=10 patterns=2 nodes=12326 leaves=6 over=0 invalid=0 kept=6 time=0.0s
+histogram size=10: 245:2
+== results/f11_349.log
+size=9 patterns=222 nodes=35208 leaves=1331 over=0 invalid=0 kept=1331 time=0.0s
+size=10 patterns=138 nodes=190629 leaves=954 over=36 invalid=0 kept=918 time=0.0s
+size=11 patterns=0 nodes=194676 leaves=0 over=0 invalid=0 kept=0 time=0.0s
+histogram size=11:
+== results/f11_350.log
+size=9 patterns=338 nodes=43178 leaves=2058 over=0 invalid=0 kept=2058 time=0.0s
+size=10 patterns=315 nodes=295846 leaves=2235 over=84 invalid=0 kept=2151 time=0.0s
+size=11 patterns=5 nodes=447928 leaves=84 over=50 invalid=0 kept=34 time=0.0s
+histogram size=11: 350:5
+== results/n12_486.log
+size=10 patterns=2776 nodes=809793 leaves=19585 over=940 invalid=0 kept=18645 time=0.1s
+size=11 patterns=1897 nodes=4335643 leaves=15835 over=2712 invalid=0 kept=13123 time=0.2s
+size=12 patterns=6 nodes=4752397 leaves=279 over=243 invalid=0 kept=36 time=0.2s
+histogram size=12: 486:6
+== results/n14_886.log
+size=12 patterns=292358 nodes=453744964 leaves=2934714 over=725758 invalid=0 kept=2208956 time=21.0s
+size=13 patterns=58125 nodes=1430312921 leaves=998797 over=545767 invalid=0 kept=453030 time=43.2s
+size=14 patterns=17 nodes=438421877 leaves=6115 over=5983 invalid=0 kept=132 time=12.0s
+histogram size=14: 884:1 885:3 886:13
+== results/unrestricted9.log
+size=7 patterns=135 nodes=6116 leaves=1657 over=0 invalid=0 kept=1657 time=0.0s
+size=8 patterns=3315 nodes=113555 leaves=29254 over=0 invalid=0 kept=29254 time=0.0s
+size=9 patterns=158830 nodes=5893806 leaves=1482180 over=0 invalid=0 kept=1482180 time=2.2s
+histogram size=9: 169:1 170:5 171:27 172:57 173:164 174:197 175:274 176:352 177:441 178:585 179:923 180:1087 181:1244 182:1515 183:1546 184:1833 185:2128 186:2237 187:2210 188:2664
