@@ -1,0 +1,3 @@
+N=1271: cover [0, 1, 5, 7, 8, 14, 16, 17, 21, 25, 45, 60, 144, 206, 208, 279] (checked from the definition)
+N=1272: no set of 16 shifts covers [2,1272]; pieces=11816 outer_nodes=130579921 inner_nodes=13542263 cpu_seconds=292.698
+M(16) = 1271

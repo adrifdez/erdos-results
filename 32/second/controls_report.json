@@ -1,0 +1,1251 @@
+{
+ "failed": 0,
+ "items": [
+  {
+   "control": "checker accepts published 16-shift witness at N=1271",
+   "expected": "accept",
+   "got": "accept",
+   "ok": true
+  },
+  {
+   "control": "checker rejects published witness at N=1272",
+   "expected": "reject",
+   "got": "reject",
+   "ok": true
+  },
+  {
+   "control": "checker rejects witness without 0",
+   "expected": "reject",
+   "got": "reject",
+   "ok": true
+  },
+  {
+   "control": "checker rejects witness without 1",
+   "expected": "reject",
+   "got": "reject",
+   "ok": true
+  },
+  {
+   "control": "checker rejects witness without 5",
+   "expected": "reject",
+   "got": "reject",
+   "ok": true
+  },
+  {
+   "control": "checker rejects witness without 7",
+   "expected": "reject",
+   "got": "reject",
+   "ok": true
+  },
+  {
+   "control": "checker rejects witness without 8",
+   "expected": "reject",
+   "got": "reject",
+   "ok": true
+  },
+  {
+   "control": "checker rejects witness without 14",
+   "expected": "reject",
+   "got": "reject",
+   "ok": true
+  },
+  {
+   "control": "checker rejects witness without 16",
+   "expected": "reject",
+   "got": "reject",
+   "ok": true
+  },
+  {
+   "control": "checker rejects witness without 17",
+   "expected": "reject",
+   "got": "reject",
+   "ok": true
+  },
+  {
+   "control": "checker rejects witness without 21",
+   "expected": "reject",
+   "got": "reject",
+   "ok": true
+  },
+  {
+   "control": "checker rejects witness without 25",
+   "expected": "reject",
+   "got": "reject",
+   "ok": true
+  },
+  {
+   "control": "checker rejects witness without 45",
+   "expected": "reject",
+   "got": "reject",
+   "ok": true
+  },
+  {
+   "control": "checker rejects witness without 60",
+   "expected": "reject",
+   "got": "reject",
+   "ok": true
+  },
+  {
+   "control": "checker rejects witness without 144",
+   "expected": "reject",
+   "got": "reject",
+   "ok": true
+  },
+  {
+   "control": "checker rejects witness without 206",
+   "expected": "reject",
+   "got": "reject",
+   "ok": true
+  },
+  {
+   "control": "checker rejects witness without 208",
+   "expected": "reject",
+   "got": "reject",
+   "ok": true
+  },
+  {
+   "control": "checker rejects witness without 279",
+   "expected": "reject",
+   "got": "reject",
+   "ok": true
+  },
+  {
+   "control": "checker rejects witness with 279 -> 280",
+   "expected": "reject",
+   "got": "reject",
+   "ok": true
+  },
+  {
+   "control": "checker rejects witness with 60 -> 61",
+   "expected": "reject",
+   "got": "reject",
+   "ok": true
+  },
+  {
+   "control": "checker rejects witness with 0 -> 1",
+   "expected": "reject",
+   "got": "reject",
+   "ok": true
+  },
+  {
+   "control": "check_witness.py CLI exit code on a broken witness",
+   "expected": "1",
+   "got": "1",
+   "ok": true
+  },
+  {
+   "control": "brute k=1 N=2",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.002
+  },
+  {
+   "control": "brute k=1 N=3",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.002
+  },
+  {
+   "control": "brute k=1 N=4",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=1 N=5",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.002
+  },
+  {
+   "control": "brute k=1 N=6",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=2 N=2",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=2 N=3",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=2 N=4",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=2 N=5",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=2 N=6",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=2 N=7",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=2 N=8",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=2 N=9",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=2 N=10",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.002
+  },
+  {
+   "control": "brute k=2 N=11",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.002
+  },
+  {
+   "control": "brute k=3 N=2",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=3 N=3",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=3 N=4",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.002
+  },
+  {
+   "control": "brute k=3 N=5",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=3 N=6",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=3 N=7",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=3 N=8",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=3 N=9",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.002
+  },
+  {
+   "control": "brute k=3 N=10",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=3 N=11",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.002
+  },
+  {
+   "control": "brute k=3 N=12",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=3 N=13",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=3 N=14",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=3 N=15",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.002
+  },
+  {
+   "control": "brute k=3 N=16",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.002
+  },
+  {
+   "control": "brute k=3 N=17",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.002
+  },
+  {
+   "control": "brute k=4 N=2",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=4 N=3",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=4 N=4",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=4 N=5",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=4 N=6",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=4 N=7",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.002
+  },
+  {
+   "control": "brute k=4 N=8",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=4 N=9",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=4 N=10",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=4 N=11",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=4 N=12",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=4 N=13",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=4 N=14",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=4 N=15",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.002
+  },
+  {
+   "control": "brute k=4 N=16",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=4 N=17",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=4 N=18",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=4 N=19",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=4 N=20",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=4 N=21",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=4 N=22",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=4 N=23",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=4 N=24",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=4 N=25",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=4 N=26",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=4 N=27",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.002
+  },
+  {
+   "control": "brute k=4 N=28",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.002
+  },
+  {
+   "control": "brute k=4 N=29",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.002
+  },
+  {
+   "control": "brute k=5 N=36",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=5 N=37",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=5 N=38",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "brute k=5 N=39",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.002
+  },
+  {
+   "control": "brute k=5 N=40",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.195
+  },
+  {
+   "control": "brute k=5 N=41",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.222
+  },
+  {
+   "control": "M(1) cover at N=3",
+   "expected": "cover",
+   "got": "cover [0]",
+   "ok": true,
+   "secs": 0.001,
+   "nodes": 2
+  },
+  {
+   "control": "M(1) none at N=4",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.002,
+   "nodes": 1
+  },
+  {
+   "control": "M(2) cover at N=8",
+   "expected": "cover",
+   "got": "cover [0, 1]",
+   "ok": true,
+   "secs": 0.002,
+   "nodes": 2
+  },
+  {
+   "control": "M(2) none at N=9",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.002,
+   "nodes": 3
+  },
+  {
+   "control": "M(3) cover at N=14",
+   "expected": "cover",
+   "got": "cover [0, 1, 7]",
+   "ok": true,
+   "secs": 0.002,
+   "nodes": 2
+  },
+  {
+   "control": "M(3) none at N=15",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.003,
+   "nodes": 5
+  },
+  {
+   "control": "M(4) cover at N=26",
+   "expected": "cover",
+   "got": "cover [0, 1, 2, 3]",
+   "ok": true,
+   "secs": 0.002,
+   "nodes": 3
+  },
+  {
+   "control": "M(4) none at N=27",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.002,
+   "nodes": 9
+  },
+  {
+   "control": "M(5) cover at N=39",
+   "expected": "cover",
+   "got": "cover [0, 1, 2, 5, 24]",
+   "ok": true,
+   "secs": 0.002,
+   "nodes": 11
+  },
+  {
+   "control": "M(5) none at N=40",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.003,
+   "nodes": 19
+  },
+  {
+   "control": "M(6) cover at N=94",
+   "expected": "cover",
+   "got": "cover [0, 2, 3, 4, 5, 7]",
+   "ok": true,
+   "secs": 0.002,
+   "nodes": 5
+  },
+  {
+   "control": "M(6) none at N=95",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.003,
+   "nodes": 24
+  },
+  {
+   "control": "M(7) cover at N=118",
+   "expected": "cover",
+   "got": "cover [0, 2, 3, 4, 5, 7, 93]",
+   "ok": true,
+   "secs": 0.002,
+   "nodes": 5
+  },
+  {
+   "control": "M(7) none at N=119",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.003,
+   "nodes": 81
+  },
+  {
+   "control": "M(8) cover at N=149",
+   "expected": "cover",
+   "got": "cover [0, 2, 3, 7, 18, 25, 34, 35]",
+   "ok": true,
+   "secs": 0.002,
+   "nodes": 228
+  },
+  {
+   "control": "M(8) none at N=150",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.004,
+   "nodes": 940
+  },
+  {
+   "control": "M(9) cover at N=179",
+   "expected": "cover",
+   "got": "cover [0, 2, 3, 4, 5, 21, 28, 37, 116]",
+   "ok": true,
+   "secs": 0.003,
+   "nodes": 1419
+  },
+  {
+   "control": "M(9) none at N=180",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.005,
+   "nodes": 1812
+  },
+  {
+   "control": "M(10) cover at N=302",
+   "expected": "cover",
+   "got": "cover [0, 1, 4, 5, 8, 9, 72, 73, 86, 87]",
+   "ok": true,
+   "secs": 0.001,
+   "nodes": 63
+  },
+  {
+   "control": "M(10) none at N=303",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.015,
+   "nodes": 9174
+  },
+  {
+   "control": "M(11) cover at N=395",
+   "expected": "cover",
+   "got": "cover [0, 1, 2, 4, 5, 9, 52, 73, 77, 104, 216]",
+   "ok": true,
+   "secs": 0.008,
+   "nodes": 4327
+  },
+  {
+   "control": "M(11) none at N=396",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.016,
+   "nodes": 8812
+  },
+  {
+   "control": "M(12) cover at N=534",
+   "expected": "cover",
+   "got": "cover [0, 1, 2, 5, 6, 8, 9, 55, 59, 63, 64, 166]",
+   "ok": true,
+   "secs": 0.03,
+   "nodes": 17886
+  },
+  {
+   "control": "M(12) none at N=535",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.172,
+   "nodes": 116095
+  },
+  {
+   "control": "M(13) cover at N=591",
+   "expected": "cover",
+   "got": "cover [0, 1, 3, 4, 7, 11, 22, 32, 75, 96, 104, 107, 370]",
+   "ok": true,
+   "secs": 0.161,
+   "nodes": 114486
+  },
+  {
+   "control": "M(13) none at N=592",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.366,
+   "nodes": 253287
+  },
+  {
+   "control": "--no-exclusion agrees k=6 N=94",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.002
+  },
+  {
+   "control": "--no-exclusion agrees k=6 N=95",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.003
+  },
+  {
+   "control": "--no-exclusion agrees k=7 N=118",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "--no-exclusion agrees k=7 N=119",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.003
+  },
+  {
+   "control": "--no-exclusion agrees k=8 N=149",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.002
+  },
+  {
+   "control": "--no-exclusion agrees k=8 N=150",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.004
+  },
+  {
+   "control": "--no-exclusion agrees k=9 N=179",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.003
+  },
+  {
+   "control": "--no-exclusion agrees k=9 N=180",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.005
+  },
+  {
+   "control": "--no-exclusion agrees k=10 N=302",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.002
+  },
+  {
+   "control": "--no-exclusion agrees k=10 N=303",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.016
+  },
+  {
+   "control": "--no-exclusion agrees k=11 N=395",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.009
+  },
+  {
+   "control": "--no-exclusion agrees k=11 N=396",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.018
+  },
+  {
+   "control": "--no-exclusion agrees k=12 N=534",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.032
+  },
+  {
+   "control": "--no-exclusion agrees k=12 N=535",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.191
+  },
+  {
+   "control": "--no-exclusion agrees k=13 N=591",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.197
+  },
+  {
+   "control": "--no-exclusion agrees k=13 N=592",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.459
+  },
+  {
+   "control": "--no-cross agrees k=6 N=94",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.002
+  },
+  {
+   "control": "--no-cross agrees k=6 N=95",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.003
+  },
+  {
+   "control": "--no-cross agrees k=7 N=118",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.002
+  },
+  {
+   "control": "--no-cross agrees k=7 N=119",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.003
+  },
+  {
+   "control": "--no-cross agrees k=8 N=149",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.002
+  },
+  {
+   "control": "--no-cross agrees k=8 N=150",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.004
+  },
+  {
+   "control": "--no-cross agrees k=9 N=179",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.003
+  },
+  {
+   "control": "--no-cross agrees k=9 N=180",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.005
+  },
+  {
+   "control": "--no-cross agrees k=10 N=302",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.002
+  },
+  {
+   "control": "--no-cross agrees k=10 N=303",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.016
+  },
+  {
+   "control": "--no-cross agrees k=11 N=395",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.007
+  },
+  {
+   "control": "--no-cross agrees k=11 N=396",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.016
+  },
+  {
+   "control": "--no-cross agrees k=12 N=534",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.03
+  },
+  {
+   "control": "--no-cross agrees k=12 N=535",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.196
+  },
+  {
+   "control": "--no-cross agrees k=13 N=591",
+   "expected": "cover",
+   "got": "cover",
+   "ok": true,
+   "secs": 0.161
+  },
+  {
+   "control": "--no-cross agrees k=13 N=592",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 0.382
+  },
+  {
+   "control": "pieces vs whole run k=13 N=592 (outer leaves per split)",
+   "expected": "{6: 11915, 7: 4622, 5: 0, 8: 0, 4: 0, 9: 0, 3: 0, 10: 0, 2: 0, 11: 0, 1: 0, 12: 0, 13: 0}",
+   "got": "{6: 11915, 7: 4622, 5: 0, 8: 0, 4: 0, 9: 0, 10: 0}",
+   "ok": true,
+   "pieces": 2035
+  },
+  {
+   "control": "deliberately broken mod-3 bound (--broken) makes some M(k) control disagree",
+   "expected": "at least one disagreement",
+   "got": "k=6 N=94 gives none; k=7 N=118 gives none; k=8 N=149 gives none; k=11 N=395 gives none; k=12 N=534 gives none; k=13 N=591 gives none",
+   "ok": true
+  },
+  {
+   "control": "M(14) cover at N=802 (driver)",
+   "expected": "cover",
+   "got": "cover [0, 1, 7, 8, 9, 26, 32, 36, 41, 59, 95, 108, 243, 310]",
+   "ok": true,
+   "secs": 5.735
+  },
+  {
+   "control": "M(14) none at N=803 (driver, 2 threads)",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 7.396,
+   "cpu_seconds": 8.784,
+   "pieces": 9282,
+   "outer_nodes": 3305006,
+   "inner_nodes": 1557595
+  },
+  {
+   "control": "M(15) cover at N=958 (driver)",
+   "expected": "cover",
+   "got": "cover [0, 1, 2, 8, 9, 10, 16, 17, 63, 79, 174, 175, 333, 341, 532]",
+   "ok": true,
+   "secs": 2.193
+  },
+  {
+   "control": "M(15) none at N=959 (driver, 2 threads)",
+   "expected": "none",
+   "got": "none",
+   "ok": true,
+   "secs": 10.921,
+   "cpu_seconds": 13.342,
+   "pieces": 11966,
+   "outer_nodes": 6893760,
+   "inner_nodes": 185955
+  },
+  {
+   "control": "planted random k=8 A=[0, 1, 7, 12, 14, 15, 21, 22] N=69",
+   "expected": "cover",
+   "got": "cover [0, 1, 2, 3, 4, 5]",
+   "ok": true,
+   "secs": 0.002
+  },
+  {
+   "control": "planted random k=5 A=[0, 2, 3, 5, 10] N=29",
+   "expected": "cover",
+   "got": "cover [0, 1, 2, 3, 25]",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "planted random k=10 A=[0, 1, 2, 5, 7, 9, 18, 25, 27, 28] N=92",
+   "expected": "cover",
+   "got": "cover [0, 1, 2, 3, 4, 5]",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "planted random k=11 A=[0, 1, 6, 7, 9, 11, 13, 14, 15, 22, 29] N=90",
+   "expected": "cover",
+   "got": "cover [0, 2, 3, 4, 5, 7]",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "planted random k=4 A=[0, 2, 3, 9] N=17",
+   "expected": "cover",
+   "got": "cover [0, 1, 2, 3]",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "planted random k=12 A=[0, 1, 4, 5, 11, 15, 16, 20, 28, 31, 33, 34] N=54",
+   "expected": "cover",
+   "got": "cover [0, 2, 3, 4, 5, 7]",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "planted random k=11 A=[0, 1, 2, 4, 7, 9, 12, 23, 24, 25, 28] N=57",
+   "expected": "cover",
+   "got": "cover [0, 1, 2, 3, 4, 5]",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "planted random k=7 A=[0, 2, 3, 9, 11, 14, 21] N=34",
+   "expected": "cover",
+   "got": "cover [0, 1, 2, 3, 25]",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "planted random k=10 A=[0, 2, 3, 7, 9, 11, 13, 17, 18, 20] N=94",
+   "expected": "cover",
+   "got": "cover [0, 1, 2, 3, 4, 5]",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "planted random k=6 A=[0, 1, 5, 7, 10, 17] N=24",
+   "expected": "cover",
+   "got": "cover [0, 1, 2, 3]",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "planted random k=9 A=[0, 1, 2, 5, 9, 12, 16, 17, 21] N=50",
+   "expected": "cover",
+   "got": "cover [0, 1, 2, 3, 4, 5]",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "planted random k=11 A=[0, 2, 3, 4, 7, 9, 16, 23, 26, 32, 33] N=57",
+   "expected": "cover",
+   "got": "cover [0, 1, 2, 3, 4, 5]",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "planted perturbed k=9 A=[0, 2, 3, 4, 5, 28, 37, 116, 158] N=37",
+   "expected": "cover",
+   "got": "cover [0, 1, 2, 3, 4, 5]",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "planted perturbed k=10 A=[0, 1, 4, 5, 8, 61, 72, 73, 86, 87] N=25",
+   "expected": "cover",
+   "got": "cover [0, 1, 2, 3]",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "planted perturbed k=11 A=[0, 1, 2, 4, 5, 9, 73, 77, 104, 115, 216] N=94",
+   "expected": "cover",
+   "got": "cover [0, 1, 2, 3, 4, 5]",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "planted perturbed k=12 A=[0, 2, 5, 6, 8, 9, 41, 55, 59, 63, 64, 166] N=5",
+   "expected": "cover",
+   "got": "cover [0, 1]",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "planted perturbed k=13 A=[0, 1, 3, 4, 7, 11, 22, 32, 75, 104, 107, 370, 631] N=208",
+   "expected": "cover",
+   "got": "cover [0, 2, 3, 4, 5, 7, 8, 11, 82, 85]",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "planted perturbed k=14 A=[0, 1, 7, 8, 9, 26, 32, 41, 59, 95, 108, 243, 310, 587] N=64",
+   "expected": "cover",
+   "got": "cover [0, 1, 2, 3, 4, 5]",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "planted perturbed k=15 A=[0, 1, 2, 8, 10, 16, 17, 63, 79, 87, 174, 175, 333, 341, 532] N=15",
+   "expected": "cover",
+   "got": "cover [0, 1, 2, 3]",
+   "ok": true,
+   "secs": 0.001
+  },
+  {
+   "control": "planted perturbed k=16 A=[0, 1, 5, 7, 8, 14, 16, 17, 21, 25, 60, 144, 185, 206, 208, 279] N=795",
+   "expected": "cover",
+   "got": "cover [0, 2, 4, 6, 8, 10, 11, 12, 13, 15, 19, 21, 47, 374, 535, 537]",
+   "ok": true,
+   "secs": 1.593
+  },
+  {
+   "control": "planted perturbed k=16 A=[0, 1, 5, 7, 8, 14, 16, 17, 21, 25, 45, 60, 144, 178, 206, 279] N=670",
+   "expected": "cover",
+   "got": "cover [0, 1, 4, 5, 6, 8, 9, 55, 59, 63, 68, 72, 76, 409, 542]",
+   "ok": true,
+   "secs": 1.517
+  },
+  {
+   "control": "planted perturbed k=16 A=[0, 1, 7, 8, 14, 16, 17, 21, 25, 45, 60, 93, 144, 206, 208, 279] N=551",
+   "expected": "cover",
+   "got": "cover [0, 2, 4, 5, 8, 12, 13, 19, 21, 29, 37, 39, 76, 108]",
+   "ok": true,
+   "secs": 1.711
+  },
+  {
+   "control": "k=16 cover at N=1210",
+   "expected": "cover",
+   "got": "cover [0, 1, 2, 3, 4, 5, 58, 72, 74, 76, 77, 78, 109, 131, 217, 219]",
+   "ok": true,
+   "secs": 2.58,
+   "cpu_seconds": 0.211
+  },
+  {
+   "control": "k=16 cover at N=1270",
+   "expected": "cover",
+   "got": "cover [0, 1, 4, 5, 6, 7, 16, 17, 20, 21, 24, 25, 44, 45, 278, 279]",
+   "ok": true,
+   "secs": 57.154,
+   "cpu_seconds": 106.831
+  },
+  {
+   "control": "k=16 cover at N=1271",
+   "expected": "cover",
+   "got": "cover [0, 1, 5, 7, 8, 14, 16, 17, 21, 25, 45, 60, 144, 206, 208, 279]",
+   "ok": true,
+   "secs": 90.625,
+   "cpu_seconds": 173.434
+  }
+ ]
+}

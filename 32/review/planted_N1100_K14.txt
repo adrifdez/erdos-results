@@ -1,0 +1,11 @@
+seed 1 nodes 209196 found 1
+seed 2 nodes 16524313 found 1
+seed 3 nodes 13598163 found 1
+seed 4 nodes 14 found 1
+seed 5 nodes 3670070 found 1
+seed 6 nodes 2692377 found 1
+seed 7 nodes 1984 found 1
+seed 8 nodes 14 found 1
+seed 9 nodes 56079 found 1
+seed 10 nodes 33 found 1
+planted N=1100 K=14 excl=1 wrong=0 seeds=10 found=10 missed=0 nodes=36752243

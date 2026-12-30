@@ -1,0 +1,5 @@
+SAMPLE stride=100 offset=37 pieces_in_sample=798 done_in_sample=798
+N=1272 k=16 threads=2 split=8 pieces=79762 nodes=5861005 time=116.433
+RESULT INCOMPLETE N=1272 k=16 pieces_done=798 of 79762
+Command exited with non-zero status 1
+wall 116.43 s user 216.60 s sys 0.01 s

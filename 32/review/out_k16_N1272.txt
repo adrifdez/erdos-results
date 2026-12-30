@@ -1,0 +1,1 @@
+N=1272 K=16 excl=1 wrong=0 result=NONE complete=1 tasks=75596 done=75596 nodes=1290405273 excluded=246365095102 solutions=0 time=4562.53

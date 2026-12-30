@@ -1,0 +1,6 @@
+k=10 N=302 cover=True nodes=136802275
+k=10 N=303 cover=False nodes=194566167
+
+real	5m40.496s
+user	2m7.004s
+sys	0m0.047s

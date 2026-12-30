@@ -1,0 +1,1 @@
+N=1271 K=16 excl=1 wrong=0 result=COVER complete=1 tasks=75642 done=38810 nodes=638740499 excluded=123595843444 solutions=1 time=1990.51 witness=0,1,5,7,8,14,16,17,21,25,45,60,144,206,208,279

@@ -1,0 +1,65 @@
+OK: the 16 shifts [0, 1, 5, 7, 8, 14, 16, 17, 21, 25, 45, 60, 144, 206, 208, 279] cover every n in [2,1271]
+[driver] N=1272 k=16 pieces=11816 done=0 todo=11816 threads=8
+[driver] 200/11816 pieces, 2s
+[driver] 400/11816 pieces, 2s
+[driver] 600/11816 pieces, 3s
+[driver] 800/11816 pieces, 4s
+[driver] 1000/11816 pieces, 5s
+[driver] 1200/11816 pieces, 6s
+[driver] 1400/11816 pieces, 6s
+[driver] 1600/11816 pieces, 7s
+[driver] 1800/11816 pieces, 10s
+[driver] 2000/11816 pieces, 11s
+[driver] 2200/11816 pieces, 12s
+[driver] 2400/11816 pieces, 13s
+[driver] 2600/11816 pieces, 14s
+[driver] 2800/11816 pieces, 15s
+[driver] 3000/11816 pieces, 15s
+[driver] 3200/11816 pieces, 19s
+[driver] 3400/11816 pieces, 20s
+[driver] 3600/11816 pieces, 25s
+[driver] 3800/11816 pieces, 32s
+[driver] 4000/11816 pieces, 32s
+[driver] 4200/11816 pieces, 32s
+[driver] 4400/11816 pieces, 33s
+[driver] 4600/11816 pieces, 33s
+[driver] 4800/11816 pieces, 33s
+[driver] 5000/11816 pieces, 33s
+[driver] 5200/11816 pieces, 33s
+[driver] 5400/11816 pieces, 33s
+[driver] 5600/11816 pieces, 33s
+[driver] 5800/11816 pieces, 33s
+[driver] 6000/11816 pieces, 34s
+[driver] 6200/11816 pieces, 34s
+[driver] 6400/11816 pieces, 34s
+[driver] 6600/11816 pieces, 34s
+[driver] 6800/11816 pieces, 34s
+[driver] 7000/11816 pieces, 35s
+[driver] 7200/11816 pieces, 35s
+[driver] 7400/11816 pieces, 35s
+[driver] 7600/11816 pieces, 35s
+[driver] 7800/11816 pieces, 35s
+[driver] 8000/11816 pieces, 35s
+[driver] 8200/11816 pieces, 35s
+[driver] 8400/11816 pieces, 35s
+[driver] 8600/11816 pieces, 35s
+[driver] 8800/11816 pieces, 35s
+[driver] 9000/11816 pieces, 35s
+[driver] 9200/11816 pieces, 35s
+[driver] 9400/11816 pieces, 35s
+[driver] 9600/11816 pieces, 36s
+[driver] 9800/11816 pieces, 36s
+[driver] 10000/11816 pieces, 36s
+[driver] 10200/11816 pieces, 36s
+[driver] 10400/11816 pieces, 36s
+[driver] 10600/11816 pieces, 36s
+[driver] 10800/11816 pieces, 37s
+[driver] 11000/11816 pieces, 37s
+[driver] 11200/11816 pieces, 37s
+[driver] 11400/11816 pieces, 37s
+[driver] 11600/11816 pieces, 37s
+[driver] 11800/11816 pieces, 37s
+[driver] {"N": 1272, "k": 16, "pieces": 11816, "pieces_done": 11816, "complete": true, "outer_nodes": 130579921, "inner_nodes": 13542263, "outer_leaves": 11621961, "cpu_seconds": 292.698, "wall_seconds_this_session": 41.229, "result": "none"}
+N=1271: cover [0, 1, 5, 7, 8, 14, 16, 17, 21, 25, 45, 60, 144, 206, 208, 279] (checked from the definition)
+N=1272: no set of 16 shifts covers [2,1272]; pieces=11816 outer_nodes=130579921 inner_nodes=13542263 cpu_seconds=292.698
+M(16) = 1271

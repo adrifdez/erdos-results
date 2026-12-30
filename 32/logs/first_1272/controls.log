@@ -1,0 +1,417 @@
+PASS checker accepts published k=1 witness at N=3
+PASS checker rejects published k=1 witness at N=4
+PASS checker rejects k=1 witness without shift 0
+PASS checker rejects k=1 witness with 0 changed to 1
+PASS checker accepts published k=2 witness at N=8
+PASS checker rejects published k=2 witness at N=9
+PASS checker rejects k=2 witness without shift 0
+PASS checker rejects k=2 witness without shift 1
+PASS checker rejects k=2 witness with 1 changed to 2
+PASS checker accepts published k=3 witness at N=14
+PASS checker rejects published k=3 witness at N=15
+PASS checker rejects k=3 witness without shift 0
+PASS checker rejects k=3 witness without shift 1
+PASS checker rejects k=3 witness without shift 7
+PASS checker rejects k=3 witness with 7 changed to 8
+PASS checker accepts published k=4 witness at N=26
+PASS checker rejects published k=4 witness at N=27
+PASS checker rejects k=4 witness without shift 0
+PASS checker rejects k=4 witness without shift 2
+PASS checker rejects k=4 witness without shift 3
+PASS checker rejects k=4 witness without shift 5
+PASS checker rejects k=4 witness with 5 changed to 6
+PASS checker accepts published k=5 witness at N=39
+PASS checker rejects published k=5 witness at N=40
+PASS checker rejects k=5 witness without shift 0
+PASS checker rejects k=5 witness without shift 1
+PASS checker rejects k=5 witness without shift 2
+PASS checker rejects k=5 witness without shift 5
+PASS checker rejects k=5 witness without shift 24
+PASS checker rejects k=5 witness with 24 changed to 25
+PASS checker accepts published k=6 witness at N=94
+PASS checker rejects published k=6 witness at N=95
+PASS checker rejects k=6 witness without shift 0
+PASS checker rejects k=6 witness without shift 2
+PASS checker rejects k=6 witness without shift 3
+PASS checker rejects k=6 witness without shift 4
+PASS checker rejects k=6 witness without shift 5
+PASS checker rejects k=6 witness without shift 7
+PASS checker rejects k=6 witness with 7 changed to 8
+PASS checker accepts published k=7 witness at N=118
+PASS checker rejects published k=7 witness at N=119
+PASS checker rejects k=7 witness without shift 0
+PASS checker rejects k=7 witness without shift 2
+PASS checker rejects k=7 witness without shift 3
+PASS checker rejects k=7 witness without shift 4
+PASS checker rejects k=7 witness without shift 5
+PASS checker rejects k=7 witness without shift 7
+PASS checker rejects k=7 witness without shift 93
+PASS checker rejects k=7 witness with 93 changed to 94
+PASS checker accepts published k=8 witness at N=149
+PASS checker rejects published k=8 witness at N=150
+PASS checker rejects k=8 witness without shift 0
+PASS checker rejects k=8 witness without shift 2
+PASS checker rejects k=8 witness without shift 3
+PASS checker rejects k=8 witness without shift 7
+PASS checker rejects k=8 witness without shift 18
+PASS checker rejects k=8 witness without shift 25
+PASS checker rejects k=8 witness without shift 34
+PASS checker rejects k=8 witness without shift 35
+PASS checker rejects k=8 witness with 35 changed to 36
+PASS checker accepts published k=9 witness at N=179
+PASS checker rejects published k=9 witness at N=180
+PASS checker rejects k=9 witness without shift 0
+PASS checker rejects k=9 witness without shift 2
+PASS checker rejects k=9 witness without shift 3
+PASS checker rejects k=9 witness without shift 10
+PASS checker rejects k=9 witness without shift 15
+PASS checker rejects k=9 witness without shift 18
+PASS checker rejects k=9 witness without shift 19
+PASS checker rejects k=9 witness without shift 35
+PASS checker rejects k=9 witness without shift 82
+PASS checker rejects k=9 witness with 82 changed to 83
+PASS checker accepts published k=10 witness at N=302
+PASS checker rejects published k=10 witness at N=303
+PASS checker rejects k=10 witness without shift 0
+PASS checker rejects k=10 witness without shift 1
+PASS checker rejects k=10 witness without shift 4
+PASS checker rejects k=10 witness without shift 5
+PASS checker rejects k=10 witness without shift 8
+PASS checker rejects k=10 witness without shift 9
+PASS checker rejects k=10 witness without shift 72
+PASS checker rejects k=10 witness without shift 73
+PASS checker rejects k=10 witness without shift 86
+PASS checker rejects k=10 witness without shift 87
+PASS checker rejects k=10 witness with 87 changed to 88
+PASS checker accepts published k=11 witness at N=395
+PASS checker rejects published k=11 witness at N=396
+PASS checker rejects k=11 witness without shift 0
+PASS checker rejects k=11 witness without shift 1
+PASS checker rejects k=11 witness without shift 2
+PASS checker rejects k=11 witness without shift 4
+PASS checker rejects k=11 witness without shift 5
+PASS checker rejects k=11 witness without shift 9
+PASS checker rejects k=11 witness without shift 58
+PASS checker rejects k=11 witness without shift 73
+PASS checker rejects k=11 witness without shift 77
+PASS checker rejects k=11 witness without shift 104
+PASS checker rejects k=11 witness without shift 216
+PASS checker rejects k=11 witness with 216 changed to 217
+PASS checker accepts published k=12 witness at N=534
+PASS checker rejects published k=12 witness at N=535
+PASS checker rejects k=12 witness without shift 0
+PASS checker rejects k=12 witness without shift 1
+PASS checker rejects k=12 witness without shift 2
+PASS checker rejects k=12 witness without shift 5
+PASS checker rejects k=12 witness without shift 6
+PASS checker rejects k=12 witness without shift 8
+PASS checker rejects k=12 witness without shift 9
+PASS checker rejects k=12 witness without shift 55
+PASS checker rejects k=12 witness without shift 59
+PASS checker rejects k=12 witness without shift 63
+PASS checker rejects k=12 witness without shift 64
+PASS checker rejects k=12 witness without shift 166
+PASS checker rejects k=12 witness with 166 changed to 167
+PASS checker accepts published k=13 witness at N=591
+PASS checker rejects published k=13 witness at N=592
+PASS checker rejects k=13 witness without shift 0
+PASS checker rejects k=13 witness without shift 1
+PASS checker rejects k=13 witness without shift 3
+PASS checker rejects k=13 witness without shift 4
+PASS checker rejects k=13 witness without shift 7
+PASS checker rejects k=13 witness without shift 11
+PASS checker rejects k=13 witness without shift 22
+PASS checker rejects k=13 witness without shift 32
+PASS checker rejects k=13 witness without shift 75
+PASS checker rejects k=13 witness without shift 96
+PASS checker rejects k=13 witness without shift 104
+PASS checker rejects k=13 witness without shift 107
+PASS checker rejects k=13 witness without shift 370
+PASS checker rejects k=13 witness with 370 changed to 371
+PASS checker accepts published k=14 witness at N=802
+PASS checker rejects published k=14 witness at N=803
+PASS checker rejects k=14 witness without shift 0
+PASS checker rejects k=14 witness without shift 1
+PASS checker rejects k=14 witness without shift 7
+PASS checker rejects k=14 witness without shift 8
+PASS checker rejects k=14 witness without shift 9
+PASS checker rejects k=14 witness without shift 26
+PASS checker rejects k=14 witness without shift 32
+PASS checker rejects k=14 witness without shift 36
+PASS checker rejects k=14 witness without shift 41
+PASS checker rejects k=14 witness without shift 59
+PASS checker rejects k=14 witness without shift 95
+PASS checker rejects k=14 witness without shift 108
+PASS checker rejects k=14 witness without shift 243
+PASS checker rejects k=14 witness without shift 310
+PASS checker rejects k=14 witness with 310 changed to 311
+PASS checker accepts published k=15 witness at N=958
+PASS checker rejects published k=15 witness at N=959
+PASS checker rejects k=15 witness without shift 0
+PASS checker rejects k=15 witness without shift 1
+PASS checker rejects k=15 witness without shift 2
+PASS checker rejects k=15 witness without shift 8
+PASS checker rejects k=15 witness without shift 9
+PASS checker rejects k=15 witness without shift 10
+PASS checker rejects k=15 witness without shift 16
+PASS checker rejects k=15 witness without shift 17
+PASS checker rejects k=15 witness without shift 63
+PASS checker rejects k=15 witness without shift 79
+PASS checker rejects k=15 witness without shift 174
+PASS checker rejects k=15 witness without shift 175
+PASS checker rejects k=15 witness without shift 333
+PASS checker rejects k=15 witness without shift 341
+PASS checker rejects k=15 witness without shift 532
+PASS checker rejects k=15 witness with 532 changed to 533
+PASS checker accepts the 16-shift witness at N=1271
+PASS checker rejects the 16-shift witness at N=1272
+PASS checker rejects the 16-shift witness without shift 0
+PASS checker rejects the 16-shift witness without shift 1
+PASS checker rejects the 16-shift witness without shift 5
+PASS checker rejects the 16-shift witness without shift 7
+PASS checker rejects the 16-shift witness without shift 8
+PASS checker rejects the 16-shift witness without shift 14
+PASS checker rejects the 16-shift witness without shift 16
+PASS checker rejects the 16-shift witness without shift 17
+PASS checker rejects the 16-shift witness without shift 21
+PASS checker rejects the 16-shift witness without shift 25
+PASS checker rejects the 16-shift witness without shift 45
+PASS checker rejects the 16-shift witness without shift 60
+PASS checker rejects the 16-shift witness without shift 144
+PASS checker rejects the 16-shift witness without shift 206
+PASS checker rejects the 16-shift witness without shift 208
+PASS checker rejects the 16-shift witness without shift 279
+PASS brute force k=1 N=2: brute=cover main=FOUND
+PASS brute force k=1 N=3: brute=cover main=FOUND
+PASS brute force k=1 N=4: brute=none main=NONE
+PASS brute force k=1 N=5: brute=none main=NONE
+PASS brute force k=1 N=6: brute=none main=NONE
+PASS brute force k=2 N=2: brute=cover main=FOUND
+PASS brute force k=2 N=3: brute=cover main=FOUND
+PASS brute force k=2 N=4: brute=cover main=FOUND
+PASS brute force k=2 N=5: brute=cover main=FOUND
+PASS brute force k=2 N=6: brute=cover main=FOUND
+PASS brute force k=2 N=7: brute=cover main=FOUND
+PASS brute force k=2 N=8: brute=cover main=FOUND
+PASS brute force k=2 N=9: brute=none main=NONE
+PASS brute force k=2 N=10: brute=none main=NONE
+PASS brute force k=2 N=11: brute=none main=NONE
+PASS brute force k=3 N=2: brute=cover main=FOUND
+PASS brute force k=3 N=3: brute=cover main=FOUND
+PASS brute force k=3 N=4: brute=cover main=FOUND
+PASS brute force k=3 N=5: brute=cover main=FOUND
+PASS brute force k=3 N=6: brute=cover main=FOUND
+PASS brute force k=3 N=7: brute=cover main=FOUND
+PASS brute force k=3 N=8: brute=cover main=FOUND
+PASS brute force k=3 N=9: brute=cover main=FOUND
+PASS brute force k=3 N=10: brute=cover main=FOUND
+PASS brute force k=3 N=11: brute=cover main=FOUND
+PASS brute force k=3 N=12: brute=cover main=FOUND
+PASS brute force k=3 N=13: brute=cover main=FOUND
+PASS brute force k=3 N=14: brute=cover main=FOUND
+PASS brute force k=3 N=15: brute=none main=NONE
+PASS brute force k=3 N=16: brute=none main=NONE
+PASS brute force k=3 N=17: brute=none main=NONE
+PASS brute force k=4 N=2: brute=cover main=FOUND
+PASS brute force k=4 N=3: brute=cover main=FOUND
+PASS brute force k=4 N=4: brute=cover main=FOUND
+PASS brute force k=4 N=5: brute=cover main=FOUND
+PASS brute force k=4 N=6: brute=cover main=FOUND
+PASS brute force k=4 N=7: brute=cover main=FOUND
+PASS brute force k=4 N=8: brute=cover main=FOUND
+PASS brute force k=4 N=9: brute=cover main=FOUND
+PASS brute force k=4 N=10: brute=cover main=FOUND
+PASS brute force k=4 N=11: brute=cover main=FOUND
+PASS brute force k=4 N=12: brute=cover main=FOUND
+PASS brute force k=4 N=13: brute=cover main=FOUND
+PASS brute force k=4 N=14: brute=cover main=FOUND
+PASS brute force k=4 N=15: brute=cover main=FOUND
+PASS brute force k=4 N=16: brute=cover main=FOUND
+PASS brute force k=4 N=17: brute=cover main=FOUND
+PASS brute force k=4 N=18: brute=cover main=FOUND
+PASS brute force k=4 N=19: brute=cover main=FOUND
+PASS brute force k=4 N=20: brute=cover main=FOUND
+PASS brute force k=4 N=21: brute=cover main=FOUND
+PASS brute force k=4 N=22: brute=cover main=FOUND
+PASS brute force k=4 N=23: brute=cover main=FOUND
+PASS brute force k=4 N=24: brute=cover main=FOUND
+PASS brute force k=4 N=25: brute=cover main=FOUND
+PASS brute force k=4 N=26: brute=cover main=FOUND
+PASS brute force k=4 N=27: brute=none main=NONE
+PASS brute force k=4 N=28: brute=none main=NONE
+PASS brute force k=4 N=29: brute=none main=NONE
+PASS brute force k=5 N=37: brute=cover main=FOUND
+PASS brute force k=5 N=38: brute=cover main=FOUND
+PASS brute force k=5 N=39: brute=cover main=FOUND
+PASS brute force k=5 N=40: brute=none main=NONE
+PASS brute force k=5 N=41: brute=none main=NONE
+PASS --broken (single-element terms dropped from the parity bound) disagrees for k in [2, 3, 4, 5, 7, 8, 9]
+PASS variant --no-pair-exclusion reproduces M(1) = 3
+PASS variant --no-pair-exclusion reproduces M(2) = 8
+PASS variant --no-pair-exclusion reproduces M(3) = 14
+PASS variant --no-pair-exclusion reproduces M(4) = 26
+PASS variant --no-pair-exclusion reproduces M(5) = 39
+PASS variant --no-pair-exclusion reproduces M(6) = 94
+PASS variant --no-pair-exclusion reproduces M(7) = 118
+PASS variant --no-pair-exclusion reproduces M(8) = 149
+PASS variant --no-pair-exclusion reproduces M(9) = 179
+PASS variant --no-pair-exclusion reproduces M(10) = 302
+PASS variant --no-pair-exclusion reproduces M(11) = 395
+PASS variant --pair 0 reproduces M(1) = 3
+PASS variant --pair 0 reproduces M(2) = 8
+PASS variant --pair 0 reproduces M(3) = 14
+PASS variant --pair 0 reproduces M(4) = 26
+PASS variant --pair 0 reproduces M(5) = 39
+PASS variant --pair 0 reproduces M(6) = 94
+PASS variant --pair 0 reproduces M(7) = 118
+PASS variant --pair 0 reproduces M(8) = 149
+PASS variant --pair 0 reproduces M(9) = 179
+PASS variant --pair 0 reproduces M(10) = 302
+PASS variant --pair 0 reproduces M(11) = 395
+PASS variant --no-mod6 reproduces M(1) = 3
+PASS variant --no-mod6 reproduces M(2) = 8
+PASS variant --no-mod6 reproduces M(3) = 14
+PASS variant --no-mod6 reproduces M(4) = 26
+PASS variant --no-mod6 reproduces M(5) = 39
+PASS variant --no-mod6 reproduces M(6) = 94
+PASS variant --no-mod6 reproduces M(7) = 118
+PASS variant --no-mod6 reproduces M(8) = 149
+PASS variant --no-mod6 reproduces M(9) = 179
+PASS variant --no-mod6 reproduces M(10) = 302
+PASS variant --no-mod6 reproduces M(11) = 395
+PASS variant --no-precheck reproduces M(1) = 3
+PASS variant --no-precheck reproduces M(2) = 8
+PASS variant --no-precheck reproduces M(3) = 14
+PASS variant --no-precheck reproduces M(4) = 26
+PASS variant --no-precheck reproduces M(5) = 39
+PASS variant --no-precheck reproduces M(6) = 94
+PASS variant --no-precheck reproduces M(7) = 118
+PASS variant --no-precheck reproduces M(8) = 149
+PASS variant --no-precheck reproduces M(9) = 179
+PASS variant --no-precheck reproduces M(10) = 302
+PASS variant --no-precheck reproduces M(11) = 395
+PASS variant --lazy 0 reproduces M(1) = 3
+PASS variant --lazy 0 reproduces M(2) = 8
+PASS variant --lazy 0 reproduces M(3) = 14
+PASS variant --lazy 0 reproduces M(4) = 26
+PASS variant --lazy 0 reproduces M(5) = 39
+PASS variant --lazy 0 reproduces M(6) = 94
+PASS variant --lazy 0 reproduces M(7) = 118
+PASS variant --lazy 0 reproduces M(8) = 149
+PASS variant --lazy 0 reproduces M(9) = 179
+PASS variant --lazy 0 reproduces M(10) = 302
+PASS variant --lazy 0 reproduces M(11) = 395
+PASS variant --no-exclusion --pair 0 reproduces M(1) = 3
+PASS variant --no-exclusion --pair 0 reproduces M(2) = 8
+PASS variant --no-exclusion --pair 0 reproduces M(3) = 14
+PASS variant --no-exclusion --pair 0 reproduces M(4) = 26
+PASS variant --no-exclusion --pair 0 reproduces M(5) = 39
+PASS variant --no-exclusion --pair 0 reproduces M(6) = 94
+PASS variant --no-exclusion --pair 0 reproduces M(7) = 118
+PASS variant --no-exclusion --pair 0 reproduces M(8) = 149
+PASS variant --no-exclusion --pair 0 reproduces M(9) = 179
+PASS variant --no-exclusion --pair 0 reproduces M(10) = 302
+PASS variant --no-exclusion --pair 0 reproduces M(11) = 395
+PASS variant --rounds 1 --order 1 reproduces M(1) = 3
+PASS variant --rounds 1 --order 1 reproduces M(2) = 8
+PASS variant --rounds 1 --order 1 reproduces M(3) = 14
+PASS variant --rounds 1 --order 1 reproduces M(4) = 26
+PASS variant --rounds 1 --order 1 reproduces M(5) = 39
+PASS variant --rounds 1 --order 1 reproduces M(6) = 94
+PASS variant --rounds 1 --order 1 reproduces M(7) = 118
+PASS variant --rounds 1 --order 1 reproduces M(8) = 149
+PASS variant --rounds 1 --order 1 reproduces M(9) = 179
+PASS variant --rounds 1 --order 1 reproduces M(10) = 302
+PASS variant --rounds 1 --order 1 reproduces M(11) = 395
+PASS follow k=1 N=3: the search along the path of [0] keeps it and finds [0]
+PASS follow k=2 N=8: the search along the path of [0, 1] keeps it and finds [0, 1]
+PASS follow k=3 N=14: the search along the path of [0, 1, 7] keeps it and finds [0, 1, 7]
+PASS follow k=4 N=26: the search along the path of [0, 2, 3, 5] keeps it and finds [0, 2, 3, 5]
+PASS follow k=5 N=39: the search along the path of [0, 1, 2, 5, 24] keeps it and finds [0, 1, 2, 5, 24]
+PASS follow k=6 N=94: the search along the path of [0, 2, 3, 4, 5, 7] keeps it and finds [0, 2, 3, 4, 5, 7]
+PASS follow k=7 N=118: the search along the path of [0, 2, 3, 4, 5, 7, 93] keeps it and finds [0, 2, 3, 4, 5, 7, 93]
+PASS follow k=8 N=149: the search along the path of [0, 2, 3, 7, 18, 25, 34, 35] keeps it and finds [0, 2, 3, 7, 18, 25, 34, 35]
+PASS follow k=9 N=179: the search along the path of [0, 2, 3, 10, 15, 18, 19, 35, 82] keeps it and finds [0, 2, 3, 10, 15, 18, 19, 35, 82]
+PASS follow k=10 N=302: the search along the path of [0, 1, 4, 5, 8, 9, 72, 73, 86, 87] keeps it and finds [0, 1, 4, 5, 8, 9, 72, 73, 86, 87]
+PASS follow k=11 N=395: the search along the path of [0, 1, 2, 4, 5, 9, 58, 73, 77, 104, 216] keeps it and finds [0, 1, 2, 4, 5, 9, 58, 73, 77, 104, 216]
+PASS follow k=12 N=534: the search along the path of [0, 1, 2, 5, 6, 8, 9, 55, 59, 63, 64, 166] keeps it and finds [0, 1, 2, 5, 6, 8, 9, 55, 59, 63, 64, 166]
+PASS follow k=13 N=591: the search along the path of [0, 1, 3, 4, 7, 11, 22, 32, 75, 96, 104, 107, 370] keeps it and finds [0, 1, 3, 4, 7, 11, 22, 32, 75, 96, 104, 107, 370]
+PASS follow k=14 N=802: the search along the path of [0, 1, 7, 8, 9, 26, 32, 36, 41, 59, 95, 108, 243, 310] keeps it and finds [0, 1, 7, 8, 9, 26, 32, 36, 41, 59, 95, 108, 243, 310]
+PASS follow k=15 N=958: the search along the path of [0, 1, 2, 8, 9, 10, 16, 17, 63, 79, 174, 175, 333, 341, 532] keeps it and finds [0, 1, 2, 8, 9, 10, 16, 17, 63, 79, 174, 175, 333, 341, 532]
+PASS follow k=16 N=1271: the search along the path of [0, 1, 5, 7, 8, 14, 16, 17, 21, 25, 45, 60, 144, 206, 208, 279] keeps it and finds [0, 1, 5, 7, 8, 14, 16, 17, 21, 25, 45, 60, 144, 206, 208, 279]
+PASS follow k=16 N=1270: the search along the path of [0, 1, 4, 5, 6, 7, 16, 17, 20, 21, 24, 25, 44, 45, 278, 279] keeps it and finds [0, 1, 4, 5, 6, 7, 16, 17, 20, 21, 24, 25, 44, 45, 278, 279]
+PASS follow k=7 N=59: the search along the path of [0, 2, 3, 4, 9, 11, 34] keeps it and finds [0, 2, 3, 4, 9, 11, 17]
+PASS follow k=6 N=34: the search along the path of [0, 1, 2, 3, 14, 26] keeps it and finds [0, 1, 2, 3, 5, 14]
+PASS follow k=14 N=224: the search along the path of [0, 1, 4, 5, 6, 8, 17, 21, 54, 69, 70, 104, 105, 209] keeps it and finds [0, 1, 4, 5, 6, 8, 17, 21, 54, 55, 69, 70, 104, 105]
+PASS follow k=11 N=122: the search along the path of [0, 2, 4, 6, 7, 9, 25, 32, 33, 55, 61] keeps it and finds [0, 2, 4, 6, 7, 9, 25, 32, 33, 55]
+PASS follow k=11 N=120: the search along the path of [0, 1, 2, 4, 5, 7, 25, 27, 28, 35, 52] keeps it and finds [0, 1, 2, 4, 5, 7, 25, 27, 35, 52]
+PASS follow k=7 N=50: the search along the path of [0, 1, 2, 5, 16, 19, 27] keeps it and finds [0, 1, 2, 5, 16, 19, 27]
+PASS follow k=7 N=50: the search along the path of [0, 1, 2, 3, 11, 16, 33] keeps it and finds [0, 1, 2, 3, 7, 11, 16]
+PASS follow k=13 N=216: the search along the path of [0, 1, 2, 3, 4, 7, 9, 16, 25, 55, 83, 98, 171] keeps it and finds [0, 1, 2, 3, 4, 9, 16, 25, 55, 83, 98, 171]
+PASS follow k=14 N=147: the search along the path of [0, 1, 3, 6, 8, 13, 14, 19, 26, 29, 33, 56, 88, 93] keeps it and finds [0, 1, 3, 6, 8, 13, 19, 26, 29, 33, 88, 93]
+PASS follow k=13 N=147: the search along the path of [0, 1, 3, 4, 5, 6, 32, 36, 55, 57, 58, 62, 79] keeps it and finds [0, 1, 3, 4, 5, 6, 32, 57, 58, 62, 79]
+PASS follow k=9 N=86: the search along the path of [0, 1, 2, 5, 11, 13, 22, 38, 75] keeps it and finds [0, 1, 2, 5, 11, 13, 18, 22, 38]
+PASS follow k=13 N=248: the search along the path of [0, 2, 4, 6, 7, 11, 15, 59, 63, 73, 80, 120, 121] keeps it and finds [0, 2, 4, 6, 7, 11, 15, 59, 63, 73, 80, 120, 125]
+PASS follow k=8 N=95: the search along the path of [0, 1, 3, 4, 5, 8, 68, 84] keeps it and finds [0, 1, 3, 4, 5, 8, 22, 68]
+PASS follow k=15 N=254: the search along the path of [0, 1, 2, 5, 7, 8, 9, 10, 15, 24, 54, 59, 80, 94, 97] keeps it and finds [0, 1, 2, 5, 7, 8, 9, 10, 15, 24, 54, 59]
+PASS follow k=9 N=81: the search along the path of [0, 1, 2, 4, 5, 7, 14, 22, 33] keeps it and finds [0, 1, 2, 4, 5, 7, 33]
+PASS follow k=8 N=64: the search along the path of [0, 1, 2, 3, 5, 16, 20, 25] keeps it and finds [0, 1, 2, 3, 5, 16, 20]
+PASS follow k=6 N=50: the search along the path of [0, 2, 3, 7, 12, 25] keeps it and finds [0, 2, 3, 4, 7, 25]
+PASS follow k=7 N=53: the search along the path of [0, 2, 3, 5, 10, 12, 27] keeps it and finds [0, 2, 3, 5, 10, 16, 27]
+PASS follow k=9 N=55: the search along the path of [0, 1, 5, 7, 10, 17, 20, 28, 50] keeps it and finds [0, 1, 5, 7, 10, 17, 20, 26, 28]
+PASS follow k=7 N=45: the search along the path of [0, 2, 4, 6, 7, 11, 19] keeps it and finds [0, 2, 4, 6, 7, 9, 11]
+PASS planted k=8 shifts=[0, 2, 3, 4, 5, 7, 25, 82] cover [2,120]: main found [0, 1, 2, 3, 4, 5, 16, 17] in 0.01s
+PASS planted k=11 shifts=[0, 1, 2, 5, 6, 16, 23, 33, 40, 68, 141] cover [2,160]: main found [0, 1, 2, 3, 5, 16, 32, 59, 63] in 0.01s
+PASS planted k=12 shifts=[0, 1, 3, 4, 7, 14, 15, 20, 29, 47, 64, 82] cover [2,161]: main found [0, 1, 2, 3, 4, 17, 33, 64, 78] in 0.01s
+PASS planted k=7 shifts=[0, 1, 5, 6, 10, 24, 27] cover [2,44]: main found [0, 1, 2, 3, 16, 25] in 0.01s
+PASS planted k=10 shifts=[0, 1, 2, 3, 7, 9, 24, 26, 38, 51] cover [2,118]: main found [0, 1, 2, 3, 4, 5, 93] in 0.01s
+PASS planted k=7 shifts=[0, 2, 4, 5, 6, 12, 18] cover [2,25]: main found [0, 1, 2, 3] in 0.01s
+PASS M(1): cover of [2,3] found in 0.00s: [0]
+PASS M(1): no cover of [2,4], 1 nodes, 0.00s
+PASS M(2): cover of [2,8] found in 0.00s: [0, 1]
+PASS M(2): no cover of [2,9], 2 nodes, 0.00s
+PASS M(3): cover of [2,14] found in 0.00s: [0, 1, 7]
+PASS M(3): no cover of [2,15], 4 nodes, 0.00s
+PASS M(4): cover of [2,26] found in 0.00s: [0, 1, 2, 3]
+PASS M(4): no cover of [2,27], 4 nodes, 0.00s
+PASS M(5): cover of [2,39] found in 0.00s: [0, 1, 2, 5, 24]
+PASS M(5): no cover of [2,40], 9 nodes, 0.00s
+PASS M(6): cover of [2,94] found in 0.00s: [0, 1, 2, 3, 4, 5]
+PASS M(6): no cover of [2,95], 8 nodes, 0.00s
+PASS M(7): cover of [2,118] found in 0.00s: [0, 1, 2, 3, 4, 5, 93]
+PASS M(7): no cover of [2,119], 41 nodes, 0.00s
+PASS M(8): cover of [2,149] found in 0.01s: [0, 2, 3, 7, 18, 25, 34, 35]
+PASS M(8): no cover of [2,150], 93 nodes, 0.01s
+PASS M(9): cover of [2,179] found in 0.01s: [0, 2, 3, 4, 5, 21, 28, 37, 116]
+PASS M(9): no cover of [2,180], 802 nodes, 0.01s
+PASS M(10): cover of [2,302] found in 0.01s: [0, 1, 4, 5, 8, 9, 72, 73, 86, 87]
+PASS M(10): no cover of [2,303], 917 nodes, 0.02s
+PASS M(11): cover of [2,395] found in 0.01s: [0, 1, 2, 4, 5, 9, 58, 73, 77, 104, 216]
+PASS M(11): no cover of [2,396], 3025 nodes, 0.06s
+PASS M(12): cover of [2,534] found in 0.06s: [0, 1, 2, 5, 6, 8, 9, 55, 59, 63, 64, 166]
+PASS M(12): no cover of [2,535], 23701 nodes, 0.72s
+PASS M(13): cover of [2,591] found in 0.42s: [0, 1, 3, 4, 7, 11, 22, 32, 75, 96, 104, 107, 370]
+PASS M(13): no cover of [2,592], 383556 nodes, 1.16s
+PASS M(14): cover of [2,802] found in 3.75s: [0, 1, 7, 8, 9, 26, 32, 36, 41, 59, 95, 108, 243, 310]
+PASS M(14): no cover of [2,803], 3149744 nodes, 6.96s
+PASS M(15): cover of [2,958] found in 27.79s: [0, 1, 2, 8, 9, 10, 16, 17, 63, 79, 174, 175, 333, 341, 532]
+PASS M(15): no cover of [2,959], 59097809 nodes, 110.62s
+PASS k=16 N=1210: cover found in 0.0s: [0, 1, 2, 3, 4, 5, 76, 77, 108, 109, 130, 131, 216, 217, 218, 219]
+PASS k=16 N=1270: cover found in 559.3s: [0, 1, 4, 5, 6, 7, 16, 17, 20, 21, 24, 25, 44, 45, 278, 279]
+threshold times (k, N_cover, sec, N_none, sec, nodes):
+  1 3 0.00 4 0.00 1
+  2 8 0.00 9 0.00 2
+  3 14 0.00 15 0.00 4
+  4 26 0.00 27 0.00 4
+  5 39 0.00 40 0.00 9
+  6 94 0.00 95 0.00 8
+  7 118 0.00 119 0.00 41
+  8 149 0.01 150 0.01 93
+  9 179 0.01 180 0.01 802
+  10 302 0.01 303 0.02 917
+  11 395 0.01 396 0.06 3025
+  12 534 0.06 535 0.72 23701
+  13 591 0.42 592 1.16 383556
+  14 802 3.75 803 6.96 3149744
+  15 958 27.79 959 110.62 59097809
+CONTROLS PASSED

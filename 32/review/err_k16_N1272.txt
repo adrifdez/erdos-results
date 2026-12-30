@@ -1,0 +1,18 @@
+split: 75596 tasks at depth 8, root nodes 83239
+resumed 0 done tasks
+progress 5000/75596 tasks nodes 116728773 elapsed 448.2
+progress 10000/75596 tasks nodes 205538108 elapsed 876.3
+progress 15000/75596 tasks nodes 278514379 elapsed 1216.4
+progress 20000/75596 tasks nodes 357142258 elapsed 1553.6
+progress 25000/75596 tasks nodes 435875395 elapsed 1874.2
+progress 30000/75596 tasks nodes 501688964 elapsed 2143.3
+progress 35000/75596 tasks nodes 564103030 elapsed 2369.5
+progress 40000/75596 tasks nodes 641658492 elapsed 2611.8
+progress 45000/75596 tasks nodes 705136361 elapsed 2806.1
+progress 50000/75596 tasks nodes 779954861 elapsed 3030.2
+progress 55000/75596 tasks nodes 896042647 elapsed 3374.1
+progress 60000/75596 tasks nodes 979492903 elapsed 3626.5
+progress 65000/75596 tasks nodes 1061048983 elapsed 3878.6
+progress 70000/75596 tasks nodes 1140255680 elapsed 4118.0
+progress 75000/75596 tasks nodes 1271033718 elapsed 4507.5
+nodes by r: 0:0 1:30464 2:19122990 3:32970188 4:774434284 5:441653071 6:20904988 7:1130453 8:151192 9:6708 10:792 11:112 12:21 13:6 14:2 15:1 16:1

@@ -1,0 +1,8 @@
+seed 1 nodes 59 found 1
+seed 2 nodes 498731 found 1
+seed 3 nodes 536 found 1
+seed 4 nodes 652 found 1
+seed 5 nodes 73 found 1
+seed 6 nodes 272189 found 1
+seed 7 nodes 168662 found 1
+seed 8 nodes 164082 found 1

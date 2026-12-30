@@ -1,0 +1,5 @@
+== --pair-excl-max-r 4: 100 781275 27.967
+== --pair-excl-max-r 5 --mod6-max-r 8: 100 749769 28.262
+== --pair-excl-max-r 5 --rounds 2: 100 749769 28.154
+== --pair-excl-max-r 5 --rounds 1: 100 749769 27.737
+== --pair-excl-max-r 5 --no-precheck: 100 911398 28.669

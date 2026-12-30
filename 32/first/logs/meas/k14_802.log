@@ -1,0 +1,3 @@
+N=802 k=14 threads=2 split=8 pieces=42219 nodes=1669046 time=46.347
+RESULT FOUND N=802 k=14 shifts=0,1,7,8,9,26,32,36,41,59,95,108,243,310
+wall 46.35 s user 45.18 s sys 0.00 s

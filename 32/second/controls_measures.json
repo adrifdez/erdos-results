@@ -1,0 +1,20 @@
+{
+ "14": {
+  "N": 803,
+  "threads": 2,
+  "wall_seconds": 7.4,
+  "cpu_seconds": 8.784,
+  "pieces": 9282,
+  "outer_nodes": 3305006,
+  "inner_nodes": 1557595
+ },
+ "15": {
+  "N": 959,
+  "threads": 2,
+  "wall_seconds": 10.92,
+  "cpu_seconds": 13.342,
+  "pieces": 11966,
+  "outer_nodes": 6893760,
+  "inner_nodes": 185955
+ }
+}

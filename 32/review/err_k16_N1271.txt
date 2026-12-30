@@ -1,0 +1,10 @@
+split: 75642 tasks at depth 8, root nodes 83299
+resumed 0 done tasks
+progress 5000/75642 tasks nodes 118650032 elapsed 352.1
+progress 10000/75642 tasks nodes 209065208 elapsed 627.1
+progress 15000/75642 tasks nodes 285174482 elapsed 861.3
+progress 20000/75642 tasks nodes 365017077 elapsed 1105.4
+progress 25000/75642 tasks nodes 444562077 elapsed 1357.4
+progress 30000/75642 tasks nodes 512014055 elapsed 1577.6
+progress 35000/75642 tasks nodes 575244627 elapsed 1784.7
+nodes by r: 0:0 1:11389 2:8345000 3:15082985 4:375747578 5:227955236 6:10885692 7:590510 8:114452 9:6721 10:793 11:112 12:21 13:6 14:2 15:1 16:1
