@@ -1,0 +1,1 @@
+n=23 t=50 lamPrime=55440 lamFull=5354228880 free=13,17,19,23 lo=0 hi=55440 deficient=1664 baseDeficient=0 exactAugments=110925904 exactPairs=364574894 broken=0 secs=16.842

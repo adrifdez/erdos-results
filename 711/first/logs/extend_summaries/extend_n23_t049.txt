@@ -1,0 +1,9 @@
+n 23 t0 49 period 5354228880 deficient_t0 3432
+count t 49 3432
+count t 50 1664
+count t 51 0
+largest_deficient_t 50
+M 52
+obstacle_t0 17,18,19,20,21,22,23 520
+obstacle_t0 17,18,19,20,21,23 2288
+obstacle_t0 17,19,20,21,22,23 624

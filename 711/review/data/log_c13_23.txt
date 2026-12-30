@@ -1,0 +1,1 @@
+n=13 t=23 lamPrime=360 lamFull=360360 free=7,11,13 lo=0 hi=360 deficient=2312 baseDeficient=0 exactAugments=21449 exactPairs=101985 broken=0 secs=0.005

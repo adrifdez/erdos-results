@@ -1,0 +1,105 @@
+./crt711 29 68 0 3828825 -f 3 -o split3/n29_t68_c00.def > split3/n29_t68_c00.log
+./crt711 29 68 3828825 7657650 -f 3 -o split3/n29_t68_c01.def > split3/n29_t68_c01.log
+./crt711 29 68 7657650 11486475 -f 3 -o split3/n29_t68_c02.def > split3/n29_t68_c02.log
+./crt711 29 68 11486475 15315300 -f 3 -o split3/n29_t68_c03.def > split3/n29_t68_c03.log
+./crt711 29 68 15315300 19144125 -f 3 -o split3/n29_t68_c04.def > split3/n29_t68_c04.log
+./crt711 29 68 19144125 22972950 -f 3 -o split3/n29_t68_c05.def > split3/n29_t68_c05.log
+./crt711 29 68 22972950 26801775 -f 3 -o split3/n29_t68_c06.def > split3/n29_t68_c06.log
+./crt711 29 68 26801775 30630600 -f 3 -o split3/n29_t68_c07.def > split3/n29_t68_c07.log
+./crt711 29 68 30630600 34459425 -f 3 -o split3/n29_t68_c08.def > split3/n29_t68_c08.log
+./crt711 29 68 34459425 38288250 -f 3 -o split3/n29_t68_c09.def > split3/n29_t68_c09.log
+./crt711 29 68 38288250 42117075 -f 3 -o split3/n29_t68_c10.def > split3/n29_t68_c10.log
+./crt711 29 68 42117075 45945900 -f 3 -o split3/n29_t68_c11.def > split3/n29_t68_c11.log
+./crt711 29 68 45945900 49774725 -f 3 -o split3/n29_t68_c12.def > split3/n29_t68_c12.log
+./crt711 29 68 49774725 53603550 -f 3 -o split3/n29_t68_c13.def > split3/n29_t68_c13.log
+./crt711 29 68 53603550 57432375 -f 3 -o split3/n29_t68_c14.def > split3/n29_t68_c14.log
+./crt711 29 68 57432375 61261200 -f 3 -o split3/n29_t68_c15.def > split3/n29_t68_c15.log
+./crt711 29 68 61261200 65090025 -f 3 -o split3/n29_t68_c16.def > split3/n29_t68_c16.log
+./crt711 29 68 65090025 68918850 -f 3 -o split3/n29_t68_c17.def > split3/n29_t68_c17.log
+./crt711 29 68 68918850 72747675 -f 3 -o split3/n29_t68_c18.def > split3/n29_t68_c18.log
+./crt711 29 68 72747675 76576500 -f 3 -o split3/n29_t68_c19.def > split3/n29_t68_c19.log
+./crt711 29 68 76576500 80405325 -f 3 -o split3/n29_t68_c20.def > split3/n29_t68_c20.log
+./crt711 29 68 80405325 84234150 -f 3 -o split3/n29_t68_c21.def > split3/n29_t68_c21.log
+./crt711 29 68 84234150 88062975 -f 3 -o split3/n29_t68_c22.def > split3/n29_t68_c22.log
+./crt711 29 68 88062975 91891800 -f 3 -o split3/n29_t68_c23.def > split3/n29_t68_c23.log
+./crt711 29 68 91891800 95720625 -f 3 -o split3/n29_t68_c24.def > split3/n29_t68_c24.log
+./crt711 29 68 95720625 99549450 -f 3 -o split3/n29_t68_c25.def > split3/n29_t68_c25.log
+./crt711 29 68 99549450 103378275 -f 3 -o split3/n29_t68_c26.def > split3/n29_t68_c26.log
+./crt711 29 68 103378275 107207100 -f 3 -o split3/n29_t68_c27.def > split3/n29_t68_c27.log
+./crt711 29 68 107207100 111035925 -f 3 -o split3/n29_t68_c28.def > split3/n29_t68_c28.log
+./crt711 29 68 111035925 114864750 -f 3 -o split3/n29_t68_c29.def > split3/n29_t68_c29.log
+./crt711 29 68 114864750 118693575 -f 3 -o split3/n29_t68_c30.def > split3/n29_t68_c30.log
+./crt711 29 68 118693575 122522400 -f 3 -o split3/n29_t68_c31.def > split3/n29_t68_c31.log
+./crt711 29 68 122522400 126351225 -f 3 -o split3/n29_t68_c32.def > split3/n29_t68_c32.log
+./crt711 29 68 126351225 130180050 -f 3 -o split3/n29_t68_c33.def > split3/n29_t68_c33.log
+./crt711 29 68 130180050 134008875 -f 3 -o split3/n29_t68_c34.def > split3/n29_t68_c34.log
+./crt711 29 68 134008875 137837700 -f 3 -o split3/n29_t68_c35.def > split3/n29_t68_c35.log
+./crt711 29 68 137837700 141666525 -f 3 -o split3/n29_t68_c36.def > split3/n29_t68_c36.log
+./crt711 29 68 141666525 145495350 -f 3 -o split3/n29_t68_c37.def > split3/n29_t68_c37.log
+./crt711 29 68 145495350 149324175 -f 3 -o split3/n29_t68_c38.def > split3/n29_t68_c38.log
+./crt711 29 68 149324175 153153000 -f 3 -o split3/n29_t68_c39.def > split3/n29_t68_c39.log
+./crt711 29 68 153153000 156981825 -f 3 -o split3/n29_t68_c40.def > split3/n29_t68_c40.log
+./crt711 29 68 156981825 160810650 -f 3 -o split3/n29_t68_c41.def > split3/n29_t68_c41.log
+./crt711 29 68 160810650 164639475 -f 3 -o split3/n29_t68_c42.def > split3/n29_t68_c42.log
+./crt711 29 68 164639475 168468300 -f 3 -o split3/n29_t68_c43.def > split3/n29_t68_c43.log
+./crt711 29 68 168468300 172297125 -f 3 -o split3/n29_t68_c44.def > split3/n29_t68_c44.log
+./crt711 29 68 172297125 176125950 -f 3 -o split3/n29_t68_c45.def > split3/n29_t68_c45.log
+./crt711 29 68 176125950 179954775 -f 3 -o split3/n29_t68_c46.def > split3/n29_t68_c46.log
+./crt711 29 68 179954775 183783600 -f 3 -o split3/n29_t68_c47.def > split3/n29_t68_c47.log
+./crt711 30 68 0 3828825 -f 3 -o split3/n30_t68_c00.def > split3/n30_t68_c00.log
+./crt711 30 68 3828825 7657650 -f 3 -o split3/n30_t68_c01.def > split3/n30_t68_c01.log
+./crt711 30 68 7657650 11486475 -f 3 -o split3/n30_t68_c02.def > split3/n30_t68_c02.log
+./crt711 30 68 11486475 15315300 -f 3 -o split3/n30_t68_c03.def > split3/n30_t68_c03.log
+./crt711 30 68 15315300 19144125 -f 3 -o split3/n30_t68_c04.def > split3/n30_t68_c04.log
+./crt711 30 68 19144125 22972950 -f 3 -o split3/n30_t68_c05.def > split3/n30_t68_c05.log
+./crt711 30 68 22972950 26801775 -f 3 -o split3/n30_t68_c06.def > split3/n30_t68_c06.log
+./crt711 30 68 26801775 30630600 -f 3 -o split3/n30_t68_c07.def > split3/n30_t68_c07.log
+./crt711 30 68 30630600 34459425 -f 3 -o split3/n30_t68_c08.def > split3/n30_t68_c08.log
+./crt711 30 68 34459425 38288250 -f 3 -o split3/n30_t68_c09.def > split3/n30_t68_c09.log
+./crt711 30 68 38288250 42117075 -f 3 -o split3/n30_t68_c10.def > split3/n30_t68_c10.log
+./crt711 30 68 42117075 45945900 -f 3 -o split3/n30_t68_c11.def > split3/n30_t68_c11.log
+./crt711 30 68 45945900 49774725 -f 3 -o split3/n30_t68_c12.def > split3/n30_t68_c12.log
+./crt711 30 68 49774725 53603550 -f 3 -o split3/n30_t68_c13.def > split3/n30_t68_c13.log
+./crt711 30 68 53603550 57432375 -f 3 -o split3/n30_t68_c14.def > split3/n30_t68_c14.log
+./crt711 30 68 57432375 61261200 -f 3 -o split3/n30_t68_c15.def > split3/n30_t68_c15.log
+./crt711 30 68 61261200 65090025 -f 3 -o split3/n30_t68_c16.def > split3/n30_t68_c16.log
+./crt711 30 68 65090025 68918850 -f 3 -o split3/n30_t68_c17.def > split3/n30_t68_c17.log
+./crt711 30 68 68918850 72747675 -f 3 -o split3/n30_t68_c18.def > split3/n30_t68_c18.log
+./crt711 30 68 72747675 76576500 -f 3 -o split3/n30_t68_c19.def > split3/n30_t68_c19.log
+./crt711 30 68 76576500 80405325 -f 3 -o split3/n30_t68_c20.def > split3/n30_t68_c20.log
+./crt711 30 68 80405325 84234150 -f 3 -o split3/n30_t68_c21.def > split3/n30_t68_c21.log
+./crt711 30 68 84234150 88062975 -f 3 -o split3/n30_t68_c22.def > split3/n30_t68_c22.log
+./crt711 30 68 88062975 91891800 -f 3 -o split3/n30_t68_c23.def > split3/n30_t68_c23.log
+./crt711 30 68 91891800 95720625 -f 3 -o split3/n30_t68_c24.def > split3/n30_t68_c24.log
+./crt711 30 68 95720625 99549450 -f 3 -o split3/n30_t68_c25.def > split3/n30_t68_c25.log
+./crt711 30 68 99549450 103378275 -f 3 -o split3/n30_t68_c26.def > split3/n30_t68_c26.log
+./crt711 30 68 103378275 107207100 -f 3 -o split3/n30_t68_c27.def > split3/n30_t68_c27.log
+./crt711 30 68 107207100 111035925 -f 3 -o split3/n30_t68_c28.def > split3/n30_t68_c28.log
+./crt711 30 68 111035925 114864750 -f 3 -o split3/n30_t68_c29.def > split3/n30_t68_c29.log
+./crt711 30 68 114864750 118693575 -f 3 -o split3/n30_t68_c30.def > split3/n30_t68_c30.log
+./crt711 30 68 118693575 122522400 -f 3 -o split3/n30_t68_c31.def > split3/n30_t68_c31.log
+./crt711 30 68 122522400 126351225 -f 3 -o split3/n30_t68_c32.def > split3/n30_t68_c32.log
+./crt711 30 68 126351225 130180050 -f 3 -o split3/n30_t68_c33.def > split3/n30_t68_c33.log
+./crt711 30 68 130180050 134008875 -f 3 -o split3/n30_t68_c34.def > split3/n30_t68_c34.log
+./crt711 30 68 134008875 137837700 -f 3 -o split3/n30_t68_c35.def > split3/n30_t68_c35.log
+./crt711 30 68 137837700 141666525 -f 3 -o split3/n30_t68_c36.def > split3/n30_t68_c36.log
+./crt711 30 68 141666525 145495350 -f 3 -o split3/n30_t68_c37.def > split3/n30_t68_c37.log
+./crt711 30 68 145495350 149324175 -f 3 -o split3/n30_t68_c38.def > split3/n30_t68_c38.log
+./crt711 30 68 149324175 153153000 -f 3 -o split3/n30_t68_c39.def > split3/n30_t68_c39.log
+./crt711 30 68 153153000 156981825 -f 3 -o split3/n30_t68_c40.def > split3/n30_t68_c40.log
+./crt711 30 68 156981825 160810650 -f 3 -o split3/n30_t68_c41.def > split3/n30_t68_c41.log
+./crt711 30 68 160810650 164639475 -f 3 -o split3/n30_t68_c42.def > split3/n30_t68_c42.log
+./crt711 30 68 164639475 168468300 -f 3 -o split3/n30_t68_c43.def > split3/n30_t68_c43.log
+./crt711 30 68 168468300 172297125 -f 3 -o split3/n30_t68_c44.def > split3/n30_t68_c44.log
+./crt711 30 68 172297125 176125950 -f 3 -o split3/n30_t68_c45.def > split3/n30_t68_c45.log
+./crt711 30 68 176125950 179954775 -f 3 -o split3/n30_t68_c46.def > split3/n30_t68_c46.log
+./crt711 30 68 179954775 183783600 -f 3 -o split3/n30_t68_c47.def > split3/n30_t68_c47.log
+./brute711 19 38 -o bru_n19_t38.txt > bl_19_38.txt
+./brute711 19 37 > bl_19_37.txt
+./brute711 20 41 > bl_20_41.txt
+./brute711 21 40 > bl_21_40.txt
+./brute711 22 46 > bl_22_46.txt
+bash -c 'for t in $(seq 26 35); do ./brute711 17 $t; for f in 0 1 2 3; do ./crt711 17 $t 0 999999999999 -f $f; done; done' > cmp_17.txt
+bash -c 'for t in $(seq 27 36); do ./brute711 18 $t; for f in 0 1 2 3; do ./crt711 18 $t 0 999999999999 -f $f; done; done' > cmp_18.txt
+bash -c 'for t in 36 37 38 39; do for f in 0 1 2 3 4; do ./crt711 19 $t 0 999999999999 -f $f; done; done; ./crt711 19 38 0 999999999999 -o crt_n19_t38.txt; ./crt711 20 41 0 999999999999; ./crt711 21 40 0 999999999999; ./crt711 22 46 0 999999999999' > cmp_19.txt
+bash -c 'for b in 1 2; do for c in "13 23" "17 32" "18 33" "19 38" "22 47" "23 50" "24 50" "25 56" "28 65" "28 66"; do ./crt711 $c 0 999999999999 -b $b; done; done' > broken.txt

@@ -1,0 +1,8 @@
+n 28 t0 64 period 80313433200 deficient_t0 82688
+count t 64 82688
+count t 65 41344
+count t 66 0
+largest_deficient_t 65
+M 67
+obstacle_t0 22,23,24,25,26,28 23256
+obstacle_t0 22,24,25,26,27,28 59432

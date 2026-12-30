@@ -1,0 +1,53 @@
+{
+ "n": 30,
+ "lengths": [
+  {
+   "t": 68,
+   "deficient": 127908,
+   "source": "full sweep",
+   "cpu_seconds": 1881.334,
+   "eighths": [
+    15988,
+    15989,
+    15989,
+    15988,
+    15988,
+    15989,
+    15989,
+    15988
+   ],
+   "reflection_symmetric": true,
+   "minimal_obstacle_patterns": {
+    "23.24.25.26.27.29": 99484,
+    "23.25.26.27.28.29": 28424
+   },
+   "first": 3298730,
+   "last": 2329086264003
+  },
+  {
+   "t": 69,
+   "deficient": 0,
+   "source": "full sweep",
+   "cpu_seconds": 1736.48,
+   "eighths": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "reflection_symmetric": true,
+   "minimal_obstacle_patterns": {},
+   "first": null,
+   "last": null,
+   "derived_agrees": true
+  }
+ ],
+ "largest_deficient_t": 68,
+ "M": 70,
+ "windows_at_largest_t_file": "n30_t68/deficient.txt",
+ "windows_at_largest_t_count": 127908
+}

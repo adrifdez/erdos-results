@@ -1,0 +1,10 @@
+n 19 t0 37 period 232792560 deficient_t0 572
+count t 37 572
+count t 38 264
+count t 39 0
+largest_deficient_t 38
+M 40
+obstacle_t0 10,13,14,16,17,18,19 22
+obstacle_t0 13,14,15,16,17,18,19 110
+obstacle_t0 13,14,15,16,17,19 132
+obstacle_t0 13,15,16,17,18,19 308

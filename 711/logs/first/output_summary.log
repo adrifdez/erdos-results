@@ -1,0 +1,28 @@
+built sweep711 (threads 22)
+n=29 t=68: 127908 deficient windows over [0, 2329089562800), cpu 18793 s, wall of this call 872 s, 8.07 ns per window
+n=29 t=68: eight ranges [15988, 15989, 15989, 15988, 15988, 15989, 15989, 15988]
+n=29 t=68: reflection closure holds
+n=29 t=68: published witness start 21348171603 listed
+n=29 t=68: published witness start 3298730 listed
+n=29: deficient windows at t=68: 127908
+n=29: deficient windows at t=69: 0
+n=29: largest deficient length 68, so M(29) = 70
+n=29 t=68: obstacle {23,24,25,26,27,29} in 99484 windows
+n=29 t=68: obstacle {23,25,26,27,28,29} in 28424 windows
+n=29: checker on the listed windows (every 1, all at the largest length): extend-check n=29 t0=68 windows=127908 checked=127908 largest_deficient=68 windows_at_largest=127908 failures=0
+n=29 t=69: direct sweep 0 deficient windows, derived 0, agree, cpu 18242 s, 7.83 ns per window
+n=29: windows at the largest deficient length 68:
+n=29: ALL CHECKS PASSED in 1727 s
+n=30 t=68: 127908 deficient windows over [0, 2329089562800), cpu 21473 s, wall of this call 995 s, 9.22 ns per window
+n=30 t=68: eight ranges [15988, 15989, 15989, 15988, 15988, 15989, 15989, 15988]
+n=30 t=68: reflection closure holds
+n=30 t=68: published witness start 3298730 listed
+n=30: deficient windows at t=68: 127908
+n=30: deficient windows at t=69: 0
+n=30: largest deficient length 68, so M(30) = 70
+n=30 t=68: obstacle {23,24,25,26,27,29} in 99484 windows
+n=30 t=68: obstacle {23,25,26,27,28,29} in 28424 windows
+n=30: checker on the listed windows (every 1, all at the largest length): extend-check n=30 t0=68 windows=127908 checked=127908 largest_deficient=68 windows_at_largest=127908 failures=0
+n=30 t=69: direct sweep 0 deficient windows, derived 0, agree, cpu 20867 s, 8.96 ns per window
+n=30: windows at the largest deficient length 68:
+n=30: ALL CHECKS PASSED in 1973 s

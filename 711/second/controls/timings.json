@@ -1,0 +1,122 @@
+[
+ {
+  "n": 17,
+  "t": 32,
+  "windows": 12252240,
+  "wall_seconds": 0.26,
+  "cpu_seconds": 0.0,
+  "t+1_wall_seconds": 0.79,
+  "t+1_cpu_seconds": 0.0,
+  "threads": 2
+ },
+ {
+  "n": 18,
+  "t": 33,
+  "windows": 12252240,
+  "wall_seconds": 0.24,
+  "cpu_seconds": 0.241,
+  "t+1_wall_seconds": 0.81,
+  "t+1_cpu_seconds": 0.0,
+  "threads": 2
+ },
+ {
+  "n": 19,
+  "t": 38,
+  "windows": 232792560,
+  "wall_seconds": 0.24,
+  "cpu_seconds": 0.351,
+  "t+1_wall_seconds": 0.91,
+  "t+1_cpu_seconds": 0.32,
+  "threads": 2
+ },
+ {
+  "n": 20,
+  "t": 41,
+  "windows": 232792560,
+  "wall_seconds": 0.24,
+  "cpu_seconds": 0.3,
+  "t+1_wall_seconds": 0.95,
+  "t+1_cpu_seconds": 0.268,
+  "threads": 2
+ },
+ {
+  "n": 21,
+  "t": 41,
+  "windows": 232792560,
+  "wall_seconds": 0.24,
+  "cpu_seconds": 0.458,
+  "t+1_wall_seconds": 1.01,
+  "t+1_cpu_seconds": 0.38,
+  "threads": 2
+ },
+ {
+  "n": 22,
+  "t": 47,
+  "windows": 232792560,
+  "wall_seconds": 0.24,
+  "cpu_seconds": 0.255,
+  "t+1_wall_seconds": 1.0,
+  "t+1_cpu_seconds": 0.24,
+  "threads": 2
+ },
+ {
+  "n": 23,
+  "t": 50,
+  "windows": 5354228880,
+  "wall_seconds": 0.26,
+  "cpu_seconds": 5.448,
+  "t+1_wall_seconds": 3.39,
+  "t+1_cpu_seconds": 4.984,
+  "threads": 2
+ },
+ {
+  "n": 24,
+  "t": 50,
+  "windows": 5354228880,
+  "wall_seconds": 0.25,
+  "cpu_seconds": 7.057,
+  "t+1_wall_seconds": 3.89,
+  "t+1_cpu_seconds": 6.157,
+  "threads": 2
+ },
+ {
+  "n": 25,
+  "t": 56,
+  "windows": 26771144400,
+  "wall_seconds": 0.24,
+  "cpu_seconds": 23.724,
+  "t+1_wall_seconds": 11.87,
+  "t+1_cpu_seconds": 22.052,
+  "threads": 2
+ },
+ {
+  "n": 26,
+  "t": 59,
+  "windows": 26771144400,
+  "wall_seconds": 0.25,
+  "cpu_seconds": 24.406,
+  "t+1_wall_seconds": 12.32,
+  "t+1_cpu_seconds": 22.825,
+  "threads": 2
+ },
+ {
+  "n": 27,
+  "t": 62,
+  "windows": 80313433200,
+  "wall_seconds": 35.01,
+  "cpu_seconds": 68.196,
+  "t+1_wall_seconds": 33.37,
+  "t+1_cpu_seconds": 65.048,
+  "threads": 2
+ },
+ {
+  "n": 28,
+  "t": 65,
+  "windows": 80313433200,
+  "wall_seconds": 33.24,
+  "cpu_seconds": 64.718,
+  "t+1_wall_seconds": 32.1,
+  "t+1_cpu_seconds": 62.413,
+  "threads": 2
+ }
+]

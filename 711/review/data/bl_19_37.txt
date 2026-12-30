@@ -1,0 +1,1 @@
+brute n=19 t=37 period=232792560 lo=0 hi=232792560 deficient=572

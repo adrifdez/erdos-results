@@ -1,0 +1,9 @@
+./brute711 19 38 -o bru_n19_t38.txt > bl_19_38.txt
+./brute711 19 37 > bl_19_37.txt
+./brute711 20 41 > bl_20_41.txt
+./brute711 21 40 > bl_21_40.txt
+./brute711 22 46 > bl_22_46.txt
+bash -c 'for t in $(seq 26 35); do ./brute711 17 $t; for f in 0 1 2 3; do ./crt711 17 $t 0 999999999999 -f $f; done; done' > cmp_17.txt
+bash -c 'for t in $(seq 27 36); do ./brute711 18 $t; for f in 0 1 2 3; do ./crt711 18 $t 0 999999999999 -f $f; done; done' > cmp_18.txt
+bash -c 'for t in 36 37 38 39; do for f in 0 1 2 3 4; do ./crt711 19 $t 0 999999999999 -f $f; done; done; ./crt711 19 38 0 999999999999 -o crt_n19_t38.txt; ./crt711 20 41 0 999999999999; ./crt711 21 40 0 999999999999; ./crt711 22 46 0 999999999999' > cmp_19.txt
+bash -c 'for b in 1 2; do for c in "13 23" "17 32" "18 33" "19 38" "22 47" "23 50" "24 50" "25 56" "28 65" "28 66"; do ./crt711 $c 0 999999999999 -b $b; done; done' > broken.txt

@@ -1,0 +1,24 @@
+n=30 t=68: 127908 deficient windows over [0, 2329089562800), cpu 21473 s, wall of this call 995 s, 9.22 ns per window
+n=30 t=68: eight ranges [15988, 15989, 15989, 15988, 15988, 15989, 15989, 15988]
+n=30 t=68: reflection closure holds
+n=30 t=68: published witness start 3298730 listed
+n=30: deficient windows at t=68: 127908
+n=30: deficient windows at t=69: 0
+n=30: largest deficient length 68, so M(30) = 70
+n=30 t=68: obstacle {23,24,25,26,27,29} in 99484 windows
+n=30 t=68: obstacle {23,25,26,27,28,29} in 28424 windows
+n=30: checker on the listed windows (every 1, all at the largest length): extend-check n=30 t0=68 windows=127908 checked=127908 largest_deficient=68 windows_at_largest=127908 failures=0
+n=30 t=69: direct sweep 0 deficient windows, derived 0, agree, cpu 20867 s, 8.96 ns per window
+n=30: windows at the largest deficient length 68:
+  a=3298730 obstacle {23,24,25,26,27,29} offsets 20,22,45,46,49 least good length 69
+  a=43524603 obstacle {23,24,25,26,27,29} offsets 18,21,22,45,47 least good length 69
+  a=47420780 obstacle {23,25,26,27,28,29} offsets 20,22,45,48,49 least good length 69
+  a=50122130 obstacle {23,24,25,26,27,29} offsets 20,22,45,46,49 least good length 69
+  a=90348003 obstacle {23,24,25,26,27,29} offsets 18,21,22,45,47 least good length 69
+  a=96945530 obstacle {23,24,25,26,27,29} offsets 20,22,45,46,49 least good length 69
+  a=116461053 obstacle {23,25,26,27,28,29} offsets 18,19,22,45,47 least good length 69
+  a=137171403 obstacle {23,24,25,26,27,29} offsets 18,21,22,45,47 least good length 69
+  a=143768930 obstacle {23,24,25,26,27,29} offsets 20,22,45,46,49 least good length 69
+  a=183994803 obstacle {23,24,25,26,27,29} offsets 18,21,22,45,47 least good length 69
+n=30: ALL CHECKS PASSED in 1973 s
+  … 127898 more windows omitted here; the full list with obstacles is in data/deficient_n*_t68.txt.gz

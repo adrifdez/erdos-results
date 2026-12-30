@@ -1,0 +1,31 @@
+{
+ "n": 25,
+ "t": 56,
+ "period": 26771144400,
+ "pieces": 240,
+ "windows": 26771144400,
+ "deficient": 2652,
+ "confirmed": 2652,
+ "cpu_seconds": 161.227,
+ "first": 5354961,
+ "last": 26765789384,
+ "eighths": [
+  332,
+  331,
+  331,
+  332,
+  332,
+  331,
+  331,
+  332
+ ],
+ "eighth_size": 3346393050,
+ "reflection_symmetric": true,
+ "minimal_obstacle_counts": {
+  "19.21.22.23.24.25": 2652
+ },
+ "minimal_obstacle_patterns": {
+  "19.21.22.23.24.25": 2652
+ },
+ "problems": []
+}

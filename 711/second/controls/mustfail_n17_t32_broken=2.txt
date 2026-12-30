@@ -1,0 +1,1 @@
+S n=17 t=32 pieces=1 piece=0 core_low=0 core_high=5040 windows=12252240 deficient=2027259 confirmed=0 disagreements=2000 listed=2000 truncated=1 verified=0 lemma_checks=0 seconds=0.024

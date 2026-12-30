@@ -1,0 +1,2 @@
+# sweep711 n=30 t=69 pieces=240 piece=152 core_modulus=75600 period=2329089562800 verify=0 broken=0 generic=0
+S n=30 t=69 pieces=240 piece=152 core_low=47880 core_high=48195 windows=9704539845 deficient=0 confirmed=0 disagreements=0 listed=0 truncated=0 verified=0 lemma_checks=0 seconds=7.184

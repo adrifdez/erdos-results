@@ -1,0 +1,19 @@
+n 17 t0 31 period 12252240 deficient_t0 45403
+count t 31 45403
+count t 32 32
+count t 33 0
+largest_deficient_t 32
+M 34
+obstacle_t0 11,12,13,14,15,16,17 6
+obstacle_t0 11,12,13,14,15,17 48
+obstacle_t0 11,13,14,15,16,17 12
+obstacle_t0 16,17 45045
+obstacle_t0 8,10,12,13,14,15,16,17 66
+obstacle_t0 8,11,12,13,14,15,16,17 6
+obstacle_t0 8,11,13,14,15,16,17 6
+obstacle_t0 8,11,13,14,16,17 90
+obstacle_t0 8,13,14,15,16,17 66
+obstacle_t0 8,9,10,11,12,13,14,15,16,17 4
+obstacle_t0 8,9,10,12,13,14,15,16,17 44
+obstacle_t0 8,9,11,13,14,15,16,17 6
+obstacle_t0 9,11,13,14,15,16,17 4

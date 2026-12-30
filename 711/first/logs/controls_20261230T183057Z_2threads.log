@@ -1,0 +1,163 @@
+controls threads=2 groups=checker,brute,small,table,big,derive,witness,mustfail out=./out/controls
+== group checker
+PASS checker accepts a real system: system n=29 t=69 a=21348171603 CONFIRMED
+PASS checker rejects a system with a repeated element: system n=29 t=69 a=21348171603 REJECTED
+PASS checker rejects a system with a non-multiple: system n=29 t=69 a=21348171603 REJECTED
+PASS checker rejects a system leaving the window: system n=29 t=69 a=21348171603 REJECTED
+PASS checker confirms the published n=29 obstacle at t=68: obstacle n=29 t=68 a=21348171603 moduli=23,24,25,26,27,29 offsets=[18, 21, 22, 45, 47] CONFIRMED
+PASS checker rejects the same set at t=69 (good window): obstacle n=29 t=69 a=21348171603 moduli=23,24,25,26,27,29 offsets=[18, 21, 22, 45, 47, 68] REJECTED
+PASS checker rejects a subset that is not an obstacle: obstacle n=29 t=68 a=21348171603 moduli=23,24,25,26,27 offsets=[18, 21, 22, 45, 47] REJECTED
+PASS checker rejects a modulus above n: obstacle n=27 t=62 a=37550594908 moduli=21,22,23,24,25,26,27,28 offsets=[17, 18, 20, 41, 42, 44, 48] REJECTED
+== group checker done in 0.2 s
+== group brute
+brute force n=1..12 in 4.5 s
+PASS brute force n=1: M=2 (published 2), count at t=M-2 1 (published 1), at t=M-1 0
+PASS sweep equals brute force n=1 t=0: sweep 1 windows, brute force 1
+PASS sweep n=1 t=1 is empty: range n 1 t 1 lo 0 hi 1 count 0 wall 0.000
+PASS brute force n=2: M=3 (published 3), count at t=M-2 2 (published 2), at t=M-1 0
+PASS sweep equals brute force n=2 t=1: sweep 2 windows, brute force 2
+PASS sweep n=2 t=2 is empty: range n 2 t 2 lo 0 hi 2 count 0 wall 0.000
+PASS brute force n=3: M=5 (published 5), count at t=M-2 1 (published 1), at t=M-1 0
+PASS sweep equals brute force n=3 t=3: sweep 1 windows, brute force 1
+PASS sweep n=3 t=4 is empty: range n 3 t 4 lo 0 hi 6 count 0 wall 0.000
+PASS brute force n=4: M=7 (published 7), count at t=M-2 1 (published 1), at t=M-1 0
+PASS sweep equals brute force n=4 t=5: sweep 1 windows, brute force 1
+PASS sweep n=4 t=6 is empty: range n 4 t 6 lo 0 hi 12 count 0 wall 0.000
+PASS brute force n=5: M=9 (published 9), count at t=M-2 3 (published 3), at t=M-1 0
+PASS sweep equals brute force n=5 t=7: sweep 3 windows, brute force 3
+PASS sweep n=5 t=8 is empty: range n 5 t 8 lo 0 hi 60 count 0 wall 0.000
+PASS brute force n=6: M=11 (published 11), count at t=M-2 2 (published 2), at t=M-1 0
+PASS sweep equals brute force n=6 t=9: sweep 2 windows, brute force 2
+PASS sweep n=6 t=10 is empty: range n 6 t 10 lo 0 hi 60 count 0 wall 0.000
+PASS brute force n=7: M=13 (published 13), count at t=M-2 10 (published 10), at t=M-1 0
+PASS sweep equals brute force n=7 t=11: sweep 10 windows, brute force 10
+PASS sweep n=7 t=12 is empty: range n 7 t 12 lo 0 hi 420 count 0 wall 0.001
+PASS brute force n=8: M=15 (published 15), count at t=M-2 15 (published 15), at t=M-1 0
+PASS sweep equals brute force n=8 t=13: sweep 15 windows, brute force 15
+PASS sweep n=8 t=14 is empty: range n 8 t 14 lo 0 hi 840 count 0 wall 0.001
+PASS brute force n=9: M=17 (published 17), count at t=M-2 35 (published 35), at t=M-1 0
+PASS sweep equals brute force n=9 t=15: sweep 35 windows, brute force 35
+PASS sweep n=9 t=16 is empty: range n 9 t 16 lo 0 hi 2520 count 0 wall 0.004
+PASS brute force n=10: M=19 (published 19), count at t=M-2 28 (published 28), at t=M-1 0
+PASS sweep equals brute force n=10 t=17: sweep 28 windows, brute force 28
+PASS sweep n=10 t=18 is empty: range n 10 t 18 lo 0 hi 2520 count 0 wall 0.005
+PASS brute force n=11: M=21 (published 21), count at t=M-2 254 (published 254), at t=M-1 0
+PASS sweep equals brute force n=11 t=19: sweep 254 windows, brute force 254
+PASS sweep n=11 t=20 is empty: range n 11 t 20 lo 0 hi 27720 count 0 wall 0.055
+PASS brute force n=12: M=23 (published 23), count at t=M-2 210 (published 210), at t=M-1 0
+PASS sweep equals brute force n=12 t=21: sweep 210 windows, brute force 210
+PASS sweep n=12 t=22 is empty: range n 12 t 22 lo 0 hi 27720 count 0 wall 0.060
+== group brute done in 4.8 s
+== group small
+PASS self-checked full period n=13 t=23: count 2312, expected 2312, every window verified, 0.8 s
+PASS self-checked full period n=13 t=24: count 0, expected 0, every window verified, 0.8 s
+PASS self-checked full period n=14 t=25: count 2000, expected 2000, every window verified, 0.9 s
+PASS self-checked full period n=14 t=26: count 0, expected 0, every window verified, 0.9 s
+PASS self-checked full period n=15 t=27: count 1716, expected 1716, every window verified, 1.0 s
+PASS self-checked full period n=15 t=28: count 0, expected 0, every window verified, 1.0 s
+PASS self-checked full period n=16 t=29: count 3021, expected 3021, every window verified, 2.1 s
+PASS self-checked full period n=16 t=30: count 0, expected 0, every window verified, 2.1 s
+PASS self-checked range n=20 t=41 [0,2000000): count 2, every window verified against the plain matcher, 7.4 s
+PASS self-checked range n=24 t=50 [80685,1080685): count 2, every window verified against the plain matcher, 4.6 s
+PASS self-checked range n=28 t=65 [0,400000): count 0, every window verified against the plain matcher, 2.3 s
+PASS self-checked range n=29 t=68 [21348071603,21348271603): count 1, every window verified against the plain matcher, 1.2 s
+PASS self-checked range n=30 t=68 [3198730,3398730): count 1, every window verified against the plain matcher, 1.2 s
+== group small done in 26.2 s
+== group table
+PASS sweep n=17 t=32: count 32, expected 32, cpu 0.1 s, wall 2.0 s, 2 threads, 10.86 ns per window
+PASS reflection closure n=17 t=32: every deficient a has its reflection 1-t-a mod period in the list
+PASS sweep n=17 t=33: count 0, expected 0, cpu 0.1 s, wall 2.1 s, 2 threads, 10.45 ns per window
+PASS sweep n=18 t=33: count 40252, expected 40252, cpu 0.2 s, wall 2.8 s, 2 threads, 15.67 ns per window
+PASS reflection closure n=18 t=33: every deficient a has its reflection 1-t-a mod period in the list
+PASS sweep n=18 t=34: count 0, expected 0, cpu 0.1 s, wall 1.5 s, 2 threads, 11.92 ns per window
+PASS sweep n=19 t=38: count 264, expected 264, cpu 2.1 s, wall 3.0 s, 2 threads, 9.13 ns per window
+PASS reflection closure n=19 t=38: every deficient a has its reflection 1-t-a mod period in the list
+PASS sweep n=19 t=39: count 0, expected 0, cpu 2.1 s, wall 3.0 s, 2 threads, 8.84 ns per window
+PASS sweep n=20 t=41: count 286, expected 286, cpu 2.1 s, wall 2.3 s, 2 threads, 9.01 ns per window
+PASS reflection closure n=20 t=41: every deficient a has its reflection 1-t-a mod period in the list
+PASS sweep n=20 t=42: count 0, expected 0, cpu 1.9 s, wall 2.9 s, 2 threads, 8.06 ns per window
+PASS sweep n=21 t=41: count 286, expected 286, cpu 2.7 s, wall 2.9 s, 2 threads, 11.62 ns per window
+PASS reflection closure n=21 t=41: every deficient a has its reflection 1-t-a mod period in the list
+PASS sweep n=21 t=42: count 0, expected 0, cpu 2.1 s, wall 2.3 s, 2 threads, 9.09 ns per window
+PASS sweep n=22 t=47: count 624, expected 624, cpu 2.1 s, wall 3.0 s, 2 threads, 9.19 ns per window
+PASS reflection closure n=22 t=47: every deficient a has its reflection 1-t-a mod period in the list
+PASS sweep n=22 t=48: count 0, expected 0, cpu 1.8 s, wall 2.5 s, 2 threads, 7.71 ns per window
+PASS sweep n=23 t=50: count 1664, expected 1664, cpu 43.4 s, wall 23.5 s, 2 threads, 8.11 ns per window
+PASS reflection closure n=23 t=50: every deficient a has its reflection 1-t-a mod period in the list
+PASS sweep n=23 t=51: count 0, expected 0, cpu 41.5 s, wall 23.4 s, 2 threads, 7.76 ns per window
+PASS sweep n=24 t=50: count 11596, expected 11596, cpu 48.9 s, wall 26.6 s, 2 threads, 9.13 ns per window
+PASS reflection closure n=24 t=50: every deficient a has its reflection 1-t-a mod period in the list
+PASS sweep n=24 t=51: count 0, expected 0, cpu 46.7 s, wall 25.7 s, 2 threads, 8.72 ns per window
+PASS sweep n=25 t=56: count 2652, expected 2652, cpu 229.3 s, wall 120.4 s, 2 threads, 8.57 ns per window
+PASS reflection closure n=25 t=56: every deficient a has its reflection 1-t-a mod period in the list
+PASS sweep n=25 t=57: count 0, expected 0, cpu 220.9 s, wall 113.2 s, 2 threads, 8.25 ns per window
+PASS sweep n=26 t=59: count 19380, expected 19380, cpu 233.8 s, wall 119.2 s, 2 threads, 8.73 ns per window
+PASS reflection closure n=26 t=59: every deficient a has its reflection 1-t-a mod period in the list
+PASS sweep n=26 t=60: count 0, expected 0, cpu 192.2 s, wall 98.5 s, 2 threads, 7.18 ns per window
+== group table done in 580.9 s
+== group big
+PASS sweep n=27 t=62: count 1292, expected 1292, cpu 632.4 s, wall 350.5 s, 2 threads, 7.87 ns per window
+PASS eight ranges n=27 t=62: [161, 162, 162, 161, 161, 162, 162, 161], expected [161, 162, 162, 161, 161, 162, 162, 161]
+PASS reflection closure n=27 t=62: every deficient a has its reflection 1-t-a mod period in the list
+PASS first and last deficient n=27 t=62: first 4686508, last 80308746631, expected 4686508, 80308746631
+PASS published window n=27 t=62 a=37550594908 in the list: 
+PASS obstacle split n=27 t=62: {'21,22,23,24,25,26,27': 1292}, expected {'21,22,23,24,25,26,27': 1292}
+PASS derived count n=27 t=63: counts {62: 1292, 63: 0}, M 64
+PASS checker on every deficient window n=27 t=62: extend-check n=27 t0=62 windows=1292 checked=1292 largest_deficient=62 windows_at_largest=1292 failures=0
+PASS sweep n=27 t=63: count 0, expected 0, cpu 604.9 s, wall 335.2 s, 7.53 ns per window
+PASS sweep n=28 t=65: count 41344, expected 41344, cpu 669.2 s, wall 365.4 s, 2 threads, 8.33 ns per window
+PASS eight ranges n=28 t=65: [5168, 5168, 5168, 5168, 5168, 5168, 5168, 5168], expected [5168, 5168, 5168, 5168, 5168, 5168, 5168, 5168]
+PASS reflection closure n=28 t=65: every deficient a has its reflection 1-t-a mod period in the list
+PASS published window n=28 t=65 a=421829 in the list: 
+PASS obstacle split n=28 t=65: {'22,23,24,25,26,28': 11628, '22,24,25,26,27,28': 29716}, expected {'22,24,25,26,27,28': 29716, '22,23,24,25,26,28': 11628}
+PASS derived count n=28 t=66: counts {65: 41344, 66: 0}, M 67
+PASS checker on every deficient window n=28 t=65: extend-check n=28 t0=65 windows=41344 checked=41344 largest_deficient=65 windows_at_largest=41344 failures=0
+PASS sweep n=28 t=66: count 0, expected 0, cpu 625.7 s, wall 346.9 s, 7.79 ns per window
+== group big done in 1401.9 s
+== group derive
+PASS derived from t=M-3 n=17: count at t=31 is 45403; derived t=32: 32 (expected 32), t=33: 0, M 34, cpu 0.2 s
+PASS checker on deficient windows n=17 t=31 (every 1, all at the largest t): extend-check n=17 t0=31 windows=45403 checked=45403 largest_deficient=32 windows_at_largest=32 failures=0
+PASS derived from t=M-3 n=18: count at t=32 is 81084; derived t=33: 40252 (expected 40252), t=34: 0, M 35, cpu 0.2 s
+PASS checker on deficient windows n=18 t=32 (every 1, all at the largest t): extend-check n=18 t0=32 windows=81084 checked=81084 largest_deficient=33 windows_at_largest=40252 failures=0
+PASS derived from t=M-3 n=19: count at t=37 is 572; derived t=38: 264 (expected 264), t=39: 0, M 40, cpu 2.3 s
+PASS checker on deficient windows n=19 t=37 (every 1, all at the largest t): extend-check n=19 t0=37 windows=572 checked=572 largest_deficient=38 windows_at_largest=264 failures=0
+PASS derived from t=M-3 n=20: count at t=40 is 572; derived t=41: 286 (expected 286), t=42: 0, M 43, cpu 2.0 s
+PASS checker on deficient windows n=20 t=40 (every 1, all at the largest t): extend-check n=20 t0=40 windows=572 checked=572 largest_deficient=41 windows_at_largest=286 failures=0
+PASS derived from t=M-3 n=21: count at t=40 is 572; derived t=41: 286 (expected 286), t=42: 0, M 43, cpu 2.7 s
+PASS checker on deficient windows n=21 t=40 (every 1, all at the largest t): extend-check n=21 t0=40 windows=572 checked=572 largest_deficient=41 windows_at_largest=286 failures=0
+PASS derived from t=M-3 n=22: count at t=46 is 1248; derived t=47: 624 (expected 624), t=48: 0, M 49, cpu 2.1 s
+PASS checker on deficient windows n=22 t=46 (every 1, all at the largest t): extend-check n=22 t0=46 windows=1248 checked=1248 largest_deficient=47 windows_at_largest=624 failures=0
+PASS derived from t=M-3 n=23: count at t=49 is 3432; derived t=50: 1664 (expected 1664), t=51: 0, M 52, cpu 44.6 s
+PASS checker on deficient windows n=23 t=49 (every 1, all at the largest t): extend-check n=23 t0=49 windows=3432 checked=3432 largest_deficient=50 windows_at_largest=1664 failures=0
+PASS derived from t=M-3 n=24: count at t=49 is 23426; derived t=50: 11596 (expected 11596), t=51: 0, M 52, cpu 50.5 s
+PASS checker on deficient windows n=24 t=49 (every 1, all at the largest t): extend-check n=24 t0=49 windows=23426 checked=23426 largest_deficient=50 windows_at_largest=11596 failures=0
+PASS derived from t=M-3 n=25: count at t=55 is 5304; derived t=56: 2652 (expected 2652), t=57: 0, M 58, cpu 234.6 s
+PASS checker on deficient windows n=25 t=55 (every 1, all at the largest t): extend-check n=25 t0=55 windows=5304 checked=5304 largest_deficient=56 windows_at_largest=2652 failures=0
+PASS derived from t=M-3 n=26: count at t=58 is 38760; derived t=59: 19380 (expected 19380), t=60: 0, M 61, cpu 236.3 s
+PASS checker on deficient windows n=26 t=58 (every 1, all at the largest t): extend-check n=26 t0=58 windows=38760 checked=38760 largest_deficient=59 windows_at_largest=19380 failures=0
+PASS derived from t=M-3 n=27: count at t=61 is 3876; derived t=62: 1292 (expected 1292), t=63: 0, M 64, cpu 633.3 s
+PASS checker on deficient windows n=27 t=61 (every 1, all at the largest t): extend-check n=27 t0=61 windows=3876 checked=3876 largest_deficient=62 windows_at_largest=1292 failures=0
+PASS derived from t=M-3 n=28: count at t=64 is 82688; derived t=65: 41344 (expected 41344), t=66: 0, M 67, cpu 663.5 s
+PASS checker on deficient windows n=28 t=64 (every 1, all at the largest t): extend-check n=28 t0=64 windows=82688 checked=82688 largest_deficient=65 windows_at_largest=41344 failures=0
+== group derive done in 1073.1 s
+== group witness
+PASS window n=27 t=62 a=37550594908 deficient: window n 27 t 62 a 37550594908 deficient deficiency 1 obstacle 21,22,23,24,25,26,27 offsets 17,18,20,41,42,44 | obstacle n=27 t=62 a=37550594908 moduli=21,22,23,24,25,26,27 offsets=[17, 18, 20, 41, 42, 44] CONFIRMED
+PASS window n=27 t=62 a=4686508 deficient: window n 27 t 62 a 4686508 deficient deficiency 1 obstacle 21,22,23,24,25,26,27 offsets 17,18,20,41,42,44 | obstacle n=27 t=62 a=4686508 moduli=21,22,23,24,25,26,27 offsets=[17, 18, 20, 41, 42, 44] CONFIRMED
+PASS window n=27 t=62 a=80308746631 deficient: window n 27 t 62 a 80308746631 deficient deficiency 1 obstacle 21,22,23,24,25,26,27 offsets 17,19,20,41,43,44 | obstacle n=27 t=62 a=80308746631 moduli=21,22,23,24,25,26,27 offsets=[17, 19, 20, 41, 43, 44] CONFIRMED
+PASS window n=28 t=65 a=421829 deficient: window n 28 t 65 a 421829 deficient deficiency 1 obstacle 22,24,25,26,27,28 offsets 19,21,43,46,47 | obstacle n=28 t=65 a=421829 moduli=22,24,25,26,27,28 offsets=[19, 21, 43, 46, 47] CONFIRMED
+PASS window n=29 t=68 a=21348171603 deficient: window n 29 t 68 a 21348171603 deficient deficiency 1 obstacle 23,24,25,26,27,29 offsets 18,21,22,45,47 | obstacle n=29 t=68 a=21348171603 moduli=23,24,25,26,27,29 offsets=[18, 21, 22, 45, 47] CONFIRMED
+PASS window n=29 t=69 a=21348171603 good: window n 29 t 69 a 21348171603 good system 21348171605,21348171604,21348171609,21348171608,21348171610,21348171606,21348171607,21348171616,21348171603,213481716 | system n=29 t=69 a=21348171603 CONFIRMED
+PASS window n=30 t=68 a=3298730 deficient: window n 30 t 68 a 3298730 deficient deficiency 1 obstacle 23,24,25,26,27,29 offsets 20,22,45,46,49 | obstacle n=30 t=68 a=3298730 moduli=23,24,25,26,27,29 offsets=[20, 22, 45, 46, 49] CONFIRMED
+PASS window n=29 t=68 a=3298730 deficient: window n 29 t 68 a 3298730 deficient deficiency 1 obstacle 23,24,25,26,27,29 offsets 20,22,45,46,49 | obstacle n=29 t=68 a=3298730 moduli=23,24,25,26,27,29 offsets=[20, 22, 45, 46, 49] CONFIRMED
+PASS window n=17 t=32 a=485750 deficient: window n 17 t 32 a 485750 deficient deficiency 1 obstacle 11,12,13,14,15,17 offsets 8,10,21,22,25 | obstacle n=17 t=32 a=485750 moduli=11,12,13,14,15,17 offsets=[8, 10, 21, 22, 25] CONFIRMED
+PASS window n=17 t=33 a=485750 good: window n 17 t 33 a 485750 good system 485753,485750,485751,485756,485755,485754,485765,485752,485757,485770,485782,485760,485771,485772,485775,485776,485758 | system n=17 t=33 a=485750 CONFIRMED
+PASS local sweep n=29 t=68 finds a=21348171603: 1 deficient windows within 2e6 of the witness
+PASS local sweep n=29 t=68 finds a=3298730: 1 deficient windows within 2e6 of the witness
+PASS local sweep n=30 t=68 finds a=3298730: 1 deficient windows within 2e6 of the witness
+== group witness done in 0.4 s
+== group mustfail
+PASS greedy-only rule changes the n=16 t=29 count: greedy-only count 487943, exact 3021
+PASS greedy-only rule changes the n=20 t=41 count: greedy-only count 138541861, exact 286
+PASS greedy-only rule breaks the n=16 t=30 zero: greedy-only count 481150
+== group mustfail done in 60.0 s
+controls done: 144 passed, 0 failed, 3147.6 s

@@ -1,0 +1,27 @@
+{
+ "n": 14,
+ "t": 26,
+ "period": 360360,
+ "pieces": 240,
+ "windows": 360360,
+ "deficient": 0,
+ "confirmed": 0,
+ "cpu_seconds": 0.0,
+ "first": null,
+ "last": null,
+ "eighths": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "eighth_size": 45045,
+ "reflection_symmetric": true,
+ "minimal_obstacle_counts": {},
+ "minimal_obstacle_patterns": {},
+ "problems": []
+}
