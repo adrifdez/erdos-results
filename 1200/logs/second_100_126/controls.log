@@ -1,0 +1,603 @@
+[PASS] main program N=2..100 ran and every witness checks: 99 records
+[PASS] brute force N=2: brute=None main=infinite
+[PASS] brute force N=3: brute=5/6 main=5/6
+[PASS] brute force N=4: brute=None main=infinite
+[PASS] brute force N=5: brute=31/30 main=31/30
+[PASS] brute force N=6: brute=None main=infinite
+[PASS] brute force N=7: brute=247/210 main=247/210
+[PASS] brute force N=8: brute=247/210 main=247/210
+[PASS] brute force N=9: brute=247/210 main=247/210
+[PASS] brute force N=10: brute=None main=infinite
+[PASS] brute force N=11: brute=2927/2310 main=2927/2310
+[PASS] brute force N=12: brute=2927/2310 main=2927/2310
+[PASS] brute force N=13: brute=5153/4290 main=5153/4290
+[PASS] brute force N=14: brute=40361/30030 main=40361/30030
+[PASS] brute force N=15: brute=40361/30030 main=40361/30030
+[PASS] brute force N=16: brute=40361/30030 main=40361/30030
+[PASS] brute force N=17: brute=91891/72930 main=91891/72930
+[PASS] brute force N=18: brute=60887/46410 main=60887/46410
+[PASS] brute force N=19: brute=2435549/1939938 main=2435549/1939938
+[PASS] brute force N=20: brute=2435549/1939938 main=2435549/1939938
+[PASS] brute force N=21: brute=2435549/1939938 main=2435549/1939938
+[PASS] brute force N=22: brute=1203263/881790 main=1203263/881790
+[PASS] brute force N=23: brute=57957565/44618574 main=57957565/44618574
+[PASS] brute force N=24: brute=57957565/44618574 main=57957565/44618574
+[PASS] brute force N=25: brute=57957565/44618574 main=57957565/44618574
+[PASS] brute force N=26: brute=28556839/20281170 main=28556839/20281170
+[PASS] brute force N=27: brute=28556839/20281170 main=28556839/20281170
+[PASS] brute force N=28: brute=24403493/17160990 main=24403493/17160990
+[PASS] literal brute force equals shortcut brute force N=2: None
+[PASS] literal brute force equals shortcut brute force N=3: 5/6
+[PASS] literal brute force equals shortcut brute force N=4: None
+[PASS] literal brute force equals shortcut brute force N=5: 31/30
+[PASS] literal brute force equals shortcut brute force N=6: None
+[PASS] literal brute force equals shortcut brute force N=7: 247/210
+[PASS] literal brute force equals shortcut brute force N=8: 247/210
+[PASS] literal brute force equals shortcut brute force N=9: 247/210
+[PASS] literal brute force equals shortcut brute force N=10: None
+[PASS] literal brute force equals shortcut brute force N=11: 2927/2310
+[PASS] literal brute force equals shortcut brute force N=12: 2927/2310
+[PASS] literal brute force equals shortcut brute force N=13: 5153/4290
+[PASS] literal brute force equals shortcut brute force N=14: 40361/30030
+[PASS] literal brute force equals shortcut brute force N=15: 40361/30030
+[PASS] literal brute force equals shortcut brute force N=16: 40361/30030
+[PASS] literal brute force equals shortcut brute force N=17: 91891/72930
+[PASS] literal brute force equals shortcut brute force N=18: 60887/46410
+[PASS] literal brute force equals shortcut brute force N=19: 2435549/1939938
+[PASS] literal brute force equals shortcut brute force N=20: 2435549/1939938
+[PASS] published Moreno N=3: published=5/6 main=5/6
+[PASS] published decimal Moreno N=3: 0.833333333333 vs 0.833333333333
+[PASS] published backlands420 N=3: published=5/6 main=5/6
+[PASS] published decimal backlands420 N=3: 0.833333333333 vs 0.833333333333
+[PASS] published optimal set Moreno N=3: published omits [], main omits []
+[PASS] published optimal set backlands420 N=3: published omits [], main omits []
+[PASS] published Moreno N=4: published=infinite main=infinite
+[PASS] published backlands420 N=4: published=infinite main=infinite
+[PASS] published Moreno N=5: published=31/30 main=31/30
+[PASS] published decimal Moreno N=5: 1.033333333333 vs 1.033333333333
+[PASS] published backlands420 N=5: published=31/30 main=31/30
+[PASS] published decimal backlands420 N=5: 1.033333333333 vs 1.033333333333
+[PASS] published optimal set Moreno N=5: published omits [], main omits []
+[PASS] published optimal set backlands420 N=5: published omits [], main omits []
+[PASS] published Moreno N=6: published=infinite main=infinite
+[PASS] published backlands420 N=6: published=infinite main=infinite
+[PASS] published Moreno N=7: published=247/210 main=247/210
+[PASS] published decimal Moreno N=7: 1.176190476190 vs 1.176190476190
+[PASS] published backlands420 N=7: published=247/210 main=247/210
+[PASS] published decimal backlands420 N=7: 1.176190476190 vs 1.176190476190
+[PASS] published optimal set Moreno N=7: published omits [], main omits []
+[PASS] published optimal set backlands420 N=7: published omits [], main omits []
+[PASS] published Moreno N=8: published=247/210 main=247/210
+[PASS] published decimal Moreno N=8: 1.176190476190 vs 1.176190476190
+[PASS] published backlands420 N=8: published=247/210 main=247/210
+[PASS] published decimal backlands420 N=8: 1.176190476190 vs 1.176190476190
+[PASS] published optimal set Moreno N=8: published omits [], main omits []
+[PASS] published optimal set backlands420 N=8: published omits [], main omits []
+[PASS] published Moreno N=9: published=247/210 main=247/210
+[PASS] published decimal Moreno N=9: 1.176190476190 vs 1.176190476190
+[PASS] published backlands420 N=9: published=247/210 main=247/210
+[PASS] published decimal backlands420 N=9: 1.176190476190 vs 1.176190476190
+[PASS] published optimal set Moreno N=9: published omits [], main omits []
+[PASS] published optimal set backlands420 N=9: published omits [], main omits []
+[PASS] published Moreno N=10: published=infinite main=infinite
+[PASS] published backlands420 N=10: published=infinite main=infinite
+[PASS] published Moreno N=11: published=2927/2310 main=2927/2310
+[PASS] published decimal Moreno N=11: 1.267099567100 vs 1.267099567100
+[PASS] published backlands420 N=11: published=2927/2310 main=2927/2310
+[PASS] published decimal backlands420 N=11: 1.267099567100 vs 1.267099567100
+[PASS] published optimal set Moreno N=11: published omits [], main omits []
+[PASS] published optimal set backlands420 N=11: published omits [], main omits []
+[PASS] published Moreno N=12: published=2927/2310 main=2927/2310
+[PASS] published decimal Moreno N=12: 1.267099567100 vs 1.267099567100
+[PASS] published backlands420 N=12: published=2927/2310 main=2927/2310
+[PASS] published decimal backlands420 N=12: 1.267099567100 vs 1.267099567100
+[PASS] published optimal set Moreno N=12: published omits [], main omits []
+[PASS] published optimal set backlands420 N=12: published omits [], main omits []
+[PASS] published Moreno N=13: published=5153/4290 main=5153/4290
+[PASS] published decimal Moreno N=13: 1.201165501166 vs 1.201165501166
+[PASS] published backlands420 N=13: published=5153/4290 main=5153/4290
+[PASS] published decimal backlands420 N=13: 1.201165501166 vs 1.201165501166
+[PASS] published optimal set Moreno N=13: published omits [7], main omits [7]
+[PASS] published optimal set backlands420 N=13: published omits [7], main omits [7]
+[PASS] published Moreno N=14: published=40361/30030 main=40361/30030
+[PASS] published decimal Moreno N=14: 1.344022644023 vs 1.344022644023
+[PASS] published backlands420 N=14: published=40361/30030 main=40361/30030
+[PASS] published decimal backlands420 N=14: 1.344022644023 vs 1.344022644023
+[PASS] published optimal set Moreno N=14: published omits [], main omits []
+[PASS] published optimal set backlands420 N=14: published omits [], main omits []
+[PASS] published Moreno N=15: published=40361/30030 main=40361/30030
+[PASS] published decimal Moreno N=15: 1.344022644023 vs 1.344022644023
+[PASS] published backlands420 N=15: published=40361/30030 main=40361/30030
+[PASS] published decimal backlands420 N=15: 1.344022644023 vs 1.344022644023
+[PASS] published optimal set Moreno N=15: published omits [], main omits []
+[PASS] published optimal set backlands420 N=15: published omits [], main omits []
+[PASS] published Moreno N=16: published=40361/30030 main=40361/30030
+[PASS] published decimal Moreno N=16: 1.344022644023 vs 1.344022644023
+[PASS] published backlands420 N=16: published=40361/30030 main=40361/30030
+[PASS] published decimal backlands420 N=16: 1.344022644023 vs 1.344022644023
+[PASS] published optimal set Moreno N=16: published omits [], main omits []
+[PASS] published optimal set backlands420 N=16: published omits [], main omits []
+[PASS] published Moreno N=17: published=91891/72930 main=91891/72930
+[PASS] published decimal Moreno N=17: 1.259989030577 vs 1.259989030577
+[PASS] published backlands420 N=17: published=91891/72930 main=91891/72930
+[PASS] published decimal backlands420 N=17: 1.259989030577 vs 1.259989030577
+[PASS] published optimal set Moreno N=17: published omits [7], main omits [7]
+[PASS] published optimal set backlands420 N=17: published omits [7], main omits [7]
+[PASS] published Moreno N=18: published=60887/46410 main=60887/46410
+[PASS] published decimal Moreno N=18: 1.311937082525 vs 1.311937082525
+[PASS] published backlands420 N=18: published=60887/46410 main=60887/46410
+[PASS] published decimal backlands420 N=18: 1.311937082525 vs 1.311937082525
+[PASS] published optimal set Moreno N=18: published omits [11], main omits [11]
+[PASS] published optimal set backlands420 N=18: published omits [11], main omits [11]
+[PASS] published Moreno N=19: published=2435549/1939938 main=2435549/1939938
+[PASS] published decimal Moreno N=19: 1.255477752382 vs 1.255477752382
+[PASS] published backlands420 N=19: published=2435549/1939938 main=2435549/1939938
+[PASS] published decimal backlands420 N=19: 1.255477752382 vs 1.255477752382
+[PASS] published optimal set Moreno N=19: published omits [5], main omits [5]
+[PASS] published optimal set backlands420 N=19: published omits [5], main omits [5]
+[PASS] published Moreno N=20: published=2435549/1939938 main=2435549/1939938
+[PASS] published decimal Moreno N=20: 1.255477752382 vs 1.255477752382
+[PASS] published backlands420 N=20: published=2435549/1939938 main=2435549/1939938
+[PASS] published decimal backlands420 N=20: 1.255477752382 vs 1.255477752382
+[PASS] published optimal set Moreno N=20: published omits [5], main omits [5]
+[PASS] published optimal set backlands420 N=20: published omits [5], main omits [5]
+[PASS] published Moreno N=21: published=2435549/1939938 main=2435549/1939938
+[PASS] published decimal Moreno N=21: 1.255477752382 vs 1.255477752382
+[PASS] published backlands420 N=21: published=2435549/1939938 main=2435549/1939938
+[PASS] published decimal backlands420 N=21: 1.255477752382 vs 1.255477752382
+[PASS] published optimal set Moreno N=21: published omits [5], main omits [5]
+[PASS] published optimal set backlands420 N=21: published omits [5], main omits [5]
+[PASS] published Moreno N=22: published=1203263/881790 main=1203263/881790
+[PASS] published decimal Moreno N=22: 1.364568661473 vs 1.364568661473
+[PASS] published backlands420 N=22: published=1203263/881790 main=1203263/881790
+[PASS] published decimal backlands420 N=22: 1.364568661473 vs 1.364568661473
+[PASS] published optimal set Moreno N=22: published omits [11], main omits [11]
+[PASS] published optimal set backlands420 N=22: published omits [11], main omits [11]
+[PASS] published Moreno N=23: published=57957565/44618574 main=57957565/44618574
+[PASS] published decimal Moreno N=23: 1.298956013251 vs 1.298956013251
+[PASS] published backlands420 N=23: published=57957565/44618574 main=57957565/44618574
+[PASS] published decimal backlands420 N=23: 1.298956013251 vs 1.298956013251
+[PASS] published optimal set Moreno N=23: published omits [5], main omits [5]
+[PASS] published optimal set backlands420 N=23: published omits [5], main omits [5]
+[PASS] published Moreno N=24: published=57957565/44618574 main=57957565/44618574
+[PASS] published decimal Moreno N=24: 1.298956013251 vs 1.298956013251
+[PASS] published backlands420 N=24: published=57957565/44618574 main=57957565/44618574
+[PASS] published decimal backlands420 N=24: 1.298956013251 vs 1.298956013251
+[PASS] published optimal set Moreno N=24: published omits [5], main omits [5]
+[PASS] published optimal set backlands420 N=24: published omits [5], main omits [5]
+[PASS] published Moreno N=25: published=57957565/44618574 main=57957565/44618574
+[PASS] published decimal Moreno N=25: 1.298956013251 vs 1.298956013251
+[PASS] published backlands420 N=25: published=57957565/44618574 main=57957565/44618574
+[PASS] published decimal backlands420 N=25: 1.298956013251 vs 1.298956013251
+[PASS] published optimal set Moreno N=25: published omits [5], main omits [5]
+[PASS] published optimal set backlands420 N=25: published omits [5], main omits [5]
+[PASS] published Moreno N=26: published=28556839/20281170 main=28556839/20281170
+[PASS] published decimal Moreno N=26: 1.408046922342 vs 1.408046922342
+[PASS] published backlands420 N=26: published=28556839/20281170 main=28556839/20281170
+[PASS] published decimal backlands420 N=26: 1.408046922342 vs 1.408046922342
+[PASS] published optimal set Moreno N=26: published omits [11], main omits [11]
+[PASS] published optimal set backlands420 N=26: published omits [11], main omits [11]
+[PASS] published Moreno N=27: published=28556839/20281170 main=28556839/20281170
+[PASS] published decimal Moreno N=27: 1.408046922342 vs 1.408046922342
+[PASS] published backlands420 N=27: published=28556839/20281170 main=28556839/20281170
+[PASS] published decimal backlands420 N=27: 1.408046922342 vs 1.408046922342
+[PASS] published optimal set Moreno N=27: published omits [11], main omits [11]
+[PASS] published optimal set backlands420 N=27: published omits [11], main omits [11]
+[PASS] published Moreno N=28: published=24403493/17160990 main=24403493/17160990
+[PASS] published decimal Moreno N=28: 1.422032936328 vs 1.422032936328
+[PASS] published backlands420 N=28: published=24403493/17160990 main=24403493/17160990
+[PASS] published decimal backlands420 N=28: 1.422032936328 vs 1.422032936328
+[PASS] published optimal set Moreno N=28: published omits [13], main omits [13]
+[PASS] published optimal set backlands420 N=28: published omits [13], main omits [13]
+[PASS] published Moreno N=29: published=1725387959/1293938646 main=1725387959/1293938646
+[PASS] published decimal Moreno N=29: 1.333438771872 vs 1.333438771872
+[PASS] published backlands420 N=29: published=1725387959/1293938646 main=1725387959/1293938646
+[PASS] published decimal backlands420 N=29: 1.333438771872 vs 1.333438771872
+[PASS] published optimal set Moreno N=29: published omits [5], main omits [5]
+[PASS] published optimal set backlands420 N=29: published omits [5], main omits [5]
+[PASS] published Moreno N=30: published=1725387959/1293938646 main=1725387959/1293938646
+[PASS] published decimal Moreno N=30: 1.333438771872 vs 1.333438771872
+[PASS] published backlands420 N=30: published=1725387959/1293938646 main=1725387959/1293938646
+[PASS] published decimal backlands420 N=30: 1.333438771872 vs 1.333438771872
+[PASS] published optimal set Moreno N=30: published omits [5], main omits [5]
+[PASS] published optimal set backlands420 N=30: published omits [5], main omits [5]
+[PASS] published Moreno N=31: published=3083613541/2359535178 main=3083613541/2359535178
+[PASS] published decimal Moreno N=31: 1.306873306976 vs 1.306873306976
+[PASS] published backlands420 N=31: published=3083613541/2359535178 main=3083613541/2359535178
+[PASS] published decimal backlands420 N=31: 1.306873306976 vs 1.306873306976
+[PASS] published optimal set Moreno N=31: published omits [5, 17], main omits [5, 17]
+[PASS] published optimal set backlands420 N=31: published omits [5, 17], main omits [5, 17]
+[PASS] published Moreno N=32: published=3083613541/2359535178 main=3083613541/2359535178
+[PASS] published decimal Moreno N=32: 1.306873306976 vs 1.306873306976
+[PASS] published backlands420 N=32: published=3083613541/2359535178 main=3083613541/2359535178
+[PASS] published decimal backlands420 N=32: 1.306873306976 vs 1.306873306976
+[PASS] published optimal set Moreno N=32: published omits [5, 17], main omits [5, 17]
+[PASS] published optimal set backlands420 N=32: published omits [5, 17], main omits [5, 17]
+[PASS] published Moreno N=33: published=3083613541/2359535178 main=3083613541/2359535178
+[PASS] published decimal Moreno N=33: 1.306873306976 vs 1.306873306976
+[PASS] published backlands420 N=33: published=3083613541/2359535178 main=3083613541/2359535178
+[PASS] published decimal backlands420 N=33: 1.306873306976 vs 1.306873306976
+[PASS] published optimal set Moreno N=33: published omits [5, 17], main omits [5, 17]
+[PASS] published optimal set backlands420 N=33: published omits [5, 17], main omits [5, 17]
+[PASS] published Moreno N=34: published=54780965375/40112098026 main=54780965375/40112098026
+[PASS] published decimal Moreno N=34: 1.365696836388 vs 1.365696836388
+[PASS] published backlands420 N=34: published=54780965375/40112098026 main=54780965375/40112098026
+[PASS] published decimal backlands420 N=34: 1.365696836388 vs 1.365696836388
+[PASS] published optimal set Moreno N=34: published omits [5], main omits [5]
+[PASS] published optimal set backlands420 N=34: published omits [5], main omits [5]
+[PASS] published Moreno N=35: published=54780965375/40112098026 main=54780965375/40112098026
+[PASS] published decimal Moreno N=35: 1.365696836388 vs 1.365696836388
+[PASS] published backlands420 N=35: published=54780965375/40112098026 main=54780965375/40112098026
+[PASS] published decimal backlands420 N=35: 1.365696836388 vs 1.365696836388
+[PASS] published optimal set Moreno N=35: published omits [5], main omits [5]
+[PASS] published optimal set backlands420 N=35: published omits [5], main omits [5]
+[PASS] published Moreno N=36: published=54780965375/40112098026 main=54780965375/40112098026
+[PASS] published decimal Moreno N=36: 1.365696836388 vs 1.365696836388
+[PASS] published backlands420 N=36: published=54780965375/40112098026 main=54780965375/40112098026
+[PASS] published decimal backlands420 N=36: 1.365696836388 vs 1.365696836388
+[PASS] published optimal set Moreno N=36: published omits [5], main omits [5]
+[PASS] published optimal set backlands420 N=36: published omits [5], main omits [5]
+[PASS] published Moreno N=37: published=104678672837/78113032998 main=104678672837/78113032998
+[PASS] published decimal Moreno N=37: 1.340092284468 vs 1.340092284468
+[PASS] published backlands420 N=37: published=104678672837/78113032998 main=104678672837/78113032998
+[PASS] published decimal backlands420 N=37: 1.340092284468 vs 1.340092284468
+[PASS] published optimal set Moreno N=37: published omits [5, 19], main omits [5, 19]
+[PASS] published optimal set backlands420 N=37: published omits [5, 19], main omits [5, 19]
+[PASS] published Moreno N=38: published=86744262653/62359143990 main=86744262653/62359143990
+[PASS] published decimal Moreno N=38: 1.391043191146 vs 1.391043191146
+[PASS] published backlands420 N=38: published=86744262653/62359143990 main=86744262653/62359143990
+[PASS] published decimal backlands420 N=38: 1.391043191146 vs 1.391043191146
+[PASS] published optimal set Moreno N=38: published omits [7, 17], main omits [7, 17]
+[PASS] published optimal set backlands420 N=38: published omits [7, 17], main omits [7, 17]
+[PASS] published Moreno N=39: published=86744262653/62359143990 main=86744262653/62359143990
+[PASS] published decimal Moreno N=39: 1.391043191146 vs 1.391043191146
+[PASS] published backlands420 N=39: published=86744262653/62359143990 main=86744262653/62359143990
+[PASS] published decimal backlands420 N=39: 1.391043191146 vs 1.391043191146
+[PASS] published optimal set Moreno N=39: published omits [7, 17], main omits [7, 17]
+[PASS] published optimal set backlands420 N=39: published omits [7, 17], main omits [7, 17]
+[PASS] published Moreno N=40: published=2067007816901/1484147626962 main=2067007816901/1484147626962
+[PASS] published decimal Moreno N=40: 1.392723863415 vs 1.392723863415
+[PASS] published backlands420 N=40: published=2067007816901/1484147626962 main=2067007816901/1484147626962
+[PASS] published decimal backlands420 N=40: 1.392723863415 vs 1.392723863415
+[PASS] published optimal set Moreno N=40: published omits [5], main omits [5]
+[PASS] published optimal set backlands420 N=40: published omits [5], main omits [5]
+[PASS] published Moreno N=41: published=4369938619315/3202634352918 main=4369938619315/3202634352918
+[PASS] published decimal Moreno N=41: 1.364482528370 vs 1.364482528370
+[PASS] published backlands420 N=41: published=4369938619315/3202634352918 main=4369938619315/3202634352918
+[PASS] published decimal backlands420 N=41: 1.364482528370 vs 1.364482528370
+[PASS] published optimal set Moreno N=41: published omits [5, 19], main omits [5, 19]
+[PASS] published optimal set backlands420 N=41: published omits [5, 19], main omits [5, 19]
+[PASS] published Moreno N=42: published=3634165811063/2645654465454 main=3634165811063/2645654465454
+[PASS] published decimal Moreno N=42: 1.373635846448 vs 1.373635846448
+[PASS] published backlands420 N=42: published=3634165811063/2645654465454 main=3634165811063/2645654465454
+[PASS] published decimal backlands420 N=42: 1.373635846448 vs 1.373635846448
+[PASS] published optimal set Moreno N=42: published omits [5, 23], main omits [5, 23]
+[PASS] published optimal set backlands420 N=42: published omits [5, 23], main omits [5, 23]
+[PASS] published Moreno N=43: published=7459593754902673/6541380665835015 main=7459593754902673/6541380665835015
+[PASS] published decimal Moreno N=43: 1.140369921271 vs 1.140369921271
+[PASS] published backlands420 N=43: published=7459593754902673/6541380665835015 main=7459593754902673/6541380665835015
+[PASS] published decimal backlands420 N=43: 1.140369921271 vs 1.140369921271
+[PASS] published optimal set Moreno N=43: published omits [2], main omits [2]
+[PASS] published optimal set backlands420 N=43: published omits [2], main omits [2]
+[PASS] published Moreno N=44: published=7459593754902673/6541380665835015 main=7459593754902673/6541380665835015
+[PASS] published decimal Moreno N=44: 1.140369921271 vs 1.140369921271
+[PASS] published backlands420 N=44: published=7459593754902673/6541380665835015 main=7459593754902673/6541380665835015
+[PASS] published decimal backlands420 N=44: 1.140369921271 vs 1.140369921271
+[PASS] published optimal set Moreno N=44: published omits [2], main omits [2]
+[PASS] published optimal set backlands420 N=44: published omits [2], main omits [2]
+[PASS] published Moreno N=45: published=485001428708059/373793180904858 main=485001428708059/373793180904858
+[PASS] published decimal Moreno N=45: 1.297512778414 vs 1.297512778414
+[PASS] published backlands420 N=45: published=485001428708059/373793180904858 main=485001428708059/373793180904858
+[PASS] published decimal backlands420 N=45: 1.297512778414 vs 1.297512778414
+[PASS] published optimal set Moreno N=45: published omits [5, 7], main omits [5, 7]
+[PASS] published optimal set backlands420 N=45: published omits [5, 7], main omits [5, 7]
+[PASS] published Moreno N=46: published=191109994983463/137713277175474 main=191109994983463/137713277175474
+[PASS] published decimal Moreno N=46: 1.387738342324 vs 1.387738342324
+[PASS] published backlands420 N=46: published=191109994983463/137713277175474 main=191109994983463/137713277175474
+[PASS] published decimal backlands420 N=46: 1.387738342324 vs 1.387738342324
+[PASS] published optimal set Moreno N=46: published omits [5, 19], main omits [5, 19]
+[PASS] published optimal set backlands420 N=46: published omits [5, 19], main omits [5, 19]
+[PASS] published Moreno N=47: published=357142287146260646/307444891294245705 main=357142287146260646/307444891294245705
+[PASS] published decimal Moreno N=47: 1.161646517016 vs 1.161646517016
+[PASS] published backlands420 N=47: published=357142287146260646/307444891294245705 main=357142287146260646/307444891294245705
+[PASS] published decimal backlands420 N=47: 1.161646517016 vs 1.161646517016
+[PASS] published optimal set Moreno N=47: published omits [2], main omits [2]
+[PASS] published optimal set backlands420 N=47: published omits [2], main omits [2]
+[PASS] published Moreno N=48: published=357142287146260646/307444891294245705 main=357142287146260646/307444891294245705
+[PASS] published decimal Moreno N=48: 1.161646517016 vs 1.161646517016
+[PASS] published backlands420 N=48: published=357142287146260646/307444891294245705 main=357142287146260646/307444891294245705
+[PASS] published decimal backlands420 N=48: 1.161646517016 vs 1.161646517016
+[PASS] published optimal set Moreno N=48: published omits [2], main omits [2]
+[PASS] published optimal set backlands420 N=48: published omits [2], main omits [2]
+[PASS] published Moreno N=49: published=357142287146260646/307444891294245705 main=357142287146260646/307444891294245705
+[PASS] published decimal Moreno N=49: 1.161646517016 vs 1.161646517016
+[PASS] published backlands420 N=49: published=357142287146260646/307444891294245705 main=357142287146260646/307444891294245705
+[PASS] published decimal backlands420 N=49: 1.161646517016 vs 1.161646517016
+[PASS] published optimal set Moreno N=49: published omits [2], main omits [2]
+[PASS] published optimal set backlands420 N=49: published omits [2], main omits [2]
+[PASS] published Moreno N=50: published=272255401574645509/204963260862830470 main=272255401574645509/204963260862830470
+[PASS] published decimal Moreno N=50: 1.328313183682 vs 1.328313183682
+[PASS] published backlands420 N=50: published=272255401574645509/204963260862830470 main=272255401574645509/204963260862830470
+[PASS] published decimal backlands420 N=50: 1.328313183682 vs 1.328313183682
+[PASS] published optimal set Moreno N=50: published omits [3], main omits [3]
+[PASS] published optimal set backlands420 N=50: published omits [3], main omits [3]
+[PASS] published Moreno N=51: published=272255401574645509/204963260862830470 main=272255401574645509/204963260862830470
+[PASS] published decimal Moreno N=51: 1.328313183682 vs 1.328313183682
+[PASS] published backlands420 N=51: published=272255401574645509/204963260862830470 main=272255401574645509/204963260862830470
+[PASS] published decimal backlands420 N=51: 1.328313183682 vs 1.328313183682
+[PASS] published optimal set Moreno N=51: published omits [3], main omits [3]
+[PASS] published optimal set backlands420 N=51: published omits [3], main omits [3]
+[PASS] published Moreno N=52: published=272255401574645509/204963260862830470 main=272255401574645509/204963260862830470
+[PASS] published decimal Moreno N=52: 1.328313183682 vs 1.328313183682
+[PASS] published backlands420 N=52: published=272255401574645509/204963260862830470 main=272255401574645509/204963260862830470
+[PASS] published decimal backlands420 N=52: 1.328313183682 vs 1.328313183682
+[PASS] published optimal set Moreno N=52: published omits [3], main omits [3]
+[PASS] published optimal set backlands420 N=52: published omits [3], main omits [3]
+[PASS] published Moreno N=53: published=491721086753296333/374588028473448790 main=491721086753296333/374588028473448790
+[PASS] published decimal Moreno N=53: 1.312698349590 vs 1.312698349590
+[PASS] published backlands420 N=53: published=491721086753296333/374588028473448790 main=491721086753296333/374588028473448790
+[PASS] published decimal backlands420 N=53: 1.312698349590 vs 1.312698349590
+[PASS] published optimal set Moreno N=53: published omits [3, 29], main omits [3, 29]
+[PASS] published optimal set backlands420 N=53: published omits [3, 29], main omits [3, 29]
+[PASS] published Moreno N=54: published=14634499544319042447/10863052825730014910 main=14634499544319042447/10863052825730014910
+[PASS] published decimal Moreno N=54: 1.347181108211 vs 1.347181108211
+[PASS] published backlands420 N=54: published=14634499544319042447/10863052825730014910 main=14634499544319042447/10863052825730014910
+[PASS] published decimal backlands420 N=54: 1.347181108211 vs 1.347181108211
+[PASS] published optimal set Moreno N=54: published omits [3], main omits [3]
+[PASS] published optimal set backlands420 N=54: published omits [3], main omits [3]
+[PASS] published Moreno N=55: published=14634499544319042447/10863052825730014910 main=14634499544319042447/10863052825730014910
+[PASS] published decimal Moreno N=55: 1.347181108211 vs 1.347181108211
+[PASS] published backlands420 N=55: published=14634499544319042447/10863052825730014910 main=14634499544319042447/10863052825730014910
+[PASS] published decimal backlands420 N=55: 1.347181108211 vs 1.347181108211
+[PASS] published optimal set Moreno N=55: published omits [3], main omits [3]
+[PASS] published optimal set backlands420 N=55: published omits [3], main omits [3]
+[PASS] published Moreno N=56: published=20611080400556717/14594338771692810 main=20611080400556717/14594338771692810
+[PASS] published decimal Moreno N=56: 1.412265449157 vs 1.412265449157
+[PASS] published backlands420 N=56: published=20611080400556717/14594338771692810 main=20611080400556717/14594338771692810
+[PASS] published decimal backlands420 N=56: 1.412265449157 vs 1.412265449157
+[PASS] published optimal set Moreno N=56: published omits [7, 11, 29], main omits [7, 11, 29]
+[PASS] published optimal set backlands420 N=56: published omits [7, 11, 29], main omits [7, 11, 29]
+[PASS] published Moreno N=57: published=20611080400556717/14594338771692810 main=20611080400556717/14594338771692810
+[PASS] published decimal Moreno N=57: 1.412265449157 vs 1.412265449157
+[PASS] published backlands420 N=57: published=20611080400556717/14594338771692810 main=20611080400556717/14594338771692810
+[PASS] published decimal backlands420 N=57: 1.412265449157 vs 1.412265449157
+[PASS] published optimal set Moreno N=57: published omits [7, 11, 29], main omits [7, 11, 29]
+[PASS] published optimal set backlands420 N=57: published omits [7, 11, 29], main omits [7, 11, 29]
+[PASS] published Moreno N=58: published=324999694329853703/224752817084069274 main=324999694329853703/224752817084069274
+[PASS] published decimal Moreno N=58: 1.446031682923 vs 1.446031682923
+[PASS] published backlands420 N=58: published=324999694329853703/224752817084069274 main=324999694329853703/224752817084069274
+[PASS] published decimal backlands420 N=58: 1.446031682923 vs 1.446031682923
+[PASS] published optimal set Moreno N=58: published omits [5, 29], main omits [5, 29]
+[PASS] published optimal set backlands420 N=58: published omits [5, 29], main omits [5, 29]
+[PASS] published Moreno N=59: published=874298525940553519283/640920116718070879690 main=874298525940553519283/640920116718070879690
+[PASS] published decimal Moreno N=59: 1.364130260753 vs 1.364130260753
+[PASS] published backlands420 N=59: published=874298525940553519283/640920116718070879690 main=874298525940553519283/640920116718070879690
+[PASS] published decimal backlands420 N=59: 1.364130260753 vs 1.364130260753
+[PASS] published optimal set Moreno N=59: published omits [3], main omits [3]
+[PASS] published optimal set backlands420 N=59: published omits [3], main omits [3]
+[PASS] published Moreno N=60: published=874298525940553519283/640920116718070879690 main=874298525940553519283/640920116718070879690
+[PASS] published decimal Moreno N=60: 1.364130260753 vs 1.364130260753
+[PASS] published backlands420 N=60: published=874298525940553519283/640920116718070879690 main=874298525940553519283/640920116718070879690
+[PASS] published decimal backlands420 N=60: 1.364130260753 vs 1.364130260753
+[PASS] published optimal set Moreno N=60: published omits [3], main omits [3]
+[PASS] published optimal set backlands420 N=60: published omits [3], main omits [3]
+[PASS] published Moreno N=61: published=71185663518687172418657/58644190679703485491635 main=71185663518687172418657/58644190679703485491635
+[PASS] published decimal Moreno N=61: 1.213857036709 vs 1.213857036709
+[PASS] published backlands420 N=61: published=71185663518687172418657/58644190679703485491635 main=71185663518687172418657/58644190679703485491635
+[PASS] published decimal backlands420 N=61: 1.213857036709 vs 1.213857036709
+[PASS] published optimal set Moreno N=61: published omits [2], main omits [2]
+[PASS] published optimal set backlands420 N=61: published omits [2], main omits [2]
+[PASS] published Moreno N=62: published=71185663518687172418657/58644190679703485491635 main=71185663518687172418657/58644190679703485491635
+[PASS] published decimal Moreno N=62: 1.213857036709 vs 1.213857036709
+[PASS] published backlands420 N=62: published=71185663518687172418657/58644190679703485491635 main=71185663518687172418657/58644190679703485491635
+[PASS] published decimal backlands420 N=62: 1.213857036709 vs 1.213857036709
+[PASS] published optimal set Moreno N=62: published omits [2], main omits [2]
+[PASS] published optimal set backlands420 N=62: published omits [2], main omits [2]
+[PASS] published Moreno N=63: published=71185663518687172418657/58644190679703485491635 main=71185663518687172418657/58644190679703485491635
+[PASS] published decimal Moreno N=63: 1.213857036709 vs 1.213857036709
+[PASS] published backlands420 N=63: published=71185663518687172418657/58644190679703485491635 main=71185663518687172418657/58644190679703485491635
+[PASS] published decimal backlands420 N=63: 1.213857036709 vs 1.213857036709
+[PASS] published optimal set Moreno N=63: published omits [2], main omits [2]
+[PASS] published optimal set backlands420 N=63: published omits [2], main omits [2]
+[PASS] published Moreno N=64: published=71185663518687172418657/58644190679703485491635 main=71185663518687172418657/58644190679703485491635
+[PASS] published decimal Moreno N=64: 1.213857036709 vs 1.213857036709
+[PASS] published backlands420 N=64: published=71185663518687172418657/58644190679703485491635 main=71185663518687172418657/58644190679703485491635
+[PASS] published decimal backlands420 N=64: 1.213857036709 vs 1.213857036709
+[PASS] published optimal set Moreno N=64: published omits [2], main omits [2]
+[PASS] published optimal set backlands420 N=64: published omits [2], main omits [2]
+[PASS] published backlands420 N=65: published=71185663518687172418657/58644190679703485491635 main=71185663518687172418657/58644190679703485491635
+[PASS] published decimal backlands420 N=65: 1.213857036709 vs 1.213857036709
+[PASS] published Martini N=65: published=71185663518687172418657/58644190679703485491635 main=71185663518687172418657/58644190679703485491635
+[PASS] published decimal Martini N=65: 1.213857036709 vs 1.213857036709
+[PASS] published optimal set backlands420 N=65: published omits [2], main omits [2]
+[PASS] published optimal set Martini N=65: published omits [2], main omits [2]
+[PASS] published backlands420 N=66: published=53973130199091835555953/39096127119802323661090 main=53973130199091835555953/39096127119802323661090
+[PASS] published decimal backlands420 N=66: 1.380523703376 vs 1.380523703376
+[PASS] published Martini N=66: published=53973130199091835555953/39096127119802323661090 main=53973130199091835555953/39096127119802323661090
+[PASS] published decimal Martini N=66: 1.380523703376 vs 1.380523703376
+[PASS] published optimal set backlands420 N=66: published omits [3], main omits [3]
+[PASS] published optimal set Martini N=66: published omits [3], main omits [3]
+[PASS] published backlands420 N=67: published=4828083646431744037541654/3929160775540133527939545 main=4828083646431744037541654/3929160775540133527939545
+[PASS] published decimal backlands420 N=67: 1.228782409844 vs 1.228782409844
+[PASS] published Martini N=67: published=4828083646431744037541654/3929160775540133527939545 main=4828083646431744037541654/3929160775540133527939545
+[PASS] published decimal Martini N=67: 1.228782409844 vs 1.228782409844
+[PASS] published optimal set backlands420 N=67: published omits [2], main omits [2]
+[PASS] published optimal set Martini N=67: published omits [2], main omits [2]
+[PASS] published backlands420 N=68: published=4828083646431744037541654/3929160775540133527939545 main=4828083646431744037541654/3929160775540133527939545
+[PASS] published decimal backlands420 N=68: 1.228782409844 vs 1.228782409844
+[PASS] published Martini N=68: published=4828083646431744037541654/3929160775540133527939545 main=4828083646431744037541654/3929160775540133527939545
+[PASS] published decimal Martini N=68: 1.228782409844 vs 1.228782409844
+[PASS] published optimal set backlands420 N=68: published omits [2], main omits [2]
+[PASS] published optimal set Martini N=68: published omits [2], main omits [2]
+[PASS] published backlands420 N=69: published=4828083646431744037541654/3929160775540133527939545 main=4828083646431744037541654/3929160775540133527939545
+[PASS] published decimal backlands420 N=69: 1.228782409844 vs 1.228782409844
+[PASS] published Martini N=69: published=4828083646431744037541654/3929160775540133527939545 main=4828083646431744037541654/3929160775540133527939545
+[PASS] published decimal Martini N=69: 1.228782409844 vs 1.228782409844
+[PASS] published optimal set backlands420 N=69: published omits [2], main omits [2]
+[PASS] published optimal set Martini N=69: published omits [2], main omits [2]
+[PASS] published backlands420 N=70: published=4828083646431744037541654/3929160775540133527939545 main=4828083646431744037541654/3929160775540133527939545
+[PASS] published decimal backlands420 N=70: 1.228782409844 vs 1.228782409844
+[PASS] published Martini N=70: published=4828083646431744037541654/3929160775540133527939545 main=4828083646431744037541654/3929160775540133527939545
+[PASS] published decimal Martini N=70: 1.228782409844 vs 1.228782409844
+[PASS] published optimal set backlands420 N=70: published omits [2], main omits [2]
+[PASS] published optimal set Martini N=70: published omits [2], main omits [2]
+[PASS] published backlands420 N=71: published=11624256213353478436533656/9619669484943085533920955 main=11624256213353478436533656/9619669484943085533920955
+[PASS] published decimal backlands420 N=71: 1.208384158265 vs 1.208384158265
+[PASS] published Martini N=71: published=11624256213353478436533656/9619669484943085533920955 main=11624256213353478436533656/9619669484943085533920955
+[PASS] published decimal Martini N=71: 1.208384158265 vs 1.208384158265
+[PASS] published optimal set backlands420 N=71: published omits [2, 29], main omits [2, 29]
+[PASS] published optimal set Martini N=71: published omits [2, 29], main omits [2, 29]
+[PASS] published backlands420 N=72: published=8290705931883761384560124/6804156464959743426431895 main=8290705931883761384560124/6804156464959743426431895
+[PASS] published decimal backlands420 N=72: 1.218476672984 vs 1.218476672984
+[PASS] published Martini N=72: published=8290705931883761384560124/6804156464959743426431895 main=8290705931883761384560124/6804156464959743426431895
+[PASS] published decimal Martini N=72: 1.218476672984 vs 1.218476672984
+[PASS] published optimal set backlands420 N=72: published omits [2, 41], main omits [2, 41]
+[PASS] published optimal set Martini N=72: published omits [2, 41], main omits [2, 41]
+[PASS] published backlands420 N=73: published=1434813229929567936653695571/1197931782330853651488862455 main=1434813229929567936653695571/1197931782330853651488862455
+[PASS] published decimal backlands420 N=73: 1.197742017611 vs 1.197742017611
+[PASS] published Martini N=73: published=1434813229929567936653695571/1197931782330853651488862455 main=1434813229929567936653695571/1197931782330853651488862455
+[PASS] published decimal Martini N=73: 1.197742017611 vs 1.197742017611
+[PASS] published optimal set backlands420 N=73: published omits [2, 17], main omits [2, 17]
+[PASS] published optimal set Martini N=73: published omits [2, 17], main omits [2, 17]
+[PASS] published backlands420 N=74: published=1434813229929567936653695571/1197931782330853651488862455 main=1434813229929567936653695571/1197931782330853651488862455
+[PASS] published decimal backlands420 N=74: 1.197742017611 vs 1.197742017611
+[PASS] published Martini N=74: published=1434813229929567936653695571/1197931782330853651488862455 main=1434813229929567936653695571/1197931782330853651488862455
+[PASS] published decimal Martini N=74: 1.197742017611 vs 1.197742017611
+[PASS] published optimal set backlands420 N=74: published omits [2, 17], main omits [2, 17]
+[PASS] published optimal set Martini N=74: published omits [2, 17], main omits [2, 17]
+[PASS] published backlands420 N=75: published=1290416999534382689313355663/1071833699980237477647929565 main=1290416999534382689313355663/1071833699980237477647929565
+[PASS] published decimal backlands420 N=75: 1.203933968076 vs 1.203933968076
+[PASS] published Martini N=75: published=1290416999534382689313355663/1071833699980237477647929565 main=1290416999534382689313355663/1071833699980237477647929565
+[PASS] published decimal Martini N=75: 1.203933968076 vs 1.203933968076
+[PASS] published optimal set backlands420 N=75: published omits [2, 19], main omits [2, 19]
+[PASS] published optimal set Martini N=75: published omits [2, 19], main omits [2, 19]
+[PASS] published backlands420 N=76: published=1074101254435626058866782879/885427839114109220665680945 main=1074101254435626058866782879/885427839114109220665680945
+[PASS] published decimal backlands420 N=76: 1.213087286153 vs 1.213087286153
+[PASS] published Martini N=76: published=1074101254435626058866782879/885427839114109220665680945 main=1074101254435626058866782879/885427839114109220665680945
+[PASS] published decimal Martini N=76: 1.213087286153 vs 1.213087286153
+[PASS] published optimal set backlands420 N=76: published omits [2, 23], main omits [2, 23]
+[PASS] published optimal set Martini N=76: published omits [2, 23], main omits [2, 23]
+[PASS] published backlands420 N=77: published=1074101254435626058866782879/885427839114109220665680945 main=1074101254435626058866782879/885427839114109220665680945
+[PASS] published decimal backlands420 N=77: 1.213087286153 vs 1.213087286153
+[PASS] published Martini N=77: published=1074101254435626058866782879/885427839114109220665680945 main=1074101254435626058866782879/885427839114109220665680945
+[PASS] published decimal Martini N=77: 1.213087286153 vs 1.213087286153
+[PASS] published optimal set backlands420 N=77: published omits [2, 23], main omits [2, 23]
+[PASS] published optimal set Martini N=77: published omits [2, 23], main omits [2, 23]
+[PASS] published backlands420 N=78: published=804284721254437308779751967/656930332245952002429376185 main=804284721254437308779751967/656930332245952002429376185
+[PASS] published decimal backlands420 N=78: 1.224307482507 vs 1.224307482507
+[PASS] published Martini N=78: published=804284721254437308779751967/656930332245952002429376185 main=804284721254437308779751967/656930332245952002429376185
+[PASS] published decimal Martini N=78: 1.224307482507 vs 1.224307482507
+[PASS] published optimal set backlands420 N=78: published omits [2, 31], main omits [2, 31]
+[PASS] published optimal set Martini N=78: published omits [2, 31], main omits [2, 31]
+[PASS] published backlands420 N=79: published=114548176946766720647130812564/94636610804137438467620133945 main=114548176946766720647130812564/94636610804137438467620133945
+[PASS] published Martini N=79: published=114548176946766720647130812564/94636610804137438467620133945 main=114548176946766720647130812564/94636610804137438467620133945
+[PASS] published decimal Martini N=79: 1.210400245459 vs 1.210400245459
+[PASS] published optimal set backlands420 N=79: published omits [2, 17], main omits [2, 17]
+[PASS] published optimal set Martini N=79: published omits [2, 17], main omits [2, 17]
+[PASS] published backlands420 N=80: published=114548176946766720647130812564/94636610804137438467620133945 main=114548176946766720647130812564/94636610804137438467620133945
+[PASS] published Martini N=80: published=114548176946766720647130812564/94636610804137438467620133945 main=114548176946766720647130812564/94636610804137438467620133945
+[PASS] published decimal Martini N=80: 1.210400245459 vs 1.210400245459
+[PASS] published optimal set backlands420 N=80: published omits [2, 17], main omits [2, 17]
+[PASS] published optimal set Martini N=80: published omits [2, 17], main omits [2, 17]
+[PASS] published backlands420 N=81: published=114548176946766720647130812564/94636610804137438467620133945 main=114548176946766720647130812564/94636610804137438467620133945
+[PASS] published Martini N=81: published=114548176946766720647130812564/94636610804137438467620133945 main=114548176946766720647130812564/94636610804137438467620133945
+[PASS] published decimal Martini N=81: 1.210400245459 vs 1.210400245459
+[PASS] published optimal set backlands420 N=81: published omits [2, 17], main omits [2, 17]
+[PASS] published optimal set Martini N=81: published omits [2, 17], main omits [2, 17]
+[PASS] published backlands420 N=82: published=103014776663196469933403026942/84674862298438760734186435635 main=103014776663196469933403026942/84674862298438760734186435635
+[PASS] published Martini N=82: published=103014776663196469933403026942/84674862298438760734186435635 main=103014776663196469933403026942/84674862298438760734186435635
+[PASS] published decimal Martini N=82: 1.216592195924 vs 1.216592195924
+[PASS] published optimal set backlands420 N=82: published omits [2, 19], main omits [2, 19]
+[PASS] published optimal set Martini N=82: published omits [2, 19], main omits [2, 19]
+[PASS] published backlands420 N=83: published=14450167507691566345460227108669/12139296167694356879801091726945 main=14450167507691566345460227108669/12139296167694356879801091726945
+[PASS] published Martini N=83: published=14450167507691566345460227108669/12139296167694356879801091726945 main=14450167507691566345460227108669/12139296167694356879801091726945
+[PASS] published decimal Martini N=83: 1.190362876733 vs 1.190362876733
+[PASS] published optimal set backlands420 N=83: published omits [2, 11], main omits [2, 11]
+[PASS] published optimal set Martini N=83: published omits [2, 11], main omits [2, 11]
+[PASS] published backlands420 N=84: published=14450167507691566345460227108669/12139296167694356879801091726945 main=14450167507691566345460227108669/12139296167694356879801091726945
+[PASS] published Martini N=84: published=14450167507691566345460227108669/12139296167694356879801091726945 main=14450167507691566345460227108669/12139296167694356879801091726945
+[PASS] published decimal Martini N=84: 1.190362876733 vs 1.190362876733
+[PASS] published optimal set backlands420 N=84: published omits [2, 11], main omits [2, 11]
+[PASS] published optimal set Martini N=84: published omits [2, 11], main omits [2, 11]
+[PASS] published backlands420 N=85: published=14450167507691566345460227108669/12139296167694356879801091726945 main=14450167507691566345460227108669/12139296167694356879801091726945
+[PASS] published Martini N=85: published=14450167507691566345460227108669/12139296167694356879801091726945 main=14450167507691566345460227108669/12139296167694356879801091726945
+[PASS] published decimal Martini N=85: 1.190362876733 vs 1.190362876733
+[PASS] published optimal set backlands420 N=85: published omits [2, 11], main omits [2, 11]
+[PASS] published optimal set Martini N=85: published omits [2, 11], main omits [2, 11]
+[PASS] published backlands420 N=86: published=14450167507691566345460227108669/12139296167694356879801091726945 main=14450167507691566345460227108669/12139296167694356879801091726945
+[PASS] published Martini N=86: published=14450167507691566345460227108669/12139296167694356879801091726945 main=14450167507691566345460227108669/12139296167694356879801091726945
+[PASS] published decimal Martini N=86: 1.190362876733 vs 1.190362876733
+[PASS] published optimal set backlands420 N=86: published omits [2, 11], main omits [2, 11]
+[PASS] published optimal set Martini N=86: published omits [2, 11], main omits [2, 11]
+[PASS] published backlands420 N=87: published=9602135297385775252179477576757/7854838696743407392812471117435 main=9602135297385775252179477576757/7854838696743407392812471117435
+[PASS] published Martini N=87: published=9602135297385775252179477576757/7854838696743407392812471117435 main=9602135297385775252179477576757/7854838696743407392812471117435
+[PASS] published decimal Martini N=87: 1.222448438230 vs 1.222448438230
+[PASS] published optimal set backlands420 N=87: published omits [2, 17], main omits [2, 17]
+[PASS] published optimal set Martini N=87: published omits [2, 17], main omits [2, 17]
+[PASS] published backlands420 N=88: published=9602135297385775252179477576757/7854838696743407392812471117435 main=9602135297385775252179477576757/7854838696743407392812471117435
+[PASS] published Martini N=88: published=9602135297385775252179477576757/7854838696743407392812471117435 main=9602135297385775252179477576757/7854838696743407392812471117435
+[PASS] published decimal Martini N=88: 1.222448438230 vs 1.222448438230
+[PASS] published optimal set backlands420 N=88: published omits [2, 17], main omits [2, 17]
+[PASS] published optimal set Martini N=88: published omits [2, 17], main omits [2, 17]
+[PASS] published backlands420 N=89: published=1298204204352243761625761304398486/1080397358924797762302297163698105 main=1298204204352243761625761304398486/1080397358924797762302297163698105
+[PASS] published Martini N=89: published=1298204204352243761625761304398486/1080397358924797762302297163698105 main=1298204204352243761625761304398486/1080397358924797762302297163698105
+[PASS] published decimal Martini N=89: 1.201598831789 vs 1.201598831789
+[PASS] published optimal set backlands420 N=89: published omits [2, 11], main omits [2, 11]
+[PASS] published optimal set Martini N=89: published omits [2, 11], main omits [2, 11]
+[PASS] published Martini N=90: published=1298204204352243761625761304398486/1080397358924797762302297163698105 main=1298204204352243761625761304398486/1080397358924797762302297163698105
+[PASS] published decimal Martini N=90: 1.201598831789 vs 1.201598831789
+[PASS] published optimal set Martini N=90: published omits [2, 11], main omits [2, 11]
+[PASS] published Martini N=91: published=1298204204352243761625761304398486/1080397358924797762302297163698105 main=1298204204352243761625761304398486/1080397358924797762302297163698105
+[PASS] published decimal Martini N=91: 1.201598831789 vs 1.201598831789
+[PASS] published optimal set Martini N=91: published omits [2, 11], main omits [2, 11]
+[PASS] published Martini N=92: published=1298204204352243761625761304398486/1080397358924797762302297163698105 main=1298204204352243761625761304398486/1080397358924797762302297163698105
+[PASS] published decimal Martini N=92: 1.201598831789 vs 1.201598831789
+[PASS] published optimal set Martini N=92: published omits [2, 11], main omits [2, 11]
+[PASS] published Martini N=93: published=1298204204352243761625761304398486/1080397358924797762302297163698105 main=1298204204352243761625761304398486/1080397358924797762302297163698105
+[PASS] published decimal Martini N=93: 1.201598831789 vs 1.201598831789
+[PASS] published optimal set Martini N=93: published omits [2, 11], main omits [2, 11]
+[PASS] published Martini N=94: published=1298204204352243761625761304398486/1080397358924797762302297163698105 main=1298204204352243761625761304398486/1080397358924797762302297163698105
+[PASS] published decimal Martini N=94: 1.201598831789 vs 1.201598831789
+[PASS] published optimal set Martini N=94: published omits [2, 11], main omits [2, 11]
+[PASS] published Martini N=95: published=775534231526363790244328226949774/625493207798567125543435200035745 main=775534231526363790244328226949774/625493207798567125543435200035745
+[PASS] published decimal Martini N=95: 1.239876343751 vs 1.239876343751
+[PASS] published optimal set Martini N=95: published omits [2, 19], main omits [2, 19]
+[PASS] published Martini N=96: published=775534231526363790244328226949774/625493207798567125543435200035745 main=775534231526363790244328226949774/625493207798567125543435200035745
+[PASS] published decimal Martini N=96: 1.239876343751 vs 1.239876343751
+[PASS] published optimal set Martini N=96: published omits [2, 19], main omits [2, 19]
+[PASS] published Martini N=97: published=127006205181092442640001143690351247/104798543815705382943322824878716185 main=127006205181092442640001143690351247/104798543815705382943322824878716185
+[PASS] published decimal Martini N=97: 1.211908110140 vs 1.211908110140
+[PASS] published optimal set Martini N=97: published omits [2, 11], main omits [2, 11]
+[PASS] published Martini N=98: published=127006205181092442640001143690351247/104798543815705382943322824878716185 main=127006205181092442640001143690351247/104798543815705382943322824878716185
+[PASS] published decimal Martini N=98: 1.211908110140 vs 1.211908110140
+[PASS] published optimal set Martini N=98: published omits [2, 11], main omits [2, 11]
+[PASS] published Martini N=99: published=127006205181092442640001143690351247/104798543815705382943322824878716185 main=127006205181092442640001143690351247/104798543815705382943322824878716185
+[PASS] published decimal Martini N=99: 1.211908110140 vs 1.211908110140
+[PASS] published optimal set Martini N=99: published omits [2, 11], main omits [2, 11]
+[PASS] published Martini N=100: published=84356234019925671527128549547986091/67810822468985836022150063156816355 main=84356234019925671527128549547986091/67810822468985836022150063156816355
+[PASS] published decimal Martini N=100: 1.243993671637 vs 1.243993671637
+[PASS] published optimal set Martini N=100: published omits [2, 17], main omits [2, 17]
+[PASS] no reuse and no seed gives the same mu N=90: 1.201598831789 vs 1.201598831789
+[PASS] no reuse and no seed gives the same mu N=91: 1.201598831789 vs 1.201598831789
+[PASS] no reuse and no seed gives the same mu N=92: 1.201598831789 vs 1.201598831789
+[PASS] no reuse and no seed gives the same mu N=93: 1.201598831789 vs 1.201598831789
+[PASS] no reuse and no seed gives the same mu N=94: 1.201598831789 vs 1.201598831789
+[PASS] no reuse and no seed gives the same mu N=95: 1.239876343751 vs 1.239876343751
+[PASS] no reuse and no seed gives the same mu N=96: 1.239876343751 vs 1.239876343751
+[PASS] no reuse and no seed gives the same mu N=97: 1.211908110140 vs 1.211908110140
+[PASS] no reuse and no seed gives the same mu N=98: 1.211908110140 vs 1.211908110140
+[PASS] no reuse and no seed gives the same mu N=99: 1.211908110140 vs 1.211908110140
+[PASS] no reuse and no seed gives the same mu N=100: 1.243993671637 vs 1.243993671637
+[PASS] must fail: N=100 witness with one residue changed: N=100 sum=84356234019925671527128549547986091/67810822468985836022150063156816355 (1.243993671637) FAIL uncovered: [1, 13, 16, 19, 22, 34, 43, 46, 52, 58]
+[PASS] must fail: N=100 witness with prime 3 removed: N=100 sum=20584208843421242062137287276349102/22603607489661945340716687718938785 (0.910660338304) FAIL uncovered: [1, 13, 16, 19, 22, 34, 43, 46, 52, 58]
+[PASS] must pass: N=100 witness unchanged: N=100 sum=84356234019925671527128549547986091/67810822468985836022150063156816355 (1.243993671637) OK
+[PASS] must fail: N=20 with U = mu - 1e-15: none_at_or_below_upper
+[PASS] must pass: N=20 with U = mu: 1.255477752382
+[PASS] must fail: N=60 with U = mu - 1e-15: none_at_or_below_upper
+[PASS] must pass: N=60 with U = mu: 1.364130260753
+[PASS] must fail: N=83 with U = mu - 1e-15: none_at_or_below_upper
+[PASS] must pass: N=83 with U = mu: 1.190362876733
+[PASS] must fail: N=100 with U = mu - 1e-15: none_at_or_below_upper
+[PASS] must pass: N=100 with U = mu: 1.243993671637
+
+all controls passed

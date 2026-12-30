@@ -1,0 +1,30 @@
+{
+ "N": 107,
+ "claim": "217943182268091765590378723368215181062946/183312579828214243891399843952862260599605",
+ "claim_decimal": "1.188915580547",
+ "window_delta": "1/1000000000",
+ "limit_used": "1.18891558004733901810775162270078441198703035380385282892342",
+ "window_sets": [],
+ "binary": "./bnb5",
+ "flags": [
+  "--matching"
+ ],
+ "parts": 8,
+ "split_depth": 8,
+ "nodes": 6410340,
+ "part_seconds": [
+  0.65,
+  0.633,
+  0.542,
+  0.335,
+  0.451,
+  0.613,
+  0.658,
+  0.588
+ ],
+ "complete": true,
+ "reported_count": 0,
+ "covers_below_claim": [],
+ "verdict": "NO_COVER_BELOW_CLAIM",
+ "wall_seconds": 0.68
+}

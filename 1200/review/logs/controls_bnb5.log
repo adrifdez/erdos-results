@@ -1,0 +1,122 @@
+{"event": "published_loaded", "count": 60}
+{"event": "published_loaded", "count": 60}
+{"event": "confirm_published", "N": 41, "source": "e7upng", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.005, "done": "DONE nodes=321 reported=0 seconds=0.000 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 41, "ok": true, "found_value": "1.364482528370", "seconds": 0.017}
+{"event": "mustfail_false_claim", "N": 42, "ok": true, "found_value": "1.373635846448", "seconds": 0.001}
+{"event": "mustfail_false_claim", "N": 43, "ok": true, "found_value": "1.140369921271", "seconds": 0.001}
+{"event": "mustfail_false_claim", "N": 44, "ok": true, "found_value": "1.140369921271", "seconds": 0.001}
+{"event": "mustfail_false_claim", "N": 45, "ok": true, "found_value": "1.297512778414", "seconds": 0.001}
+{"event": "confirm_published", "N": 42, "source": "e7upng", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.013, "done": "DONE nodes=326 reported=0 seconds=0.000 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 46, "ok": true, "found_value": "1.387738342324", "seconds": 0.005}
+{"event": "confirm_published", "N": 43, "source": "e7upng", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.007, "done": "DONE nodes=227 reported=0 seconds=0.000 split_counter=0"}
+{"event": "confirm_published", "N": 44, "source": "e7upng", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.001, "done": "DONE nodes=232 reported=0 seconds=0.000 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 47, "ok": true, "found_value": "1.161646517016", "seconds": 0.005}
+{"event": "confirm_published", "N": 45, "source": "e7upng", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.002, "done": "DONE nodes=957 reported=0 seconds=0.000 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 48, "ok": true, "found_value": "1.161646517016", "seconds": 0.003}
+{"event": "confirm_published", "N": 46, "source": "e7upng", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.001, "done": "DONE nodes=944 reported=0 seconds=0.000 split_counter=0"}
+{"event": "confirm_published", "N": 47, "source": "e7upng", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.003, "done": "DONE nodes=652 reported=0 seconds=0.000 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 49, "ok": true, "found_value": "1.161646517016", "seconds": 0.003}
+{"event": "confirm_published", "N": 48, "source": "e7upng", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.002, "done": "DONE nodes=567 reported=0 seconds=0.000 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 50, "ok": true, "found_value": "1.328313183682", "seconds": 0.003}
+{"event": "confirm_published", "N": 49, "source": "e7upng", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.002, "done": "DONE nodes=473 reported=0 seconds=0.000 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 51, "ok": true, "found_value": "1.328313183682", "seconds": 0.003}
+{"event": "confirm_published", "N": 50, "source": "e7upng", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.002, "done": "DONE nodes=2136 reported=0 seconds=0.001 split_counter=0"}
+{"event": "confirm_published", "N": 51, "source": "e7upng", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.002, "done": "DONE nodes=1548 reported=0 seconds=0.001 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 52, "ok": true, "found_value": "1.328313183682", "seconds": 0.003}
+{"event": "confirm_published", "N": 52, "source": "e7upng", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.002, "done": "DONE nodes=1379 reported=0 seconds=0.001 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 53, "ok": true, "found_value": "1.312698349590", "seconds": 0.003}
+{"event": "mustfail_false_claim", "N": 54, "ok": true, "found_value": "1.347181108211", "seconds": 0.003}
+{"event": "confirm_published", "N": 53, "source": "e7upng", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.004, "done": "DONE nodes=8943 reported=0 seconds=0.003 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 55, "ok": true, "found_value": "1.347181108211", "seconds": 0.003}
+{"event": "confirm_published", "N": 54, "source": "e7upng", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.005, "done": "DONE nodes=8117 reported=0 seconds=0.004 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 56, "ok": true, "found_value": "1.412265449157", "seconds": 0.003}
+{"event": "mustfail_false_claim", "N": 57, "ok": true, "found_value": "1.412265449157", "seconds": 0.003}
+{"event": "confirm_published", "N": 55, "source": "e7upng", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.006, "done": "DONE nodes=7673 reported=0 seconds=0.004 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 58, "ok": true, "found_value": "1.446031682923", "seconds": 0.006}
+{"event": "confirm_published", "N": 56, "source": "e7upng", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.004, "done": "DONE nodes=8209 reported=0 seconds=0.003 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 59, "ok": true, "found_value": "1.364130260753", "seconds": 0.001}
+{"event": "confirm_published", "N": 57, "source": "e7upng", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.004, "done": "DONE nodes=6400 reported=0 seconds=0.003 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 60, "ok": true, "found_value": "1.364130260753", "seconds": 0.004}
+{"event": "mustfail_false_claim", "N": 61, "ok": true, "found_value": "1.213857036709", "seconds": 0.002}
+{"event": "confirm_published", "N": 58, "source": "e7upng", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.005, "done": "DONE nodes=6333 reported=0 seconds=0.003 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 62, "ok": true, "found_value": "1.213857036709", "seconds": 0.003}
+{"event": "mustfail_false_claim", "N": 63, "ok": true, "found_value": "1.213857036709", "seconds": 0.01}
+{"event": "confirm_published", "N": 59, "source": "e7upng", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.015, "done": "DONE nodes=38255 reported=0 seconds=0.014 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 64, "ok": true, "found_value": "1.213857036709", "seconds": 0.005}
+{"event": "confirm_published", "N": 60, "source": "e7upng", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.027, "done": "DONE nodes=37134 reported=0 seconds=0.023 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 65, "ok": true, "found_value": "1.213857036709", "seconds": 0.034}
+{"event": "mustfail_false_claim", "N": 66, "ok": true, "found_value": "1.380523703376", "seconds": 0.001}
+{"event": "mustfail_false_claim", "N": 67, "ok": true, "found_value": "1.228782409844", "seconds": 0.001}
+{"event": "mustfail_false_claim", "N": 68, "ok": true, "found_value": "1.228782409844", "seconds": 0.002}
+{"event": "mustfail_false_claim", "N": 69, "ok": true, "found_value": "1.228782409844", "seconds": 0.001}
+{"event": "mustfail_false_claim", "N": 70, "ok": true, "found_value": "1.228782409844", "seconds": 0.001}
+{"event": "confirm_published", "N": 61, "source": "e7upng", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.028, "done": "DONE nodes=34155 reported=0 seconds=0.024 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 71, "ok": true, "found_value": "1.208384158265", "seconds": 0.02}
+{"event": "confirm_published", "N": 62, "source": "e7upng", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.016, "done": "DONE nodes=34441 reported=0 seconds=0.014 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 72, "ok": true, "found_value": "1.218476672984", "seconds": 0.024}
+{"event": "mustfail_false_claim", "N": 73, "ok": true, "found_value": "1.197742017611", "seconds": 0.003}
+{"event": "confirm_published", "N": 63, "source": "e7upng", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.016, "done": "DONE nodes=31915 reported=0 seconds=0.014 split_counter=0"}
+{"event": "confirm_published", "N": 64, "source": "e7upng", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.012, "done": "DONE nodes=28058 reported=0 seconds=0.011 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 74, "ok": true, "found_value": "1.197742017611", "seconds": 0.023}
+{"event": "confirm_published", "N": 65, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.016, "done": "DONE nodes=23609 reported=0 seconds=0.012 split_counter=0"}
+{"event": "confirm_published", "N": 66, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.09, "done": "DONE nodes=132546 reported=0 seconds=0.089 split_counter=0"}
+{"event": "confirm_published", "N": 67, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.091, "done": "DONE nodes=109745 reported=0 seconds=0.090 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 75, "ok": true, "found_value": "1.203933968076", "seconds": 0.253}
+{"event": "confirm_published", "N": 68, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.071, "done": "DONE nodes=91537 reported=0 seconds=0.070 split_counter=0"}
+{"event": "confirm_published", "N": 69, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.034, "done": "DONE nodes=78860 reported=0 seconds=0.033 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 76, "ok": true, "found_value": "1.213087286153", "seconds": 0.077}
+{"event": "confirm_published", "N": 70, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.046, "done": "DONE nodes=88835 reported=0 seconds=0.045 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 77, "ok": true, "found_value": "1.213087286153", "seconds": 0.116}
+{"event": "confirm_published", "N": 71, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.106, "done": "DONE nodes=121282 reported=0 seconds=0.105 split_counter=0"}
+{"event": "confirm_published", "N": 72, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.085, "done": "DONE nodes=186576 reported=0 seconds=0.084 split_counter=0"}
+{"event": "confirm_published", "N": 73, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.082, "done": "DONE nodes=170926 reported=0 seconds=0.081 split_counter=0"}
+{"event": "confirm_published", "N": 74, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.088, "done": "DONE nodes=163097 reported=0 seconds=0.087 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 78, "ok": true, "found_value": "1.224307482507", "seconds": 0.305}
+{"event": "mustfail_false_claim", "N": 79, "ok": true, "found_value": "1.210400245459", "seconds": 0.009}
+{"event": "confirm_published", "N": 75, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.108, "done": "DONE nodes=217682 reported=0 seconds=0.106 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 80, "ok": true, "found_value": "1.210400245459", "seconds": 0.068}
+{"event": "confirm_published", "N": 76, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.19, "done": "DONE nodes=336006 reported=0 seconds=0.188 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 81, "ok": true, "found_value": "1.210400245459", "seconds": 0.286}
+{"event": "mustfail_false_claim", "N": 82, "ok": true, "found_value": "1.216592195924", "seconds": 0.003}
+{"event": "mustfail_false_claim", "N": 83, "ok": true, "found_value": "1.190362876733", "seconds": 0.012}
+{"event": "mustfail_false_claim", "N": 84, "ok": true, "found_value": "1.190362876733", "seconds": 0.02}
+{"event": "mustfail_false_claim", "N": 85, "ok": true, "found_value": "1.190362876733", "seconds": 0.018}
+{"event": "confirm_published", "N": 77, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.186, "done": "DONE nodes=283729 reported=0 seconds=0.185 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 86, "ok": true, "found_value": "1.190362876733", "seconds": 0.072}
+{"event": "mustfail_false_claim", "N": 87, "ok": true, "found_value": "1.222448438230", "seconds": 0.005}
+{"event": "mustfail_false_claim", "N": 88, "ok": true, "found_value": "1.222448438230", "seconds": 0.006}
+{"event": "mustfail_false_claim", "N": 89, "ok": true, "found_value": "1.201598831789", "seconds": 0.06}
+{"event": "confirm_published", "N": 78, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.252, "done": "DONE nodes=519048 reported=0 seconds=0.251 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 90, "ok": true, "found_value": "1.201598831789", "seconds": 0.154}
+{"event": "mustfail_false_claim", "N": 91, "ok": true, "found_value": "1.201598831789", "seconds": 0.156}
+{"event": "mustfail_false_claim", "N": 92, "ok": true, "found_value": "1.201598831789", "seconds": 0.046}
+{"event": "mustfail_false_claim", "N": 93, "ok": true, "found_value": "1.201598831789", "seconds": 0.017}
+{"event": "mustfail_false_claim", "N": 94, "ok": true, "found_value": "1.201598831789", "seconds": 0.014}
+{"event": "confirm_published", "N": 79, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.34, "done": "DONE nodes=568026 reported=0 seconds=0.338 split_counter=0"}
+{"event": "confirm_published", "N": 80, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.268, "done": "DONE nodes=496196 reported=0 seconds=0.265 split_counter=0"}
+{"event": "confirm_published", "N": 81, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.214, "done": "DONE nodes=464107 reported=0 seconds=0.213 split_counter=0"}
+{"event": "confirm_published", "N": 82, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.312, "done": "DONE nodes=698861 reported=0 seconds=0.311 split_counter=0"}
+{"event": "confirm_published", "N": 83, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.178, "done": "DONE nodes=355041 reported=0 seconds=0.177 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 95, "ok": true, "found_value": "1.239876343751", "seconds": 1.175}
+{"event": "confirm_published", "N": 84, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.158, "done": "DONE nodes=309252 reported=0 seconds=0.157 split_counter=0"}
+{"event": "confirm_published", "N": 85, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.138, "done": "DONE nodes=264524 reported=0 seconds=0.137 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 96, "ok": true, "found_value": "1.239876343751", "seconds": 0.249}
+{"event": "confirm_published", "N": 86, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.106, "done": "DONE nodes=203685 reported=0 seconds=0.105 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 97, "ok": true, "found_value": "1.211908110140", "seconds": 0.101}
+{"event": "mustfail_false_claim", "N": 98, "ok": true, "found_value": "1.211908110140", "seconds": 0.113}
+{"event": "confirm_published", "N": 87, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.523, "done": "DONE nodes=1079088 reported=0 seconds=0.522 split_counter=0"}
+{"event": "confirm_published", "N": 88, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.477, "done": "DONE nodes=987105 reported=0 seconds=0.476 split_counter=0"}
+{"event": "confirm_published", "N": 89, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.395, "done": "DONE nodes=741747 reported=0 seconds=0.394 split_counter=0"}
+{"event": "confirm_published", "N": 90, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.395, "done": "DONE nodes=729022 reported=0 seconds=0.394 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 99, "ok": true, "found_value": "1.211908110140", "seconds": 1.984}
+{"event": "confirm_published", "N": 91, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.342, "done": "DONE nodes=624330 reported=0 seconds=0.341 split_counter=0"}
+{"event": "mustfail_false_claim", "N": 100, "ok": true, "found_value": "1.243993671637", "seconds": 0.021}
+{"event": "confirm_published", "N": 92, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.319, "done": "DONE nodes=585141 reported=0 seconds=0.318 split_counter=0"}
+{"event": "confirm_published", "N": 93, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.259, "done": "DONE nodes=477417 reported=0 seconds=0.258 split_counter=0"}
+{"event": "confirm_published", "N": 94, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.27, "done": "DONE nodes=501170 reported=0 seconds=0.269 split_counter=0"}
+{"event": "confirm_published", "N": 95, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 4.952, "done": "DONE nodes=10989515 reported=0 seconds=4.950 split_counter=0"}
+{"event": "confirm_published", "N": 96, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 3.737, "done": "DONE nodes=8299520 reported=0 seconds=3.735 split_counter=0"}
+{"event": "confirm_published", "N": 97, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 1.242, "done": "DONE nodes=2361647 reported=0 seconds=1.240 split_counter=0"}
+{"event": "confirm_published", "N": 98, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 1.036, "done": "DONE nodes=1920735 reported=0 seconds=1.035 split_counter=0"}
+{"event": "confirm_published", "N": 99, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 0.787, "done": "DONE nodes=1465580 reported=0 seconds=0.785 split_counter=0"}
+{"event": "confirm_published", "N": 100, "source": "rolottr", "ok": true, "below": 0, "window_sets": 0, "window_feasible": [], "seconds": 9.768, "done": "DONE nodes=20799416 reported=0 seconds=9.766 split_counter=0"}

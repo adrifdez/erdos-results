@@ -1,0 +1,21 @@
+{"N": 93, "allowed_omits": [47, 59, 67], "bnb2_min": "1.480533271865", "bnb5_min": "1.480533271865", "agree": true, "finds_at_min_plus": true, "none_at_min_minus": true, "ok": true}
+{"N": 89, "allowed_omits": [59], "bnb2_min": "1.232080509286", "bnb5_min": "1.232080509286", "agree": true, "finds_at_min_plus": true, "none_at_min_minus": true, "ok": true}
+{"N": 93, "allowed_omits": [7], "bnb2_min": "1.422995082597", "bnb5_min": "1.422995082597", "agree": true, "finds_at_min_plus": true, "none_at_min_minus": true, "ok": true}
+{"N": 93, "allowed_omits": [5, 11], "bnb2_min": "1.424675754866", "bnb5_min": "1.424675754866", "agree": true, "finds_at_min_plus": true, "none_at_min_minus": true, "ok": true}
+{"N": 94, "allowed_omits": [], "bnb2_min": "1.201598831789", "bnb5_min": "1.201598831789", "agree": true, "finds_at_min_plus": true, "none_at_min_minus": true, "ok": true}
+{"N": 95, "allowed_omits": [47, 73, 89], "bnb2_min": "1.493665162813", "bnb5_min": "1.493665162813", "agree": true, "finds_at_min_plus": true, "none_at_min_minus": true, "ok": true}
+{"N": 95, "allowed_omits": [71], "bnb2_min": "1.243940657035", "bnb5_min": "1.243940657035", "agree": true, "finds_at_min_plus": true, "none_at_min_minus": true, "ok": true}
+{"N": 86, "allowed_omits": [], "bnb2_min": "1.190362876733", "bnb5_min": "1.190362876733", "agree": true, "finds_at_min_plus": true, "none_at_min_minus": true, "ok": true}
+{"N": 86, "allowed_omits": [], "bnb2_min": "1.190362876733", "bnb5_min": "1.190362876733", "agree": true, "finds_at_min_plus": true, "none_at_min_minus": true, "ok": true}
+{"N": 89, "allowed_omits": [71], "bnb2_min": "1.225791836709", "bnb5_min": "1.225791836709", "agree": true, "finds_at_min_plus": true, "none_at_min_minus": true, "ok": true}
+{"N": 86, "allowed_omits": [31, 47, 67], "bnb2_min": "1.479045700481", "bnb5_min": "1.479045700481", "agree": true, "finds_at_min_plus": true, "none_at_min_minus": true, "ok": true}
+{"N": 99, "allowed_omits": [59], "bnb2_min": "1.251385289886", "bnb5_min": "1.251385289886", "agree": true, "finds_at_min_plus": true, "none_at_min_minus": true, "ok": true}
+{"N": 89, "allowed_omits": [2, 53], "bnb2_min": "1.221008419223", "bnb5_min": "1.221008419223", "agree": true, "finds_at_min_plus": true, "none_at_min_minus": true, "ok": true}
+{"N": 96, "allowed_omits": [], "bnb2_min": "1.239876343751", "bnb5_min": "1.239876343751", "agree": true, "finds_at_min_plus": true, "none_at_min_minus": true, "ok": true}
+{"N": 93, "allowed_omits": [43, 61], "bnb2_min": "1.419525332789", "bnb5_min": "1.419525332789", "agree": true, "finds_at_min_plus": true, "none_at_min_minus": true, "ok": true}
+{"N": 100, "allowed_omits": [], "bnb2_min": "1.243993671637", "bnb5_min": "1.243993671637", "agree": true, "finds_at_min_plus": true, "none_at_min_minus": true, "ok": true}
+{"N": 97, "allowed_omits": [31, 97], "bnb2_min": "1.260249858182", "bnb5_min": "1.260249858182", "agree": true, "finds_at_min_plus": true, "none_at_min_minus": true, "ok": true}
+{"N": 89, "allowed_omits": [2, 5], "bnb2_min": null, "bnb5_min": null, "agree": true, "ok": true}
+{"N": 95, "allowed_omits": [], "bnb2_min": "1.239876343751", "bnb5_min": "1.239876343751", "agree": true, "finds_at_min_plus": true, "none_at_min_minus": true, "ok": true}
+{"N": 92, "allowed_omits": [], "bnb2_min": "1.201598831789", "bnb5_min": "1.201598831789", "agree": true, "finds_at_min_plus": true, "none_at_min_minus": true, "ok": true}
+{"seed": 11, "trials": 20, "failures": 0}

@@ -1,0 +1,112 @@
+2026-12-30T13:51:51+01:00 start N=126
+2026-12-30T14:07:31+01:00 killed N=126 bnb2 run to switch to bnb4
+2026-12-30T14:09:22+01:00 start N=101
+{"N": 101, "claim_decimal": "1.221809100239", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 8215109, "wall_seconds": 1.49, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:09:24+01:00 end N=101
+2026-12-30T14:09:24+01:00 start N=126
+{"N": 126, "claim_decimal": "1.248578223594", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 2578382346, "wall_seconds": 340.62, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:15:05+01:00 end N=126
+2026-12-30T14:15:05+01:00 start N=113
+{"N": 113, "claim_decimal": "1.194891257225", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 448843985, "wall_seconds": 55.7, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:16:00+01:00 end N=113
+2026-12-30T14:16:00+01:00 start N=107
+{"N": 107, "claim_decimal": "1.188915580547", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 6410340, "wall_seconds": 0.68, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:16:01+01:00 end N=107
+2026-12-30T14:16:01+01:00 start N=103
+{"N": 103, "claim_decimal": "1.211021093468", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 15362873, "wall_seconds": 1.53, "complete": true, "window_sets": 1, "reported": 0}
+2026-12-30T14:16:03+01:00 end N=103
+2026-12-30T14:16:03+01:00 start N=104
+{"N": 104, "claim_decimal": "1.213245787573", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 15975196, "wall_seconds": 1.71, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:16:04+01:00 end N=104
+2026-12-30T14:16:04+01:00 start N=105
+{"N": 105, "claim_decimal": "1.222248038135", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 34282972, "wall_seconds": 3.97, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:16:08+01:00 end N=105
+2026-12-30T14:16:08+01:00 start N=106
+{"N": 106, "claim_decimal": "1.229120640980", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 36891993, "wall_seconds": 4.11, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:16:13+01:00 end N=106
+2026-12-30T14:16:13+01:00 start N=108
+{"N": 108, "claim_decimal": "1.220366887861", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 93541005, "wall_seconds": 9.86, "complete": true, "window_sets": 1, "reported": 0}
+2026-12-30T14:16:23+01:00 end N=108
+2026-12-30T14:16:23+01:00 start N=109
+{"N": 109, "claim_decimal": "1.198089892474", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 69925231, "wall_seconds": 8.91, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:16:32+01:00 end N=109
+2026-12-30T14:16:32+01:00 start N=114
+{"N": 114, "claim_decimal": "1.195703494940", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 555617080, "wall_seconds": 79.78, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:17:51+01:00 end N=114
+2026-12-30T14:17:51+01:00 start N=115
+{"N": 115, "claim_decimal": "1.206939449996", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 736943361, "wall_seconds": 131.69, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:20:03+01:00 end N=115
+2026-12-30T14:20:03+01:00 start N=123
+{"N": 123, "claim_decimal": "1.234497258042", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 1466327750, "wall_seconds": 327.21, "complete": true, "window_sets": 1, "reported": 0}
+2026-12-30T14:25:30+01:00 end N=123
+2026-12-30T14:25:30+01:00 start N=125
+{"N": 125, "claim_decimal": "1.237610906199", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 949566287, "wall_seconds": 156.28, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:28:07+01:00 end N=125
+2026-12-30T14:28:11+01:00 start N=102
+{"N": 102, "claim_decimal": "1.221809100239", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 9187880, "wall_seconds": 2.07, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:28:13+01:00 end N=102
+2026-12-30T14:28:13+01:00 start N=110
+{"N": 110, "claim_decimal": "1.198089892474", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 64667310, "wall_seconds": 13.81, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:28:27+01:00 end N=110
+2026-12-30T14:28:27+01:00 start N=111
+{"N": 111, "claim_decimal": "1.198089892474", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 53369652, "wall_seconds": 13.37, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:28:40+01:00 end N=111
+2026-12-30T14:28:40+01:00 start N=112
+{"N": 112, "claim_decimal": "1.198089892474", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 58006557, "wall_seconds": 14.59, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:28:55+01:00 end N=112
+2026-12-30T14:28:55+01:00 start N=116
+{"N": 116, "claim_decimal": "1.206939449996", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 638545537, "wall_seconds": 133.96, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:31:09+01:00 end N=116
+2026-12-30T14:31:09+01:00 start N=117
+{"N": 117, "claim_decimal": "1.206939449996", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 478333779, "wall_seconds": 90.06, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:32:39+01:00 end N=117
+2026-12-30T14:32:39+01:00 start N=118
+{"N": 118, "claim_decimal": "1.206939449996", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 368961187, "wall_seconds": 81.59, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:34:01+01:00 end N=118
+2026-12-30T14:34:01+01:00 start N=119
+{"N": 119, "claim_decimal": "1.206939449996", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 222197253, "wall_seconds": 53.09, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:34:54+01:00 end N=119
+2026-12-30T14:34:54+01:00 start N=120
+{"N": 120, "claim_decimal": "1.206939449996", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 159279150, "wall_seconds": 28.62, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:35:22+01:00 end N=120
+2026-12-30T14:35:22+01:00 start N=121
+{"N": 121, "claim_decimal": "1.206939449996", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 118861677, "wall_seconds": 21.97, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:35:44+01:00 end N=121
+2026-12-30T14:35:44+01:00 start N=122
+{"N": 122, "claim_decimal": "1.206939449996", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 87471099, "wall_seconds": 19.94, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:36:04+01:00 end N=122
+2026-12-30T14:36:05+01:00 start N=124
+{"N": 124, "claim_decimal": "1.234497258042", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 1094867762, "wall_seconds": 188.41, "complete": true, "window_sets": 1, "reported": 0}
+2026-12-30T14:39:13+01:00 end N=124
+2026-12-30T14:39:13+01:00 start N=103
+{"N": 103, "claim_decimal": "1.211021093468", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 168312677, "wall_seconds": 21.79, "complete": true, "window_sets": 1, "reported": 0}
+2026-12-30T14:39:35+01:00 end N=103
+2026-12-30T14:39:35+01:00 start N=104
+{"N": 104, "claim_decimal": "1.213245787573", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 193182896, "wall_seconds": 25.45, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:40:00+01:00 end N=104
+2026-12-30T14:40:00+01:00 start N=105
+{"N": 105, "claim_decimal": "1.222248038135", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 671371856, "wall_seconds": 79.69, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:41:20+01:00 end N=105
+2026-12-30T14:41:20+01:00 start N=106
+{"N": 106, "claim_decimal": "1.229120640980", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 743372780, "wall_seconds": 80.6, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:42:41+01:00 end N=106
+2026-12-30T14:42:41+01:00 start N=107
+{"N": 107, "claim_decimal": "1.188915580547", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 72372010, "wall_seconds": 11.97, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:42:53+01:00 end N=107
+2026-12-30T14:42:53+01:00 start N=108
+{"N": 108, "claim_decimal": "1.220366887861", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 4680125819, "wall_seconds": 422.71, "complete": true, "window_sets": 1, "reported": 0}
+2026-12-30T14:49:56+01:00 end N=108
+2026-12-30T14:49:56+01:00 start N=109
+{"N": 109, "claim_decimal": "1.198089892474", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 4972668521, "wall_seconds": 415.0, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:56:53+01:00 start N=101
+{"N": 101, "claim_decimal": "1.221809100239", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 23121242, "wall_seconds": 1.97, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:56:55+01:00 end N=101
+2026-12-30T14:56:55+01:00 start N=107
+{"N": 107, "claim_decimal": "1.188915580547", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 12820322, "wall_seconds": 1.22, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:56:57+01:00 end N=107
+2026-12-30T14:56:57+01:00 start N=113
+{"N": 113, "claim_decimal": "1.194891257225", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 897687378, "wall_seconds": 103.69, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T14:58:40+01:00 end N=113
+2026-12-30T14:58:40+01:00 start N=126
+{"N": 126, "claim_decimal": "1.248578223594", "verdict": "NO_COVER_BELOW_CLAIM", "nodes": 5178333728, "wall_seconds": 555.6, "complete": true, "window_sets": 0, "reported": 0}
+2026-12-30T15:07:56+01:00 end N=126
