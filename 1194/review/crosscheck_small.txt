@@ -1,0 +1,13 @@
+N=5 R=3/1 nonstrict T=14 | mrv: found=1 recheck_failures=0 | smallest: found=1 recheck_failures=0 | search2: cores=1 | brute: cores_within_bound(3/1,nonstrict)=1
+N=8 R=3/1 nonstrict T=23 | mrv: found=1 recheck_failures=0 | smallest: found=1 recheck_failures=0 | search2: cores=1 | brute: cores_within_bound(3/1,nonstrict)=1
+N=10 R=4/1 nonstrict T=39 | mrv: found=9 recheck_failures=0 | smallest: found=9 recheck_failures=0 | search2: cores=9 | brute: cores_within_bound(4/1,nonstrict)=9
+N=10 R=4/1 strict T=38 | mrv: found=5 recheck_failures=0 | smallest: found=5 recheck_failures=0 | search2: cores=5 | brute: cores_within_bound(4/1,strict)=5
+N=12 R=7/2 nonstrict T=41 | mrv: found=2 recheck_failures=0 | smallest: found=2 recheck_failures=0 | search2: cores=2 | brute: cores_within_bound(7/2,nonstrict)=2
+N=13 R=31/10 nonstrict T=39 | mrv: found=1 recheck_failures=0 | smallest: found=1 recheck_failures=0 | search2: cores=1 | brute: cores_within_bound(31/10,nonstrict)=1
+N=14 R=4/1 nonstrict T=55 | mrv: found=5 recheck_failures=0 | smallest: found=5 recheck_failures=0 | search2: cores=5 | brute: cores_within_bound(4/1,nonstrict)=5
+N=14 R=9/2 strict T=61 | mrv: found=7 recheck_failures=0 | smallest: found=7 recheck_failures=0 | search2: cores=7 | brute: cores_within_bound(9/2,strict)=7
+N=15 R=9/2 nonstrict T=66 | mrv: found=6 recheck_failures=0 | smallest: found=6 recheck_failures=0 | search2: cores=6 | brute: cores_within_bound(9/2,nonstrict)=6
+N=16 R=5/1 nonstrict T=79 | mrv: found=9 recheck_failures=0 | smallest: found=9 recheck_failures=0 | search2: cores=9 | brute: cores_within_bound(5/1,nonstrict)=9
+N=17 R=9/2 nonstrict T=75 | mrv: found=3 recheck_failures=0 | smallest: found=3 recheck_failures=0 | search2: cores=3 | brute: cores_within_bound(9/2,nonstrict)=3
+N=18 R=5/1 strict T=88 | mrv: found=4 recheck_failures=0 | smallest: found=4 recheck_failures=0 | search2: cores=4 | brute: cores_within_bound(5/1,strict)=4
+N=19 R=5/1 nonstrict T=94 | mrv: found=10 recheck_failures=0 | smallest: found=10 recheck_failures=0 | search2: cores=10 | brute: cores_within_bound(5/1,nonstrict)=10

@@ -1,0 +1,23 @@
+N=66 R=403/33 mode=strict jobs=64 complete=True missing=0 pieces_total=2245 pieces_owned_sum=2245 found=0 recheck_failures=0 nodes=46161235 pruned=26192661 pair_conflicts=1290443 cpu_s=64.8 longest_piece_s=12.4 wall_span_s=23
+N=67 R=99/8 mode=strict jobs=64 complete=True missing=0 pieces_total=2322 pieces_owned_sum=2322 found=0 recheck_failures=0 nodes=59754633 pruned=33893259 pair_conflicts=1656959 cpu_s=85.8 longest_piece_s=20.5 wall_span_s=28
+N=72 R=99/8 mode=nonstrict jobs=64 complete=True missing=0 pieces_total=2322 pieces_owned_sum=2322 found=0 recheck_failures=0 nodes=60287520 pruned=34200319 pair_conflicts=1670976 cpu_s=93.0 longest_piece_s=22.0 wall_span_s=31
+N=66 R=403/33 mode=nonstrict jobs=64 complete=True missing=0 pieces_total=2245 pieces_owned_sum=2245 found=1 recheck_failures=0 nodes=46242104 pruned=26237496 pair_conflicts=1293013 cpu_s=64.9 longest_piece_s=12.6 wall_span_s=23
+N=71 R=99/8 mode=nonstrict jobs=64 complete=True missing=0 pieces_total=2322 pieces_owned_sum=2322 found=1 recheck_failures=0 nodes=60287520 pruned=34200318 pair_conflicts=1670976 cpu_s=92.7 longest_piece_s=21.9 wall_span_s=30
+N=72 R=833/65 mode=strict jobs=64 complete=True missing=0 pieces_total=2632 pieces_owned_sum=2632 found=0 recheck_failures=0 nodes=117911958 pruned=66734941 pair_conflicts=3257820 cpu_s=192.8 longest_piece_s=43.9 wall_span_s=51
+N=73 R=881/67 mode=strict jobs=64 complete=True missing=0 pieces_total=2995 pieces_owned_sum=2995 found=0 recheck_failures=0 nodes=205886095 pruned=116435039 pair_conflicts=5535740 cpu_s=345.1 longest_piece_s=67.0 wall_span_s=97
+N=74 R=881/67 mode=strict jobs=64 complete=True missing=0 pieces_total=2995 pieces_owned_sum=2995 found=0 recheck_failures=0 nodes=205886095 pruned=116435039 pair_conflicts=5535740 cpu_s=340.6 longest_piece_s=65.8 wall_span_s=96
+N=72 R=833/65 mode=strict jobs=64 complete=True missing=0 pieces_total=2635 pieces_owned_sum=2635 found=0 recheck_failures=0 nodes=113217061 pruned=75540908 pair_conflicts=3452227 cpu_s=228.5 longest_piece_s=46.0 wall_span_s=59
+N=73 R=881/67 mode=strict jobs=64 complete=True missing=0 pieces_total=2995 pieces_owned_sum=2995 found=0 recheck_failures=0 nodes=197937530 pruned=132159828 pair_conflicts=5856278 cpu_s=415.5 longest_piece_s=81.0 wall_span_s=116
+N=72 R=833/65 mode=nonstrict jobs=64 complete=True missing=0 pieces_total=2632 pieces_owned_sum=2632 found=1 recheck_failures=0 nodes=117911962 pruned=66734942 pair_conflicts=3257820 cpu_s=193.2 longest_piece_s=44.6 wall_span_s=53
+N=73 R=881/67 mode=nonstrict jobs=64 complete=True missing=0 pieces_total=2995 pieces_owned_sum=2995 found=1 recheck_failures=0 nodes=205886096 pruned=116435038 pair_conflicts=5535740 cpu_s=343.2 longest_piece_s=70.9 wall_span_s=110
+N=74 R=881/67 mode=nonstrict jobs=64 complete=True missing=0 pieces_total=2995 pieces_owned_sum=2995 found=1 recheck_failures=0 nodes=205886096 pruned=116435038 pair_conflicts=5535740 cpu_s=337.8 longest_piece_s=74.4 wall_span_s=116
+N=72 R=833/65 mode=strict jobs=64 complete=True missing=0 pieces_total=2971 pieces_owned_sum=2971 found=1 recheck_failures=1 nodes=134496582 pruned=76218810 pair_conflicts=3629337 cpu_s=224.6 longest_piece_s=41.5 wall_span_s=57
+N=66 R=403/33 mode=nonstrict program=search2 jobs=64 complete=True missing=0 pieces_total=2247 pieces_owned_sum=2247 cores=1 nodes=52410012 cpu_s=233.3 wall_span_s=91
+N=71 R=99/8 mode=nonstrict program=search2 jobs=64 complete=True missing=0 pieces_total=2322 pieces_owned_sum=2322 cores=1 nodes=68471163 cpu_s=312.3 wall_span_s=104
+N=67 R=99/8 mode=strict program=search2 jobs=64 complete=True missing=0 pieces_total=2322 pieces_owned_sum=2322 cores=0 nodes=67854180 cpu_s=307.5 wall_span_s=112
+N=72 R=99/8 mode=nonstrict program=search2 jobs=64 complete=True missing=0 pieces_total=2322 pieces_owned_sum=2322 cores=0 nodes=68471163 cpu_s=311.6 wall_span_s=128
+N=72 R=833/65 mode=strict program=search2 jobs=64 complete=True missing=0 pieces_total=2635 pieces_owned_sum=2635 cores=0 nodes=134477836 cpu_s=658.0 wall_span_s=197
+N=73 R=881/67 mode=strict program=search2 jobs=64 complete=True missing=0 pieces_total=2995 pieces_owned_sum=2995 cores=0 nodes=235389901 cpu_s=1246.9 wall_span_s=389
+N=74 R=881/67 mode=strict program=search2 jobs=64 complete=True missing=0 pieces_total=2995 pieces_owned_sum=2995 cores=0 nodes=235389901 cpu_s=1224.4 wall_span_s=380
+N=72 R=833/65 mode=nonstrict program=search2 jobs=64 complete=True missing=0 pieces_total=2635 pieces_owned_sum=2635 cores=1 nodes=134477838 cpu_s=661.1 wall_span_s=174
+N=73 R=881/67 mode=nonstrict program=search2 jobs=64 complete=True missing=0 pieces_total=2995 pieces_owned_sum=2995 cores=1 nodes=235389902 cpu_s=1221.4 wall_span_s=361

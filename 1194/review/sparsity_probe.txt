@@ -1,0 +1,23 @@
+N=10 R=4/1 strict | search: found=5 recheck_failures=0 nodes=23 | search broken3: found=5 recheck_failures=0 nodes=23 | search2: cores=5 nodes=23 | search2 broken3: cores=5 nodes=23
+N=10 R=4/1 nonstrict | search: found=9 recheck_failures=0 nodes=42 | search broken3: found=9 recheck_failures=0 nodes=42 | search2: cores=9 nodes=42 | search2 broken3: cores=9 nodes=42
+N=14 R=9/2 strict | search: found=7 recheck_failures=0 nodes=89 | search broken3: found=7 recheck_failures=0 nodes=89 | search2: cores=7 nodes=89 | search2 broken3: cores=7 nodes=89
+N=14 R=9/2 nonstrict | search: found=8 recheck_failures=0 nodes=100 | search broken3: found=8 recheck_failures=0 nodes=100 | search2: cores=8 nodes=100 | search2 broken3: cores=8 nodes=100
+N=16 R=5/1 strict | search: found=9 recheck_failures=0 nodes=196 | search broken3: found=9 recheck_failures=0 nodes=196 | search2: cores=9 nodes=198 | search2 broken3: cores=9 nodes=198
+N=16 R=5/1 nonstrict | search: found=9 recheck_failures=0 nodes=231 | search broken3: found=9 recheck_failures=0 nodes=231 | search2: cores=9 nodes=234 | search2 broken3: cores=9 nodes=234
+N=19 R=5/1 strict | search: found=10 recheck_failures=0 nodes=205 | search broken3: found=10 recheck_failures=0 nodes=205 | search2: cores=10 nodes=208 | search2 broken3: cores=10 nodes=208
+N=19 R=5/1 nonstrict | search: found=10 recheck_failures=0 nodes=240 | search broken3: found=10 recheck_failures=0 nodes=240 | search2: cores=10 nodes=244 | search2 broken3: cores=10 nodes=244
+N=20 R=6/1 strict | search: found=23 recheck_failures=0 nodes=736 | search broken3: found=23 recheck_failures=0 nodes=738 | search2: cores=23 nodes=762 | search2 broken3: cores=23 nodes=762
+N=20 R=6/1 nonstrict | search: found=27 recheck_failures=0 nodes=1270 | search broken3: found=27 recheck_failures=0 nodes=1272 | search2: cores=27 nodes=1327 | search2 broken3: cores=27 nodes=1327
+N=25 R=13/2 strict | search: found=2 recheck_failures=0 nodes=2537 | search broken3: found=2 recheck_failures=0 nodes=2538 | search2: cores=2 nodes=2669 | search2 broken3: cores=2 nodes=2669
+N=25 R=13/2 nonstrict | search: found=16 recheck_failures=0 nodes=3382 | search broken3: found=16 recheck_failures=0 nodes=3381 | search2: cores=16 nodes=3563 | search2 broken3: cores=16 nodes=3563
+N=30 R=8/1 strict | search: found=110 recheck_failures=0 nodes=40359 | search broken3: found=111 recheck_failures=1 nodes=40391 | search2: cores=110 nodes=43523 | search2 broken3: cores=110 nodes=43523
+N=30 R=8/1 nonstrict | search: found=255 recheck_failures=0 nodes=54053 | search broken3: found=256 recheck_failures=1 nodes=54079 | search2: cores=255 nodes=58187 | search2 broken3: cores=255 nodes=58187
+N=35 R=9/1 strict | search: found=1029 recheck_failures=0 nodes=212629 | search broken3: found=1029 recheck_failures=0 nodes=212811 | search2: cores=1029 nodes=232032 | search2 broken3: cores=1029 nodes=232032
+N=35 R=9/1 nonstrict | search: found=1152 recheck_failures=0 nodes=253074 | search broken3: found=1152 recheck_failures=0 nodes=253240 | search2: cores=1152 nodes=276729 | search2 broken3: cores=1152 nodes=276729
+N=40 R=9/1 strict | search: found=415 recheck_failures=0 nodes=213380 | search broken3: found=415 recheck_failures=0 nodes=213562 | search2: cores=415 nodes=232811 | search2 broken3: cores=415 nodes=232811
+N=40 R=9/1 nonstrict | search: found=453 recheck_failures=0 nodes=253924 | search broken3: found=453 recheck_failures=0 nodes=254090 | search2: cores=453 nodes=277618 | search2 broken3: cores=453 nodes=277618
+N=45 R=10/1 strict | search: found=874 recheck_failures=0 nodes=1006210 | search broken3: found=874 recheck_failures=0 nodes=1006795 | search2: cores=874 nodes=1112394 | search2 broken3: cores=874 nodes=1112394
+N=45 R=10/1 nonstrict | search: found=957 recheck_failures=0 nodes=1454161 | search broken3: found=957 recheck_failures=0 nodes=1455370 | search2: cores=957 nodes=1608256 | search2 broken3: cores=957 nodes=1608256
+N=50 R=10/1 strict | search: found=57 recheck_failures=0 nodes=1006486 | search broken3: found=57 recheck_failures=0 nodes=1007071 | search2: cores=57 nodes=1112730 | search2 broken3: cores=57 nodes=1112730
+N=50 R=10/1 nonstrict | search: found=59 recheck_failures=0 nodes=1454461 | search broken3: found=59 recheck_failures=0 nodes=1455671 | search2: cores=59 nodes=1608625 | search2 broken3: cores=59 nodes=1608625
+PROBE_DONE

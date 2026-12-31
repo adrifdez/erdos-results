@@ -1,0 +1,13 @@
+N=14 R=45/14 strict=1 program1=NONE program2=NONE expected=NONE PASS
+N=14 R=45/14 strict=0 program1=FOUND program2=FOUND expected=FOUND PASS
+N=35 R=86/11 strict=1 program1=NONE program2=NONE expected=NONE PASS
+N=35 R=86/11 strict=0 program1=FOUND program2=FOUND expected=FOUND PASS
+N=44 R=133/17 strict=1 program1=NONE program2=NONE expected=NONE PASS
+N=44 R=133/17 strict=0 program1=FOUND program2=FOUND expected=FOUND PASS
+N=45 R=8/1 strict=1 program1=NONE program2=NONE expected=NONE PASS
+N=45 R=8/1 strict=0 program1=FOUND program2=FOUND expected=FOUND PASS
+N=50 R=421/47 strict=1 program1=NONE program2=NONE expected=NONE PASS
+N=50 R=421/47 strict=0 program1=FOUND program2=FOUND expected=FOUND PASS
+N=56 R=285/28 strict=1 program1=NONE program2=NONE expected=NONE PASS
+N=56 R=285/28 strict=0 program1=FOUND program2=FOUND expected=FOUND PASS
+published values failures 0

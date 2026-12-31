@@ -1,0 +1,10 @@
+N=72 R=833/65: strict M=921 nonstrict M=921
+N=73 R=881/67: strict M=958 nonstrict M=958
+N=74 R=881/67: strict M=972 nonstrict M=972
+N=66 R=403/33: strict M=804 nonstrict M=805
+N=67 R=99/8: strict M=828 nonstrict M=828
+N=72 R=99/8: strict M=889 nonstrict M=890
+N=60 R=11/1: strict M=658 nonstrict M=659
+N=35 R=86/11: strict M=272 nonstrict M=272
+N=50 R=421/47: strict M=446 nonstrict M=446
+mismatches: 0

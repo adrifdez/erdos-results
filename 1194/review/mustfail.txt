@@ -1,0 +1,61 @@
+== N=35 R=86/11
+correct strict      : N=35 R=86/11 mode=strict found=0 recheck_failures=0 nodes=32703 
+correct nonstrict   : N=35 R=86/11 mode=nonstrict found=1 recheck_failures=0 nodes=32875 
+broken=1 strict    : N=35 R=86/11 mode=strict found=33 recheck_failures=33 nodes=66732 
+broken=1 nonstrict : N=35 R=86/11 mode=nonstrict found=34 recheck_failures=33 nodes=67274 
+broken=2 strict    : N=35 R=86/11 mode=strict found=598 recheck_failures=598 nodes=80796 
+broken=2 nonstrict : N=35 R=86/11 mode=nonstrict found=600 recheck_failures=599 nodes=81327 
+broken=3 strict    : N=35 R=86/11 mode=strict found=0 recheck_failures=0 nodes=32723 
+broken=3 nonstrict : N=35 R=86/11 mode=nonstrict found=1 recheck_failures=0 nodes=32888 
+broken=4 strict    : N=35 R=86/11 mode=strict found=0 recheck_failures=0 nodes=8 
+broken=4 nonstrict : N=35 R=86/11 mode=nonstrict found=0 recheck_failures=0 nodes=8 
+broken=5 strict    : N=35 R=86/11 mode=strict found=94 recheck_failures=94 nodes=43656 
+broken=5 nonstrict : N=35 R=86/11 mode=nonstrict found=94 recheck_failures=93 nodes=43923 
+search2 strict      : N=35 R=86/11 mode=strict broken=0 cores=0 nodes=35113 
+search2 nonstrict   : N=35 R=86/11 mode=nonstrict broken=0 cores=1 nodes=35305 
+search2 broken3 strict   : N=35 R=86/11 mode=strict broken=3 cores=0 nodes=35113 
+search2 broken4 nonstrict: N=35 R=86/11 mode=nonstrict broken=4 cores=0 nodes=8 
+== N=50 R=421/47
+correct strict      : N=50 R=421/47 mode=strict found=0 recheck_failures=0 nodes=211805 
+correct nonstrict   : N=50 R=421/47 mode=nonstrict found=1 recheck_failures=0 nodes=211806 
+broken=1 strict    : N=50 R=421/47 mode=strict found=1 recheck_failures=1 nodes=546390 
+broken=1 nonstrict : N=50 R=421/47 mode=nonstrict found=2 recheck_failures=1 nodes=546391 
+broken=2 strict    : N=50 R=421/47 mode=strict found=2226 recheck_failures=2226 nodes=1165844 
+broken=2 nonstrict : N=50 R=421/47 mode=nonstrict found=2227 recheck_failures=2226 nodes=1165924 
+broken=3 strict    : N=50 R=421/47 mode=strict found=0 recheck_failures=0 nodes=211983 
+broken=3 nonstrict : N=50 R=421/47 mode=nonstrict found=1 recheck_failures=0 nodes=211984 
+broken=4 strict    : N=50 R=421/47 mode=strict found=0 recheck_failures=0 nodes=8 
+broken=4 nonstrict : N=50 R=421/47 mode=nonstrict found=0 recheck_failures=0 nodes=8 
+broken=5 strict    : N=50 R=421/47 mode=strict found=1 recheck_failures=1 nodes=251962 
+broken=5 nonstrict : N=50 R=421/47 mode=nonstrict found=1 recheck_failures=0 nodes=251962 
+search2 strict      : N=50 R=421/47 mode=strict broken=0 cores=0 nodes=231266 
+search2 nonstrict   : N=50 R=421/47 mode=nonstrict broken=0 cores=1 nodes=231267 
+search2 broken3 strict   : N=50 R=421/47 mode=strict broken=3 cores=0 nodes=231266 
+search2 broken4 nonstrict: N=50 R=421/47 mode=nonstrict broken=4 cores=0 nodes=8 
+== N=60 R=11/1
+correct strict      : N=60 R=11/1 mode=strict found=0 recheck_failures=0 nodes=5928261 
+correct nonstrict   : N=60 R=11/1 mode=nonstrict found=77 recheck_failures=0 nodes=6829056 
+broken=1 strict    : N=60 R=11/1 mode=strict found=197 recheck_failures=197 nodes=19278801 
+broken=1 nonstrict : N=60 R=11/1 mode=nonstrict found=147 recheck_failures=70 nodes=22262440 
+broken=2 strict    : N=60 R=11/1 mode=strict found=6420 recheck_failures=6420 nodes=84138927 
+broken=2 nonstrict : N=60 R=11/1 mode=nonstrict found=7058 recheck_failures=6981 nodes=116264784 
+broken=3 strict    : N=60 R=11/1 mode=strict found=0 recheck_failures=0 nodes=5932787 
+broken=3 nonstrict : N=60 R=11/1 mode=nonstrict found=77 recheck_failures=0 nodes=6834691 
+broken=4 strict    : N=60 R=11/1 mode=strict found=0 recheck_failures=0 nodes=8 
+broken=4 nonstrict : N=60 R=11/1 mode=nonstrict found=0 recheck_failures=0 nodes=8 
+broken=5 strict    : N=60 R=11/1 mode=strict found=77 recheck_failures=77 nodes=6829056 
+broken=5 nonstrict : N=60 R=11/1 mode=nonstrict found=82 recheck_failures=5 nodes=8183057 
+search2 strict      : N=60 R=11/1 mode=strict broken=0 cores=0 nodes=6626735 
+search2 nonstrict   : N=60 R=11/1 mode=nonstrict broken=0 cores=77 nodes=7625041 
+search2 broken3 strict   : N=60 R=11/1 mode=strict broken=3 cores=0 nodes=6626735 
+search2 broken4 nonstrict: N=60 R=11/1 mode=nonstrict broken=4 cores=0 nodes=8 
+== thresholds just above the published value (must find)
+N=35 R=86001/11000 mode=strict found=1 recheck_failures=0 nodes=32875 
+N=50 R=42101/4700 mode=strict found=1 recheck_failures=0 nodes=211806 
+N=60 R=11001/1000 mode=strict found=77 recheck_failures=0 nodes=6829056 
+N=60 R=11001/1000 mode=strict broken=0 cores=77 nodes=7625041 
+== thresholds just below the published value with nonstrict bound (must not find)
+N=35 R=85999/11000 mode=nonstrict found=0 recheck_failures=0 nodes=32703 
+N=50 R=42099/4700 mode=nonstrict found=0 recheck_failures=0 nodes=211805 
+N=60 R=10999/1000 mode=nonstrict found=0 recheck_failures=0 nodes=5928261 
+N=60 R=10999/1000 mode=nonstrict broken=0 cores=0 nodes=6626735 

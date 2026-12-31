@@ -1,0 +1,15 @@
+DONE decide N=60 bound=11/1 strict=1 piece=0/1 nodes 5276648 verdict NONE
+60.18 s
+FOUND N=60 score=33/3 marks=[0, 2, 8, 9, 13, 29, 32, 47, 57, 69, 83, 100, 133, 195, 230, 272, 318, 383, 424, 476, 534, 593]
+DONE decide N=60 bound=11/1 strict=0 piece=0/1 nodes 5779305 verdict FOUND
+55.50 s
+DONE decide N=66 bound=403/33 strict=1 piece=0/1 nodes 40940927 verdict NONE
+473.88 s
+FOUND N=66 score=806/66 marks=[0, 1, 4, 11, 17, 19, 39, 44, 53, 65, 94, 124, 182, 219, 242, 266, 298, 329, 374, 425, 620, 677, 739, 805]
+DONE decide N=66 bound=403/33 strict=0 piece=0/1 nodes 10392418 verdict FOUND
+115.56 s
+DONE decide N=67 bound=99/8 strict=1 piece=0/1 nodes 53018232 verdict NONE
+635.07 s
+FOUND N=67 score=792/64 marks=[0, 2, 8, 9, 13, 29, 32, 47, 57, 69, 83, 100, 135, 197, 230, 276, 341, 383, 446, 487, 545, 595, 654, 727, 791]
+DONE decide N=67 bound=99/8 strict=0 piece=0/1 nodes 45761110 verdict FOUND
+555.85 s

@@ -1,0 +1,6 @@
+{"N": 72, "strict_below": "833/65", "verdict": "NONE", "parts": 2048, "split_level": 3, "visited": 140013196, "seconds": 647.9, "part_seconds_max": 645.68}
+{"N": 73, "strict_below": "881/67", "verdict": "NONE", "parts": 2048, "split_level": 3, "visited": 241679181, "seconds": 1361.7, "part_seconds_max": 912.14}
+{"N": 75, "strict_below": "309/23", "verdict": "NONE", "parts": 2048, "split_level": 4, "visited": 486401234, "seconds": 855.6, "part_seconds_max": 601.41}
+{"N": 76, "strict_below": "987/73", "verdict": "NONE", "parts": 2048, "split_level": 4, "visited": 547587022, "seconds": 931.9, "part_seconds_max": 925.94}
+{"N": 78, "strict_below": "625/46", "verdict": "NONE", "parts": 2048, "split_level": 4, "visited": 591646983, "seconds": 1319.8, "part_seconds_max": 764.68}
+{"N": 72, "strict_below": "833/65", "verdict": "NONE", "parts": 2048, "split_level": 4, "visited": 227375062, "seconds": 285.2, "part_seconds_max": 216.01}

@@ -1,0 +1,12 @@
+DONE N=60 bound=11/1 strict=1 part=0/1 visited 6626735 verdict NONE
+85.28 s
+FOUND N=60 marks=[0, 2, 8, 9, 13, 29, 32, 47, 57, 69, 83, 100, 133, 195, 230, 272, 318, 383, 424, 476, 534, 593]
+DONE N=60 bound=11/1 strict=0 part=0/1 visited 7257511 verdict FOUND
+94.48 s
+DONE N=66 bound=403/33 strict=1 part=0/1 visited 52162615 verdict NONE
+840.79 s
+FOUND N=66 marks=[0, 1, 4, 11, 17, 19, 39, 44, 53, 65, 94, 124, 182, 219, 242, 266, 298, 329, 374, 425, 620, 677, 739, 805]
+DONE N=66 bound=403/33 strict=0 part=0/1 visited 13249664 verdict FOUND
+196.60 s
+DONE N=67 bound=99/8 strict=1 part=0/1 visited 67698759 verdict NONE
+1152.46 s

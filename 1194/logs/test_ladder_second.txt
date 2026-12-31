@@ -1,0 +1,16 @@
+DONE N=45 bound=8/1 strict=1 part=0/1 visited 43551 verdict NONE
+DONE N=45 bound=8/1 strict=0 part=0/1 visited 58189 verdict FOUND
+DONE N=47 bound=283/34 strict=1 part=0/1 visited 89158 verdict NONE
+DONE N=47 bound=283/34 strict=0 part=0/1 visited 88881 verdict FOUND
+DONE N=49 bound=151/17 strict=1 part=0/1 visited 204385 verdict NONE
+DONE N=49 bound=151/17 strict=0 part=0/1 visited 203445 verdict FOUND
+DONE N=50 bound=421/47 strict=1 part=0/1 visited 231266 verdict NONE
+DONE N=50 bound=421/47 strict=0 part=0/1 visited 229759 verdict FOUND
+DONE N=51 bound=19/2 strict=1 part=0/1 visited 542668 verdict NONE
+DONE N=51 bound=19/2 strict=0 part=0/1 visited 340143 verdict FOUND
+DONE N=52 bound=215/22 strict=1 part=0/1 visited 832896 verdict NONE
+DONE N=52 bound=215/22 strict=0 part=0/1 visited 539427 verdict FOUND
+DONE N=56 bound=285/28 strict=1 part=0/1 visited 2012622 verdict NONE
+DONE N=56 bound=285/28 strict=0 part=0/1 visited 980125 verdict FOUND
+DONE N=60 bound=11/1 strict=1 part=0/1 visited 6626735 verdict NONE
+DONE N=60 bound=11/1 strict=0 part=0/1 visited 7257511 verdict FOUND

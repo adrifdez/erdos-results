@@ -1,0 +1,4 @@
+N=78 golomb=yes contains0=yes covers=yes marks=27 length=968 score=625/46 claimed=625/46 MATCH attained_at(d,h)=[(46, 624)]
+N=79 golomb=yes contains0=yes covers=yes marks=27 length=968 score=625/46 claimed=625/46 MATCH attained_at(d,h)=[(46, 624)]
+N=80 INVALID: distances not covered: [80]
+N=77 golomb=yes contains0=yes covers=yes marks=27 length=968 score=625/46 claimed=625/46 MATCH attained_at(d,h)=[(46, 624)]
