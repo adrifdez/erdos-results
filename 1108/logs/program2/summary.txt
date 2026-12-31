@@ -1,0 +1,1 @@
+SUMMARY | N=33 C=253014775 powerful=0 seconds=96.41 | N=34 C=485916380 powerful=0 seconds=256.58 | N=35 C=934356570 powerful=0 seconds=683.24 | N=36 C=1798747794 powerful=0 seconds=1930.24

@@ -1,0 +1,39 @@
+BFPOW 1 idx=0 value=1
+BF N=1 B=2 P=50 C=1 powerful=1 ms=0
+BF N=2 B=2 P=50 C=0 powerful=0 ms=0
+BFPOW 3 idx=3 value=9
+BFPOW 3 idx=2 value=8
+BF N=3 B=2 P=50 C=2 powerful=2 ms=0
+BFPOW 4 idx=1 value=25
+BFPOW 4 idx=3 value=27
+BFPOW 4 idx=6 value=32
+BF N=4 B=3 P=50 C=3 powerful=3 ms=0
+BFPOW 5 idx=1 value=121
+BFPOW 5 idx=6 value=128
+BFPOW 5 idx=8 value=144
+BF N=5 B=3 P=50 C=5 powerful=3 ms=0
+BFPOW 6 idx=7 value=729
+BFPOW 6 idx=24 value=864
+BFPOW 6 idx=17 value=841
+BF N=6 B=4 P=50 C=9 powerful=3 ms=1
+BFPOW 7 idx=1 value=5041
+BFPOW 7 idx=24 value=5184
+BF N=7 B=6 P=50 C=16 powerful=2 ms=0
+BFPOW 8 idx=6 value=40328
+BFPOW 8 idx=43 value=41067
+BFPOW 8 idx=121 value=46225
+BFPOW 8 idx=118 value=46208
+BFPOW 8 idx=75 value=45387
+BFPOW 8 idx=71 value=45369
+BF N=8 B=9 P=50 C=32 powerful=6 ms=0
+BFPOW 9 idx=39 value=363609
+BFPOW 9 idx=137 value=403225
+BF N=9 B=14 P=50 C=62 powerful=2 ms=1
+BFPOW 10 idx=231 value=3674889
+BF N=10 B=21 P=50 C=127 powerful=1 ms=2
+BFPOW 11 idx=1014 value=43954688
+BF N=11 B=34 P=50 C=257 powerful=1 ms=5
+BF N=12 B=56 P=56 C=511 powerful=0 ms=10
+BFPOW 13 idx=715 value=6230694987
+BF N=13 B=93 P=93 C=878 powerful=1 ms=29
+BF N=14 B=157 P=157 C=1593 powerful=0 ms=82

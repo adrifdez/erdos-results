@@ -1,0 +1,19 @@
+N 13
+sums 4096
+B 93
+P 93
+split 6 6
+mask_primes 3
+csr_primes 3
+mitm_primes 18
+mitm_candidates 963
+mitm_exactly_once_events 1849
+mitm_square_events 0
+C 306
+powerful_count 0
+threads 4
+seconds_mitm 0.00
+seconds_tables 0.00
+seconds_blocks 0.00
+seconds_total 0.00
+complete

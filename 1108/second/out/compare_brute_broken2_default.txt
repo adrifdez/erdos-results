@@ -1,0 +1,23 @@
+N= 1 P=50 C_ref=1 C=1 hits_ref=1 hits=1 ok
+N= 2 P=50 C_ref=0 C=0 hits_ref=0 hits=0 ok
+N= 3 P=50 C_ref=2 C=2 hits_ref=2 hits=2 ok
+N= 4 P=50 C_ref=3 C=3 hits_ref=3 hits=3 ok
+N= 5 P=50 C_ref=5 C=5 hits_ref=3 hits=3 ok
+N= 6 P=50 C_ref=9 C=9 hits_ref=3 hits=3 ok
+N= 7 P=50 C_ref=16 C=16 hits_ref=2 hits=2 ok
+N= 8 P=50 C_ref=32 C=32 hits_ref=6 hits=6 ok
+N= 9 P=50 C_ref=62 C=62 hits_ref=2 hits=2 ok
+N=10 P=50 C_ref=127 C=127 hits_ref=1 hits=1 ok
+N=11 P=50 C_ref=257 C=257 hits_ref=1 hits=1 ok
+N=12 P=56 C_ref=511 C=511 hits_ref=0 hits=0 ok
+N=13 P=93 C_ref=878 C=878 hits_ref=1 hits=1 ok
+N=14 P=157 C_ref=1593 C=1593 hits_ref=0 hits=0 ok
+N=15 P=269 C_ref=2915 C=2915 hits_ref=1 hits=1 ok
+N=16 P=468 C_ref=5252 C=5252 hits_ref=0 hits=0 ok
+N=17 P=824 C_ref=9664 C=9664 hits_ref=0 hits=0 ok
+N=18 P=1467 C_ref=17963 C=17963 hits_ref=0 hits=0 ok
+N=19 P=2641 C_ref=33322 C=33322 hits_ref=0 hits=0 ok
+N=20 P=4805 C_ref=62041 C=62041 hits_ref=0 hits=0 ok
+N=21 P=8830 C_ref=115870 C=115855 hits_ref=0 hits=0 MISMATCH
+N=22 P=16376 C_ref=216628 C=216490 hits_ref=0 hits=0 MISMATCH
+FAIL brute_broken2_default: 20/22 values of N agree

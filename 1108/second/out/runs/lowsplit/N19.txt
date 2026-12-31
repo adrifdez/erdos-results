@@ -1,0 +1,19 @@
+N 19
+sums 262144
+B 2641
+P 2641
+split 3 15
+mask_primes 15
+csr_primes 0
+mitm_primes 367
+mitm_candidates 265112
+mitm_exactly_once_events 173646
+mitm_square_events 1011
+C 33322
+powerful_count 0
+threads 4
+seconds_mitm 0.01
+seconds_tables 0.00
+seconds_blocks 0.00
+seconds_total 0.01
+complete

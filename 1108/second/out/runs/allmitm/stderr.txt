@@ -1,0 +1,218 @@
+N=1 B=2 P=50 split=0+0 mask=0 csr=0 mitm=15
+mitm 15/15 primes, 0.0 s
+mitm done 0.0 s, bad events 0, good events 0
+N=2 B=2 P=50 split=0+1 mask=0 csr=0 mitm=15
+mitm 15/15 primes, 0.0 s
+mitm done 0.0 s, bad events 2, good events 0
+N=3 B=2 P=50 split=1+1 mask=0 csr=0 mitm=15
+mitm 15/15 primes, 0.0 s
+mitm done 0.0 s, bad events 3, good events 2
+N=4 B=3 P=50 split=1+2 mask=0 csr=0 mitm=15
+mitm 15/15 primes, 0.0 s
+mitm done 0.0 s, bad events 9, good events 4
+N=5 B=3 P=50 split=2+2 mask=0 csr=0 mitm=15
+mitm 15/15 primes, 0.0 s
+mitm done 0.0 s, bad events 17, good events 10
+N=6 B=4 P=50 split=2+3 mask=0 csr=0 mitm=15
+mitm 15/15 primes, 0.0 s
+mitm done 0.0 s, bad events 33, good events 20
+N=7 B=6 P=50 split=3+3 mask=0 csr=0 mitm=15
+mitm 15/15 primes, 0.0 s
+mitm done 0.0 s, bad events 81, good events 35
+N=8 B=9 P=50 split=3+4 mask=0 csr=0 mitm=15
+mitm 15/15 primes, 0.0 s
+mitm done 0.0 s, bad events 161, good events 69
+N=9 B=14 P=50 split=4+4 mask=0 csr=0 mitm=15
+mitm 15/15 primes, 0.0 s
+mitm done 0.0 s, bad events 329, good events 127
+N=10 B=21 P=50 split=4+5 mask=0 csr=0 mitm=15
+mitm 15/15 primes, 0.0 s
+mitm done 0.0 s, bad events 644, good events 274
+N=11 B=34 P=50 split=5+5 mask=0 csr=0 mitm=15
+mitm 15/15 primes, 0.0 s
+mitm done 0.0 s, bad events 1282, good events 533
+N=12 B=56 P=56 split=5+6 mask=0 csr=0 mitm=16
+mitm 16/16 primes, 0.0 s
+mitm done 0.0 s, bad events 2648, good events 1066
+N=13 B=93 P=93 split=6+6 mask=0 csr=0 mitm=24
+mitm 8/24 primes, 0.0 s
+mitm 24/24 primes, 0.0 s
+mitm done 0.0 s, bad events 5767, good events 2118
+N=14 B=157 P=157 split=6+7 mask=0 csr=0 mitm=37
+mitm 16/37 primes, 0.0 s
+mitm 21/37 primes, 0.0 s
+mitm 37/37 primes, 0.0 s
+mitm done 0.0 s, bad events 12465, good events 4227
+N=15 B=269 P=269 split=7+7 mask=0 csr=0 mitm=57
+mitm 9/57 primes, 0.0 s
+mitm 25/57 primes, 0.0 s
+mitm 41/57 primes, 0.0 s
+mitm 57/57 primes, 0.0 s
+mitm done 0.0 s, bad events 26233, good events 8513
+N=16 B=468 P=468 split=7+8 mask=0 csr=0 mitm=91
+mitm 16/91 primes, 0.0 s
+mitm 32/91 primes, 0.0 s
+mitm 48/91 primes, 0.0 s
+mitm 59/91 primes, 0.0 s
+mitm 75/91 primes, 0.0 s
+mitm 91/91 primes, 0.0 s
+mitm done 0.0 s, bad events 55799, good events 16940
+N=17 B=824 P=824 split=8+8 mask=0 csr=0 mitm=143
+mitm 16/143 primes, 0.0 s
+mitm 32/143 primes, 0.0 s
+mitm 48/143 primes, 0.0 s
+mitm 64/143 primes, 0.0 s
+mitm 80/143 primes, 0.0 s
+mitm 96/143 primes, 0.0 s
+mitm 112/143 primes, 0.0 s
+mitm 127/143 primes, 0.0 s
+mitm 143/143 primes, 0.0 s
+mitm done 0.0 s, bad events 116866, good events 33923
+N=18 B=1467 P=1467 split=8+9 mask=0 csr=0 mitm=232
+mitm 16/232 primes, 0.0 s
+mitm 32/232 primes, 0.0 s
+mitm 48/232 primes, 0.0 s
+mitm 64/232 primes, 0.0 s
+mitm 80/232 primes, 0.0 s
+mitm 96/232 primes, 0.0 s
+mitm 112/232 primes, 0.0 s
+mitm 128/232 primes, 0.0 s
+mitm 144/232 primes, 0.0 s
+mitm 160/232 primes, 0.0 s
+mitm 176/232 primes, 0.0 s
+mitm 200/232 primes, 0.0 s
+mitm 216/232 primes, 0.0 s
+mitm 232/232 primes, 0.0 s
+mitm done 0.0 s, bad events 244327, good events 67920
+N=19 B=2641 P=2641 split=9+9 mask=0 csr=0 mitm=382
+mitm 32/382 primes, 0.0 s
+mitm 48/382 primes, 0.0 s
+mitm 64/382 primes, 0.0 s
+mitm 80/382 primes, 0.0 s
+mitm 96/382 primes, 0.0 s
+mitm 128/382 primes, 0.0 s
+mitm 144/382 primes, 0.0 s
+mitm 160/382 primes, 0.0 s
+mitm 176/382 primes, 0.0 s
+mitm 192/382 primes, 0.0 s
+mitm 224/382 primes, 0.0 s
+mitm 240/382 primes, 0.0 s
+mitm 256/382 primes, 0.0 s
+mitm 272/382 primes, 0.0 s
+mitm 288/382 primes, 0.0 s
+mitm 304/382 primes, 0.0 s
+mitm 336/382 primes, 0.0 s
+mitm 352/382 primes, 0.0 s
+mitm 366/382 primes, 0.0 s
+mitm 382/382 primes, 0.0 s
+mitm done 0.0 s, bad events 508566, good events 135656
+N=20 B=4805 P=4805 split=9+10 mask=0 csr=0 mitm=647
+mitm 32/647 primes, 0.0 s
+mitm 64/647 primes, 0.0 s
+mitm 96/647 primes, 0.0 s
+mitm 128/647 primes, 0.0 s
+mitm 160/647 primes, 0.0 s
+mitm 192/647 primes, 0.0 s
+mitm 224/647 primes, 0.0 s
+mitm 256/647 primes, 0.0 s
+mitm 288/647 primes, 0.0 s
+mitm 320/647 primes, 0.0 s
+mitm 352/647 primes, 0.0 s
+mitm 384/647 primes, 0.0 s
+mitm 416/647 primes, 0.0 s
+mitm 448/647 primes, 0.0 s
+mitm 480/647 primes, 0.0 s
+mitm 512/647 primes, 0.0 s
+mitm 544/647 primes, 0.0 s
+mitm 576/647 primes, 0.0 s
+mitm 608/647 primes, 0.0 s
+mitm 647/647 primes, 0.0 s
+mitm done 0.0 s, bad events 1055245, good events 271508
+N=21 B=8830 P=8830 split=10+10 mask=0 csr=0 mitm=1099
+mitm 64/1099 primes, 0.0 s
+mitm 112/1099 primes, 0.0 s
+mitm 176/1099 primes, 0.0 s
+mitm 224/1099 primes, 0.0 s
+mitm 272/1099 primes, 0.0 s
+mitm 336/1099 primes, 0.0 s
+mitm 384/1099 primes, 0.0 s
+mitm 432/1099 primes, 0.0 s
+mitm 496/1099 primes, 0.0 s
+mitm 544/1099 primes, 0.0 s
+mitm 608/1099 primes, 0.0 s
+mitm 656/1099 primes, 0.0 s
+mitm 704/1099 primes, 0.0 s
+mitm 768/1099 primes, 0.0 s
+mitm 816/1099 primes, 0.0 s
+mitm 864/1099 primes, 0.0 s
+mitm 928/1099 primes, 0.0 s
+mitm 976/1099 primes, 0.0 s
+mitm 1040/1099 primes, 0.0 s
+mitm 1083/1099 primes, 0.0 s
+mitm done 0.1 s, bad events 2181874, good events 542801
+N=22 B=16376 P=16376 split=10+11 mask=0 csr=0 mitm=1899
+mitm 96/1899 primes, 0.0 s
+mitm 192/1899 primes, 0.0 s
+mitm 288/1899 primes, 0.0 s
+mitm 384/1899 primes, 0.0 s
+mitm 480/1899 primes, 0.0 s
+mitm 576/1899 primes, 0.0 s
+mitm 672/1899 primes, 0.0 s
+mitm 752/1899 primes, 0.0 s
+mitm 848/1899 primes, 0.0 s
+mitm 944/1899 primes, 0.0 s
+mitm 1040/1899 primes, 0.0 s
+mitm 1136/1899 primes, 0.0 s
+mitm 1232/1899 primes, 0.0 s
+mitm 1328/1899 primes, 0.0 s
+mitm 1424/1899 primes, 0.0 s
+mitm 1504/1899 primes, 0.0 s
+mitm 1600/1899 primes, 0.0 s
+mitm 1696/1899 primes, 0.0 s
+mitm 1792/1899 primes, 0.0 s
+mitm 1883/1899 primes, 0.0 s
+mitm done 0.1 s, bad events 4503227, good events 1085795
+N=23 B=30646 P=30646 split=11+11 mask=0 csr=0 mitm=3305
+mitm 176/3305 primes, 0.0 s
+mitm 336/3305 primes, 0.0 s
+mitm 496/3305 primes, 0.0 s
+mitm 672/3305 primes, 0.0 s
+mitm 832/3305 primes, 0.0 s
+mitm 992/3305 primes, 0.0 s
+mitm 1168/3305 primes, 0.0 s
+mitm 1328/3305 primes, 0.0 s
+mitm 1488/3305 primes, 0.0 s
+mitm 1664/3305 primes, 0.0 s
+mitm 1824/3305 primes, 0.0 s
+mitm 1984/3305 primes, 0.0 s
+mitm 2160/3305 primes, 0.0 s
+mitm 2320/3305 primes, 0.0 s
+mitm 2480/3305 primes, 0.0 s
+mitm 2640/3305 primes, 0.0 s
+mitm 2816/3305 primes, 0.0 s
+mitm 2976/3305 primes, 0.0 s
+mitm 3136/3305 primes, 0.0 s
+mitm 3305/3305 primes, 0.1 s
+mitm done 0.3 s, bad events 9263427, good events 2171915
+N=24 B=57843 P=57843 split=11+12 mask=0 csr=0 mitm=5860
+mitm 304/5860 primes, 0.0 s
+mitm 592/5860 primes, 0.0 s
+mitm 880/5860 primes, 0.0 s
+mitm 1184/5860 primes, 0.0 s
+mitm 1472/5860 primes, 0.0 s
+mitm 1760/5860 primes, 0.1 s
+mitm 2064/5860 primes, 0.1 s
+mitm 2352/5860 primes, 0.1 s
+mitm 2640/5860 primes, 0.1 s
+mitm 2944/5860 primes, 0.1 s
+mitm 3232/5860 primes, 0.1 s
+mitm 3520/5860 primes, 0.1 s
+mitm 3824/5860 primes, 0.1 s
+mitm 4112/5860 primes, 0.1 s
+mitm 4400/5860 primes, 0.1 s
+mitm 4688/5860 primes, 0.1 s
+mitm 4992/5860 primes, 0.1 s
+mitm 5280/5860 primes, 0.1 s
+mitm 5568/5860 primes, 0.1 s
+mitm 5860/5860 primes, 0.2 s
+mitm done 0.6 s, bad events 19027239, good events 4343759

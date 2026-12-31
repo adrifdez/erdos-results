@@ -1,0 +1,3 @@
+N=29 P=1557256 C_ref=18876206 C=18876206 hits_ref=0 hits=0 ok
+N=30 P=3073833 C_ref=36030310 C=36030310 hits_ref=0 hits=0 ok
+PASS same_mixedlarge: 2/2 values of N agree

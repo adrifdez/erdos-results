@@ -1,0 +1,19 @@
+N 21
+sums 1048576
+B 8830
+P 8830
+split 16 4
+mask_primes 4
+csr_primes 13
+mitm_primes 1082
+mitm_candidates 17310
+mitm_exactly_once_events 805219
+mitm_square_events 3420
+C 115870
+powerful_count 0
+threads 4
+seconds_mitm 0.05
+seconds_tables 0.01
+seconds_blocks 0.02
+seconds_total 0.08
+complete

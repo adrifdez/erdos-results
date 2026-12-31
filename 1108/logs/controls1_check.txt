@@ -1,0 +1,55 @@
+PASS program 1 finished every N = 1 … 32
+PASS N = 1 … 32 give exactly the 26 published values with their index sets
+PASS every hit is the sum of its factorials and its largest index is N
+PASS no survivor has a stripped prime of exponent 1 (N = 1 … 32)
+PASS hit counts match the listed hits
+PASS N = 1: bound 2, survivors 1 and hits equal the brute force (2, 1, 1)
+PASS N = 2: bound 2, survivors 0 and hits equal the brute force (2, 0, 0)
+PASS N = 3: bound 2, survivors 2 and hits equal the brute force (2, 2, 2)
+PASS N = 4: bound 3, survivors 3 and hits equal the brute force (3, 3, 3)
+PASS N = 5: bound 3, survivors 5 and hits equal the brute force (3, 5, 3)
+PASS N = 6: bound 4, survivors 9 and hits equal the brute force (4, 9, 3)
+PASS N = 7: bound 6, survivors 16 and hits equal the brute force (6, 16, 2)
+PASS N = 8: bound 9, survivors 32 and hits equal the brute force (9, 32, 6)
+PASS N = 9: bound 14, survivors 62 and hits equal the brute force (14, 62, 2)
+PASS N = 10: bound 21, survivors 127 and hits equal the brute force (21, 127, 1)
+PASS N = 11: bound 34, survivors 257 and hits equal the brute force (34, 257, 1)
+PASS N = 12: bound 56, survivors 511 and hits equal the brute force (56, 511, 0)
+PASS N = 13: bound 93, survivors 878 and hits equal the brute force (93, 878, 1)
+PASS N = 14: bound 157, survivors 1593 and hits equal the brute force (157, 1593, 0)
+PASS N = 15: bound 269, survivors 2915 and hits equal the brute force (269, 2915, 1)
+PASS N = 16: bound 468, survivors 5252 and hits equal the brute force (468, 5252, 0)
+PASS N = 1: without the L filter, the same 1 survivors and hits
+PASS N = 2: without the L filter, the same 0 survivors and hits
+PASS N = 3: without the L filter, the same 2 survivors and hits
+PASS N = 4: without the L filter, the same 3 survivors and hits
+PASS N = 5: without the L filter, the same 5 survivors and hits
+PASS N = 6: without the L filter, the same 9 survivors and hits
+PASS N = 7: without the L filter, the same 16 survivors and hits
+PASS N = 8: without the L filter, the same 32 survivors and hits
+PASS N = 9: without the L filter, the same 62 survivors and hits
+PASS N = 10: without the L filter, the same 127 survivors and hits
+PASS N = 11: without the L filter, the same 257 survivors and hits
+PASS N = 12: without the L filter, the same 511 survivors and hits
+PASS N = 13: without the L filter, the same 878 survivors and hits
+PASS N = 14: without the L filter, the same 1593 survivors and hits
+PASS N = 15: without the L filter, the same 2915 survivors and hits
+PASS N = 16: without the L filter, the same 5252 survivors and hits
+PASS N = 17: without the L filter, the same 9664 survivors and hits
+PASS N = 18: without the L filter, the same 17963 survivors and hits
+PASS N = 19: without the L filter, the same 33322 survivors and hits
+PASS N = 20: without the L filter, the same 62041 survivors and hits
+PASS N = 21: without the L filter, the same 115870 survivors and hits
+PASS N = 22: without the L filter, the same 216628 survivors and hits
+PASS N = 23: without the L filter, the same 406970 survivors and hits
+PASS N = 24: without the L filter, the same 767047 survivors and hits
+PASS N = 25: without the L filter, the same 1446975 survivors and hits
+PASS N = 26: without the L filter, the same 2741320 survivors and hits
+PASS N = 27: without the L filter, the same 5204876 survivors and hits
+PASS N = 28: without the L filter, the same 9901664 survivors and hits
+PASS N = 29: without the L filter, the same 18876206 survivors and hits
+PASS N = 30: without the L filter, the same 36030310 survivors and hits
+PASS mutant_square is caught: 20 published values missing, survivors wrong for 18 of 20 N, 0 inconsistent survivors
+PASS mutant_target is caught: 21 published values missing, survivors wrong for 19 of 20 N, 60432 inconsistent survivors
+PASS mutant_lowfilter is caught: 3 published values missing, survivors wrong for 17 of 20 N, 3738 inconsistent survivors
+SUMMARY passed=54 failed=0

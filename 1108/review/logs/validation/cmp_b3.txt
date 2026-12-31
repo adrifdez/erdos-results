@@ -1,0 +1,115 @@
+MATCH :: N=1 break=3 a=0 ps=16384 W=0 lonly=0 small=15 large=0 C=1 powerful=1
+MATCH :: N=1 break=3 a=0 ps=0 W=0 lonly=0 small=0 large=15 C=1 powerful=1
+MATCH :: N=1 break=3 a=0 ps=0 W=0 lonly=0 small=0 large=15 C=1 powerful=1
+MATCH :: N=1 break=3 a=0 ps=16384 W=0 lonly=0 small=15 large=0 C=1 powerful=1
+MISMATCH C search=2 brute=0; bugs=258 :: N=2 break=3 a=1 ps=16384 W=0 lonly=0 small=15 large=0 C=2 powerful=0
+MATCH :: N=2 break=3 a=1 ps=0 W=0 lonly=0 small=0 large=15 C=0 powerful=0
+MATCH :: N=2 break=3 a=1 ps=0 W=0 lonly=0 small=0 large=15 C=0 powerful=0
+MISMATCH C search=2 brute=0; bugs=258 :: N=2 break=3 a=1 ps=16384 W=0 lonly=0 small=15 large=0 C=2 powerful=0
+MISMATCH C search=3 brute=2; bugs=62 :: N=3 break=3 a=2 ps=16384 W=0 lonly=0 small=15 large=0 C=3 powerful=2
+MATCH :: N=3 break=3 a=2 ps=0 W=0 lonly=0 small=0 large=15 C=2 powerful=2
+MATCH :: N=3 break=3 a=2 ps=0 W=0 lonly=0 small=0 large=15 C=2 powerful=2
+MISMATCH C search=3 brute=2; bugs=62 :: N=3 break=3 a=2 ps=16384 W=0 lonly=0 small=15 large=0 C=3 powerful=2
+MISMATCH C search=5 brute=3; bugs=63 :: N=4 break=3 a=3 ps=16384 W=3 lonly=1 small=14 large=0 C=5 powerful=3
+MATCH :: N=4 break=3 a=3 ps=0 W=3 lonly=1 small=0 large=14 C=3 powerful=3
+MATCH :: N=4 break=3 a=3 ps=0 W=0 lonly=0 small=0 large=15 C=3 powerful=3
+MISMATCH C search=5 brute=3; powerful search=[(1, 25), (3, 27)] brute=[(1, 25), (3, 27), (6, 32)]; bugs=63 :: N=4 break=3 a=3 ps=16384 W=0 lonly=0 small=15 large=0 C=5 powerful=2
+MATCH :: N=4 break=3 a=3 ps=0 W=3 lonly=1 small=0 large=14 C=3 powerful=3
+MISMATCH C search=4 brute=3; bugs=34 :: N=4 break=3 a=3 ps=20 W=3 lonly=1 small=7 large=7 C=4 powerful=3
+MISMATCH C search=9 brute=5; bugs=80 :: N=5 break=3 a=3 ps=16384 W=3 lonly=1 small=14 large=0 C=9 powerful=3
+MATCH :: N=5 break=3 a=3 ps=0 W=3 lonly=1 small=0 large=14 C=5 powerful=3
+MATCH :: N=5 break=3 a=3 ps=0 W=0 lonly=0 small=0 large=15 C=5 powerful=3
+MISMATCH C search=8 brute=5; powerful search=[(1, 121), (8, 144)] brute=[(1, 121), (6, 128), (8, 144)]; bugs=62 :: N=5 break=3 a=3 ps=16384 W=0 lonly=0 small=15 large=0 C=8 powerful=2
+MATCH :: N=5 break=3 a=3 ps=0 W=3 lonly=1 small=0 large=14 C=5 powerful=3
+MISMATCH C search=7 brute=5; bugs=39 :: N=5 break=3 a=4 ps=20 W=3 lonly=1 small=7 large=7 C=7 powerful=3
+MISMATCH C search=16 brute=9; bugs=55 :: N=6 break=3 a=4 ps=16384 W=3 lonly=1 small=14 large=0 C=16 powerful=3
+MATCH :: N=6 break=3 a=4 ps=0 W=3 lonly=1 small=0 large=14 C=9 powerful=3
+MATCH :: N=6 break=3 a=4 ps=0 W=0 lonly=0 small=0 large=15 C=9 powerful=3
+MISMATCH C search=14 brute=9; bugs=41 :: N=6 break=3 a=4 ps=16384 W=0 lonly=0 small=15 large=0 C=14 powerful=3
+MATCH :: N=6 break=3 a=3 ps=0 W=3 lonly=1 small=0 large=14 C=9 powerful=3
+MISMATCH C search=12 brute=9; bugs=24 :: N=6 break=3 a=5 ps=20 W=5 lonly=2 small=6 large=7 C=12 powerful=3
+MISMATCH C search=29 brute=16; bugs=73 :: N=7 break=3 a=4 ps=16384 W=3 lonly=1 small=14 large=0 C=29 powerful=2
+MATCH :: N=7 break=3 a=4 ps=0 W=3 lonly=1 small=0 large=14 C=16 powerful=2
+MATCH :: N=7 break=3 a=4 ps=0 W=0 lonly=0 small=0 large=15 C=16 powerful=2
+MISMATCH C search=25 brute=16; bugs=55 :: N=7 break=3 a=4 ps=16384 W=0 lonly=0 small=15 large=0 C=25 powerful=2
+MATCH :: N=7 break=3 a=3 ps=0 W=3 lonly=1 small=0 large=14 C=16 powerful=2
+MISMATCH C search=19 brute=16; bugs=19 :: N=7 break=3 a=6 ps=20 W=5 lonly=2 small=6 large=7 C=19 powerful=2
+MISMATCH C search=51 brute=32; bugs=64 :: N=8 break=3 a=5 ps=16384 W=5 lonly=2 small=13 large=0 C=51 powerful=6
+MATCH :: N=8 break=3 a=5 ps=0 W=5 lonly=2 small=0 large=13 C=32 powerful=6
+MATCH :: N=8 break=3 a=5 ps=0 W=0 lonly=0 small=0 large=15 C=32 powerful=6
+MISMATCH C search=43 brute=32; bugs=41 :: N=8 break=3 a=5 ps=16384 W=0 lonly=0 small=15 large=0 C=43 powerful=6
+MATCH :: N=8 break=3 a=3 ps=0 W=3 lonly=1 small=0 large=14 C=32 powerful=6
+MISMATCH C search=35 brute=32; bugs=8 :: N=8 break=3 a=7 ps=20 W=5 lonly=2 small=6 large=7 C=35 powerful=6
+MISMATCH C search=102 brute=62; bugs=79 :: N=9 break=3 a=5 ps=16384 W=5 lonly=2 small=13 large=0 C=102 powerful=2
+MATCH :: N=9 break=3 a=5 ps=0 W=5 lonly=2 small=0 large=13 C=62 powerful=2
+MATCH :: N=9 break=3 a=5 ps=0 W=0 lonly=0 small=0 large=15 C=62 powerful=2
+MISMATCH C search=84 brute=62; bugs=48 :: N=9 break=3 a=5 ps=16384 W=0 lonly=0 small=15 large=0 C=84 powerful=2
+MATCH :: N=9 break=3 a=3 ps=0 W=3 lonly=1 small=0 large=14 C=62 powerful=2
+MISMATCH C search=67 brute=62; bugs=10 :: N=9 break=3 a=8 ps=20 W=5 lonly=2 small=6 large=7 C=67 powerful=2
+MISMATCH C search=182 brute=127; bugs=91 :: N=10 break=3 a=6 ps=16384 W=5 lonly=2 small=13 large=0 C=182 powerful=1
+MATCH :: N=10 break=3 a=6 ps=0 W=5 lonly=2 small=0 large=13 C=127 powerful=1
+MATCH :: N=10 break=3 a=6 ps=0 W=0 lonly=0 small=0 large=15 C=127 powerful=1
+MISMATCH C search=161 brute=127; bugs=66 :: N=10 break=3 a=6 ps=16384 W=0 lonly=0 small=15 large=0 C=161 powerful=1
+MATCH :: N=10 break=3 a=3 ps=0 W=3 lonly=1 small=0 large=14 C=127 powerful=1
+MISMATCH C search=130 brute=127; bugs=7 :: N=10 break=3 a=9 ps=20 W=9 lonly=3 small=5 large=7 C=130 powerful=1
+MISMATCH C search=358 brute=257; bugs=132 :: N=11 break=3 a=6 ps=16384 W=5 lonly=2 small=13 large=0 C=358 powerful=1
+MATCH :: N=11 break=3 a=6 ps=0 W=5 lonly=2 small=0 large=13 C=257 powerful=1
+MATCH :: N=11 break=3 a=6 ps=0 W=0 lonly=0 small=0 large=15 C=257 powerful=1
+MISMATCH C search=309 brute=257; bugs=84 :: N=11 break=3 a=6 ps=16384 W=0 lonly=0 small=15 large=0 C=309 powerful=1
+MATCH :: N=11 break=3 a=3 ps=0 W=3 lonly=1 small=0 large=14 C=257 powerful=1
+MISMATCH C search=262 brute=257; bugs=9 :: N=11 break=3 a=10 ps=20 W=9 lonly=3 small=5 large=7 C=262 powerful=1
+MISMATCH C search=623 brute=511; bugs=133 :: N=12 break=3 a=7 ps=16384 W=5 lonly=2 small=14 large=0 C=623 powerful=0
+MATCH :: N=12 break=3 a=7 ps=0 W=5 lonly=2 small=0 large=14 C=511 powerful=0
+MATCH :: N=12 break=3 a=7 ps=0 W=0 lonly=0 small=0 large=16 C=511 powerful=0
+MISMATCH C search=570 brute=511; bugs=86 :: N=12 break=3 a=7 ps=16384 W=0 lonly=0 small=16 large=0 C=570 powerful=0
+MATCH :: N=12 break=3 a=3 ps=0 W=3 lonly=1 small=0 large=15 C=511 powerful=0
+MISMATCH C search=512 brute=511; bugs=1 :: N=12 break=3 a=11 ps=20 W=9 lonly=3 small=5 large=8 C=512 powerful=0
+MISMATCH C search=1195 brute=878; bugs=344 :: N=13 break=3 a=7 ps=16384 W=5 lonly=2 small=22 large=0 C=1195 powerful=1
+MATCH :: N=13 break=3 a=7 ps=0 W=5 lonly=2 small=0 large=22 C=878 powerful=1
+MATCH :: N=13 break=3 a=7 ps=0 W=0 lonly=0 small=0 large=24 C=878 powerful=1
+MISMATCH C search=1058 brute=878; bugs=227 :: N=13 break=3 a=7 ps=16384 W=0 lonly=0 small=24 large=0 C=1058 powerful=1
+MATCH :: N=13 break=3 a=3 ps=0 W=3 lonly=1 small=0 large=23 C=878 powerful=1
+MISMATCH C search=882 brute=878; bugs=5 :: N=13 break=3 a=12 ps=20 W=9 lonly=3 small=5 large=16 C=882 powerful=1
+MISMATCH C search=2045 brute=1593; bugs=489 :: N=14 break=3 a=8 ps=16384 W=5 lonly=2 small=35 large=0 C=2045 powerful=0
+MATCH :: N=14 break=3 a=8 ps=0 W=5 lonly=2 small=0 large=35 C=1593 powerful=0
+MATCH :: N=14 break=3 a=8 ps=0 W=0 lonly=0 small=0 large=37 C=1593 powerful=0
+MISMATCH C search=1869 brute=1593; bugs=319 :: N=14 break=3 a=8 ps=16384 W=0 lonly=0 small=37 large=0 C=1869 powerful=0
+MATCH :: N=14 break=3 a=3 ps=0 W=3 lonly=1 small=0 large=36 C=1593 powerful=0
+MISMATCH C search=1595 brute=1593; bugs=5 :: N=14 break=3 a=13 ps=20 W=13 lonly=4 small=4 large=29 C=1595 powerful=0
+MISMATCH C search=4013 brute=2915; bugs=1157 :: N=15 break=3 a=8 ps=16384 W=5 lonly=2 small=55 large=0 C=4013 powerful=1
+MATCH :: N=15 break=3 a=8 ps=0 W=5 lonly=2 small=0 large=55 C=2915 powerful=1
+MATCH :: N=15 break=3 a=8 ps=0 W=0 lonly=0 small=0 large=57 C=2915 powerful=1
+MISMATCH C search=3600 brute=2915; bugs=757 :: N=15 break=3 a=8 ps=16384 W=0 lonly=0 small=57 large=0 C=3600 powerful=1
+MATCH :: N=15 break=3 a=3 ps=0 W=3 lonly=1 small=0 large=56 C=2915 powerful=1
+MISMATCH C search=2917 brute=2915; bugs=2 :: N=15 break=3 a=14 ps=20 W=13 lonly=4 small=4 large=49 C=2917 powerful=1
+MISMATCH C search=7030 brute=5252; bugs=1803 :: N=16 break=3 a=9 ps=16384 W=9 lonly=3 small=88 large=0 C=7030 powerful=0
+MATCH :: N=16 break=3 a=9 ps=0 W=9 lonly=3 small=0 large=88 C=5252 powerful=0
+MATCH :: N=16 break=3 a=9 ps=0 W=0 lonly=0 small=0 large=91 C=5252 powerful=0
+MISMATCH C search=6260 brute=5252; bugs=1047 :: N=16 break=3 a=9 ps=16384 W=0 lonly=0 small=91 large=0 C=6260 powerful=0
+MATCH :: N=16 break=3 a=3 ps=0 W=3 lonly=1 small=0 large=90 C=5252 powerful=0
+MISMATCH C search=5254 brute=5252; bugs=2 :: N=16 break=3 a=15 ps=20 W=13 lonly=4 small=4 large=83 C=5254 powerful=0
+MISMATCH C search=13929 brute=9664; bugs=4315 :: N=17 break=3 a=9 ps=16384 W=9 lonly=3 small=140 large=0 C=13929 powerful=0
+MATCH :: N=17 break=3 a=9 ps=0 W=9 lonly=3 small=0 large=140 C=9664 powerful=0
+MATCH :: N=17 break=3 a=9 ps=0 W=0 lonly=0 small=0 large=143 C=9664 powerful=0
+MISMATCH C search=12221 brute=9664; bugs=2634 :: N=17 break=3 a=9 ps=16384 W=0 lonly=0 small=143 large=0 C=12221 powerful=0
+MATCH :: N=17 break=3 a=3 ps=0 W=3 lonly=1 small=0 large=142 C=9664 powerful=0
+MISMATCH C search=9665 brute=9664; bugs=2 :: N=17 break=3 a=16 ps=20 W=13 lonly=4 small=4 large=135 C=9665 powerful=0
+MISMATCH C search=24507 brute=17963; bugs=6600 :: N=18 break=3 a=10 ps=16384 W=9 lonly=3 small=229 large=0 C=24507 powerful=0
+MATCH :: N=18 break=3 a=10 ps=0 W=9 lonly=3 small=0 large=229 C=17963 powerful=0
+MATCH :: N=18 break=3 a=10 ps=0 W=0 lonly=0 small=0 large=232 C=17963 powerful=0
+MISMATCH C search=21855 brute=17963; bugs=3983 :: N=18 break=3 a=10 ps=16384 W=0 lonly=0 small=232 large=0 C=21855 powerful=0
+MATCH :: N=18 break=3 a=3 ps=0 W=3 lonly=1 small=0 large=231 C=17963 powerful=0
+MISMATCH C search=17965 brute=17963; bugs=2 :: N=18 break=3 a=17 ps=20 W=13 lonly=4 small=4 large=224 C=17965 powerful=0
+MISMATCH C search=48730 brute=33322; bugs=15506 :: N=19 break=3 a=10 ps=16384 W=9 lonly=3 small=379 large=0 C=48730 powerful=0
+MATCH :: N=19 break=3 a=10 ps=0 W=9 lonly=3 small=0 large=379 C=33322 powerful=0
+MATCH :: N=19 break=3 a=10 ps=0 W=0 lonly=0 small=0 large=382 C=33322 powerful=0
+MISMATCH C search=43119 brute=33322; bugs=9952 :: N=19 break=3 a=10 ps=16384 W=0 lonly=0 small=382 large=0 C=43119 powerful=0
+MATCH :: N=19 break=3 a=3 ps=0 W=3 lonly=1 small=0 large=381 C=33322 powerful=0
+MISMATCH C search=33323 brute=33322; bugs=1 :: N=19 break=3 a=18 ps=20 W=13 lonly=4 small=4 large=374 C=33323 powerful=0
+MISMATCH C search=86606 brute=62041; bugs=24644 :: N=20 break=3 a=11 ps=16384 W=9 lonly=3 small=644 large=0 C=86606 powerful=0
+MATCH :: N=20 break=3 a=11 ps=0 W=9 lonly=3 small=0 large=644 C=62041 powerful=0
+MATCH :: N=20 break=3 a=11 ps=0 W=0 lonly=0 small=0 large=647 C=62041 powerful=0
+MISMATCH C search=77605 brute=62041; bugs=15693 :: N=20 break=3 a=11 ps=16384 W=0 lonly=0 small=647 large=0 C=77605 powerful=0
+MATCH :: N=20 break=3 a=3 ps=0 W=3 lonly=1 small=0 large=646 C=62041 powerful=0
+MISMATCH C search=62043 brute=62041; bugs=2 :: N=20 break=3 a=19 ps=20 W=13 lonly=4 small=4 large=639 C=62043 powerful=0
+COMPARED 114 runs; ALL_MATCH=0

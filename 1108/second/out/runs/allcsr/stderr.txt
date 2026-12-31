@@ -1,0 +1,48 @@
+N=1 B=2 P=50 split=0+0 mask=0 csr=15 mitm=0
+mitm done 0.0 s, bad events 0, good events 0
+N=2 B=2 P=50 split=0+1 mask=0 csr=15 mitm=0
+mitm done 0.0 s, bad events 0, good events 0
+N=3 B=2 P=50 split=1+1 mask=0 csr=15 mitm=0
+mitm done 0.0 s, bad events 0, good events 0
+N=4 B=3 P=50 split=1+2 mask=0 csr=15 mitm=0
+mitm done 0.0 s, bad events 0, good events 0
+N=5 B=3 P=50 split=2+2 mask=0 csr=15 mitm=0
+mitm done 0.0 s, bad events 0, good events 0
+N=6 B=4 P=50 split=2+3 mask=0 csr=15 mitm=0
+mitm done 0.0 s, bad events 0, good events 0
+N=7 B=6 P=50 split=3+3 mask=0 csr=15 mitm=0
+mitm done 0.0 s, bad events 0, good events 0
+N=8 B=9 P=50 split=3+4 mask=0 csr=15 mitm=0
+mitm done 0.0 s, bad events 0, good events 0
+N=9 B=14 P=50 split=4+4 mask=0 csr=15 mitm=0
+mitm done 0.0 s, bad events 0, good events 0
+N=10 B=21 P=50 split=4+5 mask=0 csr=15 mitm=0
+mitm done 0.0 s, bad events 0, good events 0
+N=11 B=34 P=50 split=5+5 mask=0 csr=15 mitm=0
+mitm done 0.0 s, bad events 0, good events 0
+N=12 B=56 P=56 split=5+6 mask=0 csr=16 mitm=0
+mitm done 0.0 s, bad events 0, good events 0
+N=13 B=93 P=93 split=6+6 mask=0 csr=24 mitm=0
+mitm done 0.0 s, bad events 0, good events 0
+N=14 B=157 P=157 split=6+7 mask=0 csr=37 mitm=0
+mitm done 0.0 s, bad events 0, good events 0
+N=15 B=269 P=269 split=7+7 mask=0 csr=57 mitm=0
+mitm done 0.0 s, bad events 0, good events 0
+N=16 B=468 P=468 split=7+8 mask=0 csr=91 mitm=0
+mitm done 0.0 s, bad events 0, good events 0
+N=17 B=824 P=824 split=8+8 mask=0 csr=143 mitm=0
+mitm done 0.0 s, bad events 0, good events 0
+N=18 B=1467 P=1467 split=8+9 mask=0 csr=232 mitm=0
+mitm done 0.0 s, bad events 0, good events 0
+N=19 B=2641 P=2641 split=9+9 mask=0 csr=382 mitm=0
+mitm done 0.0 s, bad events 0, good events 0
+N=20 B=4805 P=4805 split=9+10 mask=0 csr=647 mitm=0
+mitm done 0.0 s, bad events 0, good events 0
+N=21 B=8830 P=8830 split=10+10 mask=0 csr=1099 mitm=0
+mitm done 0.0 s, bad events 0, good events 0
+N=22 B=16376 P=16376 split=10+11 mask=0 csr=1899 mitm=0
+mitm done 0.0 s, bad events 0, good events 0
+N=23 B=30646 P=30646 split=11+11 mask=0 csr=3305 mitm=0
+mitm done 0.0 s, bad events 0, good events 0
+N=24 B=57843 P=57843 split=11+12 mask=0 csr=5860 mitm=0
+mitm done 0.0 s, bad events 0, good events 0

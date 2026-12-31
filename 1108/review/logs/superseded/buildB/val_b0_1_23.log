@@ -1,0 +1,280 @@
+FOUND N=1 idx=0 value=1 set={1} kind=smooth
+SUMMARY N=1 partial=0 break=0 a=0 nR=0 W=0 ps=16384 B=2 P=50 fifth_power_ok=1 primes=15 lonly=0 small=15 large=0 aliveL=1 deadL=0 C=1 found=1 cof1=1 square=0 cube=0 other=0 mitm_hits=0 mitm_kills=0 block_kills=0 records=0 verified_events=0 deep_checked=1 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=1 idx=0 value=1 set={1} kind=smooth
+SUMMARY N=1 partial=0 break=0 a=0 nR=0 W=0 ps=0 B=2 P=50 fifth_power_ok=1 primes=15 lonly=0 small=0 large=15 aliveL=1 deadL=0 C=1 found=1 cof1=1 square=0 cube=0 other=0 mitm_hits=0 mitm_kills=0 block_kills=0 records=0 verified_events=0 deep_checked=1 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=1 idx=0 value=1 set={1} kind=smooth
+SUMMARY N=1 partial=0 break=0 a=0 nR=0 W=0 ps=0 B=2 P=50 fifth_power_ok=1 primes=15 lonly=0 small=0 large=15 aliveL=1 deadL=0 C=1 found=1 cof1=1 square=0 cube=0 other=0 mitm_hits=0 mitm_kills=0 block_kills=0 records=0 verified_events=0 deep_checked=1 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=1 idx=0 value=1 set={1} kind=smooth
+SUMMARY N=1 partial=0 break=0 a=0 nR=0 W=0 ps=16384 B=2 P=50 fifth_power_ok=1 primes=15 lonly=0 small=15 large=0 aliveL=1 deadL=0 C=1 found=1 cof1=1 square=0 cube=0 other=0 mitm_hits=0 mitm_kills=0 block_kills=0 records=0 verified_events=0 deep_checked=1 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+SUMMARY N=2 partial=0 break=0 a=1 nR=0 W=0 ps=16384 B=2 P=50 fifth_power_ok=1 primes=15 lonly=0 small=15 large=0 aliveL=2 deadL=0 C=0 found=0 cof1=0 square=0 cube=0 other=0 mitm_hits=0 mitm_kills=0 block_kills=2 records=0 verified_events=0 deep_checked=0 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+SUMMARY N=2 partial=0 break=0 a=1 nR=0 W=0 ps=0 B=2 P=50 fifth_power_ok=1 primes=15 lonly=0 small=0 large=15 aliveL=2 deadL=0 C=0 found=0 cof1=0 square=0 cube=0 other=0 mitm_hits=2 mitm_kills=2 block_kills=0 records=0 verified_events=2 deep_checked=0 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+SUMMARY N=2 partial=0 break=0 a=1 nR=0 W=0 ps=0 B=2 P=50 fifth_power_ok=1 primes=15 lonly=0 small=0 large=15 aliveL=2 deadL=0 C=0 found=0 cof1=0 square=0 cube=0 other=0 mitm_hits=2 mitm_kills=2 block_kills=0 records=0 verified_events=2 deep_checked=0 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+SUMMARY N=2 partial=0 break=0 a=1 nR=0 W=0 ps=16384 B=2 P=50 fifth_power_ok=1 primes=15 lonly=0 small=15 large=0 aliveL=2 deadL=0 C=0 found=0 cof1=0 square=0 cube=0 other=0 mitm_hits=0 mitm_kills=0 block_kills=2 records=0 verified_events=0 deep_checked=0 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=3 idx=2 value=8 set={2,3} kind=smooth
+FOUND N=3 idx=3 value=9 set={1,2,3} kind=smooth
+SUMMARY N=3 partial=0 break=0 a=2 nR=0 W=0 ps=16384 B=2 P=50 fifth_power_ok=1 primes=15 lonly=0 small=15 large=0 aliveL=4 deadL=0 C=2 found=2 cof1=2 square=0 cube=0 other=0 mitm_hits=0 mitm_kills=0 block_kills=3 records=0 verified_events=0 deep_checked=2 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=3 idx=2 value=8 set={2,3} kind=smooth
+FOUND N=3 idx=3 value=9 set={1,2,3} kind=smooth
+SUMMARY N=3 partial=0 break=0 a=2 nR=0 W=0 ps=0 B=2 P=50 fifth_power_ok=1 primes=15 lonly=0 small=0 large=15 aliveL=4 deadL=0 C=2 found=2 cof1=2 square=0 cube=0 other=0 mitm_hits=5 mitm_kills=3 block_kills=0 records=2 verified_events=4 deep_checked=2 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=3 idx=2 value=8 set={2,3} kind=smooth
+FOUND N=3 idx=3 value=9 set={1,2,3} kind=smooth
+SUMMARY N=3 partial=0 break=0 a=2 nR=0 W=0 ps=0 B=2 P=50 fifth_power_ok=1 primes=15 lonly=0 small=0 large=15 aliveL=4 deadL=0 C=2 found=2 cof1=2 square=0 cube=0 other=0 mitm_hits=5 mitm_kills=3 block_kills=0 records=2 verified_events=4 deep_checked=2 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=3 idx=2 value=8 set={2,3} kind=smooth
+FOUND N=3 idx=3 value=9 set={1,2,3} kind=smooth
+SUMMARY N=3 partial=0 break=0 a=2 nR=0 W=0 ps=16384 B=2 P=50 fifth_power_ok=1 primes=15 lonly=0 small=15 large=0 aliveL=4 deadL=0 C=2 found=2 cof1=2 square=0 cube=0 other=0 mitm_hits=0 mitm_kills=0 block_kills=3 records=0 verified_events=0 deep_checked=2 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=4 idx=1 value=25 set={1,4} kind=smooth
+FOUND N=4 idx=3 value=27 set={1,2,4} kind=smooth
+FOUND N=4 idx=6 value=32 set={2,3,4} kind=smooth
+SUMMARY N=4 partial=0 break=0 a=3 nR=0 W=3 ps=16384 B=3 P=50 fifth_power_ok=1 primes=15 lonly=1 small=14 large=0 aliveL=6 deadL=2 C=3 found=3 cof1=3 square=0 cube=0 other=0 mitm_hits=0 mitm_kills=0 block_kills=4 records=0 verified_events=0 deep_checked=3 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=4 idx=1 value=25 set={1,4} kind=smooth
+FOUND N=4 idx=3 value=27 set={1,2,4} kind=smooth
+FOUND N=4 idx=6 value=32 set={2,3,4} kind=smooth
+SUMMARY N=4 partial=0 break=0 a=3 nR=0 W=3 ps=0 B=3 P=50 fifth_power_ok=1 primes=15 lonly=1 small=0 large=14 aliveL=6 deadL=2 C=3 found=3 cof1=3 square=0 cube=0 other=0 mitm_hits=6 mitm_kills=4 block_kills=0 records=2 verified_events=5 deep_checked=3 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=4 idx=1 value=25 set={1,4} kind=smooth
+FOUND N=4 idx=3 value=27 set={1,2,4} kind=smooth
+FOUND N=4 idx=6 value=32 set={2,3,4} kind=smooth
+SUMMARY N=4 partial=0 break=0 a=3 nR=0 W=0 ps=0 B=3 P=50 fifth_power_ok=1 primes=15 lonly=0 small=0 large=15 aliveL=8 deadL=0 C=3 found=3 cof1=3 square=0 cube=0 other=0 mitm_hits=13 mitm_kills=9 block_kills=0 records=4 verified_events=10 deep_checked=3 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=4 idx=1 value=25 set={1,4} kind=smooth
+FOUND N=4 idx=3 value=27 set={1,2,4} kind=smooth
+FOUND N=4 idx=6 value=32 set={2,3,4} kind=smooth
+SUMMARY N=4 partial=0 break=0 a=3 nR=0 W=0 ps=16384 B=3 P=50 fifth_power_ok=1 primes=15 lonly=0 small=15 large=0 aliveL=8 deadL=0 C=3 found=3 cof1=3 square=0 cube=0 other=0 mitm_hits=0 mitm_kills=0 block_kills=9 records=0 verified_events=0 deep_checked=3 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=4 idx=1 value=25 set={1,4} kind=smooth
+FOUND N=4 idx=3 value=27 set={1,2,4} kind=smooth
+FOUND N=4 idx=6 value=32 set={2,3,4} kind=smooth
+SUMMARY N=4 partial=0 break=0 a=3 nR=0 W=3 ps=0 B=3 P=50 fifth_power_ok=1 primes=15 lonly=1 small=0 large=14 aliveL=6 deadL=2 C=3 found=3 cof1=3 square=0 cube=0 other=0 mitm_hits=6 mitm_kills=4 block_kills=0 records=2 verified_events=5 deep_checked=3 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=4 idx=1 value=25 set={1,4} kind=smooth
+FOUND N=4 idx=3 value=27 set={1,2,4} kind=smooth
+FOUND N=4 idx=6 value=32 set={2,3,4} kind=smooth
+SUMMARY N=4 partial=0 break=0 a=3 nR=0 W=3 ps=20 B=3 P=50 fifth_power_ok=1 primes=15 lonly=1 small=7 large=7 aliveL=6 deadL=2 C=3 found=3 cof1=3 square=0 cube=0 other=0 mitm_hits=1 mitm_kills=1 block_kills=3 records=0 verified_events=1 deep_checked=3 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=5 idx=1 value=121 set={1,5} kind=smooth
+FOUND N=5 idx=6 value=128 set={2,3,5} kind=smooth
+FOUND N=5 idx=8 value=144 set={4,5} kind=smooth
+SUMMARY N=5 partial=0 break=0 a=3 nR=1 W=3 ps=16384 B=3 P=50 fifth_power_ok=1 primes=15 lonly=1 small=14 large=0 aliveL=6 deadL=2 C=5 found=3 cof1=3 square=0 cube=0 other=2 mitm_hits=0 mitm_kills=0 block_kills=11 records=0 verified_events=0 deep_checked=5 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=5 idx=1 value=121 set={1,5} kind=smooth
+FOUND N=5 idx=6 value=128 set={2,3,5} kind=smooth
+FOUND N=5 idx=8 value=144 set={4,5} kind=smooth
+SUMMARY N=5 partial=0 break=0 a=3 nR=1 W=3 ps=0 B=3 P=50 fifth_power_ok=1 primes=15 lonly=1 small=0 large=14 aliveL=6 deadL=2 C=5 found=3 cof1=3 square=0 cube=0 other=2 mitm_hits=15 mitm_kills=11 block_kills=0 records=4 verified_events=12 deep_checked=5 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=5 idx=1 value=121 set={1,5} kind=smooth
+FOUND N=5 idx=6 value=128 set={2,3,5} kind=smooth
+FOUND N=5 idx=8 value=144 set={4,5} kind=smooth
+SUMMARY N=5 partial=0 break=0 a=3 nR=1 W=0 ps=0 B=3 P=50 fifth_power_ok=1 primes=15 lonly=0 small=0 large=15 aliveL=8 deadL=0 C=5 found=3 cof1=3 square=0 cube=0 other=2 mitm_hits=27 mitm_kills=17 block_kills=0 records=10 verified_events=18 deep_checked=5 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=5 idx=1 value=121 set={1,5} kind=smooth
+FOUND N=5 idx=6 value=128 set={2,3,5} kind=smooth
+FOUND N=5 idx=8 value=144 set={4,5} kind=smooth
+SUMMARY N=5 partial=0 break=0 a=3 nR=1 W=0 ps=16384 B=3 P=50 fifth_power_ok=1 primes=15 lonly=0 small=15 large=0 aliveL=8 deadL=0 C=5 found=3 cof1=3 square=0 cube=0 other=2 mitm_hits=0 mitm_kills=0 block_kills=17 records=0 verified_events=0 deep_checked=5 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=5 idx=1 value=121 set={1,5} kind=smooth
+FOUND N=5 idx=6 value=128 set={2,3,5} kind=smooth
+FOUND N=5 idx=8 value=144 set={4,5} kind=smooth
+SUMMARY N=5 partial=0 break=0 a=3 nR=1 W=3 ps=0 B=3 P=50 fifth_power_ok=1 primes=15 lonly=1 small=0 large=14 aliveL=6 deadL=2 C=5 found=3 cof1=3 square=0 cube=0 other=2 mitm_hits=15 mitm_kills=11 block_kills=0 records=4 verified_events=12 deep_checked=5 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=5 idx=1 value=121 set={1,5} kind=smooth
+FOUND N=5 idx=6 value=128 set={2,3,5} kind=smooth
+FOUND N=5 idx=8 value=144 set={4,5} kind=smooth
+SUMMARY N=5 partial=0 break=0 a=4 nR=0 W=3 ps=20 B=3 P=50 fifth_power_ok=1 primes=15 lonly=1 small=7 large=7 aliveL=12 deadL=4 C=5 found=3 cof1=3 square=0 cube=0 other=2 mitm_hits=3 mitm_kills=3 block_kills=8 records=0 verified_events=3 deep_checked=5 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=6 idx=7 value=729 set={1,2,3,6} kind=smooth
+FOUND N=6 idx=17 value=841 set={1,5,6} kind=smooth
+FOUND N=6 idx=24 value=864 set={4,5,6} kind=smooth
+SUMMARY N=6 partial=0 break=0 a=4 nR=1 W=3 ps=16384 B=4 P=50 fifth_power_ok=1 primes=15 lonly=1 small=14 large=0 aliveL=12 deadL=4 C=9 found=3 cof1=3 square=0 cube=0 other=6 mitm_hits=0 mitm_kills=0 block_kills=19 records=0 verified_events=0 deep_checked=9 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=6 idx=7 value=729 set={1,2,3,6} kind=smooth
+FOUND N=6 idx=17 value=841 set={1,5,6} kind=smooth
+FOUND N=6 idx=24 value=864 set={4,5,6} kind=smooth
+SUMMARY N=6 partial=0 break=0 a=4 nR=1 W=3 ps=0 B=4 P=50 fifth_power_ok=1 primes=15 lonly=1 small=0 large=14 aliveL=12 deadL=4 C=9 found=3 cof1=3 square=0 cube=0 other=6 mitm_hits=27 mitm_kills=19 block_kills=0 records=8 verified_events=20 deep_checked=9 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=6 idx=7 value=729 set={1,2,3,6} kind=smooth
+FOUND N=6 idx=17 value=841 set={1,5,6} kind=smooth
+FOUND N=6 idx=24 value=864 set={4,5,6} kind=smooth
+SUMMARY N=6 partial=0 break=0 a=4 nR=1 W=0 ps=0 B=4 P=50 fifth_power_ok=1 primes=15 lonly=0 small=0 large=15 aliveL=16 deadL=0 C=9 found=3 cof1=3 square=0 cube=0 other=6 mitm_hits=53 mitm_kills=33 block_kills=0 records=20 verified_events=34 deep_checked=9 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=6 idx=7 value=729 set={1,2,3,6} kind=smooth
+FOUND N=6 idx=17 value=841 set={1,5,6} kind=smooth
+FOUND N=6 idx=24 value=864 set={4,5,6} kind=smooth
+SUMMARY N=6 partial=0 break=0 a=4 nR=1 W=0 ps=16384 B=4 P=50 fifth_power_ok=1 primes=15 lonly=0 small=15 large=0 aliveL=16 deadL=0 C=9 found=3 cof1=3 square=0 cube=0 other=6 mitm_hits=0 mitm_kills=0 block_kills=33 records=0 verified_events=0 deep_checked=9 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=6 idx=7 value=729 set={1,2,3,6} kind=smooth
+FOUND N=6 idx=17 value=841 set={1,5,6} kind=smooth
+FOUND N=6 idx=24 value=864 set={4,5,6} kind=smooth
+SUMMARY N=6 partial=0 break=0 a=3 nR=2 W=3 ps=0 B=4 P=50 fifth_power_ok=1 primes=15 lonly=1 small=0 large=14 aliveL=6 deadL=2 C=9 found=3 cof1=3 square=0 cube=0 other=6 mitm_hits=27 mitm_kills=19 block_kills=0 records=8 verified_events=20 deep_checked=9 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=6 idx=7 value=729 set={1,2,3,6} kind=smooth
+FOUND N=6 idx=17 value=841 set={1,5,6} kind=smooth
+FOUND N=6 idx=24 value=864 set={4,5,6} kind=smooth
+SUMMARY N=6 partial=0 break=0 a=5 nR=0 W=5 ps=20 B=4 P=50 fifth_power_ok=1 primes=15 lonly=2 small=6 large=7 aliveL=17 deadL=15 C=9 found=3 cof1=3 square=0 cube=0 other=6 mitm_hits=2 mitm_kills=1 block_kills=8 records=1 verified_events=2 deep_checked=9 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=7 idx=1 value=5041 set={1,7} kind=square-cofactor
+FOUND N=7 idx=24 value=5184 set={4,5,7} kind=smooth
+SUMMARY N=7 partial=0 break=0 a=4 nR=2 W=3 ps=16384 B=6 P=50 fifth_power_ok=1 primes=15 lonly=1 small=14 large=0 aliveL=12 deadL=4 C=16 found=2 cof1=1 square=1 cube=0 other=14 mitm_hits=0 mitm_kills=0 block_kills=48 records=0 verified_events=0 deep_checked=16 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=7 idx=1 value=5041 set={1,7} kind=square-cofactor
+FOUND N=7 idx=24 value=5184 set={4,5,7} kind=smooth
+SUMMARY N=7 partial=0 break=0 a=4 nR=2 W=3 ps=0 B=6 P=50 fifth_power_ok=1 primes=15 lonly=1 small=0 large=14 aliveL=12 deadL=4 C=16 found=2 cof1=1 square=1 cube=0 other=14 mitm_hits=62 mitm_kills=48 block_kills=0 records=14 verified_events=49 deep_checked=16 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=7 idx=1 value=5041 set={1,7} kind=square-cofactor
+FOUND N=7 idx=24 value=5184 set={4,5,7} kind=smooth
+SUMMARY N=7 partial=0 break=0 a=4 nR=2 W=0 ps=0 B=6 P=50 fifth_power_ok=1 primes=15 lonly=0 small=0 large=15 aliveL=16 deadL=0 C=16 found=2 cof1=1 square=1 cube=0 other=14 mitm_hits=116 mitm_kills=81 block_kills=0 records=35 verified_events=82 deep_checked=16 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=7 idx=1 value=5041 set={1,7} kind=square-cofactor
+FOUND N=7 idx=24 value=5184 set={4,5,7} kind=smooth
+SUMMARY N=7 partial=0 break=0 a=4 nR=2 W=0 ps=16384 B=6 P=50 fifth_power_ok=1 primes=15 lonly=0 small=15 large=0 aliveL=16 deadL=0 C=16 found=2 cof1=1 square=1 cube=0 other=14 mitm_hits=0 mitm_kills=0 block_kills=81 records=0 verified_events=0 deep_checked=16 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=7 idx=1 value=5041 set={1,7} kind=square-cofactor
+FOUND N=7 idx=24 value=5184 set={4,5,7} kind=smooth
+SUMMARY N=7 partial=0 break=0 a=3 nR=3 W=3 ps=0 B=6 P=50 fifth_power_ok=1 primes=15 lonly=1 small=0 large=14 aliveL=6 deadL=2 C=16 found=2 cof1=1 square=1 cube=0 other=14 mitm_hits=62 mitm_kills=48 block_kills=0 records=14 verified_events=49 deep_checked=16 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=7 idx=1 value=5041 set={1,7} kind=square-cofactor
+FOUND N=7 idx=24 value=5184 set={4,5,7} kind=smooth
+SUMMARY N=7 partial=0 break=0 a=6 nR=0 W=5 ps=20 B=6 P=50 fifth_power_ok=1 primes=15 lonly=2 small=6 large=7 aliveL=34 deadL=30 C=16 found=2 cof1=1 square=1 cube=0 other=14 mitm_hits=5 mitm_kills=4 block_kills=19 records=1 verified_events=5 deep_checked=16 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=8 idx=6 value=40328 set={2,3,8} kind=square-cofactor
+FOUND N=8 idx=43 value=41067 set={1,2,4,6,8} kind=smooth
+FOUND N=8 idx=71 value=45369 set={1,2,3,7,8} kind=square-cofactor
+FOUND N=8 idx=75 value=45387 set={1,2,4,7,8} kind=smooth
+FOUND N=8 idx=118 value=46208 set={2,3,5,6,7,8} kind=smooth
+FOUND N=8 idx=121 value=46225 set={1,4,5,6,7,8} kind=smooth
+SUMMARY N=8 partial=0 break=0 a=5 nR=2 W=5 ps=16384 B=9 P=50 fifth_power_ok=1 primes=15 lonly=2 small=13 large=0 aliveL=17 deadL=15 C=32 found=6 cof1=4 square=2 cube=0 other=26 mitm_hits=0 mitm_kills=0 block_kills=48 records=0 verified_events=0 deep_checked=32 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=8 idx=6 value=40328 set={2,3,8} kind=square-cofactor
+FOUND N=8 idx=43 value=41067 set={1,2,4,6,8} kind=smooth
+FOUND N=8 idx=71 value=45369 set={1,2,3,7,8} kind=square-cofactor
+FOUND N=8 idx=75 value=45387 set={1,2,4,7,8} kind=smooth
+FOUND N=8 idx=118 value=46208 set={2,3,5,6,7,8} kind=smooth
+FOUND N=8 idx=121 value=46225 set={1,4,5,6,7,8} kind=smooth
+SUMMARY N=8 partial=0 break=0 a=5 nR=2 W=5 ps=0 B=9 P=50 fifth_power_ok=1 primes=15 lonly=2 small=0 large=13 aliveL=17 deadL=15 C=32 found=6 cof1=4 square=2 cube=0 other=26 mitm_hits=55 mitm_kills=48 block_kills=0 records=7 verified_events=49 deep_checked=32 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=8 idx=6 value=40328 set={2,3,8} kind=square-cofactor
+FOUND N=8 idx=43 value=41067 set={1,2,4,6,8} kind=smooth
+FOUND N=8 idx=71 value=45369 set={1,2,3,7,8} kind=square-cofactor
+FOUND N=8 idx=75 value=45387 set={1,2,4,7,8} kind=smooth
+FOUND N=8 idx=118 value=46208 set={2,3,5,6,7,8} kind=smooth
+FOUND N=8 idx=121 value=46225 set={1,4,5,6,7,8} kind=smooth
+SUMMARY N=8 partial=0 break=0 a=5 nR=2 W=0 ps=0 B=9 P=50 fifth_power_ok=1 primes=15 lonly=0 small=0 large=15 aliveL=32 deadL=0 C=32 found=6 cof1=4 square=2 cube=0 other=26 mitm_hits=230 mitm_kills=161 block_kills=0 records=69 verified_events=162 deep_checked=32 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=8 idx=6 value=40328 set={2,3,8} kind=square-cofactor
+FOUND N=8 idx=43 value=41067 set={1,2,4,6,8} kind=smooth
+FOUND N=8 idx=71 value=45369 set={1,2,3,7,8} kind=square-cofactor
+FOUND N=8 idx=75 value=45387 set={1,2,4,7,8} kind=smooth
+FOUND N=8 idx=118 value=46208 set={2,3,5,6,7,8} kind=smooth
+FOUND N=8 idx=121 value=46225 set={1,4,5,6,7,8} kind=smooth
+SUMMARY N=8 partial=0 break=0 a=5 nR=2 W=0 ps=16384 B=9 P=50 fifth_power_ok=1 primes=15 lonly=0 small=15 large=0 aliveL=32 deadL=0 C=32 found=6 cof1=4 square=2 cube=0 other=26 mitm_hits=0 mitm_kills=0 block_kills=161 records=0 verified_events=0 deep_checked=32 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=8 idx=6 value=40328 set={2,3,8} kind=square-cofactor
+FOUND N=8 idx=43 value=41067 set={1,2,4,6,8} kind=smooth
+FOUND N=8 idx=71 value=45369 set={1,2,3,7,8} kind=square-cofactor
+FOUND N=8 idx=75 value=45387 set={1,2,4,7,8} kind=smooth
+FOUND N=8 idx=118 value=46208 set={2,3,5,6,7,8} kind=smooth
+FOUND N=8 idx=121 value=46225 set={1,4,5,6,7,8} kind=smooth
+SUMMARY N=8 partial=0 break=0 a=3 nR=4 W=3 ps=0 B=9 P=50 fifth_power_ok=1 primes=15 lonly=1 small=0 large=14 aliveL=6 deadL=2 C=32 found=6 cof1=4 square=2 cube=0 other=26 mitm_hits=123 mitm_kills=93 block_kills=0 records=30 verified_events=94 deep_checked=32 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=8 idx=6 value=40328 set={2,3,8} kind=square-cofactor
+FOUND N=8 idx=43 value=41067 set={1,2,4,6,8} kind=smooth
+FOUND N=8 idx=71 value=45369 set={1,2,3,7,8} kind=square-cofactor
+FOUND N=8 idx=75 value=45387 set={1,2,4,7,8} kind=smooth
+FOUND N=8 idx=118 value=46208 set={2,3,5,6,7,8} kind=smooth
+FOUND N=8 idx=121 value=46225 set={1,4,5,6,7,8} kind=smooth
+SUMMARY N=8 partial=0 break=0 a=7 nR=0 W=5 ps=20 B=9 P=50 fifth_power_ok=1 primes=15 lonly=2 small=6 large=7 aliveL=68 deadL=60 C=32 found=6 cof1=4 square=2 cube=0 other=26 mitm_hits=13 mitm_kills=11 block_kills=37 records=2 verified_events=12 deep_checked=32 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=9 idx=39 value=363609 set={1,2,3,6,9} kind=square-cofactor
+FOUND N=9 idx=137 value=403225 set={1,4,8,9} kind=square-cofactor
+SUMMARY N=9 partial=0 break=0 a=5 nR=3 W=5 ps=16384 B=14 P=50 fifth_power_ok=1 primes=15 lonly=2 small=13 large=0 aliveL=17 deadL=15 C=62 found=2 cof1=0 square=2 cube=0 other=60 mitm_hits=0 mitm_kills=0 block_kills=101 records=0 verified_events=0 deep_checked=62 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=9 idx=39 value=363609 set={1,2,3,6,9} kind=square-cofactor
+FOUND N=9 idx=137 value=403225 set={1,4,8,9} kind=square-cofactor
+SUMMARY N=9 partial=0 break=0 a=5 nR=3 W=5 ps=0 B=14 P=50 fifth_power_ok=1 primes=15 lonly=2 small=0 large=13 aliveL=17 deadL=15 C=62 found=2 cof1=0 square=2 cube=0 other=60 mitm_hits=108 mitm_kills=101 block_kills=0 records=7 verified_events=102 deep_checked=62 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=9 idx=39 value=363609 set={1,2,3,6,9} kind=square-cofactor
+FOUND N=9 idx=137 value=403225 set={1,4,8,9} kind=square-cofactor
+SUMMARY N=9 partial=0 break=0 a=5 nR=3 W=0 ps=0 B=14 P=50 fifth_power_ok=1 primes=15 lonly=0 small=0 large=15 aliveL=32 deadL=0 C=62 found=2 cof1=0 square=2 cube=0 other=60 mitm_hits=456 mitm_kills=329 block_kills=0 records=127 verified_events=330 deep_checked=62 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=9 idx=39 value=363609 set={1,2,3,6,9} kind=square-cofactor
+FOUND N=9 idx=137 value=403225 set={1,4,8,9} kind=square-cofactor
+SUMMARY N=9 partial=0 break=0 a=5 nR=3 W=0 ps=16384 B=14 P=50 fifth_power_ok=1 primes=15 lonly=0 small=15 large=0 aliveL=32 deadL=0 C=62 found=2 cof1=0 square=2 cube=0 other=60 mitm_hits=0 mitm_kills=0 block_kills=329 records=0 verified_events=0 deep_checked=62 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=9 idx=39 value=363609 set={1,2,3,6,9} kind=square-cofactor
+FOUND N=9 idx=137 value=403225 set={1,4,8,9} kind=square-cofactor
+SUMMARY N=9 partial=0 break=0 a=3 nR=5 W=3 ps=0 B=14 P=50 fifth_power_ok=1 primes=15 lonly=1 small=0 large=14 aliveL=6 deadL=2 C=62 found=2 cof1=0 square=2 cube=0 other=60 mitm_hits=246 mitm_kills=197 block_kills=0 records=49 verified_events=198 deep_checked=62 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=9 idx=39 value=363609 set={1,2,3,6,9} kind=square-cofactor
+FOUND N=9 idx=137 value=403225 set={1,4,8,9} kind=square-cofactor
+SUMMARY N=9 partial=0 break=0 a=8 nR=0 W=5 ps=20 B=14 P=50 fifth_power_ok=1 primes=15 lonly=2 small=6 large=7 aliveL=136 deadL=120 C=62 found=2 cof1=0 square=2 cube=0 other=60 mitm_hits=25 mitm_kills=24 block_kills=77 records=1 verified_events=25 deep_checked=62 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=10 idx=231 value=3674889 set={1,2,3,6,7,8,10} kind=square-cofactor
+SUMMARY N=10 partial=0 break=0 a=6 nR=3 W=5 ps=16384 B=21 P=50 fifth_power_ok=1 primes=15 lonly=2 small=13 large=0 aliveL=34 deadL=30 C=127 found=1 cof1=0 square=1 cube=0 other=126 mitm_hits=0 mitm_kills=0 block_kills=196 records=0 verified_events=0 deep_checked=127 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=10 idx=231 value=3674889 set={1,2,3,6,7,8,10} kind=square-cofactor
+SUMMARY N=10 partial=0 break=0 a=6 nR=3 W=5 ps=0 B=21 P=50 fifth_power_ok=1 primes=15 lonly=2 small=0 large=13 aliveL=34 deadL=30 C=127 found=1 cof1=0 square=1 cube=0 other=126 mitm_hits=226 mitm_kills=196 block_kills=0 records=30 verified_events=197 deep_checked=127 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=10 idx=231 value=3674889 set={1,2,3,6,7,8,10} kind=square-cofactor
+SUMMARY N=10 partial=0 break=0 a=6 nR=3 W=0 ps=0 B=21 P=50 fifth_power_ok=1 primes=15 lonly=0 small=0 large=15 aliveL=64 deadL=0 C=127 found=1 cof1=0 square=1 cube=0 other=126 mitm_hits=918 mitm_kills=644 block_kills=0 records=274 verified_events=646 deep_checked=127 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=10 idx=231 value=3674889 set={1,2,3,6,7,8,10} kind=square-cofactor
+SUMMARY N=10 partial=0 break=0 a=6 nR=3 W=0 ps=16384 B=21 P=50 fifth_power_ok=1 primes=15 lonly=0 small=15 large=0 aliveL=64 deadL=0 C=127 found=1 cof1=0 square=1 cube=0 other=126 mitm_hits=0 mitm_kills=0 block_kills=644 records=0 verified_events=0 deep_checked=127 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=10 idx=231 value=3674889 set={1,2,3,6,7,8,10} kind=square-cofactor
+SUMMARY N=10 partial=0 break=0 a=3 nR=6 W=3 ps=0 B=21 P=50 fifth_power_ok=1 primes=15 lonly=1 small=0 large=14 aliveL=6 deadL=2 C=127 found=1 cof1=0 square=1 cube=0 other=126 mitm_hits=498 mitm_kills=379 block_kills=0 records=119 verified_events=380 deep_checked=127 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=10 idx=231 value=3674889 set={1,2,3,6,7,8,10} kind=square-cofactor
+SUMMARY N=10 partial=0 break=0 a=9 nR=0 W=9 ps=20 B=21 P=50 fifth_power_ok=1 primes=15 lonly=3 small=5 large=7 aliveL=232 deadL=280 C=127 found=1 cof1=0 square=1 cube=0 other=126 mitm_hits=55 mitm_kills=53 block_kills=81 records=2 verified_events=54 deep_checked=127 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=11 idx=1014 value=43954688 set={2,3,5,6,7,8,9,10,11} kind=square-cofactor
+SUMMARY N=11 partial=0 break=0 a=6 nR=4 W=5 ps=16384 B=34 P=50 fifth_power_ok=1 primes=15 lonly=2 small=13 large=0 aliveL=34 deadL=30 C=257 found=1 cof1=0 square=1 cube=0 other=256 mitm_hits=0 mitm_kills=0 block_kills=382 records=0 verified_events=0 deep_checked=257 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=11 idx=1014 value=43954688 set={2,3,5,6,7,8,9,10,11} kind=square-cofactor
+SUMMARY N=11 partial=0 break=0 a=6 nR=4 W=5 ps=0 B=34 P=50 fifth_power_ok=1 primes=15 lonly=2 small=0 large=13 aliveL=34 deadL=30 C=257 found=1 cof1=0 square=1 cube=0 other=256 mitm_hits=431 mitm_kills=382 block_kills=0 records=49 verified_events=383 deep_checked=257 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=11 idx=1014 value=43954688 set={2,3,5,6,7,8,9,10,11} kind=square-cofactor
+SUMMARY N=11 partial=0 break=0 a=6 nR=4 W=0 ps=0 B=34 P=50 fifth_power_ok=1 primes=15 lonly=0 small=0 large=15 aliveL=64 deadL=0 C=257 found=1 cof1=0 square=1 cube=0 other=256 mitm_hits=1815 mitm_kills=1282 block_kills=0 records=533 verified_events=1285 deep_checked=257 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=11 idx=1014 value=43954688 set={2,3,5,6,7,8,9,10,11} kind=square-cofactor
+SUMMARY N=11 partial=0 break=0 a=6 nR=4 W=0 ps=16384 B=34 P=50 fifth_power_ok=1 primes=15 lonly=0 small=15 large=0 aliveL=64 deadL=0 C=257 found=1 cof1=0 square=1 cube=0 other=256 mitm_hits=0 mitm_kills=0 block_kills=1282 records=0 verified_events=0 deep_checked=257 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=11 idx=1014 value=43954688 set={2,3,5,6,7,8,9,10,11} kind=square-cofactor
+SUMMARY N=11 partial=0 break=0 a=3 nR=7 W=3 ps=0 B=34 P=50 fifth_power_ok=1 primes=15 lonly=1 small=0 large=14 aliveL=6 deadL=2 C=257 found=1 cof1=0 square=1 cube=0 other=256 mitm_hits=973 mitm_kills=756 block_kills=0 records=217 verified_events=757 deep_checked=257 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=11 idx=1014 value=43954688 set={2,3,5,6,7,8,9,10,11} kind=square-cofactor
+SUMMARY N=11 partial=0 break=0 a=10 nR=0 W=9 ps=20 B=34 P=50 fifth_power_ok=1 primes=15 lonly=3 small=5 large=7 aliveL=464 deadL=560 C=257 found=1 cof1=0 square=1 cube=0 other=256 mitm_hits=83 mitm_kills=81 block_kills=175 records=2 verified_events=82 deep_checked=257 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+SUMMARY N=12 partial=0 break=0 a=7 nR=4 W=5 ps=16384 B=56 P=56 fifth_power_ok=1 primes=16 lonly=2 small=14 large=0 aliveL=68 deadL=60 C=511 found=0 cof1=0 square=0 cube=0 other=511 mitm_hits=0 mitm_kills=0 block_kills=807 records=0 verified_events=0 deep_checked=511 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+SUMMARY N=12 partial=0 break=0 a=7 nR=4 W=5 ps=0 B=56 P=56 fifth_power_ok=1 primes=16 lonly=2 small=0 large=14 aliveL=68 deadL=60 C=511 found=0 cof1=0 square=0 cube=0 other=511 mitm_hits=899 mitm_kills=807 block_kills=0 records=92 verified_events=808 deep_checked=511 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+SUMMARY N=12 partial=0 break=0 a=7 nR=4 W=0 ps=0 B=56 P=56 fifth_power_ok=1 primes=16 lonly=0 small=0 large=16 aliveL=128 deadL=0 C=511 found=0 cof1=0 square=0 cube=0 other=511 mitm_hits=3714 mitm_kills=2648 block_kills=0 records=1066 verified_events=2653 deep_checked=511 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+SUMMARY N=12 partial=0 break=0 a=7 nR=4 W=0 ps=16384 B=56 P=56 fifth_power_ok=1 primes=16 lonly=0 small=16 large=0 aliveL=128 deadL=0 C=511 found=0 cof1=0 square=0 cube=0 other=511 mitm_hits=0 mitm_kills=0 block_kills=2648 records=0 verified_events=0 deep_checked=511 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+SUMMARY N=12 partial=0 break=0 a=3 nR=8 W=3 ps=0 B=56 P=56 fifth_power_ok=1 primes=16 lonly=1 small=0 large=15 aliveL=6 deadL=2 C=511 found=0 cof1=0 square=0 cube=0 other=511 mitm_hits=2021 mitm_kills=1580 block_kills=0 records=441 verified_events=1582 deep_checked=511 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+SUMMARY N=12 partial=0 break=0 a=11 nR=0 W=9 ps=20 B=56 P=56 fifth_power_ok=1 primes=16 lonly=3 small=5 large=8 aliveL=928 deadL=1120 C=511 found=0 cof1=0 square=0 cube=0 other=511 mitm_hits=208 mitm_kills=202 block_kills=349 records=6 verified_events=203 deep_checked=511 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=13 idx=715 value=6230694987 set={1,2,4,7,8,10,13} kind=square-cofactor
+SUMMARY N=13 partial=0 break=0 a=7 nR=5 W=5 ps=16384 B=93 P=93 fifth_power_ok=1 primes=24 lonly=2 small=22 large=0 aliveL=68 deadL=60 C=878 found=1 cof1=0 square=1 cube=0 other=877 mitm_hits=0 mitm_kills=0 block_kills=1872 records=0 verified_events=0 deep_checked=878 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=13 idx=715 value=6230694987 set={1,2,4,7,8,10,13} kind=square-cofactor
+SUMMARY N=13 partial=0 break=0 a=7 nR=5 W=5 ps=0 B=93 P=93 fifth_power_ok=1 primes=24 lonly=2 small=0 large=22 aliveL=68 deadL=60 C=878 found=1 cof1=0 square=1 cube=0 other=877 mitm_hits=2042 mitm_kills=1872 block_kills=0 records=170 verified_events=1873 deep_checked=878 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=13 idx=715 value=6230694987 set={1,2,4,7,8,10,13} kind=square-cofactor
+SUMMARY N=13 partial=0 break=0 a=7 nR=5 W=0 ps=0 B=93 P=93 fifth_power_ok=1 primes=24 lonly=0 small=0 large=24 aliveL=128 deadL=0 C=878 found=1 cof1=0 square=1 cube=0 other=877 mitm_hits=7885 mitm_kills=5767 block_kills=0 records=2118 verified_events=5776 deep_checked=878 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=13 idx=715 value=6230694987 set={1,2,4,7,8,10,13} kind=square-cofactor
+SUMMARY N=13 partial=0 break=0 a=7 nR=5 W=0 ps=16384 B=93 P=93 fifth_power_ok=1 primes=24 lonly=0 small=24 large=0 aliveL=128 deadL=0 C=878 found=1 cof1=0 square=1 cube=0 other=877 mitm_hits=0 mitm_kills=0 block_kills=5767 records=0 verified_events=0 deep_checked=878 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=13 idx=715 value=6230694987 set={1,2,4,7,8,10,13} kind=square-cofactor
+SUMMARY N=13 partial=0 break=0 a=3 nR=9 W=3 ps=0 B=93 P=93 fifth_power_ok=1 primes=24 lonly=1 small=0 large=23 aliveL=6 deadL=2 C=878 found=1 cof1=0 square=1 cube=0 other=877 mitm_hits=4366 mitm_kills=3502 block_kills=0 records=864 verified_events=3506 deep_checked=878 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=13 idx=715 value=6230694987 set={1,2,4,7,8,10,13} kind=square-cofactor
+SUMMARY N=13 partial=0 break=0 a=12 nR=0 W=9 ps=20 B=93 P=93 fifth_power_ok=1 primes=24 lonly=3 small=5 large=16 aliveL=1856 deadL=2240 C=878 found=1 cof1=0 square=1 cube=0 other=877 mitm_hits=612 mitm_kills=602 block_kills=713 records=10 verified_events=603 deep_checked=878 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+SUMMARY N=14 partial=0 break=0 a=8 nR=5 W=5 ps=16384 B=157 P=157 fifth_power_ok=1 primes=37 lonly=2 small=35 large=0 aliveL=136 deadL=120 C=1593 found=0 cof1=0 square=0 cube=0 other=1593 mitm_hits=0 mitm_kills=0 block_kills=4218 records=0 verified_events=0 deep_checked=1593 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+SUMMARY N=14 partial=0 break=0 a=8 nR=5 W=5 ps=0 B=157 P=157 fifth_power_ok=1 primes=37 lonly=2 small=0 large=35 aliveL=136 deadL=120 C=1593 found=0 cof1=0 square=0 cube=0 other=1593 mitm_hits=4546 mitm_kills=4218 block_kills=0 records=328 verified_events=4220 deep_checked=1593 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+SUMMARY N=14 partial=0 break=0 a=8 nR=5 W=0 ps=0 B=157 P=157 fifth_power_ok=1 primes=37 lonly=0 small=0 large=37 aliveL=256 deadL=0 C=1593 found=0 cof1=0 square=0 cube=0 other=1593 mitm_hits=16692 mitm_kills=12465 block_kills=0 records=4227 verified_events=12482 deep_checked=1593 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+SUMMARY N=14 partial=0 break=0 a=8 nR=5 W=0 ps=16384 B=157 P=157 fifth_power_ok=1 primes=37 lonly=0 small=37 large=0 aliveL=256 deadL=0 C=1593 found=0 cof1=0 square=0 cube=0 other=1593 mitm_hits=0 mitm_kills=0 block_kills=12465 records=0 verified_events=0 deep_checked=1593 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+SUMMARY N=14 partial=0 break=0 a=3 nR=10 W=3 ps=0 B=157 P=157 fifth_power_ok=1 primes=37 lonly=1 small=0 large=36 aliveL=6 deadL=2 C=1593 found=0 cof1=0 square=0 cube=0 other=1593 mitm_hits=9423 mitm_kills=7696 block_kills=0 records=1727 verified_events=7703 deep_checked=1593 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+SUMMARY N=14 partial=0 break=0 a=13 nR=0 W=13 ps=20 B=157 P=157 fifth_power_ok=1 primes=37 lonly=4 small=4 large=29 aliveL=3242 deadL=4950 C=1593 found=0 cof1=0 square=0 cube=0 other=1593 mitm_hits=1451 mitm_kills=1422 block_kills=851 records=29 verified_events=1423 deep_checked=1593 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=15 idx=16327 value=1401602635449 set={1,2,3,7,8,9,10,11,12,13,14,15} kind=square-cofactor
+SUMMARY N=15 partial=0 break=0 a=8 nR=6 W=5 ps=16384 B=269 P=269 fifth_power_ok=1 primes=57 lonly=2 small=55 large=0 aliveL=136 deadL=120 C=2915 found=1 cof1=0 square=1 cube=0 other=2914 mitm_hits=0 mitm_kills=0 block_kills=9260 records=0 verified_events=0 deep_checked=2915 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=15 idx=16327 value=1401602635449 set={1,2,3,7,8,9,10,11,12,13,14,15} kind=square-cofactor
+SUMMARY N=15 partial=0 break=0 a=8 nR=6 W=5 ps=0 B=269 P=269 fifth_power_ok=1 primes=57 lonly=2 small=0 large=55 aliveL=136 deadL=120 C=2915 found=1 cof1=0 square=1 cube=0 other=2914 mitm_hits=9975 mitm_kills=9260 block_kills=0 records=715 verified_events=9263 deep_checked=2915 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=15 idx=16327 value=1401602635449 set={1,2,3,7,8,9,10,11,12,13,14,15} kind=square-cofactor
+SUMMARY N=15 partial=0 break=0 a=8 nR=6 W=0 ps=0 B=269 P=269 fifth_power_ok=1 primes=57 lonly=0 small=0 large=57 aliveL=256 deadL=0 C=2915 found=1 cof1=0 square=1 cube=0 other=2914 mitm_hits=34746 mitm_kills=26233 block_kills=0 records=8513 verified_events=26267 deep_checked=2915 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.01 t_blocks=0.00 t_total=0.01 threads=2
+FOUND N=15 idx=16327 value=1401602635449 set={1,2,3,7,8,9,10,11,12,13,14,15} kind=square-cofactor
+SUMMARY N=15 partial=0 break=0 a=8 nR=6 W=0 ps=16384 B=269 P=269 fifth_power_ok=1 primes=57 lonly=0 small=57 large=0 aliveL=256 deadL=0 C=2915 found=1 cof1=0 square=1 cube=0 other=2914 mitm_hits=0 mitm_kills=0 block_kills=26233 records=0 verified_events=0 deep_checked=2915 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+FOUND N=15 idx=16327 value=1401602635449 set={1,2,3,7,8,9,10,11,12,13,14,15} kind=square-cofactor
+SUMMARY N=15 partial=0 break=0 a=3 nR=11 W=3 ps=0 B=269 P=269 fifth_power_ok=1 primes=57 lonly=1 small=0 large=56 aliveL=6 deadL=2 C=2915 found=1 cof1=0 square=1 cube=0 other=2914 mitm_hits=19998 mitm_kills=16479 block_kills=0 records=3519 verified_events=16493 deep_checked=2915 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.01 threads=2
+FOUND N=15 idx=16327 value=1401602635449 set={1,2,3,7,8,9,10,11,12,13,14,15} kind=square-cofactor
+SUMMARY N=15 partial=0 break=0 a=14 nR=0 W=13 ps=20 B=269 P=269 fifth_power_ok=1 primes=57 lonly=4 small=4 large=49 aliveL=6484 deadL=9900 C=2915 found=1 cof1=0 square=1 cube=0 other=2914 mitm_hits=3458 mitm_kills=3393 block_kills=1666 records=65 verified_events=3394 deep_checked=2915 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.01 threads=2
+SUMMARY N=16 partial=0 break=0 a=9 nR=6 W=9 ps=16384 B=468 P=468 fifth_power_ok=1 primes=91 lonly=3 small=88 large=0 aliveL=232 deadL=280 C=5252 found=0 cof1=0 square=0 cube=0 other=5252 mitm_hits=0 mitm_kills=0 block_kills=15083 records=0 verified_events=0 deep_checked=5252 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.00 threads=2
+SUMMARY N=16 partial=0 break=0 a=9 nR=6 W=9 ps=0 B=468 P=468 fifth_power_ok=1 primes=91 lonly=3 small=0 large=88 aliveL=232 deadL=280 C=5252 found=0 cof1=0 square=0 cube=0 other=5252 mitm_hits=15812 mitm_kills=15083 block_kills=0 records=729 verified_events=15087 deep_checked=5252 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.01 threads=2
+SUMMARY N=16 partial=0 break=0 a=9 nR=6 W=0 ps=0 B=468 P=468 fifth_power_ok=1 primes=91 lonly=0 small=0 large=91 aliveL=512 deadL=0 C=5252 found=0 cof1=0 square=0 cube=0 other=5252 mitm_hits=72739 mitm_kills=55799 block_kills=0 records=16940 verified_events=55867 deep_checked=5252 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.01 t_blocks=0.00 t_total=0.01 threads=2
+SUMMARY N=16 partial=0 break=0 a=9 nR=6 W=0 ps=16384 B=468 P=468 fifth_power_ok=1 primes=91 lonly=0 small=91 large=0 aliveL=512 deadL=0 C=5252 found=0 cof1=0 square=0 cube=0 other=5252 mitm_hits=0 mitm_kills=0 block_kills=55799 records=0 verified_events=0 deep_checked=5252 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.00 t_total=0.01 threads=2
+SUMMARY N=16 partial=0 break=0 a=3 nR=12 W=3 ps=0 B=468 P=468 fifth_power_ok=1 primes=91 lonly=1 small=0 large=90 aliveL=6 deadL=2 C=5252 found=0 cof1=0 square=0 cube=0 other=5252 mitm_hits=42247 mitm_kills=35293 block_kills=0 records=6954 verified_events=35322 deep_checked=5252 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.01 t_blocks=0.00 t_total=0.01 threads=2
+SUMMARY N=16 partial=0 break=0 a=15 nR=0 W=13 ps=20 B=468 P=468 fifth_power_ok=1 primes=91 lonly=4 small=4 large=83 aliveL=12968 deadL=19800 C=5252 found=0 cof1=0 square=0 cube=0 other=5252 mitm_hits=8259 mitm_kills=8134 block_kills=3363 records=125 verified_events=8136 deep_checked=5252 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.01 t_blocks=0.01 t_total=0.02 threads=2
+SUMMARY N=17 partial=0 break=0 a=9 nR=7 W=9 ps=16384 B=824 P=824 fifth_power_ok=1 primes=143 lonly=3 small=140 large=0 aliveL=232 deadL=280 C=9664 found=0 cof1=0 square=0 cube=0 other=9664 mitm_hits=0 mitm_kills=0 block_kills=32530 records=0 verified_events=0 deep_checked=9664 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.01 t_total=0.01 threads=2
+SUMMARY N=17 partial=0 break=0 a=9 nR=7 W=9 ps=0 B=824 P=824 fifth_power_ok=1 primes=143 lonly=3 small=0 large=140 aliveL=232 deadL=280 C=9664 found=0 cof1=0 square=0 cube=0 other=9664 mitm_hits=34025 mitm_kills=32530 block_kills=0 records=1495 verified_events=32537 deep_checked=9664 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.01 t_total=0.01 threads=2
+SUMMARY N=17 partial=0 break=0 a=9 nR=7 W=0 ps=0 B=824 P=824 fifth_power_ok=1 primes=143 lonly=0 small=0 large=143 aliveL=512 deadL=0 C=9664 found=0 cof1=0 square=0 cube=0 other=9664 mitm_hits=150789 mitm_kills=116866 block_kills=0 records=33923 verified_events=117000 deep_checked=9664 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.02 t_blocks=0.01 t_total=0.03 threads=2
+SUMMARY N=17 partial=0 break=0 a=9 nR=7 W=0 ps=16384 B=824 P=824 fifth_power_ok=1 primes=143 lonly=0 small=143 large=0 aliveL=512 deadL=0 C=9664 found=0 cof1=0 square=0 cube=0 other=9664 mitm_hits=0 mitm_kills=0 block_kills=116866 records=0 verified_events=0 deep_checked=9664 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.01 t_total=0.01 threads=2
+SUMMARY N=17 partial=0 break=0 a=3 nR=13 W=3 ps=0 B=824 P=824 fifth_power_ok=1 primes=143 lonly=1 small=0 large=142 aliveL=6 deadL=2 C=9664 found=0 cof1=0 square=0 cube=0 other=9664 mitm_hits=88661 mitm_kills=74697 block_kills=0 records=13964 verified_events=74753 deep_checked=9664 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.01 t_blocks=0.01 t_total=0.02 threads=2
+SUMMARY N=17 partial=0 break=0 a=16 nR=0 W=13 ps=20 B=824 P=824 fifth_power_ok=1 primes=143 lonly=4 small=4 large=135 aliveL=25936 deadL=39600 C=9664 found=0 cof1=0 square=0 cube=0 other=9664 mitm_hits=18707 mitm_kills=18455 block_kills=6696 records=252 verified_events=18457 deep_checked=9664 bugs=0 t_setup=0.01 t_lists=0.00 t_mitm=0.03 t_blocks=0.01 t_total=0.05 threads=2
+SUMMARY N=18 partial=0 break=0 a=10 nR=7 W=9 ps=16384 B=1467 P=1467 fifth_power_ok=1 primes=232 lonly=3 small=229 large=0 aliveL=464 deadL=560 C=17963 found=0 cof1=0 square=0 cube=0 other=17963 mitm_hits=0 mitm_kills=0 block_kills=69670 records=0 verified_events=0 deep_checked=17963 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.02 t_total=0.02 threads=2
+SUMMARY N=18 partial=0 break=0 a=10 nR=7 W=9 ps=0 B=1467 P=1467 fifth_power_ok=1 primes=232 lonly=3 small=0 large=229 aliveL=464 deadL=560 C=17963 found=0 cof1=0 square=0 cube=0 other=17963 mitm_hits=72714 mitm_kills=69670 block_kills=0 records=3044 verified_events=69683 deep_checked=17963 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.01 t_blocks=0.02 t_total=0.03 threads=2
+SUMMARY N=18 partial=0 break=0 a=10 nR=7 W=0 ps=0 B=1467 P=1467 fifth_power_ok=1 primes=232 lonly=0 small=0 large=232 aliveL=1024 deadL=0 C=17963 found=0 cof1=0 square=0 cube=0 other=17963 mitm_hits=312247 mitm_kills=244327 block_kills=0 records=67920 verified_events=244594 deep_checked=17963 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.03 t_blocks=0.02 t_total=0.06 threads=2
+SUMMARY N=18 partial=0 break=0 a=10 nR=7 W=0 ps=16384 B=1467 P=1467 fifth_power_ok=1 primes=232 lonly=0 small=232 large=0 aliveL=1024 deadL=0 C=17963 found=0 cof1=0 square=0 cube=0 other=17963 mitm_hits=0 mitm_kills=0 block_kills=244327 records=0 verified_events=0 deep_checked=17963 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.02 t_total=0.02 threads=2
+SUMMARY N=18 partial=0 break=0 a=3 nR=14 W=3 ps=0 B=1467 P=1467 fifth_power_ok=1 primes=232 lonly=1 small=0 large=231 aliveL=6 deadL=2 C=17963 found=0 cof1=0 square=0 cube=0 other=17963 mitm_hits=185102 mitm_kills=157174 block_kills=0 records=27928 verified_events=157284 deep_checked=17963 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.03 t_blocks=0.02 t_total=0.05 threads=2
+SUMMARY N=18 partial=0 break=0 a=17 nR=0 W=13 ps=20 B=1467 P=1467 fifth_power_ok=1 primes=232 lonly=4 small=4 large=224 aliveL=51872 deadL=79200 C=17963 found=0 cof1=0 square=0 cube=0 other=17963 mitm_hits=41409 mitm_kills=40863 block_kills=13404 records=546 verified_events=40867 deep_checked=17963 bugs=0 t_setup=0.02 t_lists=0.00 t_mitm=0.07 t_blocks=0.04 t_total=0.13 threads=2
+SUMMARY N=19 partial=0 break=0 a=10 nR=8 W=9 ps=16384 B=2641 P=2641 fifth_power_ok=1 primes=382 lonly=3 small=379 large=0 aliveL=464 deadL=560 C=33322 found=0 cof1=0 square=0 cube=0 other=33322 mitm_hits=0 mitm_kills=0 block_kills=148268 records=0 verified_events=0 deep_checked=33322 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.00 t_blocks=0.04 t_total=0.05 threads=2
+SUMMARY N=19 partial=0 break=0 a=10 nR=8 W=9 ps=0 B=2641 P=2641 fifth_power_ok=1 primes=382 lonly=3 small=0 large=379 aliveL=464 deadL=560 C=33322 found=0 cof1=0 square=0 cube=0 other=33322 mitm_hits=154276 mitm_kills=148268 block_kills=0 records=6008 verified_events=148293 deep_checked=33322 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.02 t_blocks=0.04 t_total=0.06 threads=2
+SUMMARY N=19 partial=0 break=0 a=10 nR=8 W=0 ps=0 B=2641 P=2641 fifth_power_ok=1 primes=382 lonly=0 small=0 large=382 aliveL=1024 deadL=0 C=33322 found=0 cof1=0 square=0 cube=0 other=33322 mitm_hits=644222 mitm_kills=508566 block_kills=0 records=135656 verified_events=509097 deep_checked=33322 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.07 t_blocks=0.06 t_total=0.13 threads=2
+SUMMARY N=19 partial=0 break=0 a=10 nR=8 W=0 ps=16384 B=2641 P=2641 fifth_power_ok=1 primes=382 lonly=0 small=382 large=0 aliveL=1024 deadL=0 C=33322 found=0 cof1=0 square=0 cube=0 other=33322 mitm_hits=0 mitm_kills=0 block_kills=508566 records=0 verified_events=0 deep_checked=33322 bugs=0 t_setup=0.00 t_lists=0.01 t_mitm=0.00 t_blocks=0.05 t_total=0.06 threads=2
+SUMMARY N=19 partial=0 break=0 a=3 nR=15 W=3 ps=0 B=2641 P=2641 fifth_power_ok=1 primes=382 lonly=1 small=0 large=381 aliveL=6 deadL=2 C=33322 found=0 cof1=0 square=0 cube=0 other=33322 mitm_hits=384993 mitm_kills=329239 block_kills=0 records=55754 verified_events=329458 deep_checked=33322 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.05 t_blocks=0.05 t_total=0.10 threads=2
+SUMMARY N=19 partial=0 break=0 a=18 nR=0 W=13 ps=20 B=2641 P=2641 fifth_power_ok=1 primes=382 lonly=4 small=4 large=374 aliveL=103744 deadL=158400 C=33322 found=0 cof1=0 square=0 cube=0 other=33322 mitm_hits=90372 mitm_kills=89319 block_kills=26854 records=1053 verified_events=89324 deep_checked=33322 bugs=0 t_setup=0.03 t_lists=0.01 t_mitm=0.27 t_blocks=0.08 t_total=0.39 threads=2
+SUMMARY N=20 partial=0 break=0 a=11 nR=8 W=9 ps=16384 B=4805 P=4805 fifth_power_ok=1 primes=647 lonly=3 small=644 large=0 aliveL=928 deadL=1120 C=62041 found=0 cof1=0 square=0 cube=0 other=62041 mitm_hits=0 mitm_kills=0 block_kills=313463 records=0 verified_events=0 deep_checked=62041 bugs=0 t_setup=0.00 t_lists=0.01 t_mitm=0.00 t_blocks=0.13 t_total=0.14 threads=2
+SUMMARY N=20 partial=0 break=0 a=11 nR=8 W=9 ps=0 B=4805 P=4805 fifth_power_ok=1 primes=647 lonly=3 small=0 large=644 aliveL=928 deadL=1120 C=62041 found=0 cof1=0 square=0 cube=0 other=62041 mitm_hits=325537 mitm_kills=313463 block_kills=0 records=12074 verified_events=313511 deep_checked=62041 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.05 t_blocks=0.13 t_total=0.17 threads=2
+SUMMARY N=20 partial=0 break=0 a=11 nR=8 W=0 ps=0 B=4805 P=4805 fifth_power_ok=1 primes=647 lonly=0 small=0 large=647 aliveL=2048 deadL=0 C=62041 found=0 cof1=0 square=0 cube=0 other=62041 mitm_hits=1326753 mitm_kills=1055245 block_kills=0 records=271508 verified_events=1056307 deep_checked=62041 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.14 t_blocks=0.16 t_total=0.30 threads=2
+SUMMARY N=20 partial=0 break=0 a=11 nR=8 W=0 ps=16384 B=4805 P=4805 fifth_power_ok=1 primes=647 lonly=0 small=647 large=0 aliveL=2048 deadL=0 C=62041 found=0 cof1=0 square=0 cube=0 other=62041 mitm_hits=0 mitm_kills=0 block_kills=1055245 records=0 verified_events=0 deep_checked=62041 bugs=0 t_setup=0.00 t_lists=0.01 t_mitm=0.00 t_blocks=0.14 t_total=0.15 threads=2
+SUMMARY N=20 partial=0 break=0 a=3 nR=16 W=3 ps=0 B=4805 P=4805 fifth_power_ok=1 primes=647 lonly=1 small=0 large=646 aliveL=6 deadL=2 C=62041 found=0 cof1=0 square=0 cube=0 other=62041 mitm_hits=798324 mitm_kills=686687 block_kills=0 records=111637 verified_events=687124 deep_checked=62041 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.11 t_blocks=0.14 t_total=0.25 threads=2
+SUMMARY N=20 partial=0 break=0 a=19 nR=0 W=13 ps=20 B=4805 P=4805 fifth_power_ok=1 primes=647 lonly=4 small=4 large=639 aliveL=207488 deadL=316800 C=62041 found=0 cof1=0 square=0 cube=0 other=62041 mitm_hits=195718 mitm_kills=193530 block_kills=53632 records=2188 verified_events=193540 deep_checked=62041 bugs=0 t_setup=0.07 t_lists=0.01 t_mitm=0.99 t_blocks=0.24 t_total=1.31 threads=2
+SUMMARY N=21 partial=0 break=0 a=11 nR=9 W=9 ps=16384 B=8830 P=8830 fifth_power_ok=1 primes=1099 lonly=3 small=1096 large=0 aliveL=928 deadL=1120 C=115870 found=0 cof1=0 square=0 cube=0 other=115870 mitm_hits=0 mitm_kills=0 block_kills=660534 records=0 verified_events=0 deep_checked=115870 bugs=0 t_setup=0.00 t_lists=0.02 t_mitm=0.00 t_blocks=0.49 t_total=0.50 threads=2
+SUMMARY N=21 partial=0 break=0 a=11 nR=9 W=9 ps=0 B=8830 P=8830 fifth_power_ok=1 primes=1099 lonly=3 small=0 large=1096 aliveL=928 deadL=1120 C=115870 found=0 cof1=0 square=0 cube=0 other=115870 mitm_hits=684451 mitm_kills=660534 block_kills=0 records=23917 verified_events=660628 deep_checked=115870 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.08 t_blocks=0.48 t_total=0.56 threads=2
+SUMMARY N=21 partial=0 break=0 a=11 nR=9 W=0 ps=0 B=8830 P=8830 fifth_power_ok=1 primes=1099 lonly=0 small=0 large=1099 aliveL=2048 deadL=0 C=115870 found=0 cof1=0 square=0 cube=0 other=115870 mitm_hits=2724675 mitm_kills=2181874 block_kills=0 records=542801 verified_events=2183996 deep_checked=115870 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.30 t_blocks=0.50 t_total=0.79 threads=2
+SUMMARY N=21 partial=0 break=0 a=11 nR=9 W=0 ps=16384 B=8830 P=8830 fifth_power_ok=1 primes=1099 lonly=0 small=1099 large=0 aliveL=2048 deadL=0 C=115870 found=0 cof1=0 square=0 cube=0 other=115870 mitm_hits=0 mitm_kills=0 block_kills=2181874 records=0 verified_events=0 deep_checked=115870 bugs=0 t_setup=0.00 t_lists=0.03 t_mitm=0.00 t_blocks=0.51 t_total=0.54 threads=2
+SUMMARY N=21 partial=0 break=0 a=3 nR=17 W=3 ps=0 B=8830 P=8830 fifth_power_ok=1 primes=1099 lonly=1 small=0 large=1098 aliveL=6 deadL=2 C=115870 found=0 cof1=0 square=0 cube=0 other=115870 mitm_hits=1651159 mitm_kills=1427963 block_kills=0 records=223196 verified_events=1428836 deep_checked=115870 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.30 t_blocks=0.49 t_total=0.78 threads=2
+SUMMARY N=21 partial=0 break=0 a=20 nR=0 W=13 ps=20 B=8830 P=8830 fifth_power_ok=1 primes=1099 lonly=4 small=4 large=1091 aliveL=414976 deadL=633600 C=115870 found=0 cof1=0 square=0 cube=0 other=115870 mitm_hits=420914 mitm_kills=416626 block_kills=107407 records=4288 verified_events=416644 deep_checked=115870 bugs=0 t_setup=0.14 t_lists=0.02 t_mitm=4.09 t_blocks=0.93 t_total=5.17 threads=2
+SUMMARY N=22 partial=0 break=0 a=12 nR=9 W=9 ps=16384 B=16376 P=16376 fifth_power_ok=1 primes=1899 lonly=3 small=1896 large=0 aliveL=1856 deadL=2240 C=216628 found=0 cof1=0 square=0 cube=0 other=216628 mitm_hits=0 mitm_kills=0 block_kills=1383593 records=0 verified_events=0 deep_checked=216628 bugs=0 t_setup=0.00 t_lists=0.05 t_mitm=0.00 t_blocks=1.52 t_total=1.57 threads=2
+SUMMARY N=22 partial=0 break=0 a=12 nR=9 W=9 ps=0 B=16376 P=16376 fifth_power_ok=1 primes=1899 lonly=3 small=0 large=1896 aliveL=1856 deadL=2240 C=216628 found=0 cof1=0 square=0 cube=0 other=216628 mitm_hits=1431661 mitm_kills=1383593 block_kills=0 records=48068 verified_events=1383782 deep_checked=216628 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.17 t_blocks=1.49 t_total=1.66 threads=2
+SUMMARY N=22 partial=0 break=0 a=12 nR=9 W=0 ps=0 B=16376 P=16376 fifth_power_ok=1 primes=1899 lonly=0 small=0 large=1899 aliveL=4096 deadL=0 C=216628 found=0 cof1=0 square=0 cube=0 other=216628 mitm_hits=5589022 mitm_kills=4503227 block_kills=0 records=1085795 verified_events=4507469 deep_checked=216628 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.59 t_blocks=1.53 t_total=2.12 threads=2
+SUMMARY N=22 partial=0 break=0 a=12 nR=9 W=0 ps=16384 B=16376 P=16376 fifth_power_ok=1 primes=1899 lonly=0 small=1899 large=0 aliveL=4096 deadL=0 C=216628 found=0 cof1=0 square=0 cube=0 other=216628 mitm_hits=0 mitm_kills=0 block_kills=4503227 records=0 verified_events=0 deep_checked=216628 bugs=0 t_setup=0.00 t_lists=0.09 t_mitm=0.00 t_blocks=1.55 t_total=1.64 threads=2
+SUMMARY N=22 partial=0 break=0 a=3 nR=18 W=3 ps=0 B=16376 P=16376 fifth_power_ok=1 primes=1899 lonly=1 small=0 large=1898 aliveL=6 deadL=2 C=216628 found=0 cof1=0 square=0 cube=0 other=216628 mitm_hits=3406336 mitm_kills=2959903 block_kills=0 records=446433 verified_events=2961648 deep_checked=216628 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.80 t_blocks=1.52 t_total=2.32 threads=2
+SUMMARY N=23 partial=0 break=0 a=12 nR=10 W=9 ps=16384 B=30646 P=30646 fifth_power_ok=1 primes=3305 lonly=3 small=1897 large=1405 aliveL=1856 deadL=2240 C=406970 found=0 cof1=0 square=0 cube=0 other=406970 mitm_hits=118039 mitm_kills=118034 block_kills=2765164 records=5 verified_events=118036 deep_checked=406970 bugs=0 t_setup=0.00 t_lists=0.05 t_mitm=0.02 t_blocks=4.81 t_total=4.89 threads=2
+SUMMARY N=23 partial=0 break=0 a=12 nR=10 W=9 ps=0 B=30646 P=30646 fifth_power_ok=1 primes=3305 lonly=3 small=0 large=3302 aliveL=1856 deadL=2240 C=406970 found=0 cof1=0 square=0 cube=0 other=406970 mitm_hits=2979668 mitm_kills=2883198 block_kills=0 records=96470 verified_events=2883576 deep_checked=406970 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=0.32 t_blocks=4.74 t_total=5.06 threads=2
+SUMMARY N=23 partial=0 break=0 a=12 nR=10 W=0 ps=0 B=30646 P=30646 fifth_power_ok=1 primes=3305 lonly=0 small=0 large=3305 aliveL=4096 deadL=0 C=406970 found=0 cof1=0 square=0 cube=0 other=406970 mitm_hits=11435342 mitm_kills=9263427 block_kills=0 records=2171915 verified_events=9271912 deep_checked=406970 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=1.21 t_blocks=4.89 t_total=6.10 threads=2
+SUMMARY N=23 partial=0 break=0 a=12 nR=10 W=0 ps=16384 B=30646 P=30646 fifth_power_ok=1 primes=3305 lonly=0 small=1900 large=1405 aliveL=4096 deadL=0 C=406970 found=0 cof1=0 square=0 cube=0 other=406970 mitm_hits=260348 mitm_kills=260338 block_kills=9003089 records=10 verified_events=260340 deep_checked=406970 bugs=0 t_setup=0.00 t_lists=0.09 t_mitm=0.06 t_blocks=4.91 t_total=5.06 threads=2
+SUMMARY N=23 partial=0 break=0 a=3 nR=19 W=3 ps=0 B=30646 P=30646 fifth_power_ok=1 primes=3305 lonly=1 small=0 large=3304 aliveL=6 deadL=2 C=406970 found=0 cof1=0 square=0 cube=0 other=406970 mitm_hits=7004486 mitm_kills=6111294 block_kills=0 records=893192 verified_events=6114784 deep_checked=406970 bugs=0 t_setup=0.00 t_lists=0.00 t_mitm=2.36 t_blocks=4.86 t_total=7.22 threads=2

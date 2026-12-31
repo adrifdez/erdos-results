@@ -1,0 +1,20 @@
+N 15
+sums 16384
+B 269
+P 269
+split 7 7
+mask_primes 0
+csr_primes 0
+mitm_primes 57
+mitm_candidates 5244
+mitm_exactly_once_events 26233
+mitm_square_events 8513
+C 2915
+powerful_count 1
+powerful 1401602635449 {1,2,3,7,8,9,10,11,12,13,14,15}
+threads 4
+seconds_mitm 0.00
+seconds_tables 0.00
+seconds_blocks 0.00
+seconds_total 0.00
+complete

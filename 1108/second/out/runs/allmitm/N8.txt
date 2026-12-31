@@ -1,0 +1,25 @@
+N 8
+sums 128
+B 9
+P 50
+split 3 4
+mask_primes 0
+csr_primes 0
+mitm_primes 15
+mitm_candidates 120
+mitm_exactly_once_events 161
+mitm_square_events 69
+C 32
+powerful_count 6
+powerful 40328 {2,3,8}
+powerful 41067 {1,2,4,6,8}
+powerful 45369 {1,2,3,7,8}
+powerful 45387 {1,2,4,7,8}
+powerful 46208 {2,3,5,6,7,8}
+powerful 46225 {1,4,5,6,7,8}
+threads 4
+seconds_mitm 0.00
+seconds_tables 0.00
+seconds_blocks 0.00
+seconds_total 0.00
+complete

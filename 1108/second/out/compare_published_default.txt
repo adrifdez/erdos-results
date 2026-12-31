@@ -1,0 +1,1 @@
+PASS published_default: found 26 powerful values for N<=32, published 26, extra 0, lost 0

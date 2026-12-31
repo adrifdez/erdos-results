@@ -1,0 +1,19 @@
+N 17
+sums 65536
+B 824
+P 824
+split 12 4
+mask_primes 4
+csr_primes 13
+mitm_primes 126
+mitm_candidates 2012
+mitm_exactly_once_events 30830
+mitm_square_events 204
+C 9664
+powerful_count 0
+threads 4
+seconds_mitm 0.00
+seconds_tables 0.00
+seconds_blocks 0.00
+seconds_total 0.00
+complete

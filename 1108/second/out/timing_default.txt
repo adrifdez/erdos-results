@@ -1,0 +1,14 @@
+timing (threads=4, default settings)
+N=28 split 13 14 mitm_primes 62508 C 9901664 seconds_mitm 1.48 seconds_tables 0.05 seconds_blocks 1.27 seconds_total 2.80 
+N=29 split 14 14 mitm_primes 117149 C 18876206 seconds_mitm 3.65 seconds_tables 0.12 seconds_blocks 1.73 seconds_total 5.50 
+N=30 split 14 15 mitm_primes 220690 C 36030310 seconds_mitm 9.31 seconds_tables 0.10 seconds_blocks 3.44 seconds_total 12.86 
+N=31 split 15 15 mitm_primes 418696 C 68886207 seconds_mitm 24.43 seconds_tables 0.21 seconds_blocks 5.20 seconds_total 29.85 
+N=32 split 15 16 mitm_primes 800015 C 131944267 seconds_mitm 66.25 seconds_tables 0.21 seconds_blocks 10.50 seconds_total 76.99 
+split17 N=29 split 17 11 mitm_primes 117149 seconds_mitm 10.58 seconds_blocks 1.07 seconds_total 12.50 
+split17 N=30 split 17 12 mitm_primes 220690 seconds_mitm 20.36 seconds_blocks 2.15 seconds_total 23.37 
+split17 N=31 split 17 13 mitm_primes 418696 seconds_mitm 42.35 seconds_blocks 4.26 seconds_total 47.49 
+split17 N=32 split 17 14 mitm_primes 800015 seconds_mitm 92.26 seconds_blocks 7.99 seconds_total 101.11 
+split13 N=29 split 13 15 mitm_primes 117149 seconds_mitm 3.97 seconds_blocks 2.73 seconds_total 6.76 
+split13 N=30 split 13 16 mitm_primes 220690 seconds_mitm 11.71 seconds_blocks 5.16 seconds_total 16.94 
+split13 N=31 split 13 17 mitm_primes 418696 seconds_mitm 36.01 seconds_blocks 10.17 seconds_total 46.25 
+split13 N=32 split 13 18 mitm_primes 800015 seconds_mitm 115.53 seconds_blocks 20.88 seconds_total 136.49 

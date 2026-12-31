@@ -1,0 +1,27 @@
+PUB 1 value=1 set=[1] maxindex=1 sum_ok=1 powerful=1 ispowerful=1 index=0 factor=matrix(0,2)
+PUB 2 value=8 set=[2, 3] maxindex=3 sum_ok=1 powerful=1 ispowerful=1 index=2 factor=Mat([2, 3])
+PUB 3 value=9 set=[1, 2, 3] maxindex=3 sum_ok=1 powerful=1 ispowerful=1 index=3 factor=Mat([3, 2])
+PUB 4 value=25 set=[1, 4] maxindex=4 sum_ok=1 powerful=1 ispowerful=1 index=1 factor=Mat([5, 2])
+PUB 5 value=27 set=[1, 2, 4] maxindex=4 sum_ok=1 powerful=1 ispowerful=1 index=3 factor=Mat([3, 3])
+PUB 6 value=32 set=[2, 3, 4] maxindex=4 sum_ok=1 powerful=1 ispowerful=1 index=6 factor=Mat([2, 5])
+PUB 7 value=121 set=[1, 5] maxindex=5 sum_ok=1 powerful=1 ispowerful=1 index=1 factor=Mat([11, 2])
+PUB 8 value=128 set=[2, 3, 5] maxindex=5 sum_ok=1 powerful=1 ispowerful=1 index=6 factor=Mat([2, 7])
+PUB 9 value=144 set=[4, 5] maxindex=5 sum_ok=1 powerful=1 ispowerful=1 index=8 factor=[2, 4; 3, 2]
+PUB 10 value=729 set=[1, 2, 3, 6] maxindex=6 sum_ok=1 powerful=1 ispowerful=1 index=7 factor=Mat([3, 6])
+PUB 11 value=841 set=[1, 5, 6] maxindex=6 sum_ok=1 powerful=1 ispowerful=1 index=17 factor=Mat([29, 2])
+PUB 12 value=864 set=[4, 5, 6] maxindex=6 sum_ok=1 powerful=1 ispowerful=1 index=24 factor=[2, 5; 3, 3]
+PUB 13 value=5041 set=[1, 7] maxindex=7 sum_ok=1 powerful=1 ispowerful=1 index=1 factor=Mat([71, 2])
+PUB 14 value=5184 set=[4, 5, 7] maxindex=7 sum_ok=1 powerful=1 ispowerful=1 index=24 factor=[2, 6; 3, 4]
+PUB 15 value=40328 set=[2, 3, 8] maxindex=8 sum_ok=1 powerful=1 ispowerful=1 index=6 factor=[2, 3; 71, 2]
+PUB 16 value=41067 set=[1, 2, 4, 6, 8] maxindex=8 sum_ok=1 powerful=1 ispowerful=1 index=43 factor=[3, 5; 13, 2]
+PUB 17 value=45369 set=[1, 2, 3, 7, 8] maxindex=8 sum_ok=1 powerful=1 ispowerful=1 index=71 factor=[3, 2; 71, 2]
+PUB 18 value=45387 set=[1, 2, 4, 7, 8] maxindex=8 sum_ok=1 powerful=1 ispowerful=1 index=75 factor=[3, 3; 41, 2]
+PUB 19 value=46208 set=[2, 3, 5, 6, 7, 8] maxindex=8 sum_ok=1 powerful=1 ispowerful=1 index=118 factor=[2, 7; 19, 2]
+PUB 20 value=46225 set=[1, 4, 5, 6, 7, 8] maxindex=8 sum_ok=1 powerful=1 ispowerful=1 index=121 factor=[5, 2; 43, 2]
+PUB 21 value=363609 set=[1, 2, 3, 6, 9] maxindex=9 sum_ok=1 powerful=1 ispowerful=1 index=39 factor=[3, 4; 67, 2]
+PUB 22 value=403225 set=[1, 4, 8, 9] maxindex=9 sum_ok=1 powerful=1 ispowerful=1 index=137 factor=[5, 2; 127, 2]
+PUB 23 value=3674889 set=[1, 2, 3, 6, 7, 8, 10] maxindex=10 sum_ok=1 powerful=1 ispowerful=1 index=231 factor=[3, 6; 71, 2]
+PUB 24 value=43954688 set=[2, 3, 5, 6, 7, 8, 9, 10, 11] maxindex=11 sum_ok=1 powerful=1 ispowerful=1 index=1014 factor=[2, 9; 293, 2]
+PUB 25 value=6230694987 set=[1, 2, 4, 7, 8, 10, 13] maxindex=13 sum_ok=1 powerful=1 ispowerful=1 index=715 factor=[3, 3; 11, 2; 1381, 2]
+PUB 26 value=1401602635449 set=[1, 2, 3, 7, 8, 9, 10, 11, 12, 13, 14, 15] maxindex=15 sum_ok=1 powerful=1 ispowerful=1 index=16327 factor=[3, 2; 394631, 2]
+PUB_ALL_OK 1 count=26 distinct=26

@@ -1,0 +1,5 @@
+N=29 P=1557256 C_ref=18876206 C=18876206 hits_ref=0 hits=0 ok
+N=30 P=3073833 C_ref=36030310 C=36030310 hits_ref=0 hits=0 ok
+N=31 P=6107391 C_ref=68886207 C=68886207 hits_ref=0 hits=0 ok
+N=32 P=12212229 C_ref=131944267 C=131944267 hits_ref=0 hits=0 ok
+PASS same_split13: 4/4 values of N agree

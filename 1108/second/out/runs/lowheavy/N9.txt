@@ -1,0 +1,21 @@
+N 9
+sums 256
+B 14
+P 50
+split 4 4
+mask_primes 4
+csr_primes 11
+mitm_primes 0
+mitm_candidates 0
+mitm_exactly_once_events 0
+mitm_square_events 0
+C 62
+powerful_count 2
+powerful 363609 {1,2,3,6,9}
+powerful 403225 {1,4,8,9}
+threads 4
+seconds_mitm 0.00
+seconds_tables 0.00
+seconds_blocks 0.00
+seconds_total 0.00
+complete

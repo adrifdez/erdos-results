@@ -1,0 +1,44 @@
+N=29 B=1557256 P=1557256 split=14+14 mask=3 csr=3 mitm=118171
+mitm 5920/118171 primes, 1.7 s
+mitm 11824/118171 primes, 2.0 s
+mitm 17728/118171 primes, 2.2 s
+mitm 23632/118171 primes, 2.4 s
+mitm 29552/118171 primes, 2.6 s
+mitm 35456/118171 primes, 2.8 s
+mitm 41360/118171 primes, 2.9 s
+mitm 47264/118171 primes, 3.1 s
+mitm 53184/118171 primes, 3.2 s
+mitm 59088/118171 primes, 3.4 s
+mitm 64992/118171 primes, 3.5 s
+mitm 70896/118171 primes, 3.7 s
+mitm 76816/118171 primes, 3.8 s
+mitm 82720/118171 primes, 4.0 s
+mitm 88624/118171 primes, 4.1 s
+mitm 94528/118171 primes, 4.3 s
+mitm 100448/118171 primes, 4.5 s
+mitm 106352/118171 primes, 4.6 s
+mitm 112256/118171 primes, 4.8 s
+mitm 118171/118171 primes, 4.9 s
+mitm done 5.4 s, bad events 418326402, good events 4440599
+N=30 B=3073833 P=3073833 split=14+15 mask=3 csr=3 mitm=221712
+mitm 11088/221712 primes, 3.9 s
+mitm 22176/221712 primes, 4.6 s
+mitm 33264/221712 primes, 5.1 s
+mitm 44352/221712 primes, 5.6 s
+mitm 55440/221712 primes, 6.0 s
+mitm 66512/221712 primes, 6.5 s
+mitm 77600/221712 primes, 6.9 s
+mitm 88688/221712 primes, 7.3 s
+mitm 99776/221712 primes, 7.8 s
+mitm 110864/221712 primes, 8.2 s
+mitm 121936/221712 primes, 8.6 s
+mitm 133024/221712 primes, 9.0 s
+mitm 144112/221712 primes, 9.3 s
+mitm 155200/221712 primes, 9.7 s
+mitm 166288/221712 primes, 10.1 s
+mitm 177360/221712 primes, 10.5 s
+mitm 188448/221712 primes, 10.9 s
+mitm 199536/221712 primes, 11.3 s
+mitm 210624/221712 primes, 11.7 s
+mitm 221712/221712 primes, 12.1 s
+mitm done 13.0 s, bad events 861641647, good events 8881925

@@ -1,0 +1,19 @@
+N 14
+sums 8192
+B 157
+P 157
+split 3 10
+mask_primes 15
+csr_primes 0
+mitm_primes 22
+mitm_candidates 2023
+mitm_exactly_once_events 1990
+mitm_square_events 33
+C 1593
+powerful_count 0
+threads 4
+seconds_mitm 0.00
+seconds_tables 0.00
+seconds_blocks 0.00
+seconds_total 0.00
+complete
