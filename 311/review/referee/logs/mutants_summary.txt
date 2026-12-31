@@ -1,0 +1,21 @@
+mutbase N=201: RESULT N=201 no feasible D with 0<|D|<=window
+mutitem N=201: RESULT N=201 MATCHES_CLAIM total time 6.3
+mutwindow N=201: RESULT N=201 no feasible D with 0<|D|<=window
+mutlayer N=201: STAGE1EXACT N=201 below_claim=0 at_claim=0 window_factor=2
+mutbase N=213: RESULT N=213 no feasible D with 0<|D|<=window
+mutitem N=213: RESULT N=213 LARGER_THAN_CLAIM total time 25.8
+mutwindow N=213: RESULT N=213 no feasible D with 0<|D|<=window
+mutlayer N=213: STAGE1EXACT N=213 below_claim=0 at_claim=0 window_factor=2
+mutbase N=220: RESULT N=220 no feasible D with 0<|D|<=window
+mutitem N=220: RESULT N=220 no feasible D with 0<|D|<=window
+mutwindow N=220: RESULT N=220 no feasible D with 0<|D|<=window
+mutlayer N=220: STAGE1EXACT N=220 below_claim=0 at_claim=0 window_factor=2
+mutbase N=221: RESULT N=221 no feasible D with 0<|D|<=window
+mutitem N=221: RESULT N=221 no feasible D with 0<|D|<=window
+mutwindow N=221: RESULT N=221 no feasible D with 0<|D|<=window
+mutlayer N=221: STAGE1EXACT N=221 below_claim=0 at_claim=0 window_factor=2
+mutbase N=227: RESULT N=227 no feasible D with 0<|D|<=window
+mutitem N=227: RESULT N=227 MATCHES_CLAIM total time 6.8
+mutwindow N=227: RESULT N=227 no feasible D with 0<|D|<=window
+mutlayer N=227: STAGE1EXACT N=227 below_claim=0 at_claim=0 window_factor=2
+DONE

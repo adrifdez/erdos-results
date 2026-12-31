@@ -1,0 +1,2 @@
+MONOTONE 221->226: feasible at 221 = 11, inside window at 226 after scaling by 223 = 11, feasible at 226 = 43, infeasible survivors at 226 = 0, missing = 0
+MONOTONE 226->227: feasible at 226 = 43, inside window at 227 after scaling by 227 = 10, feasible at 227 = 22, infeasible survivors at 227 = 0, missing = 0

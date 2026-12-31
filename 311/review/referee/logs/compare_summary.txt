@@ -1,0 +1,10 @@
+COMPARE N=26 window=1000x achieved_by_brute=1351 feasible_by_main=1351 infeasible_survivors=0 stage1_missed=0 identical=True
+COMPARE N=33 window=1000x achieved_by_brute=2149 feasible_by_main=2149 infeasible_survivors=0 stage1_missed=0 identical=True
+COMPARE N=37 window=1000x achieved_by_brute=1290 feasible_by_main=1290 infeasible_survivors=0 stage1_missed=0 identical=True
+COMPARE N=40 window=1000x achieved_by_brute=1862 feasible_by_main=1862 infeasible_survivors=0 stage1_missed=0 identical=True
+COMPARE N=43 window=1000x achieved_by_brute=2726 feasible_by_main=2726 infeasible_survivors=0 stage1_missed=0 identical=True
+COMPARE N=45 window=1000x achieved_by_brute=3477 feasible_by_main=3477 infeasible_survivors=0 stage1_missed=0 identical=True
+COMPARE N=46 window=1000x achieved_by_brute=2051 feasible_by_main=2051 infeasible_survivors=0 stage1_missed=0 identical=True
+COMPARE N=48 window=1000x achieved_by_brute=490 feasible_by_main=490 infeasible_survivors=0 stage1_missed=0 identical=True
+COMPARE N=50 window=1000x achieved_by_brute=1963 feasible_by_main=1963 infeasible_survivors=0 stage1_missed=0 identical=True
+DONE

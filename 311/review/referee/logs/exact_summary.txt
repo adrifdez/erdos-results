@@ -1,0 +1,13 @@
+STAGE1EXACT N=221 below_claim=0 at_claim=1 window_factor=2
+STAGE1EXACT N=222 below_claim=0 at_claim=1 window_factor=2
+STAGE1EXACT N=223 below_claim=0 at_claim=1 window_factor=2
+STAGE1EXACT N=224 below_claim=0 at_claim=1 window_factor=2
+STAGE1EXACT N=225 below_claim=0 at_claim=1 window_factor=2
+STAGE1EXACT N=226 below_claim=0 at_claim=1 window_factor=2
+STAGE1EXACT N=227 below_claim=0 at_claim=1 window_factor=2
+STAGE1EXACT N=228 below_claim=0 at_claim=1 window_factor=2
+STAGE1EXACT N=229 below_claim=0 at_claim=1 window_factor=2
+STAGE1EXACT N=230 below_claim=0 at_claim=1 window_factor=2
+STAGE1EXACT N=231 below_claim=0 at_claim=1 window_factor=2
+STAGE1EXACT N=232 below_claim=0 at_claim=1 window_factor=2
+DONE

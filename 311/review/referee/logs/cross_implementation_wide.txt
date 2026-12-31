@@ -1,0 +1,3 @@
+N=221 window 20x: python 11 survivors hash f76cf06f, cpp 11 survivors hash f76cf06f
+N=226 window 20x: python 43 survivors hash eac07818, cpp 43 survivors hash eac07818
+N=227 window 20x: python 22 survivors hash 4b3e1225, cpp 22 survivors hash 4b3e1225

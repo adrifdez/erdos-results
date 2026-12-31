@@ -1,0 +1,4 @@
+N=224 restricted=40 chosen=30 bits=40.0 lists=524288x2097152
+in_window=398787 survivors=1 time=4.1s
+SURVIVOR -8522764598342891907277443105522439020094328583258386062
+STAGE1EXACT N=224 below_claim=0 at_claim=1 window_factor=2

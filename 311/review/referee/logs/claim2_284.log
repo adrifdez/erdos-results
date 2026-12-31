@@ -1,0 +1,75 @@
+N 284
+L 1809820685966590368064560042952294287323635791604197016496149498651944117569488965965339008662640956749790351016088336574624000
+claim*L 59877692177121996068814561820001674247945388121247838462957776527577446558088
+window |D| <= 119755384354243992137629123640003348495890776242495676925915553055154893116176
+bitmap prime 7 scale 381024000 cap 381024000 items 79; upper levels 57; bottom prime 7 cap 381024000 items 79
+  level p=283 power=283 width=1 big=1
+  level p=281 power=281 width=1 big=1
+  level p=277 power=277 width=1 big=1
+  level p=271 power=271 width=1 big=1
+  level p=269 power=269 width=1 big=1
+  level p=263 power=263 width=1 big=1
+  level p=257 power=257 width=1 big=1
+  level p=251 power=251 width=1 big=1
+  level p=241 power=241 width=1 big=1
+  level p=239 power=239 width=1 big=1
+  level p=233 power=233 width=1 big=1
+  level p=229 power=229 width=1 big=1
+  level p=227 power=227 width=1 big=1
+  level p=223 power=223 width=1 big=1
+  level p=211 power=211 width=1 big=1
+  level p=199 power=199 width=1 big=1
+  level p=197 power=197 width=1 big=1
+  level p=193 power=193 width=1 big=1
+  level p=191 power=191 width=1 big=1
+  level p=181 power=181 width=1 big=1
+  level p=179 power=179 width=1 big=1
+  level p=173 power=173 width=1 big=1
+  level p=167 power=167 width=1 big=1
+  level p=163 power=163 width=1 big=1
+  level p=157 power=157 width=1 big=1
+  level p=151 power=151 width=1 big=1
+  level p=149 power=149 width=1 big=1
+  level p=139 power=139 width=2 big=1
+  level p=137 power=137 width=2 big=1
+  level p=131 power=131 width=2 big=1
+  level p=127 power=127 width=2 big=1
+  level p=113 power=113 width=2 big=1
+  level p=109 power=109 width=2 big=1
+  level p=107 power=107 width=2 big=1
+  level p=103 power=103 width=2 big=1
+  level p=101 power=101 width=2 big=1
+  level p=97 power=97 width=2 big=1
+  level p=89 power=89 width=3 big=1
+  level p=83 power=83 width=3 big=1
+  level p=79 power=79 width=3 big=1
+  level p=73 power=73 width=3 big=1
+  level p=71 power=71 width=4 big=0
+  level p=67 power=67 width=4 big=0
+  level p=61 power=61 width=4 big=0
+  level p=59 power=59 width=4 big=0
+  level p=53 power=53 width=5 big=0
+  level p=47 power=47 width=6 big=0
+  level p=43 power=43 width=6 big=0
+  level p=41 power=41 width=6 big=0
+  level p=37 power=37 width=7 big=0
+  level p=31 power=31 width=9 big=0
+  level p=29 power=29 width=9 big=0
+  level p=23 power=23 width=12 big=0
+  level p=19 power=19 width=14 big=0
+  level p=17 power=17 width=16 big=0
+  level p=13 power=169 width=19 big=0
+  level p=11 power=121 width=21 big=0
+stage1 enumerated primes: 283(2) 281(2) 277(2) 271(2) 269(2) 263(2) 257(2) 251(2) 241(2) 239(2) 233(2) 229(2) 227(2) 223(2) 211(2) 199(2) 197(2) 193(2) 191(2) 181(2) 179(2) 173(2) 167(2) 163(2) 157(2) 151(2) 149(2) 13(2) 139(4) 137(4) 131(4) 127(4) 113(4) 109(4) 107(4) 103(4) 101(4) 97(4) 89(8)
+stage1 filter primes: 83(8) 79(8) 73(8) 11(4) 3(2) 71(16) 67(16) 61(16) 59(16) 53(27) 5(4) 47(33) 43(37) 41(39) 37(36)
+stage1 enumeration bits 51.00 modulus bits 287.4 window bits 257.0
+stage1 list sizes 67108864 x 33554432 acceptAll 0 time 17.6
+stage1 pairs in approximate window 1589725 time 33.9
+stage1 exact candidates in window 1589724, after all residue filters 1, time 34.7
+  survivor 0 D=-59877692177121996068814561820001674247945388121247838462957776527577446558088
+bitmap built time 34.9
+prefix bitmaps built time 38.8
+candidate D=-59877692177121996068814561820001674247945388121247838462957776527577446558088 |D|=claim*L feasible=1 leaves=1 time 0.0s
+witness check: sum L/n - L = -59877692177121996068814561820001674247945388121247838462957776527577446558088, equals D: 1, distinct 1, size 67
+witness: 6 7 9 16 27 32 43 47 59 67 71 73 74 75 79 86 89 98 101 103 109 121 123 125 131 142 146 148 149 151 152 155 157 159 162 163 170 173 181 183 191 195 197 201 202 203 212 214 215 217 218 220 222 239 243 244 253 254 257 259 261 262 265 268 282 283 284
+RESULT N=284 delta=562638488396132784948255431/17005912185262141041901020785697414169252900766461800513172952239063334988000 MATCHES_CLAIM total time 38.8

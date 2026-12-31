@@ -1,0 +1,23 @@
+N 33
+L 144403552893600
+claim*L 4297800
+window |D| <= 8595600
+bitmap prime 19 scale 6983776800 cap 6983777215 items 30; upper levels 3; bottom prime 13 cap 21621601 items 28
+  level p=31 power=31 width=1 big=0
+  level p=29 power=29 width=1 big=0
+  level p=23 power=23 width=1 big=0
+stage1 enumerated primes: 31(2) 29(2) 23(2) 19(2) 17(2) 5(2) 13(4) 3(2) 11(7)
+stage1 filter primes:
+stage1 enumeration bits 11.81 modulus bits 33.7 window bits 24.0
+stage1 list sizes 56 x 64 acceptAll 0 time 0.0
+stage1 pairs in approximate window 4 time 0.0
+stage1 exact candidates in window 3, after all residue filters 3, time 0.0
+  survivor 0 D=-4297800
+  survivor 1 D=6463230
+  survivor 2 D=-8072701
+bitmap built time 2.0
+prefix bitmaps built time 2.0
+candidate D=-4297800 |D|=claim*L feasible=1 leaves=1 time 0.0s
+witness check: sum L/n - L = -4297800, equals D: 1, distinct 1, size 11
+witness: 4 6 7 9 14 17 21 22 23 31 33
+RESULT N=33 delta=1/33599412 MATCHES_CLAIM total time 2.0

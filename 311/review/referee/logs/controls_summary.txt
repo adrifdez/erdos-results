@@ -1,0 +1,13 @@
+claim doubled N=227: RESULT N=227 SMALLER_THAN_CLAIM total time 6.8 
+claim halved N=227: RESULT N=227 LARGER_THAN_CLAIM total time 6.8 
+claim of N=226 used at N=227: RESULT N=227 SMALLER_THAN_CLAIM total time 7.1 
+claim doubled N=221: RESULT N=221 SMALLER_THAN_CLAIM total time 6.6 
+claim numerator+1 N=221: RESULT N=221 SMALLER_THAN_CLAIM total time 6.8 
+budget 36 N=227: RESULT N=227 MATCHES_CLAIM total time 203.8 
+budget 50 N=227: RESULT N=227 MATCHES_CLAIM total time 22.2 
+bitmap prime 7 N=227: RESULT N=227 MATCHES_CLAIM total time 1.8 
+budget 36 N=221: RESULT N=221 MATCHES_CLAIM total time 7.0 
+bitmap prime 7 N=221: RESULT N=221 MATCHES_CLAIM total time 1.7 
+python claim doubled N=227: STAGE1EXACT N=227 below_claim=1 at_claim=0 window_factor=2
+python claim doubled N=221: STAGE1EXACT N=221 below_claim=1 at_claim=0 window_factor=2
+DONE

@@ -1,0 +1,59 @@
+N 204
+L 337293588832926264639465766794841407432394382785157234228847021917234018060677390066992000
+claim*L 151502382784833258108862112202365243165349615978336176
+window |D| <= 303004765569666516217724224404730486330699231956672352
+bitmap prime 11 scale 7683984000 cap 7683984000 items 83; upper levels 41; bottom prime 7 cap 63504000 items 67
+  level p=199 power=199 width=1 big=1
+  level p=197 power=197 width=1 big=1
+  level p=193 power=193 width=1 big=1
+  level p=191 power=191 width=1 big=1
+  level p=181 power=181 width=1 big=1
+  level p=179 power=179 width=1 big=1
+  level p=173 power=173 width=1 big=1
+  level p=167 power=167 width=1 big=1
+  level p=163 power=163 width=1 big=1
+  level p=157 power=157 width=1 big=1
+  level p=151 power=151 width=1 big=1
+  level p=149 power=149 width=1 big=1
+  level p=139 power=139 width=1 big=1
+  level p=137 power=137 width=1 big=1
+  level p=131 power=131 width=1 big=1
+  level p=127 power=127 width=1 big=1
+  level p=113 power=113 width=1 big=1
+  level p=109 power=109 width=1 big=1
+  level p=107 power=107 width=1 big=1
+  level p=103 power=103 width=1 big=1
+  level p=101 power=101 width=2 big=1
+  level p=97 power=97 width=2 big=1
+  level p=89 power=89 width=2 big=1
+  level p=83 power=83 width=2 big=1
+  level p=79 power=79 width=2 big=1
+  level p=73 power=73 width=2 big=1
+  level p=71 power=71 width=2 big=0
+  level p=67 power=67 width=3 big=0
+  level p=61 power=61 width=3 big=0
+  level p=59 power=59 width=3 big=0
+  level p=53 power=53 width=3 big=0
+  level p=47 power=47 width=4 big=0
+  level p=43 power=43 width=4 big=0
+  level p=41 power=41 width=4 big=0
+  level p=37 power=37 width=5 big=0
+  level p=31 power=31 width=6 big=0
+  level p=29 power=29 width=7 big=0
+  level p=23 power=23 width=8 big=0
+  level p=19 power=19 width=10 big=0
+  level p=17 power=17 width=12 big=0
+  level p=13 power=169 width=15 big=0
+stage1 enumerated primes: 199(2) 197(2) 193(2) 191(2) 181(2) 179(2) 173(2) 167(2) 163(2) 157(2) 151(2) 149(2) 139(2) 137(2) 131(2) 127(2) 113(2) 109(2) 107(2) 103(2) 13(2) 11(2) 101(4) 97(4) 89(4) 83(4) 79(4) 73(4) 71(4) 5(2) 67(8) 61(8)
+stage1 filter primes: 59(8) 53(8) 47(16) 43(16) 41(16) 37(27)
+stage1 enumeration bits 43.00 modulus bits 210.8 window bits 178.7
+stage1 list sizes 4194304 x 2097152 acceptAll 0 time 0.7
+stage1 pairs in approximate window 1817 time 1.1
+stage1 exact candidates in window 1816, after all residue filters 1, time 1.2
+  survivor 0 D=151502382784833258108862112202365243165349615978336176
+bitmap built time 6.7
+prefix bitmaps built time 7.0
+candidate D=151502382784833258108862112202365243165349615978336176 |D|=claim*L feasible=1 leaves=1 time 0.0s
+witness check: sum L/n - L = 151502382784833258108862112202365243165349615978336176, equals D: 1, distinct 1, size 49
+witness: 5 9 10 12 14 21 41 47 50 53 59 74 81 83 86 92 94 98 101 111 113 122 123 125 127 131 133 136 137 139 142 145 151 155 171 172 178 179 181 182 185 186 194 195 198 199 202 203 204
+RESULT N=204 delta=178319232757205625643/396996620574821322590177366390628518235771543316796931000 MATCHES_CLAIM total time 7.0
