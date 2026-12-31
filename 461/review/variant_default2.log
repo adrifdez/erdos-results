@@ -1,0 +1,3 @@
+t=83 b=38 flags=[default] status=0 seconds=221.244875220 NONE t=83 b=38 STATS t=83 b=38 dominance=1 squares=0 lookahead=1 bases=8171833 nodes=42019906 
+t=88 b=40 flags=[default] status=0 seconds=296.418158811 NONE t=88 b=40 STATS t=88 b=40 dominance=1 squares=0 lookahead=1 bases=8705604 nodes=60992962 
+stream done

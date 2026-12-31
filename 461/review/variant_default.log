@@ -1,0 +1,5 @@
+t=77 b=36 flags=[default] status=0 seconds=177.251786392 NONE t=77 b=36 STATS t=77 b=36 dominance=1 squares=0 lookahead=1 bases=6788351 nodes=29566150 
+t=80 b=37 flags=[default] status=0 seconds=223.257058567 NONE t=80 b=37 STATS t=80 b=37 dominance=1 squares=0 lookahead=1 bases=7667438 nodes=36047086 
+t=90 b=41 flags=[default] status=0 seconds=531.117902820 NONE t=90 b=41 STATS t=90 b=41 dominance=1 squares=0 lookahead=1 bases=8916832 nodes=78600228 
+t=65 b=31 flags=[nolook] status=0 seconds=28.977300033 NONE t=65 b=31 STATS t=65 b=31 dominance=1 squares=0 lookahead=0 bases=3333779 nodes=6175612 
+stream done

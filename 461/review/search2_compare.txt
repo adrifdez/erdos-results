@@ -1,0 +1,43 @@
+t=14 b=7 m_search461=8 status=0 seconds=.146266170 S2 NONE t=14 b=7 nodes=73
+t=14 b=8 m_search461=8 status=0 seconds=.106018613 S2 FOUND t=14 b=8 literal_f=8 ok=True nodes=22 n=458017552
+t=15 b=7 m_search461=8 status=0 seconds=.137041238 S2 NONE t=15 b=7 nodes=41
+t=15 b=8 m_search461=8 status=0 seconds=.135905595 S2 FOUND t=15 b=8 literal_f=8 ok=True nodes=16 n=5095850752
+t=16 b=8 m_search461=9 status=0 seconds=.210184492 S2 NONE t=16 b=8 nodes=141
+t=16 b=9 m_search461=9 status=0 seconds=.105812178 S2 FOUND t=16 b=9 literal_f=9 ok=True nodes=6 n=5095850751
+t=17 b=8 m_search461=9 status=0 seconds=.260922543 S2 NONE t=17 b=8 nodes=185
+t=17 b=9 m_search461=9 status=0 seconds=.292758232 S2 FOUND t=17 b=9 literal_f=9 ok=True nodes=211 n=21328266951
+t=18 b=9 m_search461=10 status=0 seconds=.521918573 S2 NONE t=18 b=9 nodes=609
+t=18 b=10 m_search461=10 status=0 seconds=.335741675 S2 FOUND t=18 b=10 literal_f=10 ok=True nodes=399 n=2423725864550
+t=19 b=9 m_search461=10 status=0 seconds=.538721425 S2 NONE t=19 b=9 nodes=453
+t=19 b=10 m_search461=10 status=0 seconds=.350504186 S2 FOUND t=19 b=10 literal_f=10 ok=True nodes=276 n=4508689545350
+t=20 b=10 m_search461=11 status=0 seconds=.742994051 S2 NONE t=20 b=10 nodes=833
+t=20 b=11 m_search461=11 status=0 seconds=1.023849373 S2 FOUND t=20 b=11 literal_f=11 ok=True nodes=751 n=223429876029349
+t=21 b=10 m_search461=11 status=0 seconds=.728054500 S2 NONE t=21 b=10 nodes=711
+t=21 b=11 m_search461=11 status=0 seconds=.470619548 S2 FOUND t=21 b=11 literal_f=11 ok=True nodes=378 n=1578239275813189
+t=22 b=11 m_search461=12 status=0 seconds=1.104899614 S2 NONE t=22 b=11 nodes=1073
+t=22 b=12 m_search461=12 status=0 seconds=1.594033427 S2 FOUND t=22 b=12 literal_f=12 ok=True nodes=1149 n=1578239275813188
+t=23 b=11 m_search461=12 status=0 seconds=.958189388 S2 NONE t=23 b=11 nodes=937
+t=23 b=12 m_search461=12 status=0 seconds=.732853625 S2 FOUND t=23 b=12 literal_f=12 ok=True nodes=677 n=962416821365988
+t=24 b=12 m_search461=13 status=0 seconds=2.169455629 S2 NONE t=24 b=12 nodes=1481
+t=24 b=13 m_search461=13 status=0 seconds=1.286606219 S2 FOUND t=24 b=13 literal_f=13 ok=True nodes=1429 n=870298448349329987
+t=25 b=12 m_search461=13 status=0 seconds=1.229102778 S2 NONE t=25 b=12 nodes=1057
+t=25 b=13 m_search461=13 status=0 seconds=1.519657344 S2 FOUND t=25 b=13 literal_f=13 ok=True nodes=830 n=870298448349329987
+t=26 b=13 m_search461=14 status=0 seconds=5.493050642 S2 NONE t=26 b=13 nodes=5349
+t=26 b=14 m_search461=14 status=0 seconds=1.446820371 S2 FOUND t=26 b=14 literal_f=14 ok=True nodes=1480 n=5961668857658821377
+t=27 b=13 m_search461=14 status=0 seconds=3.468492195 S2 NONE t=27 b=13 nodes=2637
+t=27 b=14 m_search461=14 status=0 seconds=3.761674826 S2 FOUND t=27 b=14 literal_f=14 ok=True nodes=2201 n=5188840256916716386
+t=28 b=14 m_search461=15 status=0 seconds=23.202940547 S2 NONE t=28 b=14 nodes=21409
+t=28 b=15 m_search461=15 status=0 seconds=6.583218796 S2 FOUND t=28 b=15 literal_f=15 ok=True nodes=6357 n=9815632016803985505
+t=29 b=14 m_search461=15 status=0 seconds=24.333515773 S2 NONE t=29 b=14 nodes=12585
+t=29 b=15 m_search461=15 status=0 seconds=4.990860013 S2 FOUND t=29 b=15 literal_f=15 ok=True nodes=4964 n=9815632016803985505
+t=30 b=15 m_search461=16 status=0 seconds=43.740606648 S2 NONE t=30 b=15 nodes=37621
+t=30 b=16 m_search461=16 status=0 seconds=3.729943576 S2 FOUND t=30 b=16 literal_f=16 ok=True nodes=3469 n=2069011613576051968384
+t=31 b=15 m_search461=16 status=0 seconds=33.884909480 S2 NONE t=31 b=15 nodes=24569
+t=31 b=16 m_search461=16 status=0 seconds=3.282353287 S2 FOUND t=31 b=16 literal_f=16 ok=True nodes=2390 n=2069011613576051968384
+t=32 b=16 m_search461=17 status=0 seconds=82.511029631 S2 NONE t=32 b=16 nodes=58165
+t=32 b=17 m_search461=17 status=0 seconds=.193795566 S2 FOUND t=32 b=17 literal_f=17 ok=True nodes=98 n=11348645728926223394500383
+t=33 b=16 m_search461=17 status=0 seconds=123.959689459 S2 NONE t=33 b=16 nodes=84673
+t=33 b=17 m_search461=17 status=0 seconds=2.605825412 S2 FOUND t=33 b=17 literal_f=17 ok=True nodes=2091 n=17236799001774690917584384
+t=34 b=17 m_search461=18 status=0 seconds=293.210334996 S2 NONE t=34 b=17 nodes=194605
+t=34 b=18 m_search461=18 status=0 seconds=.179403713 S2 FOUND t=34 b=18 literal_f=18 ok=True nodes=101 n=17236799001774690917584383
+t=35 b=17: run stopped by referee (time budget); search2 comparison covers t=14..34

@@ -1,0 +1,77 @@
+t=14 b=8 search_f=8 literal_f=8 ok=True n=5095850752
+  residues=[0, 1, 2, 6, 3, 5] moduli=[16, 27, 25, 49, 121, 169]
+t=15 b=8 search_f=8 literal_f=8 ok=True n=5095850752
+  residues=[0, 1, 2, 6, 3, 5] moduli=[16, 27, 25, 49, 121, 169]
+t=16 b=9 search_f=9 literal_f=9 ok=True n=5095850751
+  residues=[15, 0, 1, 5, 2, 4] moduli=[16, 27, 25, 49, 121, 169]
+t=17 b=9 search_f=9 literal_f=9 ok=True n=21328266951
+  residues=[7, 0, 1, 5, 2, 4] moduli=[32, 27, 25, 49, 121, 169]
+t=18 b=10 search_f=10 literal_f=10 ok=True n=2423725864550
+  residues=[6, 26, 0, 4, 1, 3, 7] moduli=[32, 27, 25, 49, 121, 169, 289]
+t=19 b=10 search_f=10 literal_f=10 ok=True n=4508689545350
+  residues=[6, 17, 0, 4, 1, 3, 7] moduli=[32, 27, 25, 49, 121, 169, 289]
+t=20 b=11 search_f=11 literal_f=11 ok=True n=675033009290629
+  residues=[5, 16, 4, 3, 0, 2, 6, 8] moduli=[32, 27, 25, 49, 121, 169, 289, 361]
+t=21 b=11 search_f=11 literal_f=11 ok=True n=1578239275813189
+  residues=[5, 16, 14, 3, 0, 2, 6, 8] moduli=[32, 27, 25, 49, 121, 169, 289, 361]
+t=22 b=12 search_f=12 literal_f=12 ok=True n=962416821365988
+  residues=[4, 15, 13, 2, 10, 1, 5, 7] moduli=[32, 27, 25, 49, 121, 169, 289, 361]
+t=23 b=12 search_f=12 literal_f=12 ok=True n=962416821365988
+  residues=[4, 15, 13, 2, 10, 1, 5, 7] moduli=[32, 27, 25, 49, 121, 169, 289, 361]
+t=24 b=13 search_f=13 literal_f=13 ok=True n=870298448349329987
+  residues=[3, 14, 12, 1, 9, 0, 4, 6, 10] moduli=[32, 27, 25, 49, 121, 169, 289, 361, 529]
+t=25 b=13 search_f=13 literal_f=13 ok=True n=870298448349329987
+  residues=[3, 14, 12, 1, 9, 0, 4, 6, 10] moduli=[32, 27, 25, 49, 121, 169, 289, 361, 529]
+t=26 b=14 search_f=14 literal_f=14 ok=True n=2039826383304445377
+  residues=[1, 0, 2, 5, 4, 5, 4, 11, 16] moduli=[32, 27, 125, 49, 121, 169, 289, 361, 529]
+t=27 b=14 search_f=14 literal_f=14 ok=True n=5188840256916716386
+  residues=[2, 13, 11, 0, 8, 12, 3, 5, 9] moduli=[32, 27, 125, 49, 121, 169, 289, 361, 529]
+t=28 b=15 search_f=15 literal_f=15 ok=True n=15056604629732333505
+  residues=[1, 12, 5, 5, 2, 6, 2, 9, 13] moduli=[32, 81, 125, 49, 121, 169, 289, 361, 529]
+t=29 b=15 search_f=15 literal_f=15 ok=True n=12773506850345909505
+  residues=[1, 12, 5, 5, 2, 6, 2, 4, 13] moduli=[32, 81, 125, 49, 121, 169, 289, 361, 529]
+t=30 b=16 search_f=16 literal_f=16 ok=True n=12968258970844596424384
+  residues=[0, 1, 9, 1, 5, 2, 1, 3, 15, 23] moduli=[32, 81, 125, 49, 121, 169, 289, 361, 529, 841]
+t=31 b=16 search_f=16 literal_f=16 ok=True n=4679162490382122748384
+  residues=[0, 1, 9, 1, 5, 2, 1, 3, 12, 23] moduli=[32, 81, 125, 49, 121, 169, 289, 361, 529, 841]
+t=32 b=17 search_f=17 literal_f=17 ok=True n=5337700875876056044180383
+  residues=[31, 0, 8, 0, 10, 1, 16, 2, 11, 22, 24] moduli=[32, 81, 125, 49, 121, 169, 289, 361, 529, 841, 961]
+t=33 b=17 search_f=17 literal_f=17 ok=True n=28125462775558053324424384
+  residues=[0, 1, 9, 1, 5, 2, 0, 3, 12, 23, 25] moduli=[64, 81, 125, 49, 121, 169, 289, 361, 529, 841, 961]
+t=34 b=18 search_f=18 literal_f=18 ok=True n=17903704889139066592600383
+  residues=[63, 0, 8, 0, 4, 1, 16, 2, 11, 22, 24] moduli=[64, 81, 125, 49, 121, 169, 289, 361, 529, 841, 961]
+t=35 b=18 search_f=18 literal_f=18 ok=True n=14239728851266577076818382
+  residues=[14, 9, 7, 3, 4, 8, 16, 1, 5, 11, 13] moduli=[64, 81, 125, 49, 121, 169, 289, 361, 529, 841, 961]
+t=36 b=19 search_f=19 literal_f=19 ok=True n=25070319286338749271309632
+  residues=[0, 2, 7, 3, 6, 2, 10, 6, 7, 21, 24] moduli=[64, 81, 125, 49, 121, 169, 289, 361, 529, 841, 961]
+t=37 b=19 search_f=19 literal_f=19 ok=True n=2640926544901145009279876
+  residues=[4, 2, 1, 0, 6, 1, 10, 0, 7, 17, 24] moduli=[64, 81, 125, 49, 121, 169, 289, 361, 529, 841, 961]
+t=38 b=20 search_f=20 literal_f=20 ok=True n=10094385013844492124776693376
+  residues=[0, 0, 1, 3, 3, 7, 5, 11, 19, 17, 23, 33] moduli=[64, 81, 125, 49, 121, 169, 289, 361, 529, 841, 961, 1369]
+t=39 b=20 search_f=20 literal_f=20 ok=True n=10881531831032797191999565376
+  residues=[0, 2, 1, 0, 3, 7, 10, 13, 4, 15, 17, 33] moduli=[64, 81, 125, 49, 121, 169, 289, 361, 529, 841, 961, 1369]
+t=2 b=1 search_f=1 literal_f=1 ok=True n=0
+  residues=[] moduli=[]
+t=3 b=2 search_f=2 literal_f=2 ok=True n=0
+  residues=[0] moduli=[4]
+t=4 b=3 search_f=3 literal_f=3 ok=True n=27
+  residues=[3, 0] moduli=[4, 9]
+t=5 b=3 search_f=3 literal_f=3 ok=True n=9
+  residues=[1, 0] moduli=[8, 9]
+t=6 b=4 search_f=4 literal_f=4 ok=True n=776
+  residues=[0, 2, 1] moduli=[8, 9, 25]
+t=7 b=4 search_f=4 literal_f=4 ok=True n=176
+  residues=[0, 5, 1] moduli=[8, 9, 25]
+t=8 b=5 search_f=5 literal_f=5 ok=True n=3775
+  residues=[7, 4, 0, 2] moduli=[8, 9, 25, 49]
+t=9 b=5 search_f=5 literal_f=5 ok=True n=47875
+  residues=[3, 4, 0, 2] moduli=[16, 9, 25, 49]
+t=10 b=6 search_f=6 literal_f=6 ok=True n=259554
+  residues=[2, 3, 4, 1] moduli=[16, 27, 25, 49]
+t=11 b=6 search_f=6 literal_f=6 ok=True n=259554
+  residues=[2, 3, 4, 1] moduli=[16, 27, 25, 49]
+t=12 b=7 search_f=7 literal_f=7 ok=True n=9785153
+  residues=[1, 2, 3, 0, 4] moduli=[16, 27, 25, 49, 121]
+t=13 b=7 search_f=7 literal_f=7 ok=True n=9785153
+  residues=[1, 2, 3, 0, 4] moduli=[16, 27, 25, 49, 121]
+VERIFY_ALL_OK

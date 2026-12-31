@@ -1,0 +1,12 @@
+lookahead t=60 m=29 below: DONE t=60 ub=28 range=[0,2592) nodes 217268 leaves 0 verdict NONE | at: DONE t=60 ub=29 range=[0,2592) nodes 1067658 leaves 0 verdict NONE
+lookahead t=65 m=32 below: DONE t=65 ub=31 range=[0,5265) nodes 3943139 leaves 0 verdict NONE | at: DONE t=65 ub=32 range=[0,5265) nodes 15865897 leaves 0 verdict NONE
+lookahead t=69 m=33 below: DONE t=69 ub=32 range=[0,5265) nodes 2986641 leaves 0 verdict NONE | at: DONE t=69 ub=33 range=[0,5265) nodes 12361707 leaves 0 verdict NONE
+reflection t=60 m=29 below: DONE t=60 ub=28 range=[0,2673) nodes 1153542 leaves 0 verdict NONE | at: DONE t=60 ub=29 range=[0,2673) nodes 1949 leaves 1 verdict FOUND
+reflection t=65 m=32 below: DONE t=65 ub=31 range=[0,5184) nodes 15766356 leaves 0 verdict NONE | at: DONE t=65 ub=32 range=[0,5184) nodes 30801 leaves 1 verdict FOUND
+reflection t=69 m=33 below: DONE t=69 ub=32 range=[0,5184) nodes 12273187 leaves 0 verdict NONE | at: DONE t=69 ub=33 range=[0,5184) nodes 19374 leaves 1 verdict FOUND
+third t=60 m=29 below: DONE t=60 ub=28 range=[0,2592) nodes 870036 leaves 0 verdict NONE | at: DONE t=60 ub=29 range=[0,2592) nodes 1638 leaves 1 verdict FOUND
+third t=65 m=32 below: DONE t=65 ub=31 range=[0,5265) nodes 13459215 leaves 0 verdict NONE | at: DONE t=65 ub=32 range=[0,5265) nodes 28850 leaves 1 verdict FOUND
+third t=69 m=33 below: DONE t=69 ub=32 range=[0,5265) nodes 10221111 leaves 0 verdict NONE | at: DONE t=69 ub=33 range=[0,5265) nodes 17555 leaves 1 verdict FOUND
+cap t=60 m=29 below: DONE t=60 ub=28 range=[0,2592) nodes 1067658 leaves 0 verdict NONE | at: DONE t=60 ub=29 range=[0,2592) nodes 1949 leaves 1 verdict FOUND
+cap t=65 m=32 below: DONE t=65 ub=31 range=[0,5265) nodes 15865897 leaves 0 verdict NONE | at: DONE t=65 ub=32 range=[0,5265) nodes 30801 leaves 1 verdict FOUND
+cap t=69 m=33 below: DONE t=69 ub=32 range=[0,5265) nodes 12361707 leaves 0 verdict NONE | at: DONE t=69 ub=33 range=[0,5265) nodes 19374 leaves 1 verdict FOUND

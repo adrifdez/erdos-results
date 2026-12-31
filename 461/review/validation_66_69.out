@@ -1,0 +1,10 @@
+66 31 28.388928019 NONE t=66 b=31 STATS t=66 b=31 bases_total=3306724 bases_surviving=3306724 solve_nodes=5090970 solutions=0 
+66 32 1.064935941 FOUND t=66 b=32 f=32 base: 2^7:1 3^4:15 5^3:4 7^3:3 large: 11:3 13:12 17:12 19:6 23:21 29:15 31:15 37:31 41:27 43:3 47:21 53:15 59:11 61:11 STATS t=66 b=32 bases_total=72774 bases_surviving=72774 solve_nodes=174564 solutions=1 
+67 31 44.599253671 NONE t=67 b=31 STATS t=67 b=31 bases_total=3210227 bases_surviving=3210227 solve_nodes=4365829 solutions=0 
+67 32 2.186029458 FOUND t=67 b=32 f=32 base: 2^7:3 3^4:10 5^3:1 7^3:4 large: 11:5 13:9 17:10 19:10 23:22 29:9 31:13 37:24 41:29 43:24 47:14 53:14 59:9 61:9 STATS t=67 b=32 bases_total=186721 bases_surviving=186721 solve_nodes=435976 solutions=1 
+68 32 42.027807513 NONE t=68 b=32 STATS t=68 b=32 bases_total=4004216 bases_surviving=4004216 solve_nodes=7701844 solutions=0 
+68 33 1.092013175 FOUND t=68 b=33 f=33 base: 2^7:1 3^4:3 5^3:16 7^3:2 large: 11:9 13:12 17:8 19:15 23:8 29:24 31:20 37:31 41:31 43:31 47:12 53:15 59:9 61:9 67:9 STATS t=68 b=33 bases_total=67936 bases_surviving=67936 solve_nodes=201045 solutions=1 
+69 32 40.050932271 NONE t=69 b=32 STATS t=69 b=32 bases_total=4009463 bases_surviving=4009463 solve_nodes=6409421 solutions=0 
+69 33 1.728716067 FOUND t=69 b=33 f=33 base: 2^7:1 3^4:3 5^3:16 7^3:2 large: 11:9 13:12 17:8 19:15 23:8 29:24 31:20 37:33 41:31 43:31 47:12 53:19 59:12 61:9 67:9 STATS t=69 b=33 bases_total=67693 bases_surviving=67693 solve_nodes=148696 solutions=1 
+
+[exited with code 0]

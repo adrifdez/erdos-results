@@ -1,0 +1,9 @@
+t=20 b=10 status=20 seconds=.389816742 [s UNSATISFIABLE] ENCODED t=20 b=10 vars=661 clauses=14119 
+t=24 b=12 status=20 seconds=.614952566 [s UNSATISFIABLE] ENCODED t=24 b=12 vars=906 clauses=22430 
+t=28 b=14 status=20 seconds=3.464109876 [s UNSATISFIABLE] ENCODED t=28 b=14 vars=1196 clauses=41084 
+stream done
+t=32 b=16 status=20 seconds=14.642161490 [s UNSATISFIABLE] ENCODED t=32 b=16 vars=1594 clauses=61284 
+t=36 b=18 status=20 seconds=58.865597798 [s UNSATISFIABLE] ENCODED t=36 b=18 vars=1940 clauses=96106 
+t=40 b=20 status=20 seconds=112.464520410 [s UNSATISFIABLE] ENCODED t=40 b=20 vars=2363 clauses=127869 
+t=44 b=21 status=20 seconds=260.938666065 [s UNSATISFIABLE] ENCODED t=44 b=21 vars=2871 clauses=169316 
+stream done

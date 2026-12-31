@@ -1,0 +1,11 @@
+pair t=73 b=34 exit=0 seconds=93.519373270 NONE t=73 b=34
+pair t=70 b=33 exit=0 seconds=147.767155353 NONE t=70 b=33
+pair t=76 b=35 exit=0 seconds=175.791832741 NONE t=76 b=35
+pair t=77 b=36 exit=0 seconds=231.781127593 NONE t=77 b=36
+pair t=80 b=37 exit=0 seconds=341.548136352 NONE t=80 b=37
+pair t=83 b=38 exit=0 seconds=421.309330525 NONE t=83 b=38
+pair t=85 b=39 exit=0 seconds=554.213155674 NONE t=85 b=39
+pair t=88 b=40 exit=0 seconds=571.165392116 NONE t=88 b=40
+stream done 73:34 77:36 83:38 88:40
+pair t=90 b=41 exit=0 seconds=415.770759427 NONE t=90 b=41
+stream done 70:33 76:35 80:37 85:39 90:41

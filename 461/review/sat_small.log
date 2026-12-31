@@ -1,0 +1,25 @@
+t=2 b=0 status=20 seconds=.011050426 [s UNSATISFIABLE] ENCODED t=2 b=0 vars=3 clauses=4 
+t=2 b=1 status=10 seconds=.016177225 [s SATISFIABLE] ENCODED t=2 b=1 vars=5 clauses=6 SAT_WITNESS t=2 b=1 literal_f=1 ok=True n=0
+t=3 b=1 status=20 seconds=.011196069 [s UNSATISFIABLE] ENCODED t=3 b=1 vars=13 clauses=21 
+t=3 b=2 status=10 seconds=.011061088 [s SATISFIABLE] ENCODED t=3 b=2 vars=16 clauses=26 SAT_WITNESS t=3 b=2 literal_f=2 ok=True n=2
+t=4 b=2 status=20 seconds=.014001355 [s UNSATISFIABLE] ENCODED t=4 b=2 vars=29 clauses=69 
+t=4 b=3 status=10 seconds=.013063100 [s SATISFIABLE] ENCODED t=4 b=3 vars=33 clauses=76 SAT_WITNESS t=4 b=3 literal_f=3 ok=True n=27
+t=5 b=2 status=20 seconds=.012752075 [s UNSATISFIABLE] ENCODED t=5 b=2 vars=41 clauses=139 
+t=5 b=3 status=10 seconds=.016068967 [s SATISFIABLE] ENCODED t=5 b=3 vars=46 clauses=148 SAT_WITNESS t=5 b=3 literal_f=3 ok=True n=45
+t=6 b=3 status=20 seconds=.011129746 [s UNSATISFIABLE] ENCODED t=6 b=3 vars=67 clauses=283 
+t=6 b=4 status=10 seconds=.011799091 [s SATISFIABLE] ENCODED t=6 b=4 vars=73 clauses=294 SAT_WITNESS t=6 b=4 literal_f=4 ok=True n=1376
+t=7 b=3 status=20 seconds=.010019586 [s UNSATISFIABLE] ENCODED t=7 b=3 vars=78 clauses=387 
+t=7 b=4 status=10 seconds=.015853675 [s SATISFIABLE] ENCODED t=7 b=4 vars=85 clauses=400 SAT_WITNESS t=7 b=4 literal_f=4 ok=True n=176
+t=8 b=4 status=20 seconds=.013051385 [s UNSATISFIABLE] ENCODED t=8 b=4 vars=113 clauses=651 
+t=8 b=5 status=10 seconds=.032944624 [s SATISFIABLE] ENCODED t=8 b=5 vars=121 clauses=666 SAT_WITNESS t=8 b=5 literal_f=5 ok=True n=3775
+t=9 b=4 status=20 seconds=.025661986 [s UNSATISFIABLE] ENCODED t=9 b=4 vars=136 clauses=1051 
+t=9 b=5 status=10 seconds=.039994046 [s SATISFIABLE] ENCODED t=9 b=5 vars=145 clauses=1068 SAT_WITNESS t=9 b=5 literal_f=5 ok=True n=47875
+t=10 b=5 status=20 seconds=.030011635 [s UNSATISFIABLE] ENCODED t=10 b=5 vars=172 clauses=1584 
+t=10 b=6 status=10 seconds=.014912554 [s SATISFIABLE] ENCODED t=10 b=6 vars=182 clauses=1603 SAT_WITNESS t=10 b=6 literal_f=6 ok=True n=312475
+t=11 b=5 status=20 seconds=.022584395 [s UNSATISFIABLE] ENCODED t=11 b=5 vars=191 clauses=1974 
+t=11 b=6 status=10 seconds=.018762918 [s SATISFIABLE] ENCODED t=11 b=6 vars=202 clauses=1995 SAT_WITNESS t=11 b=6 literal_f=6 ok=True n=524154
+t=12 b=6 status=20 seconds=.035812986 [s UNSATISFIABLE] ENCODED t=12 b=6 vars=246 clauses=2726 
+t=12 b=7 status=10 seconds=.019195788 [s SATISFIABLE] ENCODED t=12 b=7 vars=258 clauses=2749 SAT_WITNESS t=12 b=7 literal_f=7 ok=True n=41801754
+t=13 b=6 status=20 seconds=.043347560 [s UNSATISFIABLE] ENCODED t=13 b=6 vars=269 clauses=3292 
+t=13 b=7 status=10 seconds=.045094049 [s SATISFIABLE] ENCODED t=13 b=7 vars=282 clauses=3317 SAT_WITNESS t=13 b=7 literal_f=7 ok=True n=9785153
+stream done

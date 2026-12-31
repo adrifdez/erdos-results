@@ -1,0 +1,43 @@
+t=70 b=34 classes_field=34 moduli_ok=True residues_ok=True digits(n)=54 f(n)=34 f(n+M)=34 f(n+7M)=34 ok=True
+  n=330176659514342659431531952035144135219694073522896384
+t=71 b=34 classes_field=34 moduli_ok=True residues_ok=True digits(n)=54 f(n)=34 f(n+M)=34 f(n+7M)=34 ok=True
+  n=128234495298930801569011849821022366322756363109280640
+t=72 b=34 classes_field=34 moduli_ok=True residues_ok=True digits(n)=58 f(n)=34 f(n+M)=34 f(n+7M)=34 ok=True
+  n=3108908931946202577299133427356778108544137560110012315140
+t=73 b=35 classes_field=35 moduli_ok=True residues_ok=True digits(n)=58 f(n)=35 f(n+M)=35 f(n+7M)=35 ok=True
+  n=1300675090052460259795031344107812146410163525643531968384
+t=74 b=35 classes_field=35 moduli_ok=True residues_ok=True digits(n)=61 f(n)=35 f(n+M)=35 f(n+7M)=35 ok=True
+  n=1567220429038820518247603647689050599209964610742072932576000
+t=75 b=35 classes_field=35 moduli_ok=True residues_ok=True digits(n)=61 f(n)=35 f(n+M)=35 f(n+7M)=35 ok=True
+  n=5189092314467684780368328408575410636533993865161826211333760
+t=76 b=36 classes_field=36 moduli_ok=True residues_ok=True digits(n)=61 f(n)=36 f(n+M)=36 f(n+7M)=36 ok=True
+  n=5189092314467684780368328408575410636533993865161826211333760
+t=77 b=37 classes_field=37 moduli_ok=True residues_ok=True digits(n)=62 f(n)=37 f(n+M)=37 f(n+7M)=37 ok=True
+  n=11519303772893026821045096347520843935020442102091676374118022
+t=78 b=37 classes_field=37 moduli_ok=True residues_ok=True digits(n)=61 f(n)=37 f(n+M)=37 f(n+7M)=37 ok=True
+  n=9011780620690136905915768761646876722583915852910541768208646
+t=79 b=37 classes_field=37 moduli_ok=True residues_ok=True digits(n)=62 f(n)=37 f(n+M)=37 f(n+7M)=37 ok=True
+  n=12308916279924601431318587724405829574914995865957930767483392
+t=80 b=38 classes_field=38 moduli_ok=True residues_ok=True digits(n)=65 f(n)=38 f(n+M)=38 f(n+7M)=38 ok=True
+  n=28371147584477408914953602963239821320310856646085821200673435136
+t=81 b=38 classes_field=38 moduli_ok=True residues_ok=True digits(n)=65 f(n)=38 f(n+M)=38 f(n+7M)=38 ok=True
+  n=22458459371297615752382803662642830313773328573717777204332096514
+t=82 b=38 classes_field=38 moduli_ok=True residues_ok=True digits(n)=65 f(n)=38 f(n+M)=38 f(n+7M)=38 ok=True
+  n=79584627025526131244511486174821560201034976182203125294589141760
+t=83 b=39 classes_field=39 moduli_ok=True residues_ok=True digits(n)=65 f(n)=39 f(n+M)=39 f(n+7M)=39 ok=True
+  n=38192775336836225275761918945864578260010271877793015082607642880
+t=84 b=39 classes_field=39 moduli_ok=True residues_ok=True digits(n)=69 f(n)=39 f(n+M)=39 f(n+7M)=39 ok=True
+  n=485002075311499760130566523815189821125610706920689432221731903786880
+t=85 b=40 classes_field=40 moduli_ok=True residues_ok=True digits(n)=69 f(n)=40 f(n+M)=40 f(n+7M)=40 ok=True
+  n=595181060855752709092265262668553772040287256184841591017221164277252
+t=86 b=40 classes_field=40 moduli_ok=True residues_ok=True digits(n)=70 f(n)=40 f(n+M)=40 f(n+7M)=40 ok=True
+  n=1207671807906678387195170500535255888800679540043038983500886381706502
+t=87 b=40 classes_field=40 moduli_ok=True residues_ok=True digits(n)=70 f(n)=40 f(n+M)=40 f(n+7M)=40 ok=True
+  n=1503888325685385870481186471688939943860006284777650201639694094069250
+t=88 b=41 classes_field=41 moduli_ok=True residues_ok=True digits(n)=70 f(n)=41 f(n+M)=41 f(n+7M)=41 ok=True
+  n=1352128133710685402945767319641793061616744258888196622724312484245888
+t=89 b=41 classes_field=41 moduli_ok=True residues_ok=True digits(n)=70 f(n)=41 f(n+M)=41 f(n+7M)=41 ok=True
+  n=1352128133710685402945767319641793061616744258888196622724312484245888
+t=90 b=42 classes_field=42 moduli_ok=True residues_ok=True digits(n)=73 f(n)=42 f(n+M)=42 f(n+7M)=42 ok=True
+  n=5247270301508399429927940529253760157271668900034029682347394756963866626
+ALL_OK

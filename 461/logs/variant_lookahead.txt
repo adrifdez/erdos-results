@@ -1,0 +1,10 @@
+t=4 period=36 brute=3 first=3 first_plain=3 second=3 second_plain=3 ok
+t=5 period=72 brute=3 first=3 first_plain=3 second=3 second_plain=3 ok
+t=6 period=1800 brute=4 first=5 first_plain=4 second=4 second_plain=4 MISMATCH
+t=7 period=1800 brute=4 first=5 first_plain=4 second=4 second_plain=4 MISMATCH
+t=8 period=88200 brute=5 first=6 first_plain=5 second=5 second_plain=5 MISMATCH
+t=9 period=176400 brute=5 first=6 first_plain=5 second=5 second_plain=5 MISMATCH
+t=10 period=529200 brute=6 first=7 first_plain=6 second=6 second_plain=6 MISMATCH
+t=11 period=529200 brute=6 first=7 first_plain=6 second=6 second_plain=6 MISMATCH
+t=12 period=64033200 brute=7 first=8 first_plain=7 second=7 second_plain=7 MISMATCH
+t=13 period=64033200 brute=7 first=8 first_plain=7 second=7 second_plain=7 MISMATCH

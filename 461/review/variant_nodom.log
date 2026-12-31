@@ -1,0 +1,7 @@
+t=55 b=26 flags=[nodom] status=0 seconds=98.449925442 NONE t=55 b=26 STATS t=55 b=26 dominance=0 squares=0 lookahead=1 bases=12862384 nodes=13823128 
+t=55 b=27 flags=[nodom] status=0 seconds=3.134954809 FOUND t=55 b=27 f=27 base: 2^6:1 3^4:4 5^3:20 7^3:8 large: 11:2 13:2 17:13 19:12 23:12 29:27 31:27 37:13 41:15 43:13 47:11 53:5 STATS t=55 b=27 dominance=0 squares=0 lookahead=1 bases=367924 nodes=459080 
+t=60 b=28 flags=[nodom] status=0 seconds=192.691192339 NONE t=60 b=28 STATS t=60 b=28 dominance=0 squares=0 lookahead=1 bases=21692756 nodes=24485596 
+t=60 b=29 flags=[nodom] status=0 seconds=5.825046870 FOUND t=60 b=29 f=29 base: 2^6:1 3^4:2 5^3:3 7^3:8 large: 11:8 13:8 17:13 19:15 23:7 29:8 31:16 37:15 41:19 43:19 47:13 53:7 59:7 STATS t=60 b=29 dominance=0 squares=0 lookahead=1 bases=538343 nodes=786318 
+t=65 b=31 flags=[nodom] status=0 seconds=1038.498344911 NONE t=65 b=31 STATS t=65 b=31 dominance=0 squares=0 lookahead=1 bases=90757700 nodes=168843264 
+t=65 b=32 flags=[nodom] status=0 seconds=7.703766542 FOUND t=65 b=32 f=32 base: 2^7:1 3^4:4 5^3:2 7^3:4 large: 11:10 13:8 17:14 19:10 23:8 29:14 31:17 37:8 41:29 43:23 47:3 53:15 59:8 61:8 STATS t=65 b=32 dominance=0 squares=0 lookahead=1 bases=789017 nodes=1829427 
+stream done

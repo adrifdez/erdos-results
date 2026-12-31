@@ -1,0 +1,102 @@
+t=14 m=8 seconds_at_m=.008892528 FOUND t=14 b=8 f=8 base: 2^4:1 3^3:2 large: 5:2 7:0 11:7 13:7
+t=14 none_at_m_minus_1_seconds=.009024994
+t=15 m=8 seconds_at_m=.011568894 FOUND t=15 b=8 f=8 base: 2^4:1 3^3:2 large: 5:2 7:0 11:7 13:7
+t=15 none_at_m_minus_1_seconds=.042940930
+t=16 m=9 seconds_at_m=.007137574 FOUND t=16 b=9 f=9 base: 2^4:0 3^3:1 large: 5:3 7:1 11:8 13:8
+t=16 none_at_m_minus_1_seconds=.009788840
+t=17 m=9 seconds_at_m=.008927929 FOUND t=17 b=9 f=9 base: 2^5:8 3^3:1 large: 5:3 7:1 11:8 13:8
+t=17 none_at_m_minus_1_seconds=.010060205
+t=18 m=10 seconds_at_m=.006991322 FOUND t=18 b=10 f=10 base: 2^5:7 3^3:9 large: 5:4 7:2 11:9 13:9 17:9
+t=18 none_at_m_minus_1_seconds=.005985951
+t=19 m=10 seconds_at_m=.008090639 FOUND t=19 b=10 f=10 base: 2^5:7 3^3:18 large: 5:4 7:2 11:9 13:9 17:9
+t=19 none_at_m_minus_1_seconds=.009960313
+t=20 m=11 seconds_at_m=.025802349 FOUND t=20 b=11 f=11 base: 2^5:6 3^3:17 large: 5:0 7:3 11:10 13:10 17:10 19:10
+t=20 none_at_m_minus_1_seconds=.005957003
+t=21 m=11 seconds_at_m=.007995177 FOUND t=21 b=11 f=11 base: 2^5:6 3^3:17 5^2:15 large: 7:3 11:10 13:10 17:10 19:10
+t=21 none_at_m_minus_1_seconds=.014986187
+t=22 m=12 seconds_at_m=.008019526 FOUND t=22 b=12 f=12 base: 2^5:5 3^3:16 5^2:14 large: 7:4 11:0 13:11 17:11 19:11
+t=22 none_at_m_minus_1_seconds=.008535381
+t=23 m=12 seconds_at_m=.025878572 FOUND t=23 b=12 f=12 base: 2^5:5 3^3:16 5^2:14 large: 7:4 11:0 13:11 17:11 19:11
+t=23 none_at_m_minus_1_seconds=.011036093
+t=24 m=13 seconds_at_m=.015948640 FOUND t=24 b=13 f=13 base: 2^5:4 3^3:15 5^2:13 large: 7:5 11:1 13:12 17:12 19:12 23:12
+t=24 none_at_m_minus_1_seconds=.012046374
+t=25 m=13 seconds_at_m=.024292577 FOUND t=25 b=13 f=13 base: 2^5:4 3^3:15 5^2:13 large: 7:5 11:1 13:12 17:12 19:12 23:12
+t=25 none_at_m_minus_1_seconds=.028996614
+t=26 m=14 seconds_at_m=.012513299 FOUND t=26 b=14 f=14 base: 2^5:2 3^3:1 5^3:3 large: 7:1 11:6 13:7 17:12 19:7 23:6
+t=26 none_at_m_minus_1_seconds=.046975793
+t=27 m=14 seconds_at_m=.015094815 FOUND t=27 b=14 f=14 base: 2^5:3 3^3:14 5^3:12 large: 7:6 11:2 13:0 17:13 19:13 23:13
+t=27 none_at_m_minus_1_seconds=.061014767
+t=28 m=15 seconds_at_m=.042864605 FOUND t=28 b=15 f=15 base: 2^5:2 3^4:13 5^3:6 large: 7:1 11:8 13:6 17:14 19:9 23:9
+t=28 none_at_m_minus_1_seconds=.037021090
+t=29 m=15 seconds_at_m=.014148385 FOUND t=29 b=15 f=15 base: 2^5:2 3^4:13 5^3:6 large: 7:1 11:8 13:6 17:14 19:14 23:9
+t=29 none_at_m_minus_1_seconds=.042752179
+t=30 m=16 seconds_at_m=.010529458 FOUND t=30 b=16 f=16 base: 2^5:1 3^4:2 5^3:10 large: 7:5 11:5 13:10 17:15 19:15 23:7 29:5
+t=30 none_at_m_minus_1_seconds=.057182902
+t=31 m=16 seconds_at_m=.014054717 FOUND t=31 b=16 f=16 base: 2^5:1 3^4:2 5^3:10 large: 7:5 11:5 13:10 17:15 19:15 23:10 29:5
+t=31 none_at_m_minus_1_seconds=.046058010
+t=32 m=17 seconds_at_m=.012580686 FOUND t=32 b=17 f=17 base: 2^5:0 3^4:1 5^3:9 large: 7:6 11:0 13:11 17:0 19:16 23:11 29:6 31:6
+t=32 none_at_m_minus_1_seconds=.075912818
+t=33 m=17 seconds_at_m=.028353693 FOUND t=33 b=17 f=17 base: 2^6:1 3^4:2 5^3:10 large: 7:5 11:5 13:10 17:16 19:15 23:10 29:5 31:5
+t=33 none_at_m_minus_1_seconds=.061019266
+t=34 m=18 seconds_at_m=.010025675 FOUND t=34 b=18 f=18 base: 2^6:0 3^4:1 5^3:9 large: 7:6 11:6 13:11 17:0 19:16 23:11 29:6 31:6
+t=34 none_at_m_minus_1_seconds=.100043117
+t=35 m=18 seconds_at_m=.075111419 FOUND t=35 b=18 f=18 base: 2^6:15 3^4:10 5^3:8 large: 7:3 11:6 13:4 17:0 19:17 23:17 29:17 31:17
+t=35 none_at_m_minus_1_seconds=.122234887
+t=36 m=19 seconds_at_m=.015174766 FOUND t=36 b=19 f=19 base: 2^6:1 3^4:3 5^3:8 large: 7:3 11:4 13:10 17:6 19:12 23:15 29:7 31:6
+t=36 none_at_m_minus_1_seconds=.160993858
+t=37 m=19 seconds_at_m=.168920337 FOUND t=37 b=19 f=19 base: 2^6:5 3^4:3 5^3:2 large: 7:6 11:4 13:11 17:6 19:18 23:15 29:11 31:6
+t=37 none_at_m_minus_1_seconds=.155850868
+t=38 m=20 seconds_at_m=.016864840 FOUND t=38 b=20 f=20 base: 2^6:1 3^4:1 5^3:2 large: 7:3 11:7 13:5 17:11 19:7 23:3 29:11 31:7 37:3
+t=38 none_at_m_minus_1_seconds=.223244656
+t=39 m=20 seconds_at_m=.037929315 FOUND t=39 b=20 f=20 base: 2^6:1 3^4:3 5^3:2 large: 7:6 11:7 13:5 17:6 19:5 23:18 29:13 31:13 37:3
+t=39 none_at_m_minus_1_seconds=.132184950
+t=40 m=21 seconds_at_m=.011672573 FOUND t=40 b=21 f=21 base: 2^6:0 3^4:2 5^3:1 large: 7:0 11:8 13:6 17:7 19:6 23:19 29:14 31:14 37:4
+t=40 none_at_m_minus_1_seconds=.177964750
+t=41 m=21 seconds_at_m=.011399895 FOUND t=41 b=21 f=21 base: 2^6:1 3^4:3 5^3:2 large: 7:6 11:9 13:7 17:7 19:15 23:18 29:13 31:13 37:6
+t=41 none_at_m_minus_1_seconds=.215277916
+t=42 m=22 seconds_at_m=.012031734 FOUND t=42 b=22 f=22 base: 2^6:0 3^4:2 5^3:1 large: 7:0 11:10 13:8 17:8 19:16 23:19 29:14 31:14 37:7 41:4
+t=42 none_at_m_minus_1_seconds=.257040370
+t=43 m=22 seconds_at_m=.036971200 FOUND t=43 b=22 f=22 base: 2^6:1 3^4:2 5^3:1 7^2:3 large: 11:4 13:11 17:14 19:15 23:11 29:14 31:14 37:7 41:4
+t=43 none_at_m_minus_1_seconds=.223991267
+t=44 m=22 seconds_at_m=.058159543 FOUND t=44 b=22 f=22 base: 2^6:2 3^4:1 5^3:2 7^2:5 large: 11:5 13:5 17:14 19:8 23:5 29:16 31:14 37:8 41:8 43:2
+t=44 none_at_m_minus_1_seconds=.253870344
+t=45 m=23 seconds_at_m=.042153488 FOUND t=45 b=23 f=23 base: 2^6:1 3^4:3 5^3:1 7^2:1 large: 11:9 13:3 17:16 19:15 23:6 29:19 31:3 37:9 41:6 43:3
+t=45 none_at_m_minus_1_seconds=.487708374
+t=46 m=23 seconds_at_m=.036596176 FOUND t=46 b=23 f=23 base: 2^6:1 3^4:3 5^3:1 7^2:1 large: 11:9 13:3 17:16 19:15 23:6 29:19 31:3 37:9 41:6 43:3
+t=46 none_at_m_minus_1_seconds=.523975320
+t=47 m=23 seconds_at_m=.031021451 FOUND t=47 b=23 f=23 base: 2^6:1 3^4:3 5^3:1 7^2:1 large: 11:9 13:3 17:16 19:15 23:6 29:19 31:3 37:15 41:6 43:6
+t=47 none_at_m_minus_1_seconds=.485186238
+t=48 m=24 seconds_at_m=.012199892 FOUND t=48 b=24 f=24 base: 2^6:0 3^4:2 5^3:15 7^2:0 large: 11:10 13:4 17:0 19:16 23:7 29:20 31:4 37:16 41:7 43:0 47:4
+t=48 none_at_m_minus_1_seconds=.804371806
+t=49 m=24 seconds_at_m=.431244506 FOUND t=49 b=24 f=24 base: 2^6:6 3^4:1 5^3:9 7^2:5 large: 11:8 13:10 17:2 19:11 23:19 29:22 31:22 37:16 41:8 43:8 47:2
+t=49 none_at_m_minus_1_seconds=.803024019
+t=50 m=25 seconds_at_m=.096981630 FOUND t=50 b=25 f=25 base: 2^6:1 3^4:4 5^3:9 7^3:2 large: 11:0 13:5 17:16 19:16 23:18 29:23 31:16 37:15 41:11 43:11 47:5
+t=50 none_at_m_minus_1_seconds=1.378317053
+t=51 m=25 seconds_at_m=.485444859 FOUND t=51 b=25 f=25 base: 2^6:4 3^4:8 5^3:7 7^3:3 large: 11:10 13:12 17:4 19:13 23:21 29:25 31:25 37:18 41:10 43:10 47:4
+t=51 none_at_m_minus_1_seconds=1.278749960
+t=52 m=26 seconds_at_m=.145102763 FOUND t=52 b=26 f=26 base: 2^6:1 3^4:2 5^3:3 7^3:8 large: 11:8 13:4 17:13 19:15 23:7 29:25 31:16 37:15 41:13 43:13 47:7
+t=52 none_at_m_minus_1_seconds=2.350126978
+t=53 m=27 seconds_at_m=.011136976 FOUND t=53 b=27 f=27 base: 2^6:0 3^4:1 5^3:2 7^3:7 large: 11:9 13:5 17:14 19:16 23:8 29:26 31:17 37:16 41:14 43:14 47:8
+t=53 none_at_m_minus_1_seconds=4.318741680
+t=54 m=27 seconds_at_m=.244999788 FOUND t=54 b=27 f=27 base: 2^6:1 3^4:4 5^3:5 7^3:8 large: 11:2 13:2 17:11 19:12 23:12 29:25 31:23 37:13 41:13 43:11 47:11 53:5
+t=54 none_at_m_minus_1_seconds=4.031786636
+t=55 m=27 seconds_at_m=.215810366 FOUND t=55 b=27 f=27 base: 2^6:1 3^4:4 5^3:20 7^3:8 large: 11:2 13:2 17:13 19:12 23:12 29:27 31:27 37:13 41:15 43:13 47:11 53:5
+t=55 none_at_m_minus_1_seconds=3.271017887
+t=56 m=28 seconds_at_m=.068937117 FOUND t=56 b=28 f=28 base: 2^6:0 3^4:3 5^3:19 7^3:7 large: 11:3 13:3 17:14 19:13 23:13 29:28 31:0 37:14 41:16 43:14 47:12 53:6
+t=56 none_at_m_minus_1_seconds=6.062903357
+t=57 m=28 seconds_at_m=.255152720 FOUND t=57 b=28 f=28 base: 2^6:1 3^4:4 5^3:20 7^3:8 large: 11:2 13:2 17:13 19:12 23:12 29:2 31:27 37:13 41:20 43:15 47:11 53:5
+t=57 none_at_m_minus_1_seconds=5.284498713
+t=58 m=28 seconds_at_m=.429914098 FOUND t=58 b=28 f=28 base: 2^6:1 3^4:23 5^3:1 7^3:8 large: 11:8 13:0 17:7 19:4 23:19 29:23 31:24 37:4 41:19 43:19 47:13 53:7
+t=58 none_at_m_minus_1_seconds=4.657013253
+t=59 m=29 seconds_at_m=.251656027 FOUND t=59 b=29 f=29 base: 2^6:0 3^4:22 5^3:25 7^3:7 large: 11:9 13:1 17:8 19:5 23:20 29:24 31:25 37:5 41:20 43:20 47:14 53:8
+t=59 none_at_m_minus_1_seconds=8.341615379
+t=60 m=29 seconds_at_m=.400514643 FOUND t=60 b=29 f=29 base: 2^6:1 3^4:2 5^3:3 7^3:8 large: 11:8 13:8 17:13 19:15 23:7 29:8 31:16 37:15 41:19 43:19 47:13 53:7 59:7
+t=60 none_at_m_minus_1_seconds=8.079348309
+t=61 m=30 seconds_at_m=.008682806 FOUND t=61 b=30 f=30 base: 2^6:0 3^4:1 5^3:2 7^3:7 large: 11:9 13:9 17:14 19:16 23:8 29:9 31:17 37:16 41:20 43:20 47:14 53:0 59:8
+t=61 none_at_m_minus_1_seconds=12.568427478
+t=62 m=30 seconds_at_m=.338947547 FOUND t=62 b=30 f=30 base: 2^6:1 3^4:5 5^3:3 7^3:8 large: 11:8 13:0 17:13 19:15 23:7 29:23 31:8 37:15 41:22 43:22 47:15 53:13 59:7 61:7
+t=62 none_at_m_minus_1_seconds=12.092591515
+t=63 m=31 seconds_at_m=.142949306 FOUND t=63 b=31 f=31 base: 2^6:0 3^4:4 5^3:2 7^3:7 large: 11:9 13:1 17:14 19:16 23:8 29:24 31:9 37:16 41:23 43:23 47:16 53:0 59:8 61:8
+t=63 none_at_m_minus_1_seconds=22.662968162
+t=64 m=31 seconds_at_m=1.535799729 FOUND t=64 b=31 f=31 base: 2^6:2 3^4:15 5^3:11 7^3:1 large: 11:9 13:9 17:14 19:8 23:8 29:9 31:22 37:9 41:24 43:24 47:20 53:9 59:6 61:6
+t=64 none_at_m_minus_1_seconds=34.830644286

@@ -1,0 +1,2 @@
+t=65 b=31 seconds=31.357998095 NONE t=65 b=31 STATS t=65 b=31 bases_total=3333779 bases_surviving=3333779 solve_nodes=6175612 solutions=0 
+t=65 b=32 seconds=.871931350 FOUND t=65 b=32 f=32 base: 2^7:1 3^4:4 5^3:2 7^3:4 large: 11:10 13:8 17:14 19:10 23:8 29:14 31:17 37:8 41:29 43:23 47:3 53:15 59:8 61:8 STATS t=65 b=32 bases_total=59063 bases_surviving=59063 solve_nodes=142494 solutions=1 

@@ -1,0 +1,3 @@
+bound_minus_one: trials=21 rejected=21 (all must be rejected)
+wrong_modulus_of_2: trials=21 rejected=21 (all must be rejected)
+single_residue_changed: trials=454 rejected=401 (informative only)

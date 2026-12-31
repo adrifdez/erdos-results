@@ -1,0 +1,53 @@
+t=14 b=7 m=8 seconds=.008990149 NONE t=14 b=7
+t=14 b=8 m=8 seconds=.009781840 FOUND t=14 b=8 f=8 base: 2^4:1 3^3:2 large: 5:2 7:0 11:7 13:7
+t=15 b=7 m=8 seconds=.008964269 NONE t=15 b=7
+t=15 b=8 m=8 seconds=.010998726 FOUND t=15 b=8 f=8 base: 2^4:1 3^3:2 large: 5:2 7:0 11:7 13:7
+t=16 b=8 m=9 seconds=.032734279 NONE t=16 b=8
+t=16 b=9 m=9 seconds=.010021153 FOUND t=16 b=9 f=9 base: 2^4:0 3^3:1 large: 5:3 7:1 11:8 13:8
+t=17 b=8 m=9 seconds=.019298059 NONE t=17 b=8
+t=17 b=9 m=9 seconds=.016612813 FOUND t=17 b=9 f=9 base: 2^5:8 3^3:1 large: 5:3 7:1 11:8 13:8
+t=18 b=9 m=10 seconds=.126094380 NONE t=18 b=9
+t=18 b=10 m=10 seconds=.024931955 FOUND t=18 b=10 f=10 base: 2^5:7 3^3:0 large: 5:4 7:2 11:9 13:9 17:9
+t=19 b=9 m=10 seconds=.059301489 NONE t=19 b=9
+t=19 b=10 m=10 seconds=.024136078 FOUND t=19 b=10 f=10 base: 2^5:7 3^3:18 large: 5:4 7:2 11:9 13:9 17:9
+t=20 b=10 m=11 seconds=.100206885 NONE t=20 b=10
+t=20 b=11 m=11 seconds=.057046350 FOUND t=20 b=11 f=11 base: 2^5:6 3^3:17 large: 5:0 7:3 11:10 13:10 17:10 19:10
+t=21 b=10 m=11 seconds=.017229653 NONE t=21 b=10
+t=21 b=11 m=11 seconds=.030912360 FOUND t=21 b=11 f=11 base: 2^5:6 3^3:17 5^2:15 large: 7:3 11:10 13:10 17:10 19:10
+t=22 b=11 m=12 seconds=.048784362 NONE t=22 b=11
+t=22 b=12 m=12 seconds=.137569531 FOUND t=22 b=12 f=12 base: 2^5:5 3^3:16 5^2:14 large: 7:4 11:0 13:11 17:11 19:11
+t=23 b=11 m=12 seconds=.039365941 NONE t=23 b=11
+t=23 b=12 m=12 seconds=.063997955 FOUND t=23 b=12 f=12 base: 2^5:5 3^3:16 5^2:14 large: 7:4 11:0 13:11 17:11 19:11
+t=24 b=12 m=13 seconds=.098037366 NONE t=24 b=12
+t=24 b=13 m=13 seconds=.118025620 FOUND t=24 b=13 f=13 base: 2^5:4 3^3:15 5^2:13 large: 7:5 11:1 13:12 17:12 19:12 23:12
+t=25 b=12 m=13 seconds=.028968184 NONE t=25 b=12
+t=25 b=13 m=13 seconds=.093847668 FOUND t=25 b=13 f=13 base: 2^5:4 3^3:15 5^2:13 large: 7:5 11:1 13:12 17:12 19:12 23:12
+t=26 b=13 m=14 seconds=.433183557 NONE t=26 b=13
+t=26 b=14 m=14 seconds=.163978394 FOUND t=26 b=14 f=14 base: 2^5:2 3^3:1 5^3:3 large: 7:1 11:6 13:7 17:12 19:7 23:6
+t=27 b=13 m=14 seconds=.223996492 NONE t=27 b=13
+t=27 b=14 m=14 seconds=.226080540 FOUND t=27 b=14 f=14 base: 2^5:3 3^3:14 5^3:12 large: 7:6 11:2 13:0 17:13 19:13 23:13
+t=28 b=14 m=15 seconds=1.321224299 NONE t=28 b=14
+t=28 b=15 m=15 seconds=.503112395 FOUND t=28 b=15 f=15 base: 2^5:2 3^4:13 5^3:6 large: 7:1 11:8 13:6 17:14 19:9 23:9
+t=29 b=14 m=15 seconds=.823004071 NONE t=29 b=14
+t=29 b=15 m=15 seconds=.378277195 FOUND t=29 b=15 f=15 base: 2^5:2 3^4:13 5^3:6 large: 7:1 11:8 13:6 17:14 19:14 23:9
+t=30 b=15 m=16 seconds=2.759328289 NONE t=30 b=15
+t=30 b=16 m=16 seconds=.398120878 FOUND t=30 b=16 f=16 base: 2^5:1 3^4:2 5^3:10 large: 7:5 11:5 13:10 17:15 19:15 23:7 29:5
+t=31 b=15 m=16 seconds=1.962604382 NONE t=31 b=15
+t=31 b=16 m=16 seconds=.353050376 FOUND t=31 b=16 f=16 base: 2^5:1 3^4:2 5^3:10 large: 7:5 11:5 13:10 17:15 19:15 23:10 29:5
+t=32 b=16 m=17 seconds=4.594358727 NONE t=32 b=16
+t=32 b=17 m=17 seconds=.025882154 FOUND t=32 b=17 f=17 base: 2^5:0 3^4:1 5^3:9 large: 7:6 11:0 13:11 17:0 19:16 23:11 29:6 31:6
+t=33 b=16 m=17 seconds=10.828082659 NONE t=33 b=16
+t=33 b=17 m=17 seconds=.556917046 FOUND t=33 b=17 f=17 base: 2^6:1 3^4:2 5^3:10 large: 7:5 11:5 13:10 17:16 19:15 23:10 29:5 31:5
+t=34 b=17 m=18 seconds=31.330201774 NONE t=34 b=17
+t=34 b=18 m=18 seconds=.025966704 FOUND t=34 b=18 f=18 base: 2^6:0 3^4:1 5^3:9 large: 7:6 11:6 13:11 17:0 19:16 23:11 29:6 31:6
+t=35 b=17 m=18 seconds=16.056130636 NONE t=35 b=17
+t=35 b=18 m=18 seconds=11.546262102 FOUND t=35 b=18 f=18 base: 2^6:15 3^4:10 5^3:8 large: 7:3 11:6 13:4 17:0 19:17 23:17 29:17 31:17
+t=36 b=18 m=19 seconds=25.449452146 NONE t=36 b=18
+t=36 b=19 m=19 seconds=.696818409 FOUND t=36 b=19 f=19 base: 2^6:1 3^4:3 5^3:8 large: 7:3 11:4 13:10 17:6 19:12 23:15 29:7 31:6
+t=37 b=18 m=19 seconds=21.477496817 NONE t=37 b=18
+t=37 b=19 m=19 seconds=4.476673544 FOUND t=37 b=19 f=19 base: 2^6:5 3^4:3 5^3:2 large: 7:6 11:4 13:11 17:6 19:18 23:15 29:11 31:6
+t=38 b=19 m=20 seconds=46.457440210 NONE t=38 b=19
+t=38 b=20 m=20 seconds=1.386074049 FOUND t=38 b=20 f=20 base: 2^6:1 3^4:1 5^3:2 large: 7:3 11:7 13:5 17:11 19:7 23:3 29:11 31:7 37:3
+t=39 b=19 m=20 seconds=37.982381176 NONE t=39 b=19
+t=39 b=20 m=20 seconds=1.146348111 FOUND t=39 b=20 f=20 base: 2^6:1 3^4:3 5^3:2 large: 7:6 11:7 13:5 17:6 19:5 23:18 29:13 31:13 37:3
+variant table stopped by referee after t=39 (time budget)
