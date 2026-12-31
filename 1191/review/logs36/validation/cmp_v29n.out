@@ -1,0 +1,18 @@
+PART part_0000.out MATCH nodes_below_split 21756579 21756579 solutions 0 0
+PART part_0001.out MATCH nodes_below_split 21005600 21005600 solutions 0 0
+PART part_0002.out MATCH nodes_below_split 21083762 21083762 solutions 0 0
+PART part_0003.out MATCH nodes_below_split 21757534 21757534 solutions 0 0
+PART part_0004.out MATCH nodes_below_split 21768835 21768835 solutions 0 0
+PART part_0005.out MATCH nodes_below_split 20635437 20635437 solutions 0 0
+PART part_0006.out MATCH nodes_below_split 21420235 21420235 solutions 0 0
+PART part_0007.out MATCH nodes_below_split 21872785 21872785 solutions 0 0
+PART part_0008.out MATCH nodes_below_split 21957149 21957149 solutions 1 1
+PART part_0009.out MATCH nodes_below_split 20670302 20670302 solutions 0 0
+PART part_0010.out MATCH nodes_below_split 21071049 21071049 solutions 0 0
+PART part_0011.out MATCH nodes_below_split 20965736 20965736 solutions 0 0
+PART part_0012.out MATCH nodes_below_split 21324924 21324924 solutions 0 0
+PART part_0013.out MATCH nodes_below_split 20796347 20796347 solutions 0 0
+PART part_0014.out MATCH nodes_below_split 21273429 21273429 solutions 0 0
+PART part_0015.out MATCH nodes_below_split 21955748 21955748 solutions 0 0
+COMPARED 16 MATCHED 16 main_nodes_below_split 341315451 simple_nodes_below_split 341315451
+ALL_COMPARED_PARTS_MATCH True
