@@ -1,0 +1,28 @@
+CHECK n=1 rho=1/1 PASS strict=NONE strict_nodes=0 strict_wall=0.0 strict_cpu=0.0 part_max=0.0 nonstrict=FOUND nonstrict_wall=0.0 witness_ok=True witness=0 1
+CHECK n=2 rho=1/1 PASS strict=NONE strict_nodes=0 strict_wall=0.0 strict_cpu=0.0 part_max=0.0 nonstrict=FOUND nonstrict_wall=0.0 witness_ok=True witness=0 1 4
+CHECK n=3 rho=1/1 PASS strict=NONE strict_nodes=0 strict_wall=0.0 strict_cpu=0.0 part_max=0.0 nonstrict=FOUND nonstrict_wall=0.0 witness_ok=True witness=0 1 4 6
+CHECK n=4 rho=1/1 PASS strict=NONE strict_nodes=0 strict_wall=0.0 strict_cpu=0.0 part_max=0.0 nonstrict=FOUND nonstrict_wall=0.0 witness_ok=True witness=0 1 3 8 12
+CHECK n=5 rho=1/1 PASS strict=NONE strict_nodes=0 strict_wall=0.0 strict_cpu=0.0 part_max=0.0 nonstrict=FOUND nonstrict_wall=0.0 witness_ok=True witness=0 1 3 7 15 20
+CHECK n=6 rho=1/1 PASS strict=NONE strict_nodes=0 strict_wall=0.0 strict_cpu=0.0 part_max=0.0 nonstrict=FOUND nonstrict_wall=0.0 witness_ok=True witness=0 1 3 7 12 20 36
+CHECK n=7 rho=1/1 PASS strict=NONE strict_nodes=0 strict_wall=0.0 strict_cpu=0.0 part_max=0.0 nonstrict=FOUND nonstrict_wall=0.0 witness_ok=True witness=0 1 3 7 12 20 34 44
+CHECK n=8 rho=1/1 PASS strict=NONE strict_nodes=0 strict_wall=0.0 strict_cpu=0.0 part_max=0.0 nonstrict=FOUND nonstrict_wall=0.0 witness_ok=True witness=0 1 3 7 12 20 34 44 60
+CHECK n=9 rho=1/1 PASS strict=NONE strict_nodes=0 strict_wall=0.0 strict_cpu=0.0 part_max=0.0 nonstrict=FOUND nonstrict_wall=0.0 witness_ok=True witness=0 1 3 7 12 20 35 45 61 75
+CHECK n=10 rho=1/1 PASS strict=NONE strict_nodes=0 strict_wall=0.0 strict_cpu=0.0 part_max=0.0 nonstrict=FOUND nonstrict_wall=0.0 witness_ok=True witness=0 1 3 7 12 20 35 45 61 75 97
+CHECK n=11 rho=1/1 PASS strict=NONE strict_nodes=0 strict_wall=0.0 strict_cpu=0.0 part_max=0.0 nonstrict=FOUND nonstrict_wall=0.0 witness_ok=True witness=0 1 3 7 12 20 35 45 61 75 97 118
+CHECK n=12 rho=1/1 PASS strict=NONE strict_nodes=0 strict_wall=0.0 strict_cpu=0.0 part_max=0.0 nonstrict=FOUND nonstrict_wall=0.0 witness_ok=True witness=0 1 4 6 14 23 30 41 61 73 94 109 143
+CHECK n=13 rho=145/144 PASS strict=NONE strict_nodes=619 strict_wall=0.0 strict_cpu=0.0 part_max=0.0 nonstrict=FOUND nonstrict_wall=0.0 witness_ok=True witness=0 1 3 7 12 20 34 49 59 77 100 121 145 161
+CHECK n=14 rho=65/64 PASS strict=NONE strict_nodes=698 strict_wall=0.0 strict_cpu=0.0 part_max=0.0 nonstrict=FOUND nonstrict_wall=0.0 witness_ok=True witness=0 1 3 7 12 22 35 49 65 82 90 121 141 159 195
+CHECK n=15 rho=51/49 PASS strict=NONE strict_nodes=2036 strict_wall=0.0 strict_cpu=0.0 part_max=0.0 nonstrict=FOUND nonstrict_wall=0.0 witness_ok=True witness=0 1 4 9 11 23 36 51 57 75 95 124 140 157 194 220
+CHECK n=16 rho=53/50 PASS strict=NONE strict_nodes=3966 strict_wall=0.0 strict_cpu=0.0 part_max=0.0 nonstrict=FOUND nonstrict_wall=0.0 witness_ok=True witness=0 1 3 7 15 20 38 49 59 81 106 122 146 173 199 235 263
+CHECK n=17 rho=52/49 PASS strict=NONE strict_nodes=4197 strict_wall=0.0 strict_cpu=0.0 part_max=0.0 nonstrict=FOUND nonstrict_wall=0.0 witness_ok=True witness=0 1 4 6 13 21 32 46 56 83 105 121 144 174 208 237 255 303
+CHECK n=18 rho=119/108 PASS strict=NONE strict_nodes=27009 strict_wall=0.0 strict_cpu=0.0 part_max=0.0 nonstrict=FOUND nonstrict_wall=0.0 witness_ok=True witness=0 1 3 7 16 21 38 46 57 86 109 119 153 185 213 240 282 308 357
+CHECK n=19 rho=10/9 PASS strict=NONE strict_nodes=39536 strict_wall=0.0 strict_cpu=0.0 part_max=0.0 nonstrict=FOUND nonstrict_wall=0.0 witness_ok=True witness=0 1 4 6 14 21 32 48 57 86 98 121 160 179 209 231 255 292 360 393
+CHECK n=20 rho=451/400 PASS strict=NONE strict_nodes=128629 strict_wall=0.0 strict_cpu=0.0 part_max=0.0 nonstrict=FOUND nonstrict_wall=0.0 witness_ok=True witness=0 1 3 7 15 20 36 46 64 86 111 120 162 173 214 251 274 306 344 403 451
+CHECK n=21 rho=147/128 PASS strict=NONE strict_nodes=350809 strict_wall=0.0 strict_cpu=0.0 part_max=0.0 nonstrict=FOUND nonstrict_wall=0.0 witness_ok=True witness=0 1 4 6 13 21 37 48 62 80 108 130 153 183 193 222 294 320 358 377 442 496
+CHECK n=22 rho=147/128 PASS strict=NONE strict_nodes=350809 strict_wall=0.0 strict_cpu=0.0 part_max=0.0 nonstrict=FOUND nonstrict_wall=0.0 witness_ok=True witness=0 1 3 8 12 28 34 51 69 83 98 136 157 176 213 249 294 307 359 383 446 500 546
+CHECK n=23 rho=94/81 PASS strict=NONE strict_nodes=675612 strict_wall=0.0 strict_cpu=0.1 part_max=0.0 nonstrict=FOUND nonstrict_wall=0.0 witness_ok=True witness=0 1 4 6 13 21 40 50 64 75 116 132 163 193 216 249 271 297 376 418 446 511 543 602
+CHECK n=24 rho=341/288 PASS strict=NONE strict_nodes=2320412 strict_wall=0.1 strict_cpu=0.2 part_max=0.1 nonstrict=FOUND nonstrict_wall=0.1 witness_ok=True witness=0 1 4 6 16 27 34 51 73 92 105 134 154 190 228 265 296 305 375 389 471 515 568 623 682
+CHECK n=25 rho=695/576 PASS strict=NONE strict_nodes=8249957 strict_wall=0.2 strict_cpu=0.8 part_max=0.2 nonstrict=FOUND nonstrict_wall=0.2 witness_ok=True witness=0 1 4 6 13 21 35 59 75 86 119 138 156 186 233 243 282 332 374 410 442 503 546 612 695 751
+CHECK n=26 rho=206/169 PASS strict=NONE strict_nodes=16236205 strict_wall=0.4 strict_cpu=1.6 part_max=0.4 nonstrict=FOUND nonstrict_wall=0.4 witness_ok=True witness=0 1 4 6 13 24 32 49 76 90 106 127 161 194 223 258 304 314 373 423 438 517 539 577 702 744 824
+CHECK n=27 rho=149/121 PASS strict=NONE strict_nodes=40119673 strict_wall=1.0 strict_cpu=4.0 part_max=1.0 nonstrict=FOUND nonstrict_wall=1.0 witness_ok=True witness=0 1 4 6 15 27 35 51 73 83 90 149 168 193 211 264 305 318 370 434 462 543 573 613 670 744 793 884
+SUMMARY checked=27 all_pass=True

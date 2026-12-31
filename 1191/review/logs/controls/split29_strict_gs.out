@@ -1,0 +1,2 @@
+gs PASS split n=29 V=495/392 strict=1 split=9 parts=16 whole_nodes=341376155 whole_solutions=0 split_solutions=0 prefixes_ok=True depths_ok=True
+gs SUMMARY split pass=1 fail=0

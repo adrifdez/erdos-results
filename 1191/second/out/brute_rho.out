@@ -1,0 +1,16 @@
+RHO n=1 rho=1/1 ruler=0 1
+RHO n=2 rho=1/1 ruler=0 1 3
+RHO n=3 rho=1/1 ruler=0 1 3 7
+RHO n=4 rho=1/1 ruler=0 1 3 7 12
+RHO n=5 rho=1/1 ruler=0 1 3 7 12 20
+RHO n=6 rho=1/1 ruler=0 1 3 7 12 20 30
+RHO n=7 rho=1/1 ruler=0 1 3 7 12 20 30 44
+RHO n=8 rho=1/1 ruler=0 1 3 7 12 20 30 45 61
+RHO n=9 rho=1/1 ruler=0 1 3 7 12 20 34 44 59 80
+RHO n=10 rho=1/1 ruler=0 1 3 7 12 20 34 49 59 75 99
+RHO n=11 rho=1/1 ruler=0 1 3 7 12 20 34 49 59 75 99 120
+RHO n=12 rho=1/1 ruler=0 1 3 7 15 20 31 41 64 73 91 116 138
+RHO n=13 rho=145/144 ruler=0 1 3 7 12 20 34 49 59 77 100 121 145 161
+RHO n=14 rho=65/64 ruler=0 1 3 7 12 22 35 49 65 82 90 121 141 159 195
+RHO n=15 rho=51/49 ruler=0 1 4 9 11 23 36 51 57 75 95 124 140 157 194 220
+RHO n=16 rho=53/50 ruler=0 1 3 7 15 20 38 49 59 81 106 122 146 173 199 235 263

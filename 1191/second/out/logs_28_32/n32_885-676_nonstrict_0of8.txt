@@ -1,0 +1,2 @@
+STATS prefix_depth=8 prefixes=93706 owned=11714 seconds=123.752 gap_sum_rule=0 complete=1
+RESULT n=32 V=885/676 mode=nonstrict part=0/8 verdict=NONE nodes=936511105
