@@ -1,0 +1,2 @@
+N=139 K=101 FOUND f=101 witness size 101 free PASS
+ladder check failures 0

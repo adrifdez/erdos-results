@@ -1,0 +1,3 @@
+POOL N=133 relations 56691 failures 0
+HS N=133 budget 36 sets 56691 nodes 3083483271 verdict NONE
+5889.82 s

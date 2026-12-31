@@ -1,0 +1,32 @@
+N=99 K=74 NONE f=73 relations 6787 genuine, no hitting set of size 25 (2837472 nodes) PASS
+N=100 K=74 FOUND f=74 witness size 74 free PASS
+N=101 K=75 FOUND f=75 witness size 75 free PASS
+N=102 K=76 NONE f=75 relations 10138 genuine, no hitting set of size 26 (3494506 nodes) PASS
+N=103 K=76 FOUND f=76 witness size 76 free PASS
+N=104 K=77 NONE f=76 relations 11247 genuine, no hitting set of size 27 (7788268 nodes) PASS
+N=105 K=77 NONE f=76 relations 17423 genuine, no hitting set of size 28 (20002909 nodes) PASS
+N=106 K=77 FOUND f=77 witness size 77 free PASS
+N=107 K=78 FOUND f=78 witness size 78 free PASS
+N=108 K=79 NONE f=78 relations 21203 genuine, no hitting set of size 29 (46895010 nodes) PASS
+N=109 K=79 FOUND f=79 witness size 79 free PASS
+N=110 K=80 FOUND f=80 witness size 80 free PASS
+N=111 K=81 FOUND f=81 witness size 81 free PASS
+N=112 K=82 FOUND f=82 witness size 82 free PASS
+N=113 K=83 FOUND f=83 witness size 83 free PASS
+N=114 K=84 NONE f=83 relations 22497 genuine, no hitting set of size 30 (87222594 nodes) PASS
+N=115 K=84 FOUND f=84 witness size 84 free PASS
+N=116 K=85 FOUND f=85 witness size 85 free PASS
+N=117 K=86 NONE f=85 relations 24361 genuine, no hitting set of size 31 (191873640 nodes) PASS
+N=118 K=86 FOUND f=86 witness size 86 free PASS
+N=119 K=87 NONE f=86 relations 28501 genuine, no hitting set of size 32 (320174242 nodes) PASS
+N=120 K=87 NONE f=86 relations 32854 genuine, no hitting set of size 33 (485503902 nodes) PASS
+N=121 K=87 FOUND f=87 witness size 87 free PASS
+N=122 K=88 FOUND f=88 witness size 88 free PASS
+N=123 K=89 FOUND f=89 witness size 89 free PASS
+N=124 K=90 FOUND f=90 witness size 90 free PASS
+N=125 K=91 FOUND f=91 witness size 91 free PASS
+N=126 K=92 FOUND f=92 witness size 92 free PASS
+N=127 K=93 FOUND f=93 witness size 93 free PASS
+N=128 K=94 FOUND f=94 witness size 94 free PASS
+N=129 K=95 FOUND f=95 witness size 95 free PASS
+ladder check failures 0

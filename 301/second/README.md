@@ -1,0 +1,8 @@
+# Program 2: independent checks
+
+Written separately from program 1, with different designs and no shared code.
+
+- `verify_pool.py N pool`: every line must be at least three distinct integers in 1…N whose smallest element a satisfies 1/a = Σ 1/b over the others, checked with Python `Fraction`.
+- `hs301.c` (C): `hs301 N budget pool` decides whether some H with |H| ≤ budget meets every line. It is an exact branch and bound with no heuristic phase: it takes the unmet line with fewest allowed elements and branches on them in increasing order, excluding the earlier ones in each branch, with a greedy packing bound. It reports NONE, or FOUND with H, and then rechecks that H meets every line. Build: `gcc -O2 -march=native -o hs301 hs301.c`.
+- `free_check.py N file` (Python, exact integers): for each a in the set, from the largest down, it propagates the set of possible remainders L·R through the groups of equal largest prime p ≥ 11 (largest p first). It merges equal remainders and indexes each group's subsets by their residue modulo q_p, so that only subsets meeting the p-adic condition of Lemma 2 are combined. What is left is decided with a big-integer bit set over the 7-smooth candidates in units of L/∏_{p≥11} q_p. Multiples of 49 go in the bit set here; in program 1 they are a separate level. A relation found is rechecked with `Fraction`.
+- `check_ladder.py out first_N` reads a ladder state and runs the right check on each N: `free_check.py` on each witness, and `verify_pool.py` plus `hs301` on each certificate. It also checks that K = f(N−1) + 1 and that f(N) follows from the verdict.

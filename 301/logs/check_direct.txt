@@ -1,0 +1,2 @@
+N=133 K=97 NONE f=96 relations 56691 genuine, no hitting set of size 36 (3083483271 nodes) PASS
+N=138 K=101 NONE f=100 relations 82231 genuine, no hitting set of size 37 (3628072320 nodes) PASS

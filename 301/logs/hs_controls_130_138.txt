@@ -1,0 +1,5 @@
+N=130 budget+1=35 hitting_set FOUND broken_pool REJECTED PASS
+N=132 budget+1=36 hitting_set FOUND broken_pool REJECTED PASS
+N=133 budget+1=37 hitting_set FOUND broken_pool REJECTED PASS
+N=138 budget+1=38 hitting_set FOUND broken_pool REJECTED PASS
+hitting set controls failures 0

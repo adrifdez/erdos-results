@@ -1,0 +1,9 @@
+N=130 K=96 NONE f=95 relations 42286 genuine, no hitting set of size 34 (730320186 nodes) PASS
+N=131 K=96 FOUND f=96 witness size 96 free PASS
+N=132 K=97 NONE f=96 relations 48323 genuine, no hitting set of size 35 (1307078538 nodes) PASS
+N=133 K=97 NONE f=96 relations 56691 genuine, no hitting set of size 36 (3083483271 nodes) PASS
+N=134 K=97 FOUND f=97 witness size 97 free PASS
+N=135 K=98 FOUND f=98 witness size 98 free PASS
+N=136 K=99 FOUND f=99 witness size 99 free PASS
+N=137 K=100 FOUND f=100 witness size 100 free PASS
+ladder check failures 0

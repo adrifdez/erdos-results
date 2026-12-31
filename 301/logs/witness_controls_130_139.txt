@@ -1,0 +1,7 @@
+N=131 size 96 witness FREE plus_one_not_free 35/35 PASS
+N=134 size 97 witness FREE plus_one_not_free 37/37 PASS
+N=135 size 98 witness FREE plus_one_not_free 37/37 PASS
+N=136 size 99 witness FREE plus_one_not_free 37/37 PASS
+N=137 size 100 witness FREE plus_one_not_free 37/37 PASS
+N=139 size 101 witness FREE plus_one_not_free 38/38 PASS
+witness controls failures 0
