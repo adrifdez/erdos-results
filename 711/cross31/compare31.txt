@@ -1,0 +1,6 @@
+program 1 pieces: 1080
+program 1: 653752 starts, distinct 653752, first 68972126, last 72201707474601, eighths [81719, 81719, 81719, 81719, 81719, 81719, 81719, 81719], sha256 8d860192ddca1272
+program 2: 653752 starts, distinct 653752, first 68972126, last 72201707474601, eighths [81719, 81719, 81719, 81719, 81719, 81719, 81719, 81719], sha256 8d860192ddca1272
+program 2 obstacles: {'S=25.26.27.28.29.31': 653752}
+program 1 list closed under a -> -73 - a: True
+identical lists: True

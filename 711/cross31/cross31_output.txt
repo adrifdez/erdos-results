@@ -1,0 +1,3 @@
+n=31: program 1 checker on program 2 list: 653752 windows, obstacle at t=74 and system at t=75, failures so far 0
+n=31: program 2 checker on program 1 list: 653752 windows, obstacle at t=74 and system at t=75, failures so far 0
+TOTAL FAILURES 0

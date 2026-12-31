@@ -1,0 +1,12 @@
+n=31 t=74: 653752 deficient windows over [0, 72201776446800), cpu 559624 s, wall of this call 24785 s, 7.75 ns per window
+n=31 t=74: eight ranges [81719, 81719, 81719, 81719, 81719, 81719, 81719, 81719]
+n=31 t=74: reflection closure holds
+n=31 t=74: published witness start 68972126 listed
+n=31: deficient windows at t=74: 653752
+n=31: deficient windows at t=75: 0
+n=31: largest deficient length 74, so M(31) = 76
+n=31 t=74: obstacle {25,26,27,28,29,31} in 653752 windows
+n=31: checker on the listed windows (every 3, all at the largest length): extend-check n=31 t0=74 windows=653752 checked=653752 largest_deficient=74 windows_at_largest=653752 failures=0
+n=31: windows at the largest deficient length 74:
+  a=68972126 obstacle {25,26,27,28,29,31} offsets 22,24,49,50,53 least good length 75
+  a=151912101 obstacle {25,26,27,28,29,31} offsets 20,23,24,49,51 least good length 75

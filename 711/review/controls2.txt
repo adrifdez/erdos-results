@@ -1,0 +1,6 @@
+./small_sweep.sh > v2_small_sweep.txt 2>&1
+./cmp_small.sh 17 3 26 27 28 29 30 31 32 33 34 35 > v2_cmp_17.txt 2>&1
+./cmp_small.sh 18 3 27 28 29 30 31 32 33 34 35 36 > v2_cmp_18.txt 2>&1
+./v2_pub.sh > v2_pub.txt 2>&1
+./cmp_mid.sh > v2_cmp_19.txt 2>&1
+./v2_broken.sh > v2_broken.txt 2>&1

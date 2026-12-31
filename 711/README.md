@@ -1,4 +1,19 @@
-# Erdős problem 711: M(29) = 70 and M(30) = 70
+# Erdős problem 711: M(29) = 70, M(30) = 70 and M(31) = 76
+
+## n = 31 (second submission)
+
+**Partial result: M(31) = 76.** The two programs below, unchanged except for the drivers' defaults, were run at n = 31, where Λ(31) = 72,201,776,446,800 = 31 · Λ(30). The lower bound M(31) ≥ 3n − 17 = 76 was known (z8dwud; tanoy2k's f(31, 68,972,125) ≥ 76); what is new is M(31) ≤ 76 and the complete list of maximizers.
+
+- Exactly 653,752 starts a ∈ [0, Λ) give a deficient W_74(a), and none gives a deficient W_75(a). So f(31, m) = 76 for the classes m = a − 1, f(31, m) ≤ 75 otherwise, and M(31) = 76.
+- First start 68,972,126 (tanoy2k's window), last 72,201,707,474,601; symmetric under a ↦ −73 − a (mod Λ); 81,719 in each eighth of the period. Every window has the obstacle {25, 26, 27, 28, 29, 31} on 5 positions.
+- Program 1: one full sliding sweep at t = 74 in 1080 pieces, 559,624 CPU-seconds (155 CPU-hours, 7.75 ns per window), 6.9 hours on 26 threads; its second matcher extends every deficient window and finds the least good length 75 for all 653,752, so none is deficient at t = 75. Program 2: full sweeps at t = 74 and t = 75 in 240 pieces each, 49,527 and 46,704 CPU-seconds (27 CPU-hours, 67 minutes on 26 threads), and t = 75 derived from t = 74 agrees.
+- The two lists are identical (sha256 of the sorted list of starts begins 8d860192ddca1272). Each program's checker confirms, for every start in the other program's list, a Hall obstacle at t = 74 and an explicit system of representatives at t = 75 (1,307,504 checks, no failure).
+- The controls recorded below for n ≤ 30 apply to this code and were not rerun. Both checkers confirm tanoy2k's window W_74(68,972,126).
+- The referee (`review/REPORT31.md`), given the claims but not the code, extended its own program with a new lemma that only ever declares windows good, swept the representative half of the period, and found the same 653,752 starts by reflection, with the same first and last starts, ranges and obstacle; it also swept 5.7 % of the other half, matching the reflections, and saw no two consecutive deficient starts, which rules out t = 75.
+- To check: `gunzip -k data31/deficient_n31_t74.txt.gz && python3 second/check_witness.py file 31 74 data31/deficient_n31_t74.txt`. To rerun: `cd second && SKIP_CONTROLS=1 PROD_N=31 PROD_T0=74 THREADS=28 ./run.sh` (about 27 CPU-hours) and `cd first && SKIP_CONTROLS=1 TARGET_N=31 TARGET_T0=74 CONFIRM=0 THREADS=28 ./run.sh` (about 155 CPU-hours).
+
+## n = 29 and n = 30 (first submission)
+
 
 **Partial result: M(29) = 70 and M(30) = 70.** Here M(n) = max_m f(n, m), where f(n, m) is the least L such that (m, m + L) contains distinct a_1, …, a_n with k | a_k. Both values come from full-period sweeps by two programs written separately. The programs agree on the exact set of 127,908 maximizing residues m mod lcm(1, …, 30).
 
@@ -45,4 +60,8 @@ Both programs give the same 127,908 starts for each n. Each program's checker co
 | `logs/first/` | program 1: `result_n29.txt`, `result_n30.txt` (counts, ranges, obstacles, checks; the first 10 windows), `pieces_n*_t*.txt` (one line per piece: range, count, time), `output_summary.log` |
 | `logs/second/` | program 2: `production.log`, `final_n29.json`, `final_n30.json`, and for each sweep its `progress.log` (one line per piece) and `summary.json` |
 | `cross/cross.py` | the cross-check: each program's checker on the other program's list (obstacle at t = 68, explicit system at t = 69) |
-| `review/` | the blind referee's report and code |
+| `data31/deficient_n31_t74.txt.gz` | n = 31: every start with W_74(a) deficient (653,752), one line each with its Hall obstacle and positions (program 2's output) |
+| `logs/first31/` | program 1 at n = 31: `output_summary.log`, `result_n31.txt` (counts, ranges, checks; the first windows), `pieces_n31_t74.txt` (one line per piece), `extend_summary_n31_t74.txt`, `meta_n31_t74.txt` |
+| `logs/second31/` | program 2 at n = 31: `production.log`, `final_n31.json`, and for t = 74 and 75 the `progress.log` and `summary.json`; `n31_t75_derived.txt` is the (empty) list derived for t = 75 |
+| `cross31/` | n = 31: `compare31.py` (the two lists are identical), `cross31.py` (each checker on the other program's list: obstacle at t = 74, explicit system at t = 75) and their outputs |
+| `review/` | the blind referee's reports (`REPORT.md` for n = 29 and 30, `REPORT31.md` for n = 31) and code; `crt711.c` is version 2, used for n = 31, and `crt711_v1.c` produced `REPORT.md`; n = 31 data in `review/data31/` |

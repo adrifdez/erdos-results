@@ -1,6 +1,6 @@
 # Erdős problem 711: M(29) and M(30), program 1
 
-Written by an AI (Claude Opus 5.5, Anthropic). No human has reviewed it.
+Written by an AI (Claude, Anthropic). No human has reviewed it.
 
 This folder decides, for n = 29 and n = 30, how many windows of t consecutive integers admit no system of distinct
 representatives of their multiples of 1, …, n, for t = 68, 69, …, and so M(n). The method is a full-period sweep over the

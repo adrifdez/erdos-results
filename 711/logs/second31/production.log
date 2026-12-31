@@ -1,0 +1,6 @@
+2026-12-30T21:56:43Z production start targets=[31] first_t=74 threads=26 derive_only=False
+2026-12-30T22:30:56Z n=31 t=74 {"t": 74, "deficient": 653752, "source": "full sweep", "cpu_seconds": 49526.581, "eighths": [81719, 81719, 81719, 81719, 81719, 81719, 81719, 81719], "reflection_symmetric": true, "minimal_obstacle_patterns": {"25.26.27.28.29.31": 653752}, "first": 68972126, "last": 72201707474601}
+2026-12-30T22:30:57Z n=31 t=75 derived from t=74: {"n": 31, "from_t": 74, "t": 75, "listed_at_t": 653752, "candidates": 0, "deficient": 0}
+2026-12-30T23:03:13Z n=31 t=75 {"t": 75, "deficient": 0, "source": "full sweep", "cpu_seconds": 46703.832, "eighths": [0, 0, 0, 0, 0, 0, 0, 0], "reflection_symmetric": true, "minimal_obstacle_patterns": {}, "first": null, "last": null, "derived_agrees": true}
+2026-12-30T23:03:13Z n=31 final M=76 largest_deficient_t=74
+2026-12-30T23:03:13Z production done

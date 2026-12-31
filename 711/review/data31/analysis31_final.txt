@@ -1,0 +1,9 @@
+chunks=224 covered_intervals=[[0, 6027021], [10810728, 10810800]]
+cpu_secs=71192 base_deficient=0
+representative_half_complete=True
+deficient_in_rep_half=326876 full_set_by_reflection=653752
+first=68972126 last=72201707474601
+ranges8=81719,81719,81719,81719,81719,81719,81719,81719
+consecutive_pairs=0 min_gap=82939975
+second_half_chunks_checked=23 agree=23 disagree=0 a_prime_values=621621
+obstacle_S_position_counts=[(5, 653752)]

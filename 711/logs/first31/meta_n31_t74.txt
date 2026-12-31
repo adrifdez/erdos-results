@@ -1,0 +1,1 @@
+n 31 t 74 period 72201776446800 pieces 1080 piece_length 66853496710 rule exact

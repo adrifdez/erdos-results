@@ -16,7 +16,7 @@ typedef struct {
     u128 freeMask;
 } State;
 
-static int n, t, broken, maxfree = 99;
+static int n, t, broken, maxfree = 99, quick = 2;
 static int nb, nf, nm;
 static int K[MAXM];
 static u64 lamPrime, lamFull;
@@ -24,7 +24,7 @@ static u128 fullmask;
 static u128 resmask[MAXM][MAXM];
 static u128 adj[MAXM];
 static u128 crtE0, crtE[MAXM];
-static u64 deficientCount, exactAugments, exactPairs, baseDeficient;
+static u64 deficientCount, exactAugments, exactPairs, baseDeficient, quickPairs;
 static FILE *outf;
 static int offs[MAXM];
 static u64 curA;
@@ -156,12 +156,107 @@ static void pair_analysis(State *s, int L) {
                 if (!ad1[o1] || !ad2[o2]) { offs[L] = o1; offs[L + 1] = o2; emit_all_from(L + 2); }
     }
     if (broken == 1) return;
+    int np1[MAXM], np2[MAXM];
+    signed char pp1[MAXM][4], pp2[MAXM][4];
+    u128 pd1[MAXM][4], pd2[MAXM][4];
+    if (quick) {
+        u128 matched = fullmask & ~F;
+        for (int o = 0; o < q1; o++) {
+            np1[o] = 0;
+            u128 c = resmask[q1][o] & matched;
+            while (c) {
+                int y = ctz128(c);
+                c &= c - 1;
+                u128 d = adj[(int)s->modAt[y]] & F;
+                if (d && np1[o] < 4) { pp1[o][np1[o]] = (signed char)y; pd1[o][np1[o]] = d; np1[o]++; }
+            }
+        }
+        for (int o = 0; o < q2; o++) {
+            np2[o] = 0;
+            u128 c = resmask[q2][o] & matched;
+            while (c) {
+                int y = ctz128(c);
+                c &= c - 1;
+                u128 d = adj[(int)s->modAt[y]] & F;
+                if (d && np2[o] < 4) { pp2[o][np2[o]] = (signed char)y; pd2[o][np2[o]] = d; np2[o]++; }
+            }
+        }
+    }
+    if (quick == 2) {
+        u128 U1[MAXM], U2[MAXM];
+        int pc2[MAXM], E2[MAXM], nE2 = 0, S2[MAXM], nS2 = 0;
+        for (int o = 0; o < q1; o++) { U1[o] = 0; for (int k = 0; k < np1[o]; k++) U1[o] |= pd1[o][k]; }
+        for (int o = 0; o < q2; o++) {
+            U2[o] = 0;
+            for (int k = 0; k < np2[o]; k++) U2[o] |= pd2[o][k];
+            pc2[o] = pop128(f2[o]);
+            if (!ad2[o]) continue;
+            if (pc2[o] == 0) E2[nE2++] = o;
+            else if (pc2[o] == 1) S2[nS2++] = o;
+        }
+        for (int o1 = 0; o1 < q1; o1++) {
+            if (!ad1[o1] || pc1[o1] > 1) continue;
+            int list[2 * MAXM], nl = 0, cand[2 * MAXM], nc = 0;
+            for (int k = 0; k < nE2; k++) list[nl++] = E2[k];
+            if (pc1[o1] == 0) {
+                for (int k = 0; k < nS2; k++) list[nl++] = S2[k];
+            } else {
+                int x = ctz128(f1[o1]);
+                int o2 = x % q2;
+                if (ad2[o2] && pc2[o2] == 1 && f2[o2] == f1[o1]) list[nl++] = o2;
+            }
+            for (int k = 0; k < nl; k++) {
+                int o2 = list[k];
+                int good = 0;
+                quickPairs++;
+                if (f1[o1] && (U2[o2] & ~(broken == 3 ? 0 : f1[o1]))) good = 1;
+                if (!good && f2[o2] && (U1[o1] & ~(broken == 3 ? 0 : f2[o2]))) good = 1;
+                for (int k1 = 0; k1 < np1[o1] && !good; k1++)
+                    for (int k2 = 0; k2 < np2[o2] && !good; k2++)
+                        if ((broken == 4 || pp1[o1][k1] != pp2[o2][k2]) && pop128(pd1[o1][k1] | pd2[o2][k2]) >= 2) good = 1;
+                if (!good) cand[nc++] = o2;
+            }
+            if (!nc) continue;
+            State s2 = *s;
+            adj[i1] = resmask[q1][o1];
+            u128 vis = 0;
+            exactAugments++;
+            if (!dfs(&s2, i1, &vis)) { fprintf(stderr, "inconsistent augment\n"); exit(3); }
+            u128 R2 = freeable(&s2);
+            for (int c = 0; c < nc; c++) {
+                int o2 = cand[c];
+                exactPairs++;
+                if ((resmask[q2][o2] & R2) == 0) {
+                    deficientCount++;
+                    if (outf) { offs[L] = o1; offs[L + 1] = o2; emit_all_from(L + 2); }
+                }
+            }
+        }
+        return;
+    }
     for (int o1 = 0; o1 < q1; o1++) {
         if (!ad1[o1] || pc1[o1] > 1) continue;
         int cand[MAXM], nc = 0;
         for (int o2 = 0; o2 < q2; o2++) {
             if (!ad2[o2]) continue;
-            if (pop128(f1[o1] | f2[o2]) <= 1) cand[nc++] = o2;
+            if (pop128(f1[o1] | f2[o2]) > 1) continue;
+            if (quick) {
+                int good = 0;
+                if (f1[o1]) {
+                    u128 avoid = broken == 3 ? 0 : f1[o1];
+                    for (int k = 0; k < np2[o2] && !good; k++) if (pd2[o2][k] & ~avoid) good = 1;
+                }
+                if (!good && f2[o2]) {
+                    u128 avoid = broken == 3 ? 0 : f2[o2];
+                    for (int k = 0; k < np1[o1] && !good; k++) if (pd1[o1][k] & ~avoid) good = 1;
+                }
+                for (int k1 = 0; k1 < np1[o1] && !good; k1++)
+                    for (int k2 = 0; k2 < np2[o2] && !good; k2++)
+                        if ((broken == 4 || pp1[o1][k1] != pp2[o2][k2]) && pop128(pd1[o1][k1] | pd2[o2][k2]) >= 2) good = 1;
+                quickPairs++;
+                if (good) continue;
+            }
+            cand[nc++] = o2;
         }
         if (!nc) continue;
         State s2 = *s;
@@ -236,6 +331,7 @@ int main(int argc, char **argv) {
         if (!strcmp(argv[i], "-b")) broken = atoi(argv[++i]);
         else if (!strcmp(argv[i], "-o")) outname = argv[++i];
         else if (!strcmp(argv[i], "-f")) maxfree = atoi(argv[++i]);
+        else if (!strcmp(argv[i], "-q")) quick = atoi(argv[++i]);
     }
     if (t < 1 || t > MAXT || n < 1 || n >= MAXM) { fprintf(stderr, "bad n/t\n"); return 1; }
     int freeList[MAXM], nfl = 0;
@@ -302,8 +398,9 @@ int main(int argc, char **argv) {
     if (outf) fclose(outf);
     printf("n=%d t=%d lamPrime=%llu lamFull=%llu free=", n, t, (unsigned long long)lamPrime, (unsigned long long)lamFull);
     for (int i = 0; i < nf; i++) printf("%d%s", K[nb + i], i + 1 < nf ? "," : "");
-    printf(" lo=%llu hi=%llu deficient=%llu baseDeficient=%llu exactAugments=%llu exactPairs=%llu broken=%d secs=%.3f\n",
+    printf(" lo=%llu hi=%llu deficient=%llu baseDeficient=%llu exactAugments=%llu exactPairs=%llu quickPairs=%llu quick=%d broken=%d secs=%.3f\n",
            (unsigned long long)lo, (unsigned long long)hi, (unsigned long long)deficientCount,
-           (unsigned long long)baseDeficient, (unsigned long long)exactAugments, (unsigned long long)exactPairs, broken, el);
+           (unsigned long long)baseDeficient, (unsigned long long)exactAugments, (unsigned long long)exactPairs,
+           (unsigned long long)quickPairs, quick, broken, el);
     return 0;
 }

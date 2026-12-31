@@ -1,0 +1,50 @@
+brute n=18 t=27 period=12252240 lo=0 hi=12252240 deficient=2311802
+n=18 t=27 lamPrime=12252240 lamFull=12252240 free= lo=0 hi=12252240 deficient=2311802 baseDeficient=2311802 exactAugments=0 exactPairs=0 quickPairs=0 quick=2 broken=0 secs=4.404
+n=18 t=27 lamPrime=720720 lamFull=12252240 free=17 lo=0 hi=720720 deficient=2311802 baseDeficient=80176 exactAugments=0 exactPairs=0 quickPairs=0 quick=2 broken=0 secs=0.382
+n=18 t=27 lamPrime=55440 lamFull=12252240 free=13,17 lo=0 hi=55440 deficient=2311802 baseDeficient=5576 exactAugments=419278 exactPairs=1052770 quickPairs=5061495 quick=2 broken=0 secs=0.211
+n=18 t=27 lamPrime=5040 lamFull=12252240 free=11,13,17 lo=0 hi=5040 deficient=2311802 baseDeficient=492 exactAugments=435162 exactPairs=1130841 quickPairs=5073322 quick=2 broken=0 secs=0.156
+brute n=18 t=28 period=12252240 lo=0 hi=12252240 deficient=1317360
+n=18 t=28 lamPrime=12252240 lamFull=12252240 free= lo=0 hi=12252240 deficient=1317360 baseDeficient=1317360 exactAugments=0 exactPairs=0 quickPairs=0 quick=2 broken=0 secs=4.223
+n=18 t=28 lamPrime=720720 lamFull=12252240 free=17 lo=0 hi=720720 deficient=1317360 baseDeficient=40862 exactAugments=0 exactPairs=0 quickPairs=0 quick=2 broken=0 secs=0.480
+n=18 t=28 lamPrime=55440 lamFull=12252240 free=13,17 lo=0 hi=55440 deficient=1317360 baseDeficient=2966 exactAugments=381283 exactPairs=831979 quickPairs=4910903 quick=2 broken=0 secs=0.215
+n=18 t=28 lamPrime=5040 lamFull=12252240 free=11,13,17 lo=0 hi=5040 deficient=1317360 baseDeficient=266 exactAugments=399006 exactPairs=900248 quickPairs=4930288 quick=2 broken=0 secs=0.203
+brute n=18 t=29 period=12252240 lo=0 hi=12252240 deficient=830486
+n=18 t=29 lamPrime=12252240 lamFull=12252240 free= lo=0 hi=12252240 deficient=830486 baseDeficient=830486 exactAugments=0 exactPairs=0 quickPairs=0 quick=2 broken=0 secs=4.284
+n=18 t=29 lamPrime=720720 lamFull=12252240 free=17 lo=0 hi=720720 deficient=830486 baseDeficient=24858 exactAugments=0 exactPairs=0 quickPairs=0 quick=2 broken=0 secs=0.460
+n=18 t=29 lamPrime=55440 lamFull=12252240 free=13,17 lo=0 hi=55440 deficient=830486 baseDeficient=1858 exactAugments=307780 exactPairs=560454 quickPairs=4434730 quick=2 broken=0 secs=0.150
+n=18 t=29 lamPrime=5040 lamFull=12252240 free=11,13,17 lo=0 hi=5040 deficient=830486 baseDeficient=168 exactAugments=327363 exactPairs=620444 quickPairs=4458823 quick=2 broken=0 secs=0.176
+brute n=18 t=30 period=12252240 lo=0 hi=12252240 deficient=416624
+n=18 t=30 lamPrime=12252240 lamFull=12252240 free= lo=0 hi=12252240 deficient=416624 baseDeficient=416624 exactAugments=0 exactPairs=0 quickPairs=0 quick=2 broken=0 secs=4.171
+n=18 t=30 lamPrime=720720 lamFull=12252240 free=17 lo=0 hi=720720 deficient=416624 baseDeficient=10156 exactAugments=0 exactPairs=0 quickPairs=0 quick=2 broken=0 secs=0.329
+n=18 t=30 lamPrime=55440 lamFull=12252240 free=13,17 lo=0 hi=55440 deficient=416624 baseDeficient=770 exactAugments=238728 exactPairs=374957 quickPairs=3913296 quick=2 broken=0 secs=0.128
+n=18 t=30 lamPrime=5040 lamFull=12252240 free=11,13,17 lo=0 hi=5040 deficient=416624 baseDeficient=70 exactAugments=255629 exactPairs=419321 quickPairs=3940375 quick=2 broken=0 secs=0.102
+brute n=18 t=31 period=12252240 lo=0 hi=12252240 deficient=246090
+n=18 t=31 lamPrime=12252240 lamFull=12252240 free= lo=0 hi=12252240 deficient=246090 baseDeficient=246090 exactAugments=0 exactPairs=0 quickPairs=0 quick=2 broken=0 secs=4.160
+n=18 t=31 lamPrime=720720 lamFull=12252240 free=17 lo=0 hi=720720 deficient=246090 baseDeficient=5065 exactAugments=0 exactPairs=0 quickPairs=0 quick=2 broken=0 secs=0.331
+n=18 t=31 lamPrime=55440 lamFull=12252240 free=13,17 lo=0 hi=55440 deficient=246090 baseDeficient=385 exactAugments=154785 exactPairs=219985 quickPairs=3317551 quick=2 broken=0 secs=0.109
+n=18 t=31 lamPrime=5040 lamFull=12252240 free=11,13,17 lo=0 hi=5040 deficient=246090 baseDeficient=35 exactAugments=171348 exactPairs=255313 quickPairs=3346634 quick=2 broken=0 secs=0.086
+brute n=18 t=32 period=12252240 lo=0 hi=12252240 deficient=81084
+n=18 t=32 lamPrime=12252240 lamFull=12252240 free= lo=0 hi=12252240 deficient=81084 baseDeficient=81084 exactAugments=0 exactPairs=0 quickPairs=0 quick=2 broken=0 secs=4.163
+n=18 t=32 lamPrime=720720 lamFull=12252240 free=17 lo=0 hi=720720 deficient=81084 baseDeficient=2 exactAugments=0 exactPairs=0 quickPairs=0 quick=2 broken=0 secs=0.306
+n=18 t=32 lamPrime=55440 lamFull=12252240 free=13,17 lo=0 hi=55440 deficient=81084 baseDeficient=0 exactAugments=88957 exactPairs=119212 quickPairs=2778558 quick=2 broken=0 secs=0.094
+n=18 t=32 lamPrime=5040 lamFull=12252240 free=11,13,17 lo=0 hi=5040 deficient=81084 baseDeficient=0 exactAugments=103665 exactPairs=145968 quickPairs=2811610 quick=2 broken=0 secs=0.074
+brute n=18 t=33 period=12252240 lo=0 hi=12252240 deficient=40252
+n=18 t=33 lamPrime=12252240 lamFull=12252240 free= lo=0 hi=12252240 deficient=40252 baseDeficient=40252 exactAugments=0 exactPairs=0 quickPairs=0 quick=2 broken=0 secs=4.178
+n=18 t=33 lamPrime=720720 lamFull=12252240 free=17 lo=0 hi=720720 deficient=40252 baseDeficient=0 exactAugments=0 exactPairs=0 quickPairs=0 quick=2 broken=0 secs=0.297
+n=18 t=33 lamPrime=55440 lamFull=12252240 free=13,17 lo=0 hi=55440 deficient=40252 baseDeficient=0 exactAugments=43145 exactPairs=56300 quickPairs=2257103 quick=2 broken=0 secs=0.084
+n=18 t=33 lamPrime=5040 lamFull=12252240 free=11,13,17 lo=0 hi=5040 deficient=40252 baseDeficient=0 exactAugments=56035 exactPairs=77536 quickPairs=2297244 quick=2 broken=0 secs=0.063
+brute n=18 t=34 period=12252240 lo=0 hi=12252240 deficient=0
+n=18 t=34 lamPrime=12252240 lamFull=12252240 free= lo=0 hi=12252240 deficient=0 baseDeficient=0 exactAugments=0 exactPairs=0 quickPairs=0 quick=2 broken=0 secs=4.142
+n=18 t=34 lamPrime=720720 lamFull=12252240 free=17 lo=0 hi=720720 deficient=0 baseDeficient=0 exactAugments=0 exactPairs=0 quickPairs=0 quick=2 broken=0 secs=0.284
+n=18 t=34 lamPrime=55440 lamFull=12252240 free=13,17 lo=0 hi=55440 deficient=0 baseDeficient=0 exactAugments=19172 exactPairs=26284 quickPairs=1801930 quick=2 broken=0 secs=0.073
+n=18 t=34 lamPrime=5040 lamFull=12252240 free=11,13,17 lo=0 hi=5040 deficient=0 baseDeficient=0 exactAugments=27055 exactPairs=37828 quickPairs=1849593 quick=2 broken=0 secs=0.046
+brute n=18 t=35 period=12252240 lo=0 hi=12252240 deficient=0
+n=18 t=35 lamPrime=12252240 lamFull=12252240 free= lo=0 hi=12252240 deficient=0 baseDeficient=0 exactAugments=0 exactPairs=0 quickPairs=0 quick=2 broken=0 secs=4.167
+n=18 t=35 lamPrime=720720 lamFull=12252240 free=17 lo=0 hi=720720 deficient=0 baseDeficient=0 exactAugments=0 exactPairs=0 quickPairs=0 quick=2 broken=0 secs=0.282
+n=18 t=35 lamPrime=55440 lamFull=12252240 free=13,17 lo=0 hi=55440 deficient=0 baseDeficient=0 exactAugments=11734 exactPairs=15828 quickPairs=1386794 quick=2 broken=0 secs=0.059
+n=18 t=35 lamPrime=5040 lamFull=12252240 free=11,13,17 lo=0 hi=5040 deficient=0 baseDeficient=0 exactAugments=16173 exactPairs=21842 quickPairs=1439770 quick=2 broken=0 secs=0.054
+brute n=18 t=36 period=12252240 lo=0 hi=12252240 deficient=0
+n=18 t=36 lamPrime=12252240 lamFull=12252240 free= lo=0 hi=12252240 deficient=0 baseDeficient=0 exactAugments=0 exactPairs=0 quickPairs=0 quick=2 broken=0 secs=4.154
+n=18 t=36 lamPrime=720720 lamFull=12252240 free=17 lo=0 hi=720720 deficient=0 baseDeficient=0 exactAugments=0 exactPairs=0 quickPairs=0 quick=2 broken=0 secs=0.309
+n=18 t=36 lamPrime=55440 lamFull=12252240 free=13,17 lo=0 hi=55440 deficient=0 baseDeficient=0 exactAugments=6604 exactPairs=8973 quickPairs=1043315 quick=2 broken=0 secs=0.064
+n=18 t=36 lamPrime=5040 lamFull=12252240 free=11,13,17 lo=0 hi=5040 deficient=0 baseDeficient=0 exactAugments=9138 exactPairs=12087 quickPairs=1094906 quick=2 broken=0 secs=0.040

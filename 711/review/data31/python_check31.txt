@@ -1,0 +1,8 @@
+n=31 t=74 period=72201776446800 lines=653752 distinct=653752
+first=68972126 last=72201707474601
+ranges8=81719,81719,81719,81719,81719,81719,81719,81719
+reflection_closed=True
+obstacle_family_hits=[[25, 26, 27, 28, 29, 31]] count=653752
+python_full_check checked=653752 not_deficient=0
+  minimal_obstacle_found size=6 S=[25, 26, 27, 28, 29, 31] count=653752
+python_extension_check t=75 windows_checked=81720 deficient=0

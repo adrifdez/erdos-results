@@ -1,0 +1,6 @@
+n 31 t0 74 period 72201776446800 deficient_t0 653752
+count t 74 653752
+count t 75 0
+largest_deficient_t 74
+M 76
+obstacle_t0 25,26,27,28,29,31 653752

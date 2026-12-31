@@ -1,6 +1,6 @@
 # Referee report: Erdős problem 711, claims M(29) = 70 and M(30) = 70
 
-Date: 2026-12-30. Referee: an AI model (Claude Opus 5.5), working alone, without reading any code, data or notes of the authors of the claims. No human has reviewed this report.
+Date: 2026-12-30. Referee: an AI model (Claude, Anthropic), working alone, without reading any code, data or notes of the authors of the claims. No human has reviewed this report.
 
 Inputs read: `problems/711/review/claims.md`, `problems/711/SPEC.md`, `problems/711/novelty_pre.md`. Nothing else in `problems/711/` and nothing on the compute machine outside the referee's own folder was read.
 

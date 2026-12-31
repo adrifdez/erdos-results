@@ -8,8 +8,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from common import BINARY, range_counts, read_extend, reflection_closed, run, run_checker, sweep
 
-KNOWN_LOWER_BOUND = {29: 70, 30: 70}
-KNOWN_WINDOWS = {29: [21348171603, 3298730], 30: [3298730]}
+KNOWN_LOWER_BOUND = {29: 70, 30: 70, 31: 76}
+KNOWN_WINDOWS = {29: [21348171603, 3298730], 30: [3298730], 31: [68972126]}
 
 
 def log(text):
