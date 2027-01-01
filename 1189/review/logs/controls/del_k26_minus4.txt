@@ -1,0 +1,1 @@
+pareto=(6,6,2,2,2)(8,8,0,0,0)(12,2,2,2,2)(20,0,0,0,0) result=NOCOVER k=25 L=5040 P=35 Q=144 q=7 |A0|=8 |row|=8 |col|=9 chat=20 chat0=2 e=2 a0leaves=288184 distinctC0=71115 calls=71115 rootRejected=71115 rowNodes=0 oracleCalls=0 oracleMemoHits=0 coverDfsNodes=0 rowMemoHits=0 time=19.30s | 5 6 7 8 9 10 12 14 15 16 18 20 21 24 28 30 35 40 42 45 48 56 60 63 70

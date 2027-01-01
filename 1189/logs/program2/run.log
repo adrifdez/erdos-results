@@ -1,0 +1,32 @@
+started 2026-12-31T23:16:56Z jobs=8 options=--prefix 13 time_limit=0
+7885c89a68a2ebdf7b9be4c281c597c2d1862bc8768f3987c81f9537f7650d2b  cover.cpp
+068e73381ad9c2064c8943e01406cd327eacbd1ab54bf86fe387dcc9f2d34fbe  driver.py
+70c149899e2d04dad2258df913e112acae71816d1105e300ccb114d4422ca3d6  candidates.txt
+661a53549bd3b134f0e4e1a1aa201cd2ca22d1100a4b32538806afc26bb31196  verify.py
+00:16:56 c234 full NOT_COVERING 0.3s
+00:16:58 c236 full NOT_COVERING 1.6s
+00:17:12 c2315 full COVERS 16.1s
+00:17:19 c239 full COVERS 22.6s
+00:17:24 c246 full NOT_COVERING 27.9s
+00:17:24 c2318 full COVERS 27.7s
+00:17:28 c2320 full COVERS 30.3s
+00:17:29 c238 full NOT_COVERING 33.2s
+00:18:02 c235 full NOT_COVERING 66.2s
+00:20:00 c2310 full NOT_COVERING 183.6s
+00:20:01 c239 minus=48 COVERS 1.4s
+00:20:02 c2315 minus=70 COVERS 0.7s
+00:20:02 c2315 minus=56 COVERS 0.7s
+00:20:03 c2318 minus=48 COVERS 0.8s
+00:20:06 c2320 minus=80 COVERS 3.0s
+c246 [W(80) of 5040 minus {2,4,6}] NOT_COVERING
+c234 [W(80) of 5040 minus {2,3,4}] NOT_COVERING
+c235 [W(80) of 5040 minus {2,3,5}] NOT_COVERING
+c236 [W(80) of 5040 minus {2,3,6}] NOT_COVERING
+c238 [W(80) of 5040 minus {2,3,8}] NOT_COVERING
+c239 [W(80) of 5040 minus {2,3,9}] REDUCIBLE covering_subset_without=48 subset=4,5,6,7,8,10,12,14,15,16,18,20,21,24,28,30,35,36,40,42,45,56,60,63,70,72,80 residues_in=out/c239_minus_48.txt
+c2310 [W(80) of 5040 minus {2,3,10}] NOT_COVERING
+c2315 [W(80) of 5040 minus {2,3,15}] REDUCIBLE covering_subset_without=56 subset=4,5,6,7,8,9,10,12,14,16,18,20,21,24,28,30,35,36,40,42,45,48,60,63,70,72,80 residues_in=out/c2315_minus_56.txt
+c2318 [W(80) of 5040 minus {2,3,18}] REDUCIBLE covering_subset_without=48 subset=4,5,6,7,8,9,10,12,14,15,16,20,21,24,28,30,35,36,40,42,45,56,60,63,70,72,80 residues_in=out/c2318_minus_48.txt
+c2320 [W(80) of 5040 minus {2,3,20}] REDUCIBLE covering_subset_without=80 subset=4,5,6,7,8,9,10,12,14,15,16,18,21,24,28,30,35,36,40,42,45,48,56,60,63,70,72 residues_in=out/c2320_minus_80.txt
+checked 9 coverings, 0 failures
+finished 2026-12-31T23:20:06Z verify_status=0

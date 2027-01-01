@@ -1,0 +1,119 @@
+W(2) size=0 contains_y=False
+W(3) size=0 contains_y=False
+W(4) size=0 contains_y=False
+W(5) size=0 contains_y=False
+W(6) size=0 contains_y=False
+W(7) size=0 contains_y=False
+W(8) size=0 contains_y=False
+W(9) size=0 contains_y=False
+W(10) size=0 contains_y=False
+W(11) size=0 contains_y=False
+W(12) size=5 contains_y=True
+W(13) size=5 contains_y=False
+W(14) size=5 contains_y=False
+W(15) size=5 contains_y=False
+W(16) size=5 contains_y=False
+W(17) size=5 contains_y=False
+W(18) size=5 contains_y=False
+W(19) size=5 contains_y=False
+W(20) size=5 contains_y=False
+W(21) size=5 contains_y=False
+W(22) size=5 contains_y=False
+W(23) size=5 contains_y=False
+W(24) size=7 contains_y=True
+W(25) size=7 contains_y=False
+W(26) size=7 contains_y=False
+W(27) size=7 contains_y=False
+W(28) size=7 contains_y=False
+W(29) size=7 contains_y=False
+W(30) size=12 contains_y=True
+W(31) size=12 contains_y=False
+W(32) size=12 contains_y=False
+W(33) size=12 contains_y=False
+W(34) size=12 contains_y=False
+W(35) size=12 contains_y=False
+W(36) size=15 contains_y=True
+W(37) size=15 contains_y=False
+W(38) size=15 contains_y=False
+W(39) size=15 contains_y=False
+W(40) size=16 contains_y=True
+W(41) size=16 contains_y=False
+W(42) size=16 contains_y=False
+W(43) size=16 contains_y=False
+W(44) size=16 contains_y=False
+W(45) size=17 contains_y=True
+W(46) size=17 contains_y=False
+W(47) size=17 contains_y=False
+W(48) size=19 contains_y=True
+W(49) size=19 contains_y=False
+W(50) size=19 contains_y=False
+W(51) size=19 contains_y=False
+W(52) size=19 contains_y=False
+W(53) size=19 contains_y=False
+W(54) size=19 contains_y=False
+W(55) size=19 contains_y=False
+W(56) size=26 contains_y=True
+W(57) size=26 contains_y=False
+W(58) size=26 contains_y=False
+W(59) size=26 contains_y=False
+W(60) size=27 contains_y=True
+W(61) size=27 contains_y=False
+W(62) size=27 contains_y=False
+W(63) size=28 contains_y=True
+W(64) size=28 contains_y=False
+W(65) size=28 contains_y=False
+W(66) size=28 contains_y=False
+W(67) size=28 contains_y=False
+W(68) size=28 contains_y=False
+W(69) size=28 contains_y=False
+W(70) size=29 contains_y=True
+W(71) size=29 contains_y=False
+W(72) size=30 contains_y=True
+W(73) size=30 contains_y=False
+W(74) size=30 contains_y=False
+W(75) size=30 contains_y=False
+W(76) size=30 contains_y=False
+W(77) size=30 contains_y=False
+W(78) size=30 contains_y=False
+W(79) size=30 contains_y=False
+W(80) size=31 contains_y=True
+W(81) size=31 contains_y=False
+W(82) size=31 contains_y=False
+W(83) size=31 contains_y=False
+W(80) == divisors of 5040 in [2,80]: True
+W(80) = [2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60, 63, 70, 72, 80]
+81 in W(81): False
+82 in W(82): False
+83 in W(83): False
+beltran coverings: 129 systems verified as coverings, max period 5040
+program-1 covering 27-subsets: 12 systems verified as coverings, max period 5040
+== reduction with beltran coverings only
+y=63 |W|=28 candidates=1 lemma1=0 containment=1 survivors=0
+y=70 |W|=29 candidates=28 lemma1=2 containment=26 survivors=0
+y=72 |W|=30 candidates=406 lemma1=54 containment=352 survivors=0
+y=80 |W|=31 candidates=4060 lemma1=112 containment=3938 survivors=10
+total candidates=4495 lemma1=168 containment=4317
+survivors with y < 80: 0
+y=80 survivors equal the 10 named candidates: True (10 vs 10)
+  W(80) minus [2, 4, 6]
+  W(80) minus [2, 3, 20]
+  W(80) minus [2, 3, 18]
+  W(80) minus [2, 3, 15]
+  W(80) minus [2, 3, 10]
+  W(80) minus [2, 3, 9]
+  W(80) minus [2, 3, 8]
+  W(80) minus [2, 3, 6]
+  W(80) minus [2, 3, 5]
+  W(80) minus [2, 3, 4]
+== reduction with beltran coverings plus program-1 27-subsets
+y=63 |W|=28 candidates=1 lemma1=0 containment=1 survivors=0
+y=70 |W|=29 candidates=28 lemma1=2 containment=26 survivors=0
+y=72 |W|=30 candidates=406 lemma1=54 containment=352 survivors=0
+y=80 |W|=31 candidates=4060 lemma1=112 containment=3942 survivors=6
+total candidates=4495 lemma1=168 containment=4321
+  left after both: [2, 4, 6]
+  left after both: [2, 3, 10]
+  left after both: [2, 3, 8]
+  left after both: [2, 3, 6]
+  left after both: [2, 3, 5]
+  left after both: [2, 3, 4]

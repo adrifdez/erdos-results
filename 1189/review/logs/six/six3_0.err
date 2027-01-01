@@ -1,0 +1,17 @@
+progress a0leaves=5000000 distinctC0=123861 calls=123861 rootRejected=123861 rowNodes=0 oracle=0 memo=0
+progress a0leaves=10000000 distinctC0=228816 calls=228816 rootRejected=228816 rowNodes=0 oracle=0 memo=0
+progress a0leaves=15000000 distinctC0=377393 calls=377393 rootRejected=377393 rowNodes=0 oracle=0 memo=0
+progress a0leaves=20000000 distinctC0=510611 calls=510611 rootRejected=510611 rowNodes=0 oracle=0 memo=0
+progress a0leaves=25000000 distinctC0=652890 calls=652890 rootRejected=652890 rowNodes=0 oracle=0 memo=0
+progress a0leaves=30000000 distinctC0=792694 calls=792694 rootRejected=792694 rowNodes=0 oracle=0 memo=0
+progress a0leaves=35000000 distinctC0=967069 calls=967069 rootRejected=967069 rowNodes=0 oracle=0 memo=0
+progress a0leaves=40000000 distinctC0=981468 calls=981468 rootRejected=981468 rowNodes=0 oracle=0 memo=0
+progress a0leaves=45000000 distinctC0=1057469 calls=1057469 rootRejected=1057469 rowNodes=0 oracle=0 memo=0
+progress a0leaves=50000000 distinctC0=1186534 calls=1186534 rootRejected=1186534 rowNodes=0 oracle=0 memo=0
+progress a0leaves=55000000 distinctC0=1308296 calls=1308296 rootRejected=1307846 rowNodes=529797 oracle=199198 memo=189054
+progress a0leaves=60000000 distinctC0=1418484 calls=1418484 rootRejected=1417790 rowNodes=709102 oracle=262266 memo=249573
+progress a0leaves=65000000 distinctC0=1527542 calls=1527542 rootRejected=1526402 rowNodes=1123126 oracle=409697 memo=393632
+progress a0leaves=70000000 distinctC0=1636865 calls=1636865 rootRejected=1635632 rowNodes=1191193 oracle=436143 memo=418244
+progress a0leaves=75000000 distinctC0=1754297 calls=1754297 rootRejected=1750795 rowNodes=5511532 oracle=2425648 memo=2365399
+progress a0leaves=80000000 distinctC0=1874322 calls=1874322 rootRejected=1869116 rowNodes=8780524 oracle=3934000 memo=3855214
+progress a0leaves=85000000 distinctC0=1983336 calls=1983336 rootRejected=1978042 rowNodes=8832987 oracle=3948378 memo=3869386

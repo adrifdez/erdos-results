@@ -1,0 +1,47 @@
+[
+ {
+  "candidate": "classic",
+  "size": 5,
+  "max": 12,
+  "status": "IRREDUCIBLE",
+  "nodes": 18
+ },
+ {
+  "candidate": "nocover",
+  "size": 4,
+  "max": 6,
+  "status": "NOT_COVERING",
+  "nodes": 4
+ },
+ {
+  "candidate": "reducible",
+  "size": 6,
+  "max": 24,
+  "status": "REDUCIBLE",
+  "covering_subset_without": [
+   24
+  ],
+  "nodes": 23
+ },
+ {
+  "candidate": "density",
+  "size": 6,
+  "max": 24,
+  "status": "NOT_COVERING",
+  "nodes": 2
+ },
+ {
+  "candidate": "jr26",
+  "size": 26,
+  "max": 70,
+  "status": "IRREDUCIBLE",
+  "nodes": 27400305
+ },
+ {
+  "candidate": "jr27",
+  "size": 27,
+  "max": 72,
+  "status": "IRREDUCIBLE",
+  "nodes": 45307526
+ }
+]

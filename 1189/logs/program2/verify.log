@@ -1,0 +1,10 @@
+out/c2315_full.txt:1: ok
+out/c2318_full.txt:1: ok
+out/c2320_full.txt:1: ok
+out/c239_full.txt:1: ok
+out/c2315_minus_56.txt:1: ok
+out/c2315_minus_70.txt:1: ok
+out/c2318_minus_48.txt:1: ok
+out/c2320_minus_80.txt:1: ok
+out/c239_minus_48.txt:1: ok
+checked 9 coverings, 0 failures

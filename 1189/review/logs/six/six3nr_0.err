@@ -1,0 +1,4 @@
+progress a0leaves=20000000 distinctC0=510611 calls=510611 rootRejected=510611 rowNodes=0 oracle=0 memo=0
+progress a0leaves=40000000 distinctC0=981468 calls=981468 rootRejected=981468 rowNodes=0 oracle=0 memo=0
+progress a0leaves=60000000 distinctC0=1418484 calls=1418484 rootRejected=1417790 rowNodes=850466 oracle=308523 memo=294184
+progress a0leaves=80000000 distinctC0=1874322 calls=1874322 rootRejected=1869116 rowNodes=11901849 oracle=5195205 memo=5092786

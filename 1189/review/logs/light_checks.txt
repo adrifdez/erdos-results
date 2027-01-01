@@ -1,0 +1,213 @@
+W = [2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60, 63, 70, 72, 80] size 31
+W-{2,4,6}: size 28 lcm 5040 density 1.7994
+W-{2,3,4}: size 28 lcm 5040 density 1.6327
+W-{2,3,5}: size 28 lcm 5040 density 1.6827
+W-{2,3,6}: size 28 lcm 5040 density 1.7161
+W-{2,3,8}: size 28 lcm 5040 density 1.7577
+W-{2,3,9}: size 28 lcm 5040 density 1.7716
+W-{2,3,10}: size 28 lcm 5040 density 1.7827
+W-{2,3,15}: size 28 lcm 5040 density 1.8161
+W-{2,3,18}: size 28 lcm 5040 density 1.8272
+W-{2,3,20}: size 28 lcm 5040 density 1.8327
+
+Controls:
+control 0: k=26 max=70 period=5040 covers=True problems=[]
+control 1: k=27 max=72 period=5040 covers=True problems=[]
+
+Claim B witnesses:
+witness 0: k=27 period=5040 covers=True problems=[] proper subset of ['W-{2,3,20}']
+witness 1: k=27 period=5040 covers=True problems=[] proper subset of ['W-{2,3,20}']
+witness 2: k=27 period=5040 covers=True problems=[] proper subset of ['W-{2,3,18}']
+witness 3: k=27 period=5040 covers=True problems=[] proper subset of ['W-{2,3,18}']
+witness 4: k=27 period=5040 covers=True problems=[] proper subset of ['W-{2,3,15}']
+witness 5: k=27 period=5040 covers=True problems=[] proper subset of ['W-{2,3,15}']
+witness 6: k=27 period=5040 covers=True problems=[] proper subset of ['W-{2,3,15}']
+witness 7: k=27 period=5040 covers=True problems=[] proper subset of ['W-{2,3,15}']
+witness 8: k=27 period=5040 covers=True problems=[] proper subset of ['W-{2,3,15}']
+witness 9: k=27 period=5040 covers=True problems=[] proper subset of ['W-{2,3,15}']
+witness 10: k=27 period=5040 covers=True problems=[] proper subset of ['W-{2,3,9}']
+witness 11: k=27 period=5040 covers=True problems=[] proper subset of ['W-{2,3,9}']
+sets reached by witnesses: ['W-{2,3,15}', 'W-{2,3,18}', 'W-{2,3,20}', 'W-{2,3,9}']
+
+W(y) for y <= 83:
+y=2: |W|=0 y_in_W=False W=[]
+y=3: |W|=0 y_in_W=False W=[]
+y=4: |W|=0 y_in_W=False W=[]
+y=5: |W|=0 y_in_W=False W=[]
+y=6: |W|=0 y_in_W=False W=[]
+y=7: |W|=0 y_in_W=False W=[]
+y=8: |W|=0 y_in_W=False W=[]
+y=9: |W|=0 y_in_W=False W=[]
+y=10: |W|=0 y_in_W=False W=[]
+y=11: |W|=0 y_in_W=False W=[]
+y=12: |W|=5 y_in_W=True W=[2, 3, 4, 6, 12]
+y=13: |W|=5 y_in_W=False W=[2, 3, 4, 6, 12]
+y=14: |W|=5 y_in_W=False W=[2, 3, 4, 6, 12]
+y=15: |W|=5 y_in_W=False W=[2, 3, 4, 6, 12]
+y=16: |W|=5 y_in_W=False W=[2, 3, 4, 6, 12]
+y=17: |W|=5 y_in_W=False W=[2, 3, 4, 6, 12]
+y=18: |W|=5 y_in_W=False W=[2, 3, 4, 6, 12]
+y=19: |W|=5 y_in_W=False W=[2, 3, 4, 6, 12]
+y=20: |W|=5 y_in_W=False W=[2, 3, 4, 6, 12]
+y=21: |W|=5 y_in_W=False W=[2, 3, 4, 6, 12]
+y=22: |W|=5 y_in_W=False W=[2, 3, 4, 6, 12]
+y=23: |W|=5 y_in_W=False W=[2, 3, 4, 6, 12]
+y=24: |W|=7 y_in_W=True W=[2, 3, 4, 6, 8, 12, 24]
+y=25: |W|=7 y_in_W=False W=[2, 3, 4, 6, 8, 12, 24]
+y=26: |W|=7 y_in_W=False W=[2, 3, 4, 6, 8, 12, 24]
+y=27: |W|=7 y_in_W=False W=[2, 3, 4, 6, 8, 12, 24]
+y=28: |W|=7 y_in_W=False W=[2, 3, 4, 6, 8, 12, 24]
+y=29: |W|=7 y_in_W=False W=[2, 3, 4, 6, 8, 12, 24]
+y=30: |W|=12 y_in_W=True W=[2, 3, 4, 5, 6, 8, 10, 12, 15, 20, 24, 30]
+y=31: |W|=12 y_in_W=False W=[2, 3, 4, 5, 6, 8, 10, 12, 15, 20, 24, 30]
+y=32: |W|=12 y_in_W=False W=[2, 3, 4, 5, 6, 8, 10, 12, 15, 20, 24, 30]
+y=33: |W|=12 y_in_W=False W=[2, 3, 4, 5, 6, 8, 10, 12, 15, 20, 24, 30]
+y=34: |W|=12 y_in_W=False W=[2, 3, 4, 5, 6, 8, 10, 12, 15, 20, 24, 30]
+y=35: |W|=12 y_in_W=False W=[2, 3, 4, 5, 6, 8, 10, 12, 15, 20, 24, 30]
+y=36: |W|=15 y_in_W=True W=[2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 18, 20, 24, 30, 36]
+y=37: |W|=15 y_in_W=False W=[2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 18, 20, 24, 30, 36]
+y=38: |W|=15 y_in_W=False W=[2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 18, 20, 24, 30, 36]
+y=39: |W|=15 y_in_W=False W=[2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 18, 20, 24, 30, 36]
+y=40: |W|=16 y_in_W=True W=[2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 18, 20, 24, 30, 36, 40]
+y=41: |W|=16 y_in_W=False W=[2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 18, 20, 24, 30, 36, 40]
+y=42: |W|=16 y_in_W=False W=[2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 18, 20, 24, 30, 36, 40]
+y=43: |W|=16 y_in_W=False W=[2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 18, 20, 24, 30, 36, 40]
+y=44: |W|=16 y_in_W=False W=[2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 18, 20, 24, 30, 36, 40]
+y=45: |W|=17 y_in_W=True W=[2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 18, 20, 24, 30, 36, 40, 45]
+y=46: |W|=17 y_in_W=False W=[2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 18, 20, 24, 30, 36, 40, 45]
+y=47: |W|=17 y_in_W=False W=[2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 18, 20, 24, 30, 36, 40, 45]
+y=48: |W|=19 y_in_W=True W=[2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 16, 18, 20, 24, 30, 36, 40, 45, 48]
+y=49: |W|=19 y_in_W=False W=[2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 16, 18, 20, 24, 30, 36, 40, 45, 48]
+y=50: |W|=19 y_in_W=False W=[2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 16, 18, 20, 24, 30, 36, 40, 45, 48]
+y=51: |W|=19 y_in_W=False W=[2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 16, 18, 20, 24, 30, 36, 40, 45, 48]
+y=52: |W|=19 y_in_W=False W=[2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 16, 18, 20, 24, 30, 36, 40, 45, 48]
+y=53: |W|=19 y_in_W=False W=[2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 16, 18, 20, 24, 30, 36, 40, 45, 48]
+y=54: |W|=19 y_in_W=False W=[2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 16, 18, 20, 24, 30, 36, 40, 45, 48]
+y=55: |W|=19 y_in_W=False W=[2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 16, 18, 20, 24, 30, 36, 40, 45, 48]
+y=56: |W|=26 y_in_W=True W=[2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56]
+y=57: |W|=26 y_in_W=False W=[2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56]
+y=58: |W|=26 y_in_W=False W=[2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56]
+y=59: |W|=26 y_in_W=False W=[2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56]
+y=60: |W|=27 y_in_W=True W=[2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60]
+y=61: |W|=27 y_in_W=False W=[2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60]
+y=62: |W|=27 y_in_W=False W=[2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60]
+y=63: |W|=28 y_in_W=True W=[2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60, 63]
+y=64: |W|=28 y_in_W=False W=[2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60, 63]
+y=65: |W|=28 y_in_W=False W=[2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60, 63]
+y=66: |W|=28 y_in_W=False W=[2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60, 63]
+y=67: |W|=28 y_in_W=False W=[2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60, 63]
+y=68: |W|=28 y_in_W=False W=[2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60, 63]
+y=69: |W|=28 y_in_W=False W=[2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60, 63]
+y=70: |W|=29 y_in_W=True W=[2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60, 63, 70]
+y=71: |W|=29 y_in_W=False W=[2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60, 63, 70]
+y=72: |W|=30 y_in_W=True W=[2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60, 63, 70, 72]
+y=73: |W|=30 y_in_W=False W=[2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60, 63, 70, 72]
+y=74: |W|=30 y_in_W=False W=[2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60, 63, 70, 72]
+y=75: |W|=30 y_in_W=False W=[2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60, 63, 70, 72]
+y=76: |W|=30 y_in_W=False W=[2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60, 63, 70, 72]
+y=77: |W|=30 y_in_W=False W=[2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60, 63, 70, 72]
+y=78: |W|=30 y_in_W=False W=[2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60, 63, 70, 72]
+y=79: |W|=30 y_in_W=False W=[2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60, 63, 70, 72]
+y=80: |W|=31 y_in_W=True W=[2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60, 63, 70, 72, 80]
+y=81: |W|=31 y_in_W=False W=[2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60, 63, 70, 72, 80]
+y=82: |W|=31 y_in_W=False W=[2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60, 63, 70, 72, 80]
+y=83: |W|=31 y_in_W=False W=[2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60, 63, 70, 72, 80]
+
+Coverings file:
+covering line 70: BAD covers=True problems=['residue out of range']
+valid coverings: 128 of 129; distinct moduli sets 110; sizes [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27]
+
+Enumeration of 28-subsets:
+y=2: skipped (y in W: False, |W|=0)
+y=3: skipped (y in W: False, |W|=0)
+y=4: skipped (y in W: False, |W|=0)
+y=5: skipped (y in W: False, |W|=0)
+y=6: skipped (y in W: False, |W|=0)
+y=7: skipped (y in W: False, |W|=0)
+y=8: skipped (y in W: False, |W|=0)
+y=9: skipped (y in W: False, |W|=0)
+y=10: skipped (y in W: False, |W|=0)
+y=11: skipped (y in W: False, |W|=0)
+y=12: skipped (y in W: True, |W|=5)
+y=13: skipped (y in W: False, |W|=5)
+y=14: skipped (y in W: False, |W|=5)
+y=15: skipped (y in W: False, |W|=5)
+y=16: skipped (y in W: False, |W|=5)
+y=17: skipped (y in W: False, |W|=5)
+y=18: skipped (y in W: False, |W|=5)
+y=19: skipped (y in W: False, |W|=5)
+y=20: skipped (y in W: False, |W|=5)
+y=21: skipped (y in W: False, |W|=5)
+y=22: skipped (y in W: False, |W|=5)
+y=23: skipped (y in W: False, |W|=5)
+y=24: skipped (y in W: True, |W|=7)
+y=25: skipped (y in W: False, |W|=7)
+y=26: skipped (y in W: False, |W|=7)
+y=27: skipped (y in W: False, |W|=7)
+y=28: skipped (y in W: False, |W|=7)
+y=29: skipped (y in W: False, |W|=7)
+y=30: skipped (y in W: True, |W|=12)
+y=31: skipped (y in W: False, |W|=12)
+y=32: skipped (y in W: False, |W|=12)
+y=33: skipped (y in W: False, |W|=12)
+y=34: skipped (y in W: False, |W|=12)
+y=35: skipped (y in W: False, |W|=12)
+y=36: skipped (y in W: True, |W|=15)
+y=37: skipped (y in W: False, |W|=15)
+y=38: skipped (y in W: False, |W|=15)
+y=39: skipped (y in W: False, |W|=15)
+y=40: skipped (y in W: True, |W|=16)
+y=41: skipped (y in W: False, |W|=16)
+y=42: skipped (y in W: False, |W|=16)
+y=43: skipped (y in W: False, |W|=16)
+y=44: skipped (y in W: False, |W|=16)
+y=45: skipped (y in W: True, |W|=17)
+y=46: skipped (y in W: False, |W|=17)
+y=47: skipped (y in W: False, |W|=17)
+y=48: skipped (y in W: True, |W|=19)
+y=49: skipped (y in W: False, |W|=19)
+y=50: skipped (y in W: False, |W|=19)
+y=51: skipped (y in W: False, |W|=19)
+y=52: skipped (y in W: False, |W|=19)
+y=53: skipped (y in W: False, |W|=19)
+y=54: skipped (y in W: False, |W|=19)
+y=55: skipped (y in W: False, |W|=19)
+y=56: skipped (y in W: True, |W|=26)
+y=57: skipped (y in W: False, |W|=26)
+y=58: skipped (y in W: False, |W|=26)
+y=59: skipped (y in W: False, |W|=26)
+y=60: skipped (y in W: True, |W|=27)
+y=61: skipped (y in W: False, |W|=27)
+y=62: skipped (y in W: False, |W|=27)
+y=63: |W|=28 subsets=1 lemma1_killed=0 cover_killed=1 survivors=0
+y=64: skipped (y in W: False, |W|=28)
+y=65: skipped (y in W: False, |W|=28)
+y=66: skipped (y in W: False, |W|=28)
+y=67: skipped (y in W: False, |W|=28)
+y=68: skipped (y in W: False, |W|=28)
+y=69: skipped (y in W: False, |W|=28)
+y=70: |W|=29 subsets=28 lemma1_killed=2 cover_killed=26 survivors=0
+y=71: skipped (y in W: False, |W|=29)
+y=72: |W|=30 subsets=406 lemma1_killed=54 cover_killed=352 survivors=0
+y=73: skipped (y in W: False, |W|=30)
+y=74: skipped (y in W: False, |W|=30)
+y=75: skipped (y in W: False, |W|=30)
+y=76: skipped (y in W: False, |W|=30)
+y=77: skipped (y in W: False, |W|=30)
+y=78: skipped (y in W: False, |W|=30)
+y=79: skipped (y in W: False, |W|=30)
+y=80: |W|=31 subsets=4060 lemma1_killed=112 cover_killed=3938 survivors=10
+   survivor missing [2, 4, 6]
+   survivor missing [2, 3, 20]
+   survivor missing [2, 3, 18]
+   survivor missing [2, 3, 15]
+   survivor missing [2, 3, 10]
+   survivor missing [2, 3, 9]
+   survivor missing [2, 3, 8]
+   survivor missing [2, 3, 6]
+   survivor missing [2, 3, 5]
+   survivor missing [2, 3, 4]
+y=81: skipped (y in W: False, |W|=31)
+y=82: skipped (y in W: False, |W|=31)
+y=83: skipped (y in W: False, |W|=31)
+y=80 survivors match the ten sets: True ; names: ['W-{2,4,6}', 'W-{2,3,20}', 'W-{2,3,18}', 'W-{2,3,15}', 'W-{2,3,10}', 'W-{2,3,9}', 'W-{2,3,8}', 'W-{2,3,6}', 'W-{2,3,5}', 'W-{2,3,4}']

@@ -1,0 +1,113 @@
+{"tag": "W80_minus_2_3_18_full", "verdict": "COVERS", "nodes": 3309, "seconds": 0.0}
+{"tag": "W80_minus_2_3_6_full", "verdict": "NO_COVER", "nodes": 7832487, "seconds": 11.3}
+{"tag": "W80_minus_2_3_4_full", "verdict": "NO_COVER", "nodes": 448710, "seconds": 0.98}
+{"tag": "W80_minus_2_3_15_full", "verdict": "COVERS", "nodes": 21967498, "seconds": 14.11}
+{"tag": "W80_minus_2_3_8_full", "verdict": "NO_COVER", "nodes": 50961677, "seconds": 56.71}
+{"tag": "W80_minus_2_4_6_full", "verdict": "NO_COVER", "nodes": 61454280, "seconds": 61.45}
+{"tag": "W80_minus_2_3_20_full", "verdict": "COVERS", "nodes": 240555175, "seconds": 169.07}
+{"tag": "W80_minus_2_3_5_full", "verdict": "NO_COVER", "nodes": 254128086, "seconds": 217.94}
+{"tag": "W80_minus_2_3_10_full", "verdict": "NO_COVER", "nodes": 320512693, "seconds": 246.6}
+{"tag": "W80_minus_2_3_9_full", "verdict": "COVERS", "nodes": 417717417, "seconds": 323.68}
+{"tag": "W80_minus_2_3_20_minus4", "verdict": "NO_COVER", "nodes": 6763, "seconds": 0.03}
+{"tag": "W80_minus_2_3_20_minus6", "verdict": "NO_COVER", "nodes": 84514, "seconds": 0.18}
+{"tag": "W80_minus_2_3_20_minus8", "verdict": "NO_COVER", "nodes": 575482, "seconds": 0.87}
+{"tag": "W80_minus_2_3_20_minus5", "verdict": "NO_COVER", "nodes": 3914319, "seconds": 4.96}
+{"tag": "W80_minus_2_3_20_minus12", "verdict": "NO_COVER", "nodes": 8503059, "seconds": 6.75}
+{"tag": "W80_minus_2_3_20_minus10", "verdict": "NO_COVER", "nodes": 4743968, "seconds": 4.98}
+{"tag": "W80_minus_2_3_20_minus15", "verdict": "NO_COVER", "nodes": 5741981, "seconds": 5.63}
+{"tag": "W80_minus_2_3_20_minus9", "verdict": "NO_COVER", "nodes": 14150119, "seconds": 12.98}
+{"tag": "W80_minus_2_3_20_minus16", "verdict": "NO_COVER", "nodes": 13962164, "seconds": 14.88}
+{"tag": "W80_minus_2_3_20_minus18", "verdict": "NO_COVER", "nodes": 14432920, "seconds": 12.89}
+{"tag": "W80_minus_2_3_20_minus30", "verdict": "NO_COVER", "nodes": 7135640, "seconds": 6.48}
+{"tag": "W80_minus_2_3_20_minus21", "verdict": "NO_COVER", "nodes": 36180045, "seconds": 28.28}
+{"tag": "W80_minus_2_3_20_minus24", "verdict": "NO_COVER", "nodes": 22349473, "seconds": 17.74}
+{"tag": "W80_minus_2_3_20_minus36", "verdict": "NO_COVER", "nodes": 25542369, "seconds": 19.9}
+{"tag": "W80_minus_2_3_20_minus35", "verdict": "NO_COVER", "nodes": 26808189, "seconds": 22.23}
+{"tag": "W80_minus_2_3_20_minus40", "verdict": "NO_COVER", "nodes": 23782421, "seconds": 18.68}
+{"tag": "W80_minus_2_3_20_minus14", "verdict": "NO_COVER", "nodes": 56198035, "seconds": 44.44}
+{"tag": "W80_minus_2_3_20_minus48", "verdict": "NO_COVER", "nodes": 12171789, "seconds": 11.35}
+{"tag": "W80_minus_2_3_20_minus28", "verdict": "NO_COVER", "nodes": 39532810, "seconds": 30.9}
+{"tag": "W80_minus_2_3_20_minus60", "verdict": "NO_COVER", "nodes": 14536321, "seconds": 13.61}
+{"tag": "W80_minus_2_3_20_minus45", "verdict": "NO_COVER", "nodes": 31513449, "seconds": 30.28}
+{"tag": "W80_minus_2_3_18_minus4", "verdict": "NO_COVER", "nodes": 10732, "seconds": 0.04}
+{"tag": "W80_minus_2_3_20_minus42", "verdict": "NO_COVER", "nodes": 39126437, "seconds": 35.57}
+{"tag": "W80_minus_2_3_18_minus6", "verdict": "NO_COVER", "nodes": 296764, "seconds": 0.58}
+{"tag": "W80_minus_2_3_20_minus80", "verdict": "COVERS", "nodes": 26102858, "seconds": 19.6}
+{"tag": "W80_minus_2_3_18_minus5", "verdict": "NO_COVER", "nodes": 2780642, "seconds": 3.81}
+{"tag": "W80_minus_2_3_18_minus8", "verdict": "NO_COVER", "nodes": 936099, "seconds": 1.65}
+{"tag": "W80_minus_2_3_18_minus10", "verdict": "NO_COVER", "nodes": 4537073, "seconds": 5.31}
+{"tag": "W80_minus_2_3_18_minus12", "verdict": "NO_COVER", "nodes": 6129403, "seconds": 6.17}
+{"tag": "W80_minus_2_3_20_minus72", "verdict": "NO_COVER", "nodes": 52401494, "seconds": 40.9}
+{"tag": "W80_minus_2_3_20_minus56", "verdict": "NO_COVER", "nodes": 77655786, "seconds": 58.04}
+{"tag": "W80_minus_2_3_18_minus15", "verdict": "NO_COVER", "nodes": 9176975, "seconds": 9.28}
+{"tag": "W80_minus_2_3_20_minus63", "verdict": "COVERS", "nodes": 97095464, "seconds": 65.9}
+{"tag": "W80_minus_2_3_18_minus9", "verdict": "NO_COVER", "nodes": 44720292, "seconds": 41.56}
+{"tag": "W80_minus_2_3_18_minus20", "verdict": "NO_COVER", "nodes": 14432920, "seconds": 12.76}
+{"tag": "W80_minus_2_3_18_minus16", "verdict": "NO_COVER", "nodes": 24436637, "seconds": 27.26}
+{"tag": "W80_minus_2_3_20_minus7", "verdict": "NO_COVER", "nodes": 159178757, "seconds": 128.13}
+{"tag": "W80_minus_2_3_20_minus70", "verdict": "NO_COVER", "nodes": 108127733, "seconds": 80.67}
+{"tag": "W80_minus_2_3_18_minus30", "verdict": "NO_COVER", "nodes": 11919868, "seconds": 12.3}
+{"tag": "W80_minus_2_3_18_minus24", "verdict": "NO_COVER", "nodes": 31595255, "seconds": 27.49}
+{"tag": "W80_minus_2_3_18_minus21", "verdict": "NO_COVER", "nodes": 51883276, "seconds": 43.34}
+{"tag": "W80_minus_2_3_18_minus14", "verdict": "NO_COVER", "nodes": 82919425, "seconds": 70.22}
+{"tag": "W80_minus_2_3_18_minus35", "verdict": "NO_COVER", "nodes": 40951492, "seconds": 36.59}
+{"tag": "W80_minus_2_3_18_minus56", "verdict": "COVERS", "nodes": 1562, "seconds": 0.0}
+{"tag": "W80_minus_2_3_15_minus4", "verdict": "NO_COVER", "nodes": 6471, "seconds": 0.02}
+{"tag": "W80_minus_2_3_18_minus36", "verdict": "NO_COVER", "nodes": 41572020, "seconds": 35.18}
+{"tag": "W80_minus_2_3_15_minus6", "verdict": "NO_COVER", "nodes": 81760, "seconds": 0.17}
+{"tag": "W80_minus_2_3_18_minus40", "verdict": "NO_COVER", "nodes": 38493342, "seconds": 30.41}
+{"tag": "W80_minus_2_3_18_minus28", "verdict": "NO_COVER", "nodes": 60551307, "seconds": 51.47}
+{"tag": "W80_minus_2_3_15_minus8", "verdict": "NO_COVER", "nodes": 754357, "seconds": 1.05}
+{"tag": "W80_minus_2_3_15_minus5", "verdict": "NO_COVER", "nodes": 4462844, "seconds": 5.2}
+{"tag": "W80_minus_2_3_18_minus48", "verdict": "COVERS", "nodes": 17118054, "seconds": 16.25}
+{"tag": "W80_minus_2_3_15_minus12", "verdict": "NO_COVER", "nodes": 1697021, "seconds": 1.83}
+{"tag": "W80_minus_2_3_15_minus10", "verdict": "NO_COVER", "nodes": 4785876, "seconds": 4.86}
+{"tag": "W80_minus_2_3_15_minus9", "verdict": "NO_COVER", "nodes": 7248678, "seconds": 8.45}
+{"tag": "W80_minus_2_3_15_minus20", "verdict": "NO_COVER", "nodes": 5741981, "seconds": 5.58}
+{"tag": "W80_minus_2_3_15_minus18", "verdict": "NO_COVER", "nodes": 9176975, "seconds": 9.21}
+{"tag": "W80_minus_2_3_15_minus16", "verdict": "NO_COVER", "nodes": 15595639, "seconds": 15.05}
+{"tag": "W80_minus_2_3_15_minus24", "verdict": "NO_COVER", "nodes": 15033785, "seconds": 12.35}
+{"tag": "W80_minus_2_3_18_minus45", "verdict": "NO_COVER", "nodes": 47433814, "seconds": 44.38}
+{"tag": "W80_minus_2_3_15_minus21", "verdict": "COVERS", "nodes": 27796403, "seconds": 20.33}
+{"tag": "W80_minus_2_3_9_minus4", "verdict": "NO_COVER", "nodes": 8056, "seconds": 0.03}
+{"tag": "W80_minus_2_3_18_minus42", "verdict": "NO_COVER", "nodes": 62132753, "seconds": 60.29}
+{"tag": "W80_minus_2_3_15_minus30", "verdict": "COVERS", "nodes": 10584854, "seconds": 7.8}
+{"tag": "W80_minus_2_3_9_minus6", "verdict": "NO_COVER", "nodes": 278049, "seconds": 0.61}
+{"tag": "W80_minus_2_3_9_minus8", "verdict": "NO_COVER", "nodes": 690889, "seconds": 1.43}
+{"tag": "W80_minus_2_3_9_minus5", "verdict": "NO_COVER", "nodes": 2127390, "seconds": 3.68}
+{"tag": "W80_minus_2_3_15_minus14", "verdict": "COVERS", "nodes": 46335170, "seconds": 34.32}
+{"tag": "W80_minus_2_3_9_minus10", "verdict": "NO_COVER", "nodes": 3947660, "seconds": 5.01}
+{"tag": "W80_minus_2_3_9_minus12", "verdict": "NO_COVER", "nodes": 5158025, "seconds": 5.6}
+{"tag": "W80_minus_2_3_15_minus28", "verdict": "COVERS", "nodes": 32685826, "seconds": 24.13}
+{"tag": "W80_minus_2_3_15_minus35", "verdict": "COVERS", "nodes": 21043853, "seconds": 16.1}
+{"tag": "W80_minus_2_3_9_minus15", "verdict": "NO_COVER", "nodes": 7248678, "seconds": 8.02}
+{"tag": "W80_minus_2_3_9_minus20", "verdict": "NO_COVER", "nodes": 14150119, "seconds": 12.95}
+{"tag": "W80_minus_2_3_9_minus16", "verdict": "NO_COVER", "nodes": 21478441, "seconds": 26.39}
+{"tag": "W80_minus_2_3_9_minus18", "verdict": "NO_COVER", "nodes": 44720292, "seconds": 41.23}
+{"tag": "W80_minus_2_3_9_minus24", "verdict": "NO_COVER", "nodes": 29656618, "seconds": 26.19}
+{"tag": "W80_minus_2_3_9_minus21", "verdict": "NO_COVER", "nodes": 49478591, "seconds": 43.99}
+{"tag": "W80_minus_2_3_9_minus30", "verdict": "NO_COVER", "nodes": 10430827, "seconds": 10.92}
+{"tag": "W80_minus_2_3_15_minus7", "verdict": "COVERS", "nodes": 135955269, "seconds": 101.47}
+{"tag": "W80_minus_2_3_18_minus7", "verdict": "NO_COVER", "nodes": 229347282, "seconds": 202.47}
+{"tag": "W80_minus_2_3_9_minus14", "verdict": "NO_COVER", "nodes": 80279030, "seconds": 71.03}
+{"tag": "W80_minus_2_3_9_minus28", "verdict": "NO_COVER", "nodes": 59304044, "seconds": 52.48}
+{"tag": "W80_minus_2_3_9_minus35", "verdict": "NO_COVER", "nodes": 40269880, "seconds": 37.67}
+{"tag": "W80_minus_2_3_9_minus40", "verdict": "NO_COVER", "nodes": 35032761, "seconds": 29.03}
+{"tag": "W80_minus_2_3_9_minus48", "verdict": "COVERS", "nodes": 15456040, "seconds": 16.2}
+{"tag": "W80_minus_2_3_9_minus36", "verdict": "NO_COVER", "nodes": 42414730, "seconds": 38.09}
+{"tag": "W80_minus_2_3_9_minus60", "verdict": "NO_COVER", "nodes": 18013721, "seconds": 21.39}
+{"tag": "W80_minus_2_3_9_minus45", "verdict": "NO_COVER", "nodes": 49971228, "seconds": 49.34}
+{"tag": "W80_minus_2_3_9_minus42", "verdict": "NO_COVER", "nodes": 63063149, "seconds": 62.82}
+{"tag": "W80_minus_2_3_9_minus56", "verdict": "NO_COVER", "nodes": 109692527, "seconds": 92.78}
+{"tag": "W80_minus_2_3_9_minus63", "verdict": "COVERS", "nodes": 138960516, "seconds": 100.8}
+{"tag": "W80_minus_2_3_9_minus7", "verdict": "NO_COVER", "nodes": 213700763, "seconds": 195.44}
+SUMMARY {"candidate": "W80_minus_2_4_6", "size": 28, "max": 80, "status": "NOT_COVERING", "nodes": 61454280}
+SUMMARY {"candidate": "W80_minus_2_3_20", "size": 28, "max": 80, "status": "REDUCIBLE", "covering_subset_without": [63, 80], "nodes": 1162109534}
+SUMMARY {"candidate": "W80_minus_2_3_18", "size": 28, "max": 80, "status": "REDUCIBLE", "covering_subset_without": [48, 56], "nodes": 823380296}
+SUMMARY {"candidate": "W80_minus_2_3_15", "size": 28, "max": 80, "status": "REDUCIBLE", "covering_subset_without": [7, 14, 21, 28, 30, 35], "nodes": 360954260}
+SUMMARY {"candidate": "W80_minus_2_3_10", "size": 28, "max": 80, "status": "NOT_COVERING", "nodes": 320512693}
+SUMMARY {"candidate": "W80_minus_2_3_9", "size": 28, "max": 80, "status": "REDUCIBLE", "covering_subset_without": [48, 63], "nodes": 1473249441}
+SUMMARY {"candidate": "W80_minus_2_3_8", "size": 28, "max": 80, "status": "NOT_COVERING", "nodes": 50961677}
+SUMMARY {"candidate": "W80_minus_2_3_6", "size": 28, "max": 80, "status": "NOT_COVERING", "nodes": 7832487}
+SUMMARY {"candidate": "W80_minus_2_3_5", "size": 28, "max": 80, "status": "NOT_COVERING", "nodes": 254128086}
+SUMMARY {"candidate": "W80_minus_2_3_4", "size": 28, "max": 80, "status": "NOT_COVERING", "nodes": 448710}

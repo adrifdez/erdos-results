@@ -1,0 +1,18 @@
+{"tag": "classic_full", "verdict": "NO_COVER", "nodes": 4, "seconds": 0.0}
+{"tag": "reducible_full", "verdict": "COVERS", "nodes": 5, "seconds": 0.0}
+{"tag": "nocover_full", "verdict": "NO_COVER", "nodes": 3, "seconds": 0.0}
+{"tag": "density_full", "verdict": "NO_COVER", "nodes": 1, "seconds": 0.0}
+{"tag": "jr26_full", "verdict": "NO_COVER", "nodes": 9878698, "seconds": 8.8}
+{"tag": "jr27_full", "verdict": "NO_COVER", "nodes": 22749059, "seconds": 19.28}
+{"tag": "reducible_minus3", "verdict": "NO_COVER", "nodes": 3, "seconds": 0.0}
+{"tag": "reducible_minus2", "verdict": "NO_COVER", "nodes": 1, "seconds": 0.0}
+{"tag": "reducible_minus6", "verdict": "NO_COVER", "nodes": 3, "seconds": 0.0}
+{"tag": "reducible_minus4", "verdict": "NO_COVER", "nodes": 2, "seconds": 0.0}
+{"tag": "reducible_minus12", "verdict": "NO_COVER", "nodes": 4, "seconds": 0.0}
+{"tag": "reducible_minus24", "verdict": "NO_COVER", "nodes": 4, "seconds": 0.0}
+SUMMARY {"candidate": "classic", "size": 5, "max": 12, "status": "NOT_COVERING", "nodes": 4}
+SUMMARY {"candidate": "nocover", "size": 4, "max": 6, "status": "NOT_COVERING", "nodes": 3}
+SUMMARY {"candidate": "reducible", "size": 6, "max": 24, "status": "IRREDUCIBLE", "nodes": 22}
+SUMMARY {"candidate": "density", "size": 6, "max": 24, "status": "NOT_COVERING", "nodes": 1}
+SUMMARY {"candidate": "jr26", "size": 26, "max": 70, "status": "NOT_COVERING", "nodes": 9878698}
+SUMMARY {"candidate": "jr27", "size": 27, "max": 72, "status": "NOT_COVERING", "nodes": 22749059}

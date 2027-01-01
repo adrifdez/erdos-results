@@ -1,0 +1,238 @@
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 10, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 4, 6, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 6, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 8, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 8, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 8, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 8, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 20, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 8, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 8, 20, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 4, 6, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 5, 6, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 8, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 8, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 8, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 4, 6, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 20, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 6, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 5, 6, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 8, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 6, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 16, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 9, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 6, 8, 12, 16, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 4, 6, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 9, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 6, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 10, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 16, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 18, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 8, 20, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 6, 8, 12, 20, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 8, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 6, 8, 12, 18, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 16, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 8, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 6, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 15, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 15, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 8, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 9, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 4, 6, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 8, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 15, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 16, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 6, 8, 12, 16, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 4, 6, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 4, 6, 8, 12, 15, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 4, 6, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 6, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 4, 6, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 8, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 8, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 20, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 4, 6, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 6, 8, 10, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 6, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 8, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 20, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 9, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 4, 6, 8, 12, 20, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 8, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 4, 6, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 18, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 4, 6, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 8, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 4, 6, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 10, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 8, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 10, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 10, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 9, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 6, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 8, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 6, 8, 10, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 6, 8, 12, 18, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 6, 8, 9, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 20, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 6, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 16, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 6, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 6, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 8, 9, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 9, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 9, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 8, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 8, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 5, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 4, 6, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 6, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 9, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 5, 6, 8, 12, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 9, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 8, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 6, 8, 12, 20, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 8, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 18, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 6, 12], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 8, 12, 16, 24], "brute": "COVERS", "program": "NO_COVER"}
+MISMATCH {"moduli": [2, 3, 4, 5, 6, 8, 12], "brute": "COVERS", "program": "NO_COVER"}
+BRUTE checked=1209 covering=421 mismatches=237 flags=none

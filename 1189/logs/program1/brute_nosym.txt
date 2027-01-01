@@ -1,0 +1,1 @@
+BRUTE checked=1211 covering=425 mismatches=0 flags=-nosym

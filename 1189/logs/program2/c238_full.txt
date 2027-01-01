@@ -1,0 +1,1 @@
+candidate=c238 full solve moduli=4,5,6,7,9,10,12,14,15,16,18,20,21,24,28,30,35,36,40,42,45,48,56,60,63,70,72,80 lcm=5040 levels=720x7 absorb=24 verdict=NOT_COVERING nodes=23694612 level_nodes=13215554/10479058 level_solves=69846/708324 prefix_leaves=69846 seconds=32.829
