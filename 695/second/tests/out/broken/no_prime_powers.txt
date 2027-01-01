@@ -1,0 +1,77 @@
+PASS brute vs middle_switch H=14 B=10000000 (14 levels)
+PASS brute vs single_thread H=14 B=10000000 (14 levels)
+PASS brute vs from_level2_defaults H=14 B=10000000 (14 levels)
+tests/small_controls.sh: line 19: 1126493 Aborted                 (core dumped) "$binary" "$chain_length" "$bound" --threads 8 ${settings[$name]} --work "$work" --summary "$summary" > /dev/null 2> "$out/log_${name}_H${chain_length}_B${bound}.txt"
+FAIL run full_sieve H=14 B=10000000 exited with an error
+PASS brute vs from_level2_no_progression_sieve H=14 B=10000000 (14 levels)
+PASS brute vs from_level2_tiny_paths H=14 B=10000000 (14 levels)
+PASS brute vs middle_switch H=12 B=10000000 (12 levels)
+PASS brute vs single_thread H=12 B=10000000 (12 levels)
+PASS brute vs from_level2_defaults H=12 B=10000000 (12 levels)
+tests/small_controls.sh: line 19: 1126560 Aborted                 (core dumped) "$binary" "$chain_length" "$bound" --threads 8 ${settings[$name]} --work "$work" --summary "$summary" > /dev/null 2> "$out/log_${name}_H${chain_length}_B${bound}.txt"
+FAIL run full_sieve H=12 B=10000000 exited with an error
+PASS brute vs from_level2_no_progression_sieve H=12 B=10000000 (12 levels)
+PASS brute vs from_level2_tiny_paths H=12 B=10000000 (12 levels)
+PASS brute vs middle_switch H=10 B=10000000 (10 levels)
+PASS brute vs single_thread H=10 B=10000000 (10 levels)
+PASS brute vs from_level2_defaults H=10 B=10000000 (10 levels)
+tests/small_controls.sh: line 19: 1126693 Aborted                 (core dumped) "$binary" "$chain_length" "$bound" --threads 8 ${settings[$name]} --work "$work" --summary "$summary" > /dev/null 2> "$out/log_${name}_H${chain_length}_B${bound}.txt"
+FAIL run full_sieve H=10 B=10000000 exited with an error
+PASS brute vs from_level2_no_progression_sieve H=10 B=10000000 (10 levels)
+PASS brute vs from_level2_tiny_paths H=10 B=10000000 (10 levels)
+PASS brute vs middle_switch H=9 B=9999991 (9 levels)
+PASS brute vs single_thread H=9 B=9999991 (9 levels)
+PASS brute vs from_level2_defaults H=9 B=9999991 (9 levels)
+tests/small_controls.sh: line 19: 1126820 Aborted                 (core dumped) "$binary" "$chain_length" "$bound" --threads 8 ${settings[$name]} --work "$work" --summary "$summary" > /dev/null 2> "$out/log_${name}_H${chain_length}_B${bound}.txt"
+FAIL run full_sieve H=9 B=9999991 exited with an error
+PASS brute vs from_level2_no_progression_sieve H=9 B=9999991 (9 levels)
+PASS brute vs from_level2_tiny_paths H=9 B=9999991 (9 levels)
+PASS brute vs middle_switch H=16 B=10000000 (16 levels)
+PASS brute vs single_thread H=16 B=10000000 (16 levels)
+PASS brute vs from_level2_defaults H=16 B=10000000 (16 levels)
+tests/small_controls.sh: line 19: 1127254 Aborted                 (core dumped) "$binary" "$chain_length" "$bound" --threads 8 ${settings[$name]} --work "$work" --summary "$summary" > /dev/null 2> "$out/log_${name}_H${chain_length}_B${bound}.txt"
+FAIL run full_sieve H=16 B=10000000 exited with an error
+PASS brute vs from_level2_no_progression_sieve H=16 B=10000000 (16 levels)
+PASS brute vs from_level2_tiny_paths H=16 B=10000000 (16 levels)
+PASS brute vs middle_switch H=11 B=5000011 (11 levels)
+PASS brute vs single_thread H=11 B=5000011 (11 levels)
+PASS brute vs from_level2_defaults H=11 B=5000011 (11 levels)
+tests/small_controls.sh: line 19: 1127492 Aborted                 (core dumped) "$binary" "$chain_length" "$bound" --threads 8 ${settings[$name]} --work "$work" --summary "$summary" > /dev/null 2> "$out/log_${name}_H${chain_length}_B${bound}.txt"
+FAIL run full_sieve H=11 B=5000011 exited with an error
+PASS brute vs from_level2_no_progression_sieve H=11 B=5000011 (11 levels)
+PASS brute vs from_level2_tiny_paths H=11 B=5000011 (11 levels)
+PASS brute vs middle_switch H=8 B=1000000 (8 levels)
+PASS brute vs single_thread H=8 B=1000000 (8 levels)
+PASS brute vs from_level2_defaults H=8 B=1000000 (8 levels)
+PASS brute vs full_sieve H=8 B=1000000 (8 levels)
+PASS brute vs from_level2_no_progression_sieve H=8 B=1000000 (8 levels)
+PASS brute vs from_level2_tiny_paths H=8 B=1000000 (8 levels)
+PASS brute vs middle_switch H=13 B=7777777 (13 levels)
+PASS brute vs single_thread H=13 B=7777777 (13 levels)
+PASS brute vs from_level2_defaults H=13 B=7777777 (13 levels)
+tests/small_controls.sh: line 19: 1127839 Aborted                 (core dumped) "$binary" "$chain_length" "$bound" --threads 8 ${settings[$name]} --work "$work" --summary "$summary" > /dev/null 2> "$out/log_${name}_H${chain_length}_B${bound}.txt"
+FAIL run full_sieve H=13 B=7777777 exited with an error
+PASS brute vs from_level2_no_progression_sieve H=13 B=7777777 (13 levels)
+PASS brute vs from_level2_tiny_paths H=13 B=7777777 (13 levels)
+PASS brute vs middle_switch H=20 B=10000000 (20 levels)
+PASS brute vs single_thread H=20 B=10000000 (20 levels)
+PASS brute vs from_level2_defaults H=20 B=10000000 (20 levels)
+PASS brute vs full_sieve H=20 B=10000000 (20 levels)
+PASS brute vs from_level2_no_progression_sieve H=20 B=10000000 (20 levels)
+PASS brute vs from_level2_tiny_paths H=20 B=10000000 (20 levels)
+PASS brute vs middle_switch H=6 B=100000 (6 levels)
+PASS brute vs single_thread H=6 B=100000 (6 levels)
+PASS brute vs from_level2_defaults H=6 B=100000 (6 levels)
+PASS brute vs full_sieve H=6 B=100000 (6 levels)
+PASS brute vs from_level2_no_progression_sieve H=6 B=100000 (6 levels)
+PASS brute vs from_level2_tiny_paths H=6 B=100000 (6 levels)
+small controls failures: 7
+phase A up to Y_14 = 2763875480, height table 184258372 bytes
+cofactor 305871 of 1835227 has no recorded height
+FAIL run H=17 B=22111003847 exited with an error
+phase A up to Y_14 = 2763875480, height table 184258372 bytes
+cofactor 25 of 1311001 has no recorded height
+FAIL run H=17 B=22111003846 exited with an error
+FAIL published M_2..M_17 from tests/out/broken/no_prime_powers_H17_B22111003847.txt: level 2 missing; level 3 missing; level 4 missing; level 5 missing; level 6 missing; level 7 missing; level 8 missing; level 9 missing; level 10 missing; level 11 missing; level 12 missing; level 13 missing; level 14 missing; level 15 missing; level 16 missing; level 17 missing
+FAIL level 17 of tests/out/broken/no_prime_powers_H17_B22111003847.txt: Y = None, count None, least None; expected count 1, least 22111003847
+FAIL level 17 of tests/out/broken/no_prime_powers_H17_B22111003846.txt: Y = None, count None, least None; expected count 0, least None

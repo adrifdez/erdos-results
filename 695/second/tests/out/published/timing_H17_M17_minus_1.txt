@@ -1,0 +1,7 @@
+phase_a top_level 14 seconds 3.509339
+level 15 candidates 1227
+level 15 seconds 0.017605
+level 16 candidates 178
+level 16 seconds 0.016863
+level 17 candidates 26
+level 17 seconds 0.011958

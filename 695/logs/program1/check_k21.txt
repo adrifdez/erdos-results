@@ -1,0 +1,2 @@
+out/k21.txt: result=64750853277599 published minima checked=20 counts checked=15
+PASS

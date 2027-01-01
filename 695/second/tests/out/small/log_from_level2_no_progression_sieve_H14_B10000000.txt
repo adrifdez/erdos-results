@@ -1,0 +1,38 @@
+phase A up to Y_2 = 2441, height table 139824 bytes
+level 1 1220 199 2
+level 2 2441 361 3
+level 3: 361 primes below, 64 tasks, 1 chunks, 4281 candidates, planned in 0.00455629 s
+  level 3 chunk 1/1: 648 primes in 0.0240048 s
+level 3 4882 648 7  (0.028763 s)
+level 4: 648 primes below, 64 tasks, 1 chunks, 6097 candidates, planned in 0.00573743 s
+  level 4 chunk 1/1: 1121 primes in 0.0240231 s
+level 4 9765 1121 23  (0.047861 s)
+level 5: 1121 primes below, 64 tasks, 1 chunks, 7180 candidates, planned in 0.00584206 s
+  level 5 chunk 1/1: 1410 primes in 0.0260416 s
+level 5 19531 1410 47  (0.049976 s)
+level 6: 1410 primes below, 64 tasks, 1 chunks, 6656 candidates, planned in 0.00583209 s
+  level 6 chunk 1/1: 1219 primes in 0.0310187 s
+level 6 39062 1219 283  (0.054958 s)
+level 7: 1219 primes below, 64 tasks, 1 chunks, 4436 candidates, planned in 0.00583876 s
+  level 7 chunk 1/1: 739 primes in 0.00703469 s
+level 7 78125 739 719  (0.013012 s)
+level 8: 739 primes below, 64 tasks, 1 chunks, 2264 candidates, planned in 0.00579532 s
+  level 8 chunk 1/1: 350 primes in 0.0110184 s
+level 8 156250 350 1439  (0.020816 s)
+level 9: 350 primes below, 64 tasks, 1 chunks, 920 candidates, planned in 0.00594079 s
+  level 9 chunk 1/1: 110 primes in 0.00601197 s
+level 9 312500 110 2879  (0.017968 s)
+level 10: 110 primes below, 64 tasks, 1 chunks, 327 candidates, planned in 0.00593388 s
+  level 10 chunk 1/1: 46 primes in 5.2775e-05 s
+level 10 625000 46 34549  (0.006829 s)
+level 11: 46 primes below, 46 tasks, 1 chunks, 107 candidates, planned in 1.6915e-05 s
+  level 11 chunk 1/1: 15 primes in 0.00606344 s
+level 11 1250000 15 138197  (0.006197 s)
+level 12: 15 primes below, 15 tasks, 1 chunks, 30 candidates, planned in 0.00583298 s
+  level 12 chunk 1/1: 5 primes in 0.00600769 s
+level 12 2500000 5 1266767  (0.011973 s)
+level 13: 5 primes below, 5 tasks, 1 chunks, 5 candidates, planned in 0.00582394 s
+  level 13 chunk 1/1: 0 primes in 0.0120076 s
+level 13 5000000 0 -  (0.017960 s)
+level 14 10000000 0 -  (0.006852 s)
+total 0.301027 s in this run

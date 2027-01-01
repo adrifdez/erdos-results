@@ -1,0 +1,31 @@
+phase A up to Y_2 = 9765, height table 139824 bytes
+level 1 4882 653 2
+level 2 9765 1198 7
+level 3: 1198 primes below, 64 tasks, 1 chunks, 13002 candidates, planned in 0.00431202 s
+  level 3 chunk 1/1: 2118 primes in 0.0240029 s
+level 3 19531 2118 23  (0.046456 s)
+level 4: 2118 primes below, 64 tasks, 1 chunks, 15805 candidates, planned in 0.0117969 s
+  level 4 chunk 1/1: 2878 primes in 0.0570197 s
+level 4 39062 2878 47  (0.091910 s)
+level 5: 2878 primes below, 64 tasks, 1 chunks, 15329 candidates, planned in 0.00685578 s
+  level 5 chunk 1/1: 2638 primes in 0.0320147 s
+level 5 78125 2638 283  (0.058961 s)
+level 6: 2638 primes below, 64 tasks, 1 chunks, 10768 candidates, planned in 0.00585811 s
+  level 6 chunk 1/1: 1743 primes in 0.0300192 s
+level 6 156250 1743 719  (0.054975 s)
+level 7: 1743 primes below, 64 tasks, 1 chunks, 5811 candidates, planned in 0.0128499 s
+  level 7 chunk 1/1: 846 primes in 0.0100428 s
+level 7 312500 846 1439  (0.023033 s)
+level 8: 846 primes below, 64 tasks, 1 chunks, 2467 candidates, planned in 0.0057879 s
+  level 8 chunk 1/1: 300 primes in 0.010015 s
+level 8 625001 300 2879  (0.015927 s)
+level 9: 300 primes below, 64 tasks, 1 chunks, 878 candidates, planned in 0.00581896 s
+  level 9 chunk 1/1: 128 primes in 0.00901154 s
+level 9 1250002 128 34549  (0.014952 s)
+level 10: 128 primes below, 64 tasks, 1 chunks, 309 candidates, planned in 0.00682725 s
+  level 10 chunk 1/1: 42 primes in 0.0100051 s
+level 10 2500005 42 138197  (0.016957 s)
+level 11: 42 primes below, 42 tasks, 1 chunks, 90 candidates, planned in 0.00782653 s
+  level 11 chunk 1/1: 10 primes in 0.00900981 s
+level 11 5000011 10 1266767  (0.016959 s)
+total 0.368980 s in this run

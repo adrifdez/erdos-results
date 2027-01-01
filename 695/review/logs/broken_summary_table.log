@@ -1,0 +1,7 @@
+b0: brute-force cases: runs=126 match=126 mismatch=0 brute_cases=16; published M_h runs: pass=51 fail=0 failed h=[]; H=21 counts: matches published
+b1: brute-force cases: runs=126 match=38 mismatch=88 brute_cases=16; published M_h runs: pass=11 fail=38 failed h=[3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]; H=21 counts: DIFFERS from published
+b2: brute-force cases: runs=126 match=88 mismatch=38 brute_cases=16; published M_h runs: pass=49 fail=0 failed h=[]; H=21 counts: DIFFERS from published
+b3: brute-force cases: runs=126 match=74 mismatch=52 brute_cases=16; published M_h runs: pass=9 fail=40 failed h=[3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]; H=21 counts: matches published
+b4: brute-force cases: runs=126 match=111 mismatch=15 brute_cases=16; published M_h runs: pass=49 fail=0 failed h=[]; H=21 counts: matches published
+b5: brute-force cases: runs=126 match=74 mismatch=52 brute_cases=16; published M_h runs: pass=33 fail=16 failed h=[15, 16, 17, 18, 19, 20]; H=21 counts: DIFFERS from published
+b6: brute-force cases: runs=126 match=76 mismatch=50 brute_cases=16; published M_h runs: pass=49 fail=0 failed h=[]; H=21 counts: DIFFERS from published

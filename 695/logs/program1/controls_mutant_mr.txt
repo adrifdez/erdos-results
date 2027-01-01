@@ -1,0 +1,161 @@
+out/controls_mutant_mr/H6_B100000_k2_s64_t1.txt: H=6 B=100000 levels=6 OK
+out/controls_mutant_mr/H6_B100000_k2_s64_t4.txt: H=6 B=100000 levels=6 OK
+out/controls_mutant_mr/H6_B100000_k2_s4194304_t1.txt: H=6 B=100000 levels=6 OK
+out/controls_mutant_mr/H6_B100000_k2_s4194304_t4.txt: H=6 B=100000 levels=6 OK
+out/controls_mutant_mr/H6_B100000_k3_s64_t1.txt: H=6 B=100000 levels=6 OK
+out/controls_mutant_mr/H6_B100000_k3_s64_t4.txt: H=6 B=100000 levels=6 OK
+out/controls_mutant_mr/H6_B100000_k3_s4194304_t1.txt: H=6 B=100000 levels=6 OK
+out/controls_mutant_mr/H6_B100000_k3_s4194304_t4.txt: H=6 B=100000 levels=6 OK
+out/controls_mutant_mr/H6_B100000_k5_s64_t1.txt: H=6 B=100000 levels=6 OK
+out/controls_mutant_mr/H6_B100000_k5_s64_t4.txt: H=6 B=100000 levels=6 OK
+out/controls_mutant_mr/H6_B100000_k5_s4194304_t1.txt: H=6 B=100000 levels=6 OK
+out/controls_mutant_mr/H6_B100000_k5_s4194304_t4.txt: H=6 B=100000 levels=6 OK
+out/controls_mutant_mr/H6_B100000_k6_s64_t1.txt: H=6 B=100000 levels=6 OK
+out/controls_mutant_mr/H6_B100000_k6_s64_t4.txt: H=6 B=100000 levels=6 OK
+out/controls_mutant_mr/H6_B100000_k6_s4194304_t1.txt: H=6 B=100000 levels=6 OK
+out/controls_mutant_mr/H6_B100000_k6_s4194304_t4.txt: H=6 B=100000 levels=6 OK
+out/controls_mutant_mr/H8_B200000_k2_s64_t1.txt: H=8 B=200000 levels=8 OK
+out/controls_mutant_mr/H8_B200000_k2_s64_t4.txt: H=8 B=200000 levels=8 OK
+out/controls_mutant_mr/H8_B200000_k2_s4194304_t1.txt: H=8 B=200000 levels=8 OK
+out/controls_mutant_mr/H8_B200000_k2_s4194304_t4.txt: H=8 B=200000 levels=8 OK
+out/controls_mutant_mr/H8_B200000_k4_s64_t1.txt: H=8 B=200000 levels=8 OK
+out/controls_mutant_mr/H8_B200000_k4_s64_t4.txt: H=8 B=200000 levels=8 OK
+out/controls_mutant_mr/H8_B200000_k4_s4194304_t1.txt: H=8 B=200000 levels=8 OK
+out/controls_mutant_mr/H8_B200000_k4_s4194304_t4.txt: H=8 B=200000 levels=8 OK
+out/controls_mutant_mr/H8_B200000_k7_s64_t1.txt: H=8 B=200000 levels=8 OK
+out/controls_mutant_mr/H8_B200000_k7_s64_t4.txt: H=8 B=200000 levels=8 OK
+out/controls_mutant_mr/H8_B200000_k7_s4194304_t1.txt: H=8 B=200000 levels=8 OK
+out/controls_mutant_mr/H8_B200000_k7_s4194304_t4.txt: H=8 B=200000 levels=8 OK
+out/controls_mutant_mr/H8_B200000_k8_s64_t1.txt: H=8 B=200000 levels=8 OK
+out/controls_mutant_mr/H8_B200000_k8_s64_t4.txt: H=8 B=200000 levels=8 OK
+out/controls_mutant_mr/H8_B200000_k8_s4194304_t1.txt: H=8 B=200000 levels=8 OK
+out/controls_mutant_mr/H8_B200000_k8_s4194304_t4.txt: H=8 B=200000 levels=8 OK
+out/controls_mutant_mr/H10_B1000000_k2_s64_t1.txt: H=10 B=1000000 levels=10 OK
+out/controls_mutant_mr/H10_B1000000_k2_s64_t4.txt: H=10 B=1000000 levels=10 OK
+out/controls_mutant_mr/H10_B1000000_k2_s4194304_t1.txt: H=10 B=1000000 levels=10 OK
+out/controls_mutant_mr/H10_B1000000_k2_s4194304_t4.txt: H=10 B=1000000 levels=10 OK
+out/controls_mutant_mr/H10_B1000000_k5_s64_t1.txt: H=10 B=1000000 levels=10 OK
+out/controls_mutant_mr/H10_B1000000_k5_s64_t4.txt: H=10 B=1000000 levels=10 OK
+out/controls_mutant_mr/H10_B1000000_k5_s4194304_t1.txt: H=10 B=1000000 levels=10 OK
+out/controls_mutant_mr/H10_B1000000_k5_s4194304_t4.txt: H=10 B=1000000 levels=10 OK
+out/controls_mutant_mr/H10_B1000000_k9_s64_t1.txt: H=10 B=1000000 levels=10 OK
+out/controls_mutant_mr/H10_B1000000_k9_s64_t4.txt: H=10 B=1000000 levels=10 OK
+out/controls_mutant_mr/H10_B1000000_k9_s4194304_t1.txt: H=10 B=1000000 levels=10 OK
+out/controls_mutant_mr/H10_B1000000_k9_s4194304_t4.txt: H=10 B=1000000 levels=10 OK
+out/controls_mutant_mr/H10_B1000000_k10_s64_t1.txt: H=10 B=1000000 levels=10 OK
+out/controls_mutant_mr/H10_B1000000_k10_s64_t4.txt: H=10 B=1000000 levels=10 OK
+out/controls_mutant_mr/H10_B1000000_k10_s4194304_t1.txt: H=10 B=1000000 levels=10 OK
+out/controls_mutant_mr/H10_B1000000_k10_s4194304_t4.txt: H=10 B=1000000 levels=10 OK
+out/controls_mutant_mr/H12_B4000000_k2_s64_t1.txt: H=12 B=4000000 levels=12 OK
+out/controls_mutant_mr/H12_B4000000_k2_s64_t4.txt: H=12 B=4000000 levels=12 OK
+out/controls_mutant_mr/H12_B4000000_k2_s4194304_t1.txt: H=12 B=4000000 levels=12 OK
+out/controls_mutant_mr/H12_B4000000_k2_s4194304_t4.txt: H=12 B=4000000 levels=12 OK
+out/controls_mutant_mr/H12_B4000000_k6_s64_t1.txt: H=12 B=4000000 levels=12 OK
+out/controls_mutant_mr/H12_B4000000_k6_s64_t4.txt: H=12 B=4000000 levels=12 OK
+out/controls_mutant_mr/H12_B4000000_k6_s4194304_t1.txt: H=12 B=4000000 levels=12 OK
+out/controls_mutant_mr/H12_B4000000_k6_s4194304_t4.txt: H=12 B=4000000 levels=12 OK
+out/controls_mutant_mr/H12_B4000000_k11_s64_t1.txt: H=12 B=4000000 levels=12 OK
+out/controls_mutant_mr/H12_B4000000_k11_s64_t4.txt: H=12 B=4000000 levels=12 OK
+out/controls_mutant_mr/H12_B4000000_k11_s4194304_t1.txt: H=12 B=4000000 levels=12 OK
+out/controls_mutant_mr/H12_B4000000_k11_s4194304_t4.txt: H=12 B=4000000 levels=12 OK
+out/controls_mutant_mr/H12_B4000000_k12_s64_t1.txt: H=12 B=4000000 levels=12 OK
+out/controls_mutant_mr/H12_B4000000_k12_s64_t4.txt: H=12 B=4000000 levels=12 OK
+out/controls_mutant_mr/H12_B4000000_k12_s4194304_t1.txt: H=12 B=4000000 levels=12 OK
+out/controls_mutant_mr/H12_B4000000_k12_s4194304_t4.txt: H=12 B=4000000 levels=12 OK
+out/controls_mutant_mr/H9_B3999999_k2_s64_t1.txt: H=9 B=3999999 levels=9 OK
+out/controls_mutant_mr/H9_B3999999_k2_s64_t4.txt: H=9 B=3999999 levels=9 OK
+out/controls_mutant_mr/H9_B3999999_k2_s4194304_t1.txt: H=9 B=3999999 levels=9 OK
+out/controls_mutant_mr/H9_B3999999_k2_s4194304_t4.txt: H=9 B=3999999 levels=9 OK
+out/controls_mutant_mr/H9_B3999999_k4_s64_t1.txt: H=9 B=3999999 levels=9 OK
+out/controls_mutant_mr/H9_B3999999_k4_s64_t4.txt: H=9 B=3999999 levels=9 OK
+out/controls_mutant_mr/H9_B3999999_k4_s4194304_t1.txt: H=9 B=3999999 levels=9 OK
+out/controls_mutant_mr/H9_B3999999_k4_s4194304_t4.txt: H=9 B=3999999 levels=9 OK
+out/controls_mutant_mr/H9_B3999999_k8_s64_t1.txt: H=9 B=3999999 levels=9 OK
+out/controls_mutant_mr/H9_B3999999_k8_s64_t4.txt: H=9 B=3999999 levels=9 OK
+out/controls_mutant_mr/H9_B3999999_k8_s4194304_t1.txt: H=9 B=3999999 levels=9 OK
+out/controls_mutant_mr/H9_B3999999_k8_s4194304_t4.txt: H=9 B=3999999 levels=9 OK
+out/controls_mutant_mr/H9_B3999999_k9_s64_t1.txt: H=9 B=3999999 levels=9 OK
+out/controls_mutant_mr/H9_B3999999_k9_s64_t4.txt: H=9 B=3999999 levels=9 OK
+out/controls_mutant_mr/H9_B3999999_k9_s4194304_t1.txt: H=9 B=3999999 levels=9 OK
+out/controls_mutant_mr/H9_B3999999_k9_s4194304_t4.txt: H=9 B=3999999 levels=9 OK
+out/controls_mutant_mr/H11_B2718281_k2_s64_t1.txt: H=11 B=2718281 levels=11 OK
+out/controls_mutant_mr/H11_B2718281_k2_s64_t4.txt: H=11 B=2718281 levels=11 OK
+out/controls_mutant_mr/H11_B2718281_k2_s4194304_t1.txt: H=11 B=2718281 levels=11 OK
+out/controls_mutant_mr/H11_B2718281_k2_s4194304_t4.txt: H=11 B=2718281 levels=11 OK
+out/controls_mutant_mr/H11_B2718281_k5_s64_t1.txt: H=11 B=2718281 levels=11 OK
+out/controls_mutant_mr/H11_B2718281_k5_s64_t4.txt: H=11 B=2718281 levels=11 OK
+out/controls_mutant_mr/H11_B2718281_k5_s4194304_t1.txt: H=11 B=2718281 levels=11 OK
+out/controls_mutant_mr/H11_B2718281_k5_s4194304_t4.txt: H=11 B=2718281 levels=11 OK
+out/controls_mutant_mr/H11_B2718281_k10_s64_t1.txt: H=11 B=2718281 levels=11 OK
+out/controls_mutant_mr/H11_B2718281_k10_s64_t4.txt: H=11 B=2718281 levels=11 OK
+out/controls_mutant_mr/H11_B2718281_k10_s4194304_t1.txt: H=11 B=2718281 levels=11 OK
+out/controls_mutant_mr/H11_B2718281_k10_s4194304_t4.txt: H=11 B=2718281 levels=11 OK
+out/controls_mutant_mr/H11_B2718281_k11_s64_t1.txt: H=11 B=2718281 levels=11 OK
+out/controls_mutant_mr/H11_B2718281_k11_s64_t4.txt: H=11 B=2718281 levels=11 OK
+out/controls_mutant_mr/H11_B2718281_k11_s4194304_t1.txt: H=11 B=2718281 levels=11 OK
+out/controls_mutant_mr/H11_B2718281_k11_s4194304_t4.txt: H=11 B=2718281 levels=11 OK
+out/controls_mutant_mr/H7_B65537_k2_s64_t1.txt: H=7 B=65537 levels=7 OK
+out/controls_mutant_mr/H7_B65537_k2_s64_t4.txt: H=7 B=65537 levels=7 OK
+out/controls_mutant_mr/H7_B65537_k2_s4194304_t1.txt: H=7 B=65537 levels=7 OK
+out/controls_mutant_mr/H7_B65537_k2_s4194304_t4.txt: H=7 B=65537 levels=7 OK
+out/controls_mutant_mr/H7_B65537_k3_s64_t1.txt: H=7 B=65537 levels=7 OK
+out/controls_mutant_mr/H7_B65537_k3_s64_t4.txt: H=7 B=65537 levels=7 OK
+out/controls_mutant_mr/H7_B65537_k3_s4194304_t1.txt: H=7 B=65537 levels=7 OK
+out/controls_mutant_mr/H7_B65537_k3_s4194304_t4.txt: H=7 B=65537 levels=7 OK
+out/controls_mutant_mr/H7_B65537_k6_s64_t1.txt: H=7 B=65537 levels=7 OK
+out/controls_mutant_mr/H7_B65537_k6_s64_t4.txt: H=7 B=65537 levels=7 OK
+out/controls_mutant_mr/H7_B65537_k6_s4194304_t1.txt: H=7 B=65537 levels=7 OK
+out/controls_mutant_mr/H7_B65537_k6_s4194304_t4.txt: H=7 B=65537 levels=7 OK
+out/controls_mutant_mr/H7_B65537_k7_s64_t1.txt: H=7 B=65537 levels=7 OK
+out/controls_mutant_mr/H7_B65537_k7_s64_t4.txt: H=7 B=65537 levels=7 OK
+out/controls_mutant_mr/H7_B65537_k7_s4194304_t1.txt: H=7 B=65537 levels=7 OK
+out/controls_mutant_mr/H7_B65537_k7_s4194304_t4.txt: H=7 B=65537 levels=7 OK
+out/controls_mutant_mr/H13_B4000000_k2_s64_t1.txt: H=13 B=4000000 levels=13 OK
+out/controls_mutant_mr/H13_B4000000_k2_s64_t4.txt: H=13 B=4000000 levels=13 OK
+out/controls_mutant_mr/H13_B4000000_k2_s4194304_t1.txt: H=13 B=4000000 levels=13 OK
+out/controls_mutant_mr/H13_B4000000_k2_s4194304_t4.txt: H=13 B=4000000 levels=13 OK
+out/controls_mutant_mr/H13_B4000000_k6_s64_t1.txt: H=13 B=4000000 levels=13 OK
+out/controls_mutant_mr/H13_B4000000_k6_s64_t4.txt: H=13 B=4000000 levels=13 OK
+out/controls_mutant_mr/H13_B4000000_k6_s4194304_t1.txt: H=13 B=4000000 levels=13 OK
+out/controls_mutant_mr/H13_B4000000_k6_s4194304_t4.txt: H=13 B=4000000 levels=13 OK
+out/controls_mutant_mr/H13_B4000000_k12_s64_t1.txt: H=13 B=4000000 levels=13 OK
+out/controls_mutant_mr/H13_B4000000_k12_s64_t4.txt: H=13 B=4000000 levels=13 OK
+out/controls_mutant_mr/H13_B4000000_k12_s4194304_t1.txt: H=13 B=4000000 levels=13 OK
+out/controls_mutant_mr/H13_B4000000_k12_s4194304_t4.txt: H=13 B=4000000 levels=13 OK
+out/controls_mutant_mr/H13_B4000000_k13_s64_t1.txt: H=13 B=4000000 levels=13 OK
+out/controls_mutant_mr/H13_B4000000_k13_s64_t4.txt: H=13 B=4000000 levels=13 OK
+out/controls_mutant_mr/H13_B4000000_k13_s4194304_t1.txt: H=13 B=4000000 levels=13 OK
+out/controls_mutant_mr/H13_B4000000_k13_s4194304_t4.txt: H=13 B=4000000 levels=13 OK
+out/controls_mutant_mr/H5_B4000000_k2_s64_t1.txt: H=5 B=4000000 levels=5 MISMATCH at [5]
+out/controls_mutant_mr/H5_B4000000_k2_s64_t4.txt: H=5 B=4000000 levels=5 MISMATCH at [5]
+out/controls_mutant_mr/H5_B4000000_k2_s4194304_t1.txt: H=5 B=4000000 levels=5 MISMATCH at [5]
+out/controls_mutant_mr/H5_B4000000_k2_s4194304_t4.txt: H=5 B=4000000 levels=5 MISMATCH at [5]
+out/controls_mutant_mr/H5_B4000000_k2_s64_t1.txt: H=5 B=4000000 levels=5 MISMATCH at [5]
+out/controls_mutant_mr/H5_B4000000_k2_s64_t4.txt: H=5 B=4000000 levels=5 MISMATCH at [5]
+out/controls_mutant_mr/H5_B4000000_k2_s4194304_t1.txt: H=5 B=4000000 levels=5 MISMATCH at [5]
+out/controls_mutant_mr/H5_B4000000_k2_s4194304_t4.txt: H=5 B=4000000 levels=5 MISMATCH at [5]
+out/controls_mutant_mr/H5_B4000000_k4_s64_t1.txt: H=5 B=4000000 levels=5 MISMATCH at [5]
+out/controls_mutant_mr/H5_B4000000_k4_s64_t4.txt: H=5 B=4000000 levels=5 MISMATCH at [5]
+out/controls_mutant_mr/H5_B4000000_k4_s4194304_t1.txt: H=5 B=4000000 levels=5 MISMATCH at [5]
+out/controls_mutant_mr/H5_B4000000_k4_s4194304_t4.txt: H=5 B=4000000 levels=5 MISMATCH at [5]
+out/controls_mutant_mr/H5_B4000000_k5_s64_t1.txt: H=5 B=4000000 levels=5 OK
+out/controls_mutant_mr/H5_B4000000_k5_s64_t4.txt: H=5 B=4000000 levels=5 OK
+out/controls_mutant_mr/H5_B4000000_k5_s4194304_t1.txt: H=5 B=4000000 levels=5 OK
+out/controls_mutant_mr/H5_B4000000_k5_s4194304_t4.txt: H=5 B=4000000 levels=5 OK
+out/controls_mutant_mr/H4_B4000000_k2_s64_t1.txt: H=4 B=4000000 levels=4 MISMATCH at [4]
+out/controls_mutant_mr/H4_B4000000_k2_s64_t4.txt: H=4 B=4000000 levels=4 MISMATCH at [4]
+out/controls_mutant_mr/H4_B4000000_k2_s4194304_t1.txt: H=4 B=4000000 levels=4 MISMATCH at [4]
+out/controls_mutant_mr/H4_B4000000_k2_s4194304_t4.txt: H=4 B=4000000 levels=4 MISMATCH at [4]
+out/controls_mutant_mr/H4_B4000000_k2_s64_t1.txt: H=4 B=4000000 levels=4 MISMATCH at [4]
+out/controls_mutant_mr/H4_B4000000_k2_s64_t4.txt: H=4 B=4000000 levels=4 MISMATCH at [4]
+out/controls_mutant_mr/H4_B4000000_k2_s4194304_t1.txt: H=4 B=4000000 levels=4 MISMATCH at [4]
+out/controls_mutant_mr/H4_B4000000_k2_s4194304_t4.txt: H=4 B=4000000 levels=4 MISMATCH at [4]
+out/controls_mutant_mr/H4_B4000000_k3_s64_t1.txt: H=4 B=4000000 levels=4 MISMATCH at [4]
+out/controls_mutant_mr/H4_B4000000_k3_s64_t4.txt: H=4 B=4000000 levels=4 MISMATCH at [4]
+out/controls_mutant_mr/H4_B4000000_k3_s4194304_t1.txt: H=4 B=4000000 levels=4 MISMATCH at [4]
+out/controls_mutant_mr/H4_B4000000_k3_s4194304_t4.txt: H=4 B=4000000 levels=4 MISMATCH at [4]
+out/controls_mutant_mr/H4_B4000000_k4_s64_t1.txt: H=4 B=4000000 levels=4 OK
+out/controls_mutant_mr/H4_B4000000_k4_s64_t4.txt: H=4 B=4000000 levels=4 OK
+out/controls_mutant_mr/H4_B4000000_k4_s4194304_t1.txt: H=4 B=4000000 levels=4 OK
+out/controls_mutant_mr/H4_B4000000_k4_s4194304_t4.txt: H=4 B=4000000 levels=4 OK
+FAIL 24

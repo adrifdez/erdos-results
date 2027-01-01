@@ -1,0 +1,9 @@
+CAUGHT sieve_wrong_residue: 26 failing checks, first: FAIL brute vs middle_switch H=14 B=10000000
+CAUGHT cofactor_ignored: 8 failing checks, first: FAIL brute vs full_sieve H=14 B=10000000
+tests/broken_variants.sh: line 32: 1128057 Aborted                 (core dumped) "bin/broken/$name" 17 "$bound" --threads 8 --phase-a-limit 3000000000 --work "$out/work_${name}_$bound" --summary "$out/${name}_H17_B$bound.txt" > /dev/null 2>> "$log"
+tests/broken_variants.sh: line 32: 1128072 Aborted                 (core dumped) "bin/broken/$name" 17 "$bound" --threads 8 --phase-a-limit 3000000000 --work "$out/work_${name}_$bound" --summary "$out/${name}_H17_B$bound.txt" > /dev/null 2>> "$log"
+CAUGHT no_prime_powers: 12 failing checks, first: FAIL run full_sieve H=14 B=10000000 exited with an error
+CAUGHT bound_off_by_one: 18 failing checks, first: FAIL brute vs single_thread H=12 B=10000000
+CAUGHT height_of_two_zero: 61 failing checks, first: FAIL brute vs middle_switch H=14 B=10000000
+CAUGHT skip_multiplier_one: 51 failing checks, first: FAIL brute vs middle_switch H=14 B=10000000
+broken variants caught: 6 of 6

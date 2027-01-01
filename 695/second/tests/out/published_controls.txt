@@ -1,0 +1,21 @@
+PASS backlands420 counts H=21 B=65000000000000 from tests/out/published/summary_H21_backlands.txt: levels 7..21 all equal
+PASS published M_2..M_21 from tests/out/published/summary_H21_backlands.txt: least prime of level j equals M_j for j = 2..21
+PASS published M_2..M_22 from tests/out/published/summary_H22_M22.txt: least prime of level j equals M_j for j = 2..22
+PASS level 22 of tests/out/published/summary_H22_M22.txt: Y = 866284735109723, count 1, least 866284735109723; expected count 1, least 866284735109723
+PASS level 22 of tests/out/published/summary_H22_M22_minus_1.txt: Y = 866284735109722, count 0, least None; expected count 0, least None
+PASS published M_2..M_17 from tests/out/published/summary_H17_M17.txt: least prime of level j equals M_j for j = 2..17
+PASS level 17 of tests/out/published/summary_H17_M17.txt: Y = 22111003847, count 1, least 22111003847; expected count 1, least 22111003847
+PASS level 17 of tests/out/published/summary_H17_M17_minus_1.txt: Y = 22111003846, count 0, least None; expected count 0, least None
+PASS oracle height checks H17_M17
+PASS oracle height checks H17_M17_minus_1
+PASS oracle height checks H21_backlands
+PASS oracle height checks H22_M22
+PASS oracle height checks H22_M22_minus_1
+PASS published M_21 witness chain: 21 primes from 2 to 64750853277599, Pratt certificates for 23 primes verified
+PASS published M_22 witness chain: 22 primes from 2 to 866284735109723, Pratt certificates for 23 primes verified
+PASS program chain H17_M17: 17 primes from 2 to 22111003847, Pratt certificates for 17 primes verified
+PASS program chain H21_backlands: 21 primes from 2 to 64750853277599, Pratt certificates for 23 primes verified
+PASS program chain H22_M22: 22 primes from 2 to 866284735109723, Pratt certificates for 23 primes verified
+PASS program chain for M_21 equals the published witness
+PASS program chain for M_22 equals the published witness
+published controls failures: 0

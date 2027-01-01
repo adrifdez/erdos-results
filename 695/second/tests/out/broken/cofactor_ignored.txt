@@ -1,0 +1,145 @@
+PASS brute vs middle_switch H=14 B=10000000 (14 levels)
+PASS brute vs single_thread H=14 B=10000000 (14 levels)
+PASS brute vs from_level2_defaults H=14 B=10000000 (14 levels)
+FAIL brute vs full_sieve H=14 B=10000000
+  level 11: expected ('1250000', '15', '138197') actual ('1250000', '14', '138197')
+  level 12: expected ('2500000', '5', '1266767') actual ('2500000', '0', '-')
+PASS brute vs from_level2_no_progression_sieve H=14 B=10000000 (14 levels)
+PASS brute vs from_level2_tiny_paths H=14 B=10000000 (14 levels)
+PASS brute vs middle_switch H=12 B=10000000 (12 levels)
+PASS brute vs single_thread H=12 B=10000000 (12 levels)
+PASS brute vs from_level2_defaults H=12 B=10000000 (12 levels)
+FAIL brute vs full_sieve H=12 B=10000000
+  level 9: expected ('1250000', '770', '2879') actual ('1250000', '620', '2879')
+  level 10: expected ('2500000', '294', '34549') actual ('2500000', '102', '34549')
+  level 11: expected ('5000000', '99', '138197') actual ('5000000', '14', '138197')
+  level 12: expected ('10000000', '33', '1266767') actual ('10000000', '0', '-')
+PASS brute vs from_level2_no_progression_sieve H=12 B=10000000 (12 levels)
+PASS brute vs from_level2_tiny_paths H=12 B=10000000 (12 levels)
+PASS brute vs middle_switch H=10 B=10000000 (10 levels)
+PASS brute vs single_thread H=10 B=10000000 (10 levels)
+PASS brute vs from_level2_defaults H=10 B=10000000 (10 levels)
+FAIL brute vs full_sieve H=10 B=10000000
+  level 7: expected ('1250000', '18875', '719') actual ('1250000', '15928', '719')
+  level 8: expected ('2500000', '10554', '1439') actual ('2500000', '3904', '1439')
+  level 9: expected ('5000000', '4753', '2879') actual ('5000000', '757', '2879')
+  level 10: expected ('10000000', '1797', '34549') actual ('10000000', '141', '34549')
+PASS brute vs from_level2_no_progression_sieve H=10 B=10000000 (10 levels)
+PASS brute vs from_level2_tiny_paths H=10 B=10000000 (10 levels)
+PASS brute vs middle_switch H=9 B=9999991 (9 levels)
+PASS brute vs single_thread H=9 B=9999991 (9 levels)
+PASS brute vs from_level2_defaults H=9 B=9999991 (9 levels)
+FAIL brute vs full_sieve H=9 B=9999991
+  level 6: expected ('1249998', '51485', '283') actual ('1249998', '45225', '283')
+  level 7: expected ('2499997', '40829', '719') actual ('2499997', '18560', '719')
+  level 8: expected ('4999995', '24093', '1439') actual ('4999995', '4499', '1439')
+  level 9: expected ('9999991', '11175', '2879') actual ('9999991', '1003', '2879')
+PASS brute vs from_level2_no_progression_sieve H=9 B=9999991 (9 levels)
+PASS brute vs from_level2_tiny_paths H=9 B=9999991 (9 levels)
+PASS brute vs middle_switch H=16 B=10000000 (16 levels)
+PASS brute vs single_thread H=16 B=10000000 (16 levels)
+PASS brute vs from_level2_defaults H=16 B=10000000 (16 levels)
+PASS brute vs full_sieve H=16 B=10000000 (16 levels)
+PASS brute vs from_level2_no_progression_sieve H=16 B=10000000 (16 levels)
+PASS brute vs from_level2_tiny_paths H=16 B=10000000 (16 levels)
+PASS brute vs middle_switch H=11 B=5000011 (11 levels)
+PASS brute vs single_thread H=11 B=5000011 (11 levels)
+PASS brute vs from_level2_defaults H=11 B=5000011 (11 levels)
+FAIL brute vs full_sieve H=11 B=5000011
+  level 9: expected ('1250002', '770', '2879') actual ('1250002', '620', '2879')
+  level 10: expected ('2500005', '294', '34549') actual ('2500005', '102', '34549')
+  level 11: expected ('5000011', '99', '138197') actual ('5000011', '14', '138197')
+PASS brute vs from_level2_no_progression_sieve H=11 B=5000011 (11 levels)
+PASS brute vs from_level2_tiny_paths H=11 B=5000011 (11 levels)
+PASS brute vs middle_switch H=8 B=1000000 (8 levels)
+PASS brute vs single_thread H=8 B=1000000 (8 levels)
+PASS brute vs from_level2_defaults H=8 B=1000000 (8 levels)
+PASS brute vs full_sieve H=8 B=1000000 (8 levels)
+PASS brute vs from_level2_no_progression_sieve H=8 B=1000000 (8 levels)
+PASS brute vs from_level2_tiny_paths H=8 B=1000000 (8 levels)
+PASS brute vs middle_switch H=13 B=7777777 (13 levels)
+PASS brute vs single_thread H=13 B=7777777 (13 levels)
+PASS brute vs from_level2_defaults H=13 B=7777777 (13 levels)
+FAIL brute vs full_sieve H=13 B=7777777
+  level 11: expected ('1944444', '27', '138197') actual ('1944444', '14', '138197')
+  level 12: expected ('3888888', '6', '1266767') actual ('3888888', '0', '-')
+PASS brute vs from_level2_no_progression_sieve H=13 B=7777777 (13 levels)
+PASS brute vs from_level2_tiny_paths H=13 B=7777777 (13 levels)
+PASS brute vs middle_switch H=20 B=10000000 (20 levels)
+PASS brute vs single_thread H=20 B=10000000 (20 levels)
+PASS brute vs from_level2_defaults H=20 B=10000000 (20 levels)
+PASS brute vs full_sieve H=20 B=10000000 (20 levels)
+PASS brute vs from_level2_no_progression_sieve H=20 B=10000000 (20 levels)
+PASS brute vs from_level2_tiny_paths H=20 B=10000000 (20 levels)
+PASS brute vs middle_switch H=6 B=100000 (6 levels)
+PASS brute vs single_thread H=6 B=100000 (6 levels)
+PASS brute vs from_level2_defaults H=6 B=100000 (6 levels)
+PASS brute vs full_sieve H=6 B=100000 (6 levels)
+PASS brute vs from_level2_no_progression_sieve H=6 B=100000 (6 levels)
+PASS brute vs from_level2_tiny_paths H=6 B=100000 (6 levels)
+small controls failures: 6
+phase A up to Y_14 = 2763875480, height table 184258372 bytes
+phase A round [1048620, 2097240) in 0.0056197 s
+phase A round [2097240, 4194480) in 0.00624312 s
+phase A round [4194480, 8388960) in 0.0064289 s
+phase A round [8388960, 16777920) in 0.00909475 s
+phase A round [16777920, 33555840) in 0.0145653 s
+phase A round [33555840, 67111680) in 0.0250782 s
+phase A round [67111680, 134223360) in 0.0435285 s
+phase A round [134223360, 268446720) in 0.0842901 s
+phase A round [268446720, 536893440) in 0.169546 s
+phase A round [536893440, 1073786880) in 0.328585 s
+phase A round [1073786880, 2147573760) in 0.657771 s
+phase A round [2147573760, 2763875481) in 0.382863 s
+level 1 337387 28988 2
+level 2 674774 54668 3
+level 3 1349548 101224 7
+level 4 2699097 159882 23
+level 5 5398194 199912 47
+level 6 10796388 165111 283
+level 7 21592777 76515 719
+level 8 43185554 23645 1439
+level 9 86371108 6807 2879
+level 10 172742217 3214 34549
+level 11 345484435 14 138197
+level 12 690968870 0 -
+level 13 1381937740 0 -
+level 14 2763875480 0 -
+level 15 5527750961 0 -  (0.000143 s)
+level 16 11055501923 0 -  (0.013121 s)
+level 17 22111003847 0 -  (0.000099 s)
+total 1.762803 s in this run
+phase A up to Y_14 = 2763875480, height table 184258372 bytes
+phase A round [1048620, 2097240) in 0.00825174 s
+phase A round [2097240, 4194480) in 0.00597402 s
+phase A round [4194480, 8388960) in 0.00631899 s
+phase A round [8388960, 16777920) in 0.0119684 s
+phase A round [16777920, 33555840) in 0.0176961 s
+phase A round [33555840, 67111680) in 0.0239933 s
+phase A round [67111680, 134223360) in 0.0419991 s
+phase A round [134223360, 268446720) in 0.0842604 s
+phase A round [268446720, 536893440) in 0.165894 s
+phase A round [536893440, 1073786880) in 0.330228 s
+phase A round [1073786880, 2147573760) in 0.651717 s
+phase A round [2147573760, 2763875481) in 0.38719 s
+level 1 337387 28988 2
+level 2 674774 54668 3
+level 3 1349548 101224 7
+level 4 2699097 159882 23
+level 5 5398194 199912 47
+level 6 10796388 165111 283
+level 7 21592777 76515 719
+level 8 43185554 23645 1439
+level 9 86371108 6807 2879
+level 10 172742217 3214 34549
+level 11 345484435 14 138197
+level 12 690968870 0 -
+level 13 1381937740 0 -
+level 14 2763875480 0 -
+level 15 5527750961 0 -  (0.000152 s)
+level 16 11055501923 0 -  (0.000521 s)
+level 17 22111003846 0 -  (0.000104 s)
+total 1.752456 s in this run
+FAIL published M_2..M_17 from tests/out/broken/cofactor_ignored_H17_B22111003847.txt: level 12: least None, published M_12 = 1266767; level 13: least None, published M_13 = 14619833; level 14: least None, published M_14 = 36449279; level 15: least None, published M_15 = 377982107; level 16: least None, published M_16 = 1432349099; level 17: least None, published M_17 = 22111003847
+FAIL level 17 of tests/out/broken/cofactor_ignored_H17_B22111003847.txt: Y = 22111003847, count 0, least None; expected count 1, least 22111003847
+PASS level 17 of tests/out/broken/cofactor_ignored_H17_B22111003846.txt: Y = 22111003846, count 0, least None; expected count 0, least None

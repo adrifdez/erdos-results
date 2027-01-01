@@ -1,0 +1,41 @@
+phase A up to Y_2 = 6250, height table 139824 bytes
+level 1 3125 445 2
+level 2 6250 811 3
+level 3: 811 primes below, 300 tasks, 4 chunks, 11716 candidates, planned in 0.00400288 s
+  level 3 chunk 1/4: 1081 primes in 0.0269823 s
+  level 3 chunk 2/4: 918 primes in 0.0269844 s
+  level 3 chunk 3/4: 336 primes in 0.0089919 s
+  level 3 chunk 4/4: 46 primes in 0.00898212 s
+level 3 12500 1487 7  (0.094102 s)
+level 4: 1487 primes below, 449 tasks, 6 chunks, 16989 candidates, planned in 0.0058008 s
+  level 4 chunk 1/6: 1040 primes in 0.0270099 s
+  level 4 chunk 2/6: 994 primes in 0.0269858 s
+  level 4 chunk 3/6: 807 primes in 0.00901125 s
+  level 4 chunk 4/6: 345 primes in 0.00897765 s
+  level 4 chunk 5/6: 104 primes in 0.00897842 s
+  level 4 chunk 6/6: 51 primes in 0.00899244 s
+level 4 25000 2657 23  (0.113914 s)
+level 5: 2657 primes below, 656 tasks, 9 chunks, 20860 candidates, planned in 0.00582269 s
+  level 5 chunk 1/9: 979 primes in 0.0269989 s
+  level 5 chunk 2/9: 959 primes in 0.00901113 s
+  level 5 chunk 3/9: 773 primes in 0.00898739 s
+  level 5 chunk 4/9: 525 primes in 0.00897986 s
+  level 5 chunk 5/9: 277 primes in 0.00898224 s
+  level 5 chunk 6/9: 156 primes in 0.00898557 s
+  level 5 chunk 7/9: 69 primes in 0.00899197 s
+  level 5 chunk 8/9: 75 primes in 0.00899413 s
+  level 5 chunk 9/9: 21 primes in 0.00898682 s
+level 5 50000 3683 47  (0.122923 s)
+level 6: 3683 primes below, 765 tasks, 10 chunks, 20525 candidates, planned in 0.0058064 s
+  level 6 chunk 1/10: 932 primes in 0.00901828 s
+  level 6 chunk 2/10: 867 primes in 0.00898707 s
+  level 6 chunk 3/10: 613 primes in 0.00898202 s
+  level 6 chunk 4/10: 358 primes in 0.00898045 s
+  level 6 chunk 5/10: 266 primes in 0.00898753 s
+  level 6 chunk 6/10: 166 primes in 0.0089879 s
+  level 6 chunk 7/10: 89 primes in 0.00898752 s
+  level 6 chunk 8/10: 70 primes in 0.00899374 s
+  level 6 chunk 9/10: 70 primes in 0.00899097 s
+  level 6 chunk 10/10: 58 primes in 0.00899357 s
+level 6 100000 3477 283  (0.113912 s)
+total 0.463736 s in this run

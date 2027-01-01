@@ -1,0 +1,2 @@
+phase A up to Y_14 = 10000000, height table 666672 bytes
+cofactor 174771 of 1048627 has no recorded height

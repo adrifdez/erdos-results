@@ -1,0 +1,10 @@
+phase_a_levels 1..7 (exact sieve up to Y_7)
+PASS H=21 B=65000000000000: Phase A to level 9 vs Phase A to level 7 (21 levels)
+PASS same answer and chain with j0 = 7
+phase_a_levels 1..8 (exact sieve up to Y_8)
+PASS H=21 B=65000000000000: Phase A to level 9 vs Phase A to level 8 (21 levels)
+PASS same answer and chain with j0 = 8
+phase_a_levels 1..12 (exact sieve up to Y_12)
+PASS H=21 B=65000000000000: Phase A to level 9 vs Phase A to level 12 (21 levels)
+PASS same answer and chain with j0 = 12
+phase A limit failures: 0

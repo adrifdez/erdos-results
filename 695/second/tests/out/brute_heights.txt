@@ -1,0 +1,13 @@
+primes 664579 up to 10000000; max height 12
+least_height 1 2
+least_height 2 3
+least_height 3 7
+least_height 4 23
+least_height 5 47
+least_height 6 283
+least_height 7 719
+least_height 8 1439
+least_height 9 2879
+least_height 10 34549
+least_height 11 138197
+least_height 12 1266767

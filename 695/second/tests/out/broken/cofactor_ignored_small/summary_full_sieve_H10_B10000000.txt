@@ -1,0 +1,21 @@
+program levelsearch (second independent program, Erdos problem 695)
+H 10
+B 10000000
+phase_a_levels 1..10 (exact sieve up to Y_10)
+phase_b_levels 11..10 (extension by p = 1 + 2mq)
+columns: level j, Y_j = floor(B / 2^(H-j)), #{p <= Y_j prime : H(p) >= j}, least such p
+level 1 19531 2215 2
+level 2 39062 4111 3
+level 3 78125 7665 7
+level 4 156250 14200 23
+level 5 312500 22669 47
+level 6 625000 24995 283
+level 7 1250000 15928 719
+level 8 2500000 3904 1439
+level 9 5000000 757 2879
+level 10 10000000 141 34549
+answer M_10 = 34549
+height_of_answer 10
+chain 10: 2 5 11 89 179 359 719 1439 2879 34549
+height_check level 10 members 141 min_height 10 ok
+height_checks all ok

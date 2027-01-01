@@ -1,0 +1,2 @@
+pari isprime all: 1
+pari congruences all: 1

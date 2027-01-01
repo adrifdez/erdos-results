@@ -1,0 +1,22 @@
+phase A up to Y_15 = 312500, height table 139824 bytes
+level 1 19 8 2
+level 2 38 11 3
+level 3 76 17 7
+level 4 152 17 23
+level 5 305 13 47
+level 6 610 5 283
+level 7 1220 1 719
+level 8 2441 1 1439
+level 9 4882 1 2879
+level 10 9765 0 -
+level 11 19531 0 -
+level 12 39062 0 -
+level 13 78125 0 -
+level 14 156250 0 -
+level 15 312500 0 -
+level 16 625000 0 -  (0.000108 s)
+level 17 1250000 0 -  (0.000504 s)
+level 18 2500000 0 -  (0.000099 s)
+level 19 5000000 0 -  (0.000428 s)
+level 20 10000000 0 -  (0.000102 s)
+total 0.015661 s in this run

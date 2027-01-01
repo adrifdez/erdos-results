@@ -1,0 +1,37 @@
+phase A up to Y_2 = 3797, height table 139824 bytes
+level 1 1898 290 2
+level 2 3797 527 3
+level 3: 527 primes below, 64 tasks, 1 chunks, 6883 candidates, planned in 0.00708507 s
+  level 3 chunk 1/1: 960 primes in 0.0259996 s
+level 3 7595 960 7  (0.033264 s)
+level 4: 960 primes below, 64 tasks, 1 chunks, 9888 candidates, planned in 0.00576696 s
+  level 4 chunk 1/1: 1684 primes in 0.0270217 s
+level 4 15190 1684 23  (0.077722 s)
+level 5: 1684 primes below, 64 tasks, 1 chunks, 11897 candidates, planned in 0.00298641 s
+  level 5 chunk 1/1: 2214 primes in 0.0270147 s
+level 5 30381 2214 47  (0.048111 s)
+level 6: 2214 primes below, 64 tasks, 1 chunks, 11345 candidates, planned in 0.0148344 s
+  level 6 chunk 1/1: 1981 primes in 0.0430609 s
+level 6 60763 1981 283  (0.085032 s)
+level 7: 1981 primes below, 64 tasks, 1 chunks, 7797 candidates, planned in 0.00775548 s
+  level 7 chunk 1/1: 1271 primes in 0.0270224 s
+level 7 121527 1271 719  (0.058992 s)
+level 8: 1271 primes below, 64 tasks, 1 chunks, 4112 candidates, planned in 0.00771525 s
+  level 8 chunk 1/1: 600 primes in 0.0100329 s
+level 8 243055 600 1439  (0.017909 s)
+level 9: 600 primes below, 64 tasks, 1 chunks, 1697 candidates, planned in 0.00776714 s
+  level 9 chunk 1/1: 193 primes in 0.0080127 s
+level 9 486111 193 2879  (0.015907 s)
+level 10: 193 primes below, 64 tasks, 1 chunks, 590 candidates, planned in 0.00581794 s
+  level 10 chunk 1/1: 87 primes in 0.0110094 s
+level 10 972222 87 34549  (0.016951 s)
+level 11: 87 primes below, 64 tasks, 1 chunks, 205 candidates, planned in 0.00582483 s
+  level 11 chunk 1/1: 27 primes in 0.008125 s
+level 11 1944444 27 138197  (0.014171 s)
+level 12: 27 primes below, 27 tasks, 1 chunks, 59 candidates, planned in 0.00459572 s
+  level 12 chunk 1/1: 6 primes in 0.00800842 s
+level 12 3888888 6 1266767  (0.012731 s)
+level 13: 6 primes below, 6 tasks, 1 chunks, 10 candidates, planned in 0.0108193 s
+  level 13 chunk 1/1: 0 primes in 0.0110076 s
+level 13 7777777 0 -  (0.021955 s)
+total 0.429617 s in this run

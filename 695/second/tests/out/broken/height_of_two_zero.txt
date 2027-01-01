@@ -1,0 +1,591 @@
+FAIL brute vs middle_switch H=14 B=10000000
+  level 2: expected ('2441', '361', '3') actual ('2441', '357', '7')
+  level 3: expected ('4882', '648', '7') actual ('4882', '647', '7')
+  level 4: expected ('9765', '1121', '23') actual ('9765', '1113', '23')
+  level 5: expected ('19531', '1410', '47') actual ('19531', '1406', '47')
+FAIL brute vs single_thread H=14 B=10000000
+  level 2: expected ('2441', '361', '3') actual ('2441', '357', '7')
+  level 3: expected ('4882', '648', '7') actual ('4882', '586', '23')
+  level 4: expected ('9765', '1121', '23') actual ('9765', '686', '47')
+  level 5: expected ('19531', '1410', '47') actual ('19531', '553', '283')
+  level 6: expected ('39062', '1219', '283') actual ('39062', '319', '719')
+  level 7: expected ('78125', '739', '719') actual ('78125', '133', '1439')
+  level 8: expected ('156250', '350', '1439') actual ('156250', '40', '2879')
+  level 9: expected ('312500', '110', '2879') actual ('312500', '17', '34549')
+  level 10: expected ('625000', '46', '34549') actual ('625000', '4', '138197')
+  level 11: expected ('1250000', '15', '138197') actual ('1250000', '0', '-')
+  level 12: expected ('2500000', '5', '1266767') actual ('2500000', '0', '-')
+FAIL brute vs from_level2_defaults H=14 B=10000000
+  level 2: expected ('2441', '361', '3') actual ('2441', '357', '7')
+  level 3: expected ('4882', '648', '7') actual ('4882', '586', '23')
+  level 4: expected ('9765', '1121', '23') actual ('9765', '686', '47')
+  level 5: expected ('19531', '1410', '47') actual ('19531', '553', '283')
+  level 6: expected ('39062', '1219', '283') actual ('39062', '319', '719')
+  level 7: expected ('78125', '739', '719') actual ('78125', '133', '1439')
+  level 8: expected ('156250', '350', '1439') actual ('156250', '40', '2879')
+  level 9: expected ('312500', '110', '2879') actual ('312500', '17', '34549')
+  level 10: expected ('625000', '46', '34549') actual ('625000', '4', '138197')
+  level 11: expected ('1250000', '15', '138197') actual ('1250000', '0', '-')
+  level 12: expected ('2500000', '5', '1266767') actual ('2500000', '0', '-')
+FAIL brute vs full_sieve H=14 B=10000000
+  level 2: expected ('2441', '361', '3') actual ('2441', '357', '7')
+  level 3: expected ('4882', '648', '7') actual ('4882', '647', '7')
+  level 4: expected ('9765', '1121', '23') actual ('9765', '1113', '23')
+  level 5: expected ('19531', '1410', '47') actual ('19531', '1406', '47')
+FAIL brute vs from_level2_no_progression_sieve H=14 B=10000000
+  level 2: expected ('2441', '361', '3') actual ('2441', '357', '7')
+  level 3: expected ('4882', '648', '7') actual ('4882', '586', '23')
+  level 4: expected ('9765', '1121', '23') actual ('9765', '686', '47')
+  level 5: expected ('19531', '1410', '47') actual ('19531', '553', '283')
+  level 6: expected ('39062', '1219', '283') actual ('39062', '319', '719')
+  level 7: expected ('78125', '739', '719') actual ('78125', '133', '1439')
+  level 8: expected ('156250', '350', '1439') actual ('156250', '40', '2879')
+  level 9: expected ('312500', '110', '2879') actual ('312500', '17', '34549')
+  level 10: expected ('625000', '46', '34549') actual ('625000', '4', '138197')
+  level 11: expected ('1250000', '15', '138197') actual ('1250000', '0', '-')
+  level 12: expected ('2500000', '5', '1266767') actual ('2500000', '0', '-')
+FAIL brute vs from_level2_tiny_paths H=14 B=10000000
+  level 2: expected ('2441', '361', '3') actual ('2441', '357', '7')
+  level 3: expected ('4882', '648', '7') actual ('4882', '586', '23')
+  level 4: expected ('9765', '1121', '23') actual ('9765', '686', '47')
+  level 5: expected ('19531', '1410', '47') actual ('19531', '553', '283')
+  level 6: expected ('39062', '1219', '283') actual ('39062', '319', '719')
+  level 7: expected ('78125', '739', '719') actual ('78125', '133', '1439')
+  level 8: expected ('156250', '350', '1439') actual ('156250', '40', '2879')
+  level 9: expected ('312500', '110', '2879') actual ('312500', '17', '34549')
+  level 10: expected ('625000', '46', '34549') actual ('625000', '4', '138197')
+  level 11: expected ('1250000', '15', '138197') actual ('1250000', '0', '-')
+  level 12: expected ('2500000', '5', '1266767') actual ('2500000', '0', '-')
+FAIL brute vs middle_switch H=12 B=10000000
+  level 2: expected ('9765', '1202', '3') actual ('9765', '1198', '7')
+  level 3: expected ('19531', '2210', '7') actual ('19531', '2208', '7')
+  level 4: expected ('39062', '3996', '23') actual ('39062', '3985', '23')
+  level 5: expected ('78125', '5778', '47') actual ('78125', '5749', '47')
+  level 6: expected ('156250', '5724', '283') actual ('156250', '5717', '283')
+  level 7: expected ('312500', '3875', '719') actual ('312500', '3874', '719')
+FAIL brute vs single_thread H=12 B=10000000
+  level 2: expected ('9765', '1202', '3') actual ('9765', '1198', '7')
+  level 3: expected ('19531', '2210', '7') actual ('19531', '2118', '23')
+  level 4: expected ('39062', '3996', '23') actual ('39062', '2878', '47')
+  level 5: expected ('78125', '5778', '47') actual ('78125', '2638', '283')
+  level 6: expected ('156250', '5724', '283') actual ('156250', '1743', '719')
+  level 7: expected ('312500', '3875', '719') actual ('312500', '846', '1439')
+  level 8: expected ('625000', '1989', '1439') actual ('625000', '300', '2879')
+  level 9: expected ('1250000', '770', '2879') actual ('1250000', '128', '34549')
+  level 10: expected ('2500000', '294', '34549') actual ('2500000', '42', '138197')
+  level 11: expected ('5000000', '99', '138197') actual ('5000000', '10', '1266767')
+  level 12: expected ('10000000', '33', '1266767') actual ('10000000', '0', '-')
+FAIL brute vs from_level2_defaults H=12 B=10000000
+  level 2: expected ('9765', '1202', '3') actual ('9765', '1198', '7')
+  level 3: expected ('19531', '2210', '7') actual ('19531', '2118', '23')
+  level 4: expected ('39062', '3996', '23') actual ('39062', '2878', '47')
+  level 5: expected ('78125', '5778', '47') actual ('78125', '2638', '283')
+  level 6: expected ('156250', '5724', '283') actual ('156250', '1743', '719')
+  level 7: expected ('312500', '3875', '719') actual ('312500', '846', '1439')
+  level 8: expected ('625000', '1989', '1439') actual ('625000', '300', '2879')
+  level 9: expected ('1250000', '770', '2879') actual ('1250000', '128', '34549')
+  level 10: expected ('2500000', '294', '34549') actual ('2500000', '42', '138197')
+  level 11: expected ('5000000', '99', '138197') actual ('5000000', '10', '1266767')
+  level 12: expected ('10000000', '33', '1266767') actual ('10000000', '0', '-')
+FAIL brute vs full_sieve H=12 B=10000000
+  level 2: expected ('9765', '1202', '3') actual ('9765', '1198', '7')
+  level 3: expected ('19531', '2210', '7') actual ('19531', '2208', '7')
+  level 4: expected ('39062', '3996', '23') actual ('39062', '3985', '23')
+  level 5: expected ('78125', '5778', '47') actual ('78125', '5749', '47')
+  level 6: expected ('156250', '5724', '283') actual ('156250', '5717', '283')
+  level 7: expected ('312500', '3875', '719') actual ('312500', '3874', '719')
+FAIL brute vs from_level2_no_progression_sieve H=12 B=10000000
+  level 2: expected ('9765', '1202', '3') actual ('9765', '1198', '7')
+  level 3: expected ('19531', '2210', '7') actual ('19531', '2118', '23')
+  level 4: expected ('39062', '3996', '23') actual ('39062', '2878', '47')
+  level 5: expected ('78125', '5778', '47') actual ('78125', '2638', '283')
+  level 6: expected ('156250', '5724', '283') actual ('156250', '1743', '719')
+  level 7: expected ('312500', '3875', '719') actual ('312500', '846', '1439')
+  level 8: expected ('625000', '1989', '1439') actual ('625000', '300', '2879')
+  level 9: expected ('1250000', '770', '2879') actual ('1250000', '128', '34549')
+  level 10: expected ('2500000', '294', '34549') actual ('2500000', '42', '138197')
+  level 11: expected ('5000000', '99', '138197') actual ('5000000', '10', '1266767')
+  level 12: expected ('10000000', '33', '1266767') actual ('10000000', '0', '-')
+FAIL brute vs from_level2_tiny_paths H=12 B=10000000
+  level 2: expected ('9765', '1202', '3') actual ('9765', '1198', '7')
+  level 3: expected ('19531', '2210', '7') actual ('19531', '2118', '23')
+  level 4: expected ('39062', '3996', '23') actual ('39062', '2878', '47')
+  level 5: expected ('78125', '5778', '47') actual ('78125', '2638', '283')
+  level 6: expected ('156250', '5724', '283') actual ('156250', '1743', '719')
+  level 7: expected ('312500', '3875', '719') actual ('312500', '846', '1439')
+  level 8: expected ('625000', '1989', '1439') actual ('625000', '300', '2879')
+  level 9: expected ('1250000', '770', '2879') actual ('1250000', '128', '34549')
+  level 10: expected ('2500000', '294', '34549') actual ('2500000', '42', '138197')
+  level 11: expected ('5000000', '99', '138197') actual ('5000000', '10', '1266767')
+  level 12: expected ('10000000', '33', '1266767') actual ('10000000', '0', '-')
+FAIL brute vs middle_switch H=10 B=10000000
+  level 2: expected ('39062', '4111', '3') actual ('39062', '4107', '7')
+  level 3: expected ('78125', '7665', '7') actual ('78125', '7529', '23')
+  level 4: expected ('156250', '14200', '23') actual ('156250', '11517', '47')
+  level 5: expected ('312500', '22669', '47') actual ('312500', '11958', '283')
+  level 6: expected ('625000', '24995', '283') actual ('625000', '8681', '719')
+  level 7: expected ('1250000', '18875', '719') actual ('1250000', '4548', '1439')
+  level 8: expected ('2500000', '10554', '1439') actual ('2500000', '1919', '2879')
+  level 9: expected ('5000000', '4753', '2879') actual ('5000000', '722', '34549')
+  level 10: expected ('10000000', '1797', '34549') actual ('10000000', '263', '138197')
+FAIL brute vs single_thread H=10 B=10000000
+  level 2: expected ('39062', '4111', '3') actual ('39062', '4107', '7')
+  level 3: expected ('78125', '7665', '7') actual ('78125', '7529', '23')
+  level 4: expected ('156250', '14200', '23') actual ('156250', '11517', '47')
+  level 5: expected ('312500', '22669', '47') actual ('312500', '11958', '283')
+  level 6: expected ('625000', '24995', '283') actual ('625000', '8681', '719')
+  level 7: expected ('1250000', '18875', '719') actual ('1250000', '4548', '1439')
+  level 8: expected ('2500000', '10554', '1439') actual ('2500000', '1919', '2879')
+  level 9: expected ('5000000', '4753', '2879') actual ('5000000', '722', '34549')
+  level 10: expected ('10000000', '1797', '34549') actual ('10000000', '263', '138197')
+FAIL brute vs from_level2_defaults H=10 B=10000000
+  level 2: expected ('39062', '4111', '3') actual ('39062', '4107', '7')
+  level 3: expected ('78125', '7665', '7') actual ('78125', '7529', '23')
+  level 4: expected ('156250', '14200', '23') actual ('156250', '11517', '47')
+  level 5: expected ('312500', '22669', '47') actual ('312500', '11958', '283')
+  level 6: expected ('625000', '24995', '283') actual ('625000', '8681', '719')
+  level 7: expected ('1250000', '18875', '719') actual ('1250000', '4548', '1439')
+  level 8: expected ('2500000', '10554', '1439') actual ('2500000', '1919', '2879')
+  level 9: expected ('5000000', '4753', '2879') actual ('5000000', '722', '34549')
+  level 10: expected ('10000000', '1797', '34549') actual ('10000000', '263', '138197')
+FAIL brute vs full_sieve H=10 B=10000000
+  level 2: expected ('39062', '4111', '3') actual ('39062', '4107', '7')
+  level 3: expected ('78125', '7665', '7') actual ('78125', '7663', '7')
+  level 4: expected ('156250', '14200', '23') actual ('156250', '14178', '23')
+  level 5: expected ('312500', '22669', '47') actual ('312500', '22577', '47')
+  level 6: expected ('625000', '24995', '283') actual ('625000', '24941', '283')
+  level 7: expected ('1250000', '18875', '719') actual ('1250000', '18863', '719')
+  level 8: expected ('2500000', '10554', '1439') actual ('2500000', '10551', '1439')
+  level 9: expected ('5000000', '4753', '2879') actual ('5000000', '4752', '2879')
+FAIL brute vs from_level2_no_progression_sieve H=10 B=10000000
+  level 2: expected ('39062', '4111', '3') actual ('39062', '4107', '7')
+  level 3: expected ('78125', '7665', '7') actual ('78125', '7529', '23')
+  level 4: expected ('156250', '14200', '23') actual ('156250', '11517', '47')
+  level 5: expected ('312500', '22669', '47') actual ('312500', '11958', '283')
+  level 6: expected ('625000', '24995', '283') actual ('625000', '8681', '719')
+  level 7: expected ('1250000', '18875', '719') actual ('1250000', '4548', '1439')
+  level 8: expected ('2500000', '10554', '1439') actual ('2500000', '1919', '2879')
+  level 9: expected ('5000000', '4753', '2879') actual ('5000000', '722', '34549')
+  level 10: expected ('10000000', '1797', '34549') actual ('10000000', '263', '138197')
+FAIL brute vs from_level2_tiny_paths H=10 B=10000000
+  level 2: expected ('39062', '4111', '3') actual ('39062', '4107', '7')
+  level 3: expected ('78125', '7665', '7') actual ('78125', '7529', '23')
+  level 4: expected ('156250', '14200', '23') actual ('156250', '11517', '47')
+  level 5: expected ('312500', '22669', '47') actual ('312500', '11958', '283')
+  level 6: expected ('625000', '24995', '283') actual ('625000', '8681', '719')
+  level 7: expected ('1250000', '18875', '719') actual ('1250000', '4548', '1439')
+  level 8: expected ('2500000', '10554', '1439') actual ('2500000', '1919', '2879')
+  level 9: expected ('5000000', '4753', '2879') actual ('5000000', '722', '34549')
+  level 10: expected ('10000000', '1797', '34549') actual ('10000000', '263', '138197')
+FAIL brute vs middle_switch H=9 B=9999991
+  level 2: expected ('78124', '7670', '3') actual ('78124', '7665', '7')
+  level 3: expected ('156249', '14370', '7') actual ('156249', '14200', '23')
+  level 4: expected ('312499', '26789', '23') actual ('312499', '22669', '47')
+  level 5: expected ('624999', '44458', '47') actual ('624999', '24995', '283')
+  level 6: expected ('1249998', '51485', '283') actual ('1249998', '18874', '719')
+  level 7: expected ('2499997', '40829', '719') actual ('2499997', '10554', '1439')
+  level 8: expected ('4999995', '24093', '1439') actual ('4999995', '4753', '2879')
+  level 9: expected ('9999991', '11175', '2879') actual ('9999991', '1797', '34549')
+FAIL brute vs single_thread H=9 B=9999991
+  level 2: expected ('78124', '7670', '3') actual ('78124', '7665', '7')
+  level 3: expected ('156249', '14370', '7') actual ('156249', '14200', '23')
+  level 4: expected ('312499', '26789', '23') actual ('312499', '22669', '47')
+  level 5: expected ('624999', '44458', '47') actual ('624999', '24995', '283')
+  level 6: expected ('1249998', '51485', '283') actual ('1249998', '18874', '719')
+  level 7: expected ('2499997', '40829', '719') actual ('2499997', '10554', '1439')
+  level 8: expected ('4999995', '24093', '1439') actual ('4999995', '4753', '2879')
+  level 9: expected ('9999991', '11175', '2879') actual ('9999991', '1797', '34549')
+FAIL brute vs from_level2_defaults H=9 B=9999991
+  level 2: expected ('78124', '7670', '3') actual ('78124', '7665', '7')
+  level 3: expected ('156249', '14370', '7') actual ('156249', '14200', '23')
+  level 4: expected ('312499', '26789', '23') actual ('312499', '22669', '47')
+  level 5: expected ('624999', '44458', '47') actual ('624999', '24995', '283')
+  level 6: expected ('1249998', '51485', '283') actual ('1249998', '18874', '719')
+  level 7: expected ('2499997', '40829', '719') actual ('2499997', '10554', '1439')
+  level 8: expected ('4999995', '24093', '1439') actual ('4999995', '4753', '2879')
+  level 9: expected ('9999991', '11175', '2879') actual ('9999991', '1797', '34549')
+FAIL brute vs full_sieve H=9 B=9999991
+  level 2: expected ('78124', '7670', '3') actual ('78124', '7665', '7')
+  level 3: expected ('156249', '14370', '7') actual ('156249', '14368', '7')
+  level 4: expected ('312499', '26789', '23') actual ('312499', '26759', '23')
+  level 5: expected ('624999', '44458', '47') actual ('624999', '44290', '47')
+  level 6: expected ('1249998', '51485', '283') actual ('1249998', '51364', '283')
+  level 7: expected ('2499997', '40829', '719') actual ('2499997', '40794', '719')
+  level 8: expected ('4999995', '24093', '1439') actual ('4999995', '24084', '1439')
+  level 9: expected ('9999991', '11175', '2879') actual ('9999991', '11174', '2879')
+FAIL brute vs from_level2_no_progression_sieve H=9 B=9999991
+  level 2: expected ('78124', '7670', '3') actual ('78124', '7665', '7')
+  level 3: expected ('156249', '14370', '7') actual ('156249', '14200', '23')
+  level 4: expected ('312499', '26789', '23') actual ('312499', '22669', '47')
+  level 5: expected ('624999', '44458', '47') actual ('624999', '24995', '283')
+  level 6: expected ('1249998', '51485', '283') actual ('1249998', '18874', '719')
+  level 7: expected ('2499997', '40829', '719') actual ('2499997', '10554', '1439')
+  level 8: expected ('4999995', '24093', '1439') actual ('4999995', '4753', '2879')
+  level 9: expected ('9999991', '11175', '2879') actual ('9999991', '1797', '34549')
+FAIL brute vs from_level2_tiny_paths H=9 B=9999991
+  level 2: expected ('78124', '7670', '3') actual ('78124', '7665', '7')
+  level 3: expected ('156249', '14370', '7') actual ('156249', '14200', '23')
+  level 4: expected ('312499', '26789', '23') actual ('312499', '22669', '47')
+  level 5: expected ('624999', '44458', '47') actual ('624999', '24995', '283')
+  level 6: expected ('1249998', '51485', '283') actual ('1249998', '18874', '719')
+  level 7: expected ('2499997', '40829', '719') actual ('2499997', '10554', '1439')
+  level 8: expected ('4999995', '24093', '1439') actual ('4999995', '4753', '2879')
+  level 9: expected ('9999991', '11175', '2879') actual ('9999991', '1797', '34549')
+FAIL brute vs middle_switch H=16 B=10000000
+  level 2: expected ('610', '110', '3') actual ('610', '106', '7')
+  level 3: expected ('1220', '194', '7') actual ('1220', '193', '7')
+  level 4: expected ('2441', '309', '23') actual ('2441', '307', '23')
+FAIL brute vs single_thread H=16 B=10000000
+  level 2: expected ('610', '110', '3') actual ('610', '106', '7')
+  level 3: expected ('1220', '194', '7') actual ('1220', '193', '7')
+  level 4: expected ('2441', '309', '23') actual ('2441', '307', '23')
+FAIL brute vs from_level2_defaults H=16 B=10000000
+  level 2: expected ('610', '110', '3') actual ('610', '106', '7')
+  level 3: expected ('1220', '194', '7') actual ('1220', '156', '23')
+  level 4: expected ('2441', '309', '23') actual ('2441', '151', '47')
+  level 5: expected ('4882', '318', '47') actual ('4882', '103', '283')
+  level 6: expected ('9765', '249', '283') actual ('9765', '49', '719')
+  level 7: expected ('19531', '131', '719') actual ('19531', '11', '1439')
+  level 8: expected ('39062', '55', '1439') actual ('39062', '6', '2879')
+  level 9: expected ('78125', '14', '2879') actual ('78125', '2', '34549')
+  level 10: expected ('156250', '8', '34549') actual ('156250', '1', '138197')
+  level 11: expected ('312500', '2', '138197') actual ('312500', '0', '-')
+FAIL brute vs full_sieve H=16 B=10000000
+  level 2: expected ('610', '110', '3') actual ('610', '106', '7')
+  level 3: expected ('1220', '194', '7') actual ('1220', '193', '7')
+  level 4: expected ('2441', '309', '23') actual ('2441', '307', '23')
+FAIL brute vs from_level2_no_progression_sieve H=16 B=10000000
+  level 2: expected ('610', '110', '3') actual ('610', '106', '7')
+  level 3: expected ('1220', '194', '7') actual ('1220', '156', '23')
+  level 4: expected ('2441', '309', '23') actual ('2441', '151', '47')
+  level 5: expected ('4882', '318', '47') actual ('4882', '103', '283')
+  level 6: expected ('9765', '249', '283') actual ('9765', '49', '719')
+  level 7: expected ('19531', '131', '719') actual ('19531', '11', '1439')
+  level 8: expected ('39062', '55', '1439') actual ('39062', '6', '2879')
+  level 9: expected ('78125', '14', '2879') actual ('78125', '2', '34549')
+  level 10: expected ('156250', '8', '34549') actual ('156250', '1', '138197')
+  level 11: expected ('312500', '2', '138197') actual ('312500', '0', '-')
+FAIL brute vs from_level2_tiny_paths H=16 B=10000000
+  level 2: expected ('610', '110', '3') actual ('610', '106', '7')
+  level 3: expected ('1220', '194', '7') actual ('1220', '156', '23')
+  level 4: expected ('2441', '309', '23') actual ('2441', '151', '47')
+  level 5: expected ('4882', '318', '47') actual ('4882', '103', '283')
+  level 6: expected ('9765', '249', '283') actual ('9765', '49', '719')
+  level 7: expected ('19531', '131', '719') actual ('19531', '11', '1439')
+  level 8: expected ('39062', '55', '1439') actual ('39062', '6', '2879')
+  level 9: expected ('78125', '14', '2879') actual ('78125', '2', '34549')
+  level 10: expected ('156250', '8', '34549') actual ('156250', '1', '138197')
+  level 11: expected ('312500', '2', '138197') actual ('312500', '0', '-')
+FAIL brute vs middle_switch H=11 B=5000011
+  level 2: expected ('9765', '1202', '3') actual ('9765', '1198', '7')
+  level 3: expected ('19531', '2210', '7') actual ('19531', '2208', '7')
+  level 4: expected ('39062', '3996', '23') actual ('39062', '3985', '23')
+  level 5: expected ('78125', '5778', '47') actual ('78125', '5749', '47')
+  level 6: expected ('156250', '5724', '283') actual ('156250', '5717', '283')
+  level 7: expected ('312500', '3875', '719') actual ('312500', '3874', '719')
+FAIL brute vs single_thread H=11 B=5000011
+  level 2: expected ('9765', '1202', '3') actual ('9765', '1198', '7')
+  level 3: expected ('19531', '2210', '7') actual ('19531', '2118', '23')
+  level 4: expected ('39062', '3996', '23') actual ('39062', '2878', '47')
+  level 5: expected ('78125', '5778', '47') actual ('78125', '2638', '283')
+  level 6: expected ('156250', '5724', '283') actual ('156250', '1743', '719')
+  level 7: expected ('312500', '3875', '719') actual ('312500', '846', '1439')
+  level 8: expected ('625001', '1989', '1439') actual ('625001', '300', '2879')
+  level 9: expected ('1250002', '770', '2879') actual ('1250002', '128', '34549')
+  level 10: expected ('2500005', '294', '34549') actual ('2500005', '42', '138197')
+  level 11: expected ('5000011', '99', '138197') actual ('5000011', '10', '1266767')
+FAIL brute vs from_level2_defaults H=11 B=5000011
+  level 2: expected ('9765', '1202', '3') actual ('9765', '1198', '7')
+  level 3: expected ('19531', '2210', '7') actual ('19531', '2118', '23')
+  level 4: expected ('39062', '3996', '23') actual ('39062', '2878', '47')
+  level 5: expected ('78125', '5778', '47') actual ('78125', '2638', '283')
+  level 6: expected ('156250', '5724', '283') actual ('156250', '1743', '719')
+  level 7: expected ('312500', '3875', '719') actual ('312500', '846', '1439')
+  level 8: expected ('625001', '1989', '1439') actual ('625001', '300', '2879')
+  level 9: expected ('1250002', '770', '2879') actual ('1250002', '128', '34549')
+  level 10: expected ('2500005', '294', '34549') actual ('2500005', '42', '138197')
+  level 11: expected ('5000011', '99', '138197') actual ('5000011', '10', '1266767')
+FAIL brute vs full_sieve H=11 B=5000011
+  level 2: expected ('9765', '1202', '3') actual ('9765', '1198', '7')
+  level 3: expected ('19531', '2210', '7') actual ('19531', '2208', '7')
+  level 4: expected ('39062', '3996', '23') actual ('39062', '3985', '23')
+  level 5: expected ('78125', '5778', '47') actual ('78125', '5749', '47')
+  level 6: expected ('156250', '5724', '283') actual ('156250', '5717', '283')
+  level 7: expected ('312500', '3875', '719') actual ('312500', '3874', '719')
+FAIL brute vs from_level2_no_progression_sieve H=11 B=5000011
+  level 2: expected ('9765', '1202', '3') actual ('9765', '1198', '7')
+  level 3: expected ('19531', '2210', '7') actual ('19531', '2118', '23')
+  level 4: expected ('39062', '3996', '23') actual ('39062', '2878', '47')
+  level 5: expected ('78125', '5778', '47') actual ('78125', '2638', '283')
+  level 6: expected ('156250', '5724', '283') actual ('156250', '1743', '719')
+  level 7: expected ('312500', '3875', '719') actual ('312500', '846', '1439')
+  level 8: expected ('625001', '1989', '1439') actual ('625001', '300', '2879')
+  level 9: expected ('1250002', '770', '2879') actual ('1250002', '128', '34549')
+  level 10: expected ('2500005', '294', '34549') actual ('2500005', '42', '138197')
+  level 11: expected ('5000011', '99', '138197') actual ('5000011', '10', '1266767')
+FAIL brute vs from_level2_tiny_paths H=11 B=5000011
+  level 2: expected ('9765', '1202', '3') actual ('9765', '1198', '7')
+  level 3: expected ('19531', '2210', '7') actual ('19531', '2118', '23')
+  level 4: expected ('39062', '3996', '23') actual ('39062', '2878', '47')
+  level 5: expected ('78125', '5778', '47') actual ('78125', '2638', '283')
+  level 6: expected ('156250', '5724', '283') actual ('156250', '1743', '719')
+  level 7: expected ('312500', '3875', '719') actual ('312500', '846', '1439')
+  level 8: expected ('625001', '1989', '1439') actual ('625001', '300', '2879')
+  level 9: expected ('1250002', '770', '2879') actual ('1250002', '128', '34549')
+  level 10: expected ('2500005', '294', '34549') actual ('2500005', '42', '138197')
+  level 11: expected ('5000011', '99', '138197') actual ('5000011', '10', '1266767')
+FAIL brute vs middle_switch H=8 B=1000000
+  level 2: expected ('15625', '1820', '3') actual ('15625', '1816', '7')
+  level 3: expected ('31250', '3363', '7') actual ('31250', '3258', '23')
+  level 4: expected ('62500', '6142', '23') actual ('62500', '4608', '47')
+  level 5: expected ('125000', '9230', '47') actual ('125000', '4456', '283')
+  level 6: expected ('250000', '9434', '283') actual ('250000', '2988', '719')
+  level 7: expected ('500000', '6687', '719') actual ('500000', '1510', '1439')
+  level 8: expected ('1000000', '3489', '1439') actual ('1000000', '572', '2879')
+FAIL brute vs single_thread H=8 B=1000000
+  level 2: expected ('15625', '1820', '3') actual ('15625', '1816', '7')
+  level 3: expected ('31250', '3363', '7') actual ('31250', '3258', '23')
+  level 4: expected ('62500', '6142', '23') actual ('62500', '4608', '47')
+  level 5: expected ('125000', '9230', '47') actual ('125000', '4456', '283')
+  level 6: expected ('250000', '9434', '283') actual ('250000', '2988', '719')
+  level 7: expected ('500000', '6687', '719') actual ('500000', '1510', '1439')
+  level 8: expected ('1000000', '3489', '1439') actual ('1000000', '572', '2879')
+FAIL brute vs from_level2_defaults H=8 B=1000000
+  level 2: expected ('15625', '1820', '3') actual ('15625', '1816', '7')
+  level 3: expected ('31250', '3363', '7') actual ('31250', '3258', '23')
+  level 4: expected ('62500', '6142', '23') actual ('62500', '4608', '47')
+  level 5: expected ('125000', '9230', '47') actual ('125000', '4456', '283')
+  level 6: expected ('250000', '9434', '283') actual ('250000', '2988', '719')
+  level 7: expected ('500000', '6687', '719') actual ('500000', '1510', '1439')
+  level 8: expected ('1000000', '3489', '1439') actual ('1000000', '572', '2879')
+FAIL brute vs full_sieve H=8 B=1000000
+  level 2: expected ('15625', '1820', '3') actual ('15625', '1816', '7')
+  level 3: expected ('31250', '3363', '7') actual ('31250', '3361', '7')
+  level 4: expected ('62500', '6142', '23') actual ('62500', '6127', '23')
+  level 5: expected ('125000', '9230', '47') actual ('125000', '9187', '47')
+  level 6: expected ('250000', '9434', '283') actual ('250000', '9416', '283')
+  level 7: expected ('500000', '6687', '719') actual ('500000', '6681', '719')
+  level 8: expected ('1000000', '3489', '1439') actual ('1000000', '3488', '1439')
+FAIL brute vs from_level2_no_progression_sieve H=8 B=1000000
+  level 2: expected ('15625', '1820', '3') actual ('15625', '1816', '7')
+  level 3: expected ('31250', '3363', '7') actual ('31250', '3258', '23')
+  level 4: expected ('62500', '6142', '23') actual ('62500', '4608', '47')
+  level 5: expected ('125000', '9230', '47') actual ('125000', '4456', '283')
+  level 6: expected ('250000', '9434', '283') actual ('250000', '2988', '719')
+  level 7: expected ('500000', '6687', '719') actual ('500000', '1510', '1439')
+  level 8: expected ('1000000', '3489', '1439') actual ('1000000', '572', '2879')
+FAIL brute vs from_level2_tiny_paths H=8 B=1000000
+  level 2: expected ('15625', '1820', '3') actual ('15625', '1816', '7')
+  level 3: expected ('31250', '3363', '7') actual ('31250', '3258', '23')
+  level 4: expected ('62500', '6142', '23') actual ('62500', '4608', '47')
+  level 5: expected ('125000', '9230', '47') actual ('125000', '4456', '283')
+  level 6: expected ('250000', '9434', '283') actual ('250000', '2988', '719')
+  level 7: expected ('500000', '6687', '719') actual ('500000', '1510', '1439')
+  level 8: expected ('1000000', '3489', '1439') actual ('1000000', '572', '2879')
+FAIL brute vs middle_switch H=13 B=7777777
+  level 2: expected ('3797', '527', '3') actual ('3797', '523', '7')
+  level 3: expected ('7595', '960', '7') actual ('7595', '959', '7')
+  level 4: expected ('15190', '1684', '23') actual ('15190', '1675', '23')
+  level 5: expected ('30381', '2214', '47') actual ('30381', '2202', '47')
+  level 6: expected ('60763', '1981', '283') actual ('60763', '1980', '283')
+FAIL brute vs single_thread H=13 B=7777777
+  level 2: expected ('3797', '527', '3') actual ('3797', '523', '7')
+  level 3: expected ('7595', '960', '7') actual ('7595', '893', '23')
+  level 4: expected ('15190', '1684', '23') actual ('15190', '1093', '47')
+  level 5: expected ('30381', '2214', '47') actual ('30381', '918', '283')
+  level 6: expected ('60763', '1981', '283') actual ('60763', '533', '719')
+  level 7: expected ('121527', '1271', '719') actual ('121527', '240', '1439')
+  level 8: expected ('243055', '600', '1439') actual ('243055', '67', '2879')
+  level 9: expected ('486111', '193', '2879') actual ('486111', '28', '34549')
+  level 10: expected ('972222', '87', '34549') actual ('972222', '10', '138197')
+  level 11: expected ('1944444', '27', '138197') actual ('1944444', '3', '1266767')
+  level 12: expected ('3888888', '6', '1266767') actual ('3888888', '0', '-')
+FAIL brute vs from_level2_defaults H=13 B=7777777
+  level 2: expected ('3797', '527', '3') actual ('3797', '523', '7')
+  level 3: expected ('7595', '960', '7') actual ('7595', '893', '23')
+  level 4: expected ('15190', '1684', '23') actual ('15190', '1093', '47')
+  level 5: expected ('30381', '2214', '47') actual ('30381', '918', '283')
+  level 6: expected ('60763', '1981', '283') actual ('60763', '533', '719')
+  level 7: expected ('121527', '1271', '719') actual ('121527', '240', '1439')
+  level 8: expected ('243055', '600', '1439') actual ('243055', '67', '2879')
+  level 9: expected ('486111', '193', '2879') actual ('486111', '28', '34549')
+  level 10: expected ('972222', '87', '34549') actual ('972222', '10', '138197')
+  level 11: expected ('1944444', '27', '138197') actual ('1944444', '3', '1266767')
+  level 12: expected ('3888888', '6', '1266767') actual ('3888888', '0', '-')
+FAIL brute vs full_sieve H=13 B=7777777
+  level 2: expected ('3797', '527', '3') actual ('3797', '523', '7')
+  level 3: expected ('7595', '960', '7') actual ('7595', '959', '7')
+  level 4: expected ('15190', '1684', '23') actual ('15190', '1675', '23')
+  level 5: expected ('30381', '2214', '47') actual ('30381', '2202', '47')
+  level 6: expected ('60763', '1981', '283') actual ('60763', '1980', '283')
+FAIL brute vs from_level2_no_progression_sieve H=13 B=7777777
+  level 2: expected ('3797', '527', '3') actual ('3797', '523', '7')
+  level 3: expected ('7595', '960', '7') actual ('7595', '893', '23')
+  level 4: expected ('15190', '1684', '23') actual ('15190', '1093', '47')
+  level 5: expected ('30381', '2214', '47') actual ('30381', '918', '283')
+  level 6: expected ('60763', '1981', '283') actual ('60763', '533', '719')
+  level 7: expected ('121527', '1271', '719') actual ('121527', '240', '1439')
+  level 8: expected ('243055', '600', '1439') actual ('243055', '67', '2879')
+  level 9: expected ('486111', '193', '2879') actual ('486111', '28', '34549')
+  level 10: expected ('972222', '87', '34549') actual ('972222', '10', '138197')
+  level 11: expected ('1944444', '27', '138197') actual ('1944444', '3', '1266767')
+  level 12: expected ('3888888', '6', '1266767') actual ('3888888', '0', '-')
+FAIL brute vs from_level2_tiny_paths H=13 B=7777777
+  level 2: expected ('3797', '527', '3') actual ('3797', '523', '7')
+  level 3: expected ('7595', '960', '7') actual ('7595', '893', '23')
+  level 4: expected ('15190', '1684', '23') actual ('15190', '1093', '47')
+  level 5: expected ('30381', '2214', '47') actual ('30381', '918', '283')
+  level 6: expected ('60763', '1981', '283') actual ('60763', '533', '719')
+  level 7: expected ('121527', '1271', '719') actual ('121527', '240', '1439')
+  level 8: expected ('243055', '600', '1439') actual ('243055', '67', '2879')
+  level 9: expected ('486111', '193', '2879') actual ('486111', '28', '34549')
+  level 10: expected ('972222', '87', '34549') actual ('972222', '10', '138197')
+  level 11: expected ('1944444', '27', '138197') actual ('1944444', '3', '1266767')
+  level 12: expected ('3888888', '6', '1266767') actual ('3888888', '0', '-')
+FAIL brute vs middle_switch H=20 B=10000000
+  level 2: expected ('38', '11', '3') actual ('38', '8', '7')
+FAIL brute vs single_thread H=20 B=10000000
+  level 2: expected ('38', '11', '3') actual ('38', '8', '7')
+FAIL brute vs from_level2_defaults H=20 B=10000000
+  level 2: expected ('38', '11', '3') actual ('38', '8', '7')
+  level 3: expected ('76', '17', '7') actual ('76', '8', '23')
+  level 4: expected ('152', '17', '23') actual ('152', '4', '47')
+  level 5: expected ('305', '13', '47') actual ('305', '1', '283')
+  level 6: expected ('610', '5', '283') actual ('610', '0', '-')
+  level 7: expected ('1220', '1', '719') actual ('1220', '0', '-')
+  level 8: expected ('2441', '1', '1439') actual ('2441', '0', '-')
+  level 9: expected ('4882', '1', '2879') actual ('4882', '0', '-')
+FAIL brute vs full_sieve H=20 B=10000000
+  level 2: expected ('38', '11', '3') actual ('38', '8', '7')
+FAIL brute vs from_level2_no_progression_sieve H=20 B=10000000
+  level 2: expected ('38', '11', '3') actual ('38', '8', '7')
+  level 3: expected ('76', '17', '7') actual ('76', '8', '23')
+  level 4: expected ('152', '17', '23') actual ('152', '4', '47')
+  level 5: expected ('305', '13', '47') actual ('305', '1', '283')
+  level 6: expected ('610', '5', '283') actual ('610', '0', '-')
+  level 7: expected ('1220', '1', '719') actual ('1220', '0', '-')
+  level 8: expected ('2441', '1', '1439') actual ('2441', '0', '-')
+  level 9: expected ('4882', '1', '2879') actual ('4882', '0', '-')
+FAIL brute vs from_level2_tiny_paths H=20 B=10000000
+  level 2: expected ('38', '11', '3') actual ('38', '8', '7')
+  level 3: expected ('76', '17', '7') actual ('76', '8', '23')
+  level 4: expected ('152', '17', '23') actual ('152', '4', '47')
+  level 5: expected ('305', '13', '47') actual ('305', '1', '283')
+  level 6: expected ('610', '5', '283') actual ('610', '0', '-')
+  level 7: expected ('1220', '1', '719') actual ('1220', '0', '-')
+  level 8: expected ('2441', '1', '1439') actual ('2441', '0', '-')
+  level 9: expected ('4882', '1', '2879') actual ('4882', '0', '-')
+FAIL brute vs middle_switch H=6 B=100000
+  level 2: expected ('6250', '811', '3') actual ('6250', '807', '7')
+  level 3: expected ('12500', '1487', '7') actual ('12500', '1486', '7')
+  level 4: expected ('25000', '2657', '23') actual ('25000', '2646', '23')
+  level 5: expected ('50000', '3683', '47') actual ('50000', '3665', '47')
+  level 6: expected ('100000', '3477', '283') actual ('100000', '3473', '283')
+FAIL brute vs single_thread H=6 B=100000
+  level 2: expected ('6250', '811', '3') actual ('6250', '807', '7')
+  level 3: expected ('12500', '1487', '7') actual ('12500', '1406', '23')
+  level 4: expected ('25000', '2657', '23') actual ('25000', '1819', '47')
+  level 5: expected ('50000', '3683', '47') actual ('50000', '1600', '283')
+  level 6: expected ('100000', '3477', '283') actual ('100000', '1010', '719')
+FAIL brute vs from_level2_defaults H=6 B=100000
+  level 2: expected ('6250', '811', '3') actual ('6250', '807', '7')
+  level 3: expected ('12500', '1487', '7') actual ('12500', '1406', '23')
+  level 4: expected ('25000', '2657', '23') actual ('25000', '1819', '47')
+  level 5: expected ('50000', '3683', '47') actual ('50000', '1600', '283')
+  level 6: expected ('100000', '3477', '283') actual ('100000', '1010', '719')
+FAIL brute vs full_sieve H=6 B=100000
+  level 2: expected ('6250', '811', '3') actual ('6250', '807', '7')
+  level 3: expected ('12500', '1487', '7') actual ('12500', '1486', '7')
+  level 4: expected ('25000', '2657', '23') actual ('25000', '2646', '23')
+  level 5: expected ('50000', '3683', '47') actual ('50000', '3665', '47')
+  level 6: expected ('100000', '3477', '283') actual ('100000', '3473', '283')
+FAIL brute vs from_level2_no_progression_sieve H=6 B=100000
+  level 2: expected ('6250', '811', '3') actual ('6250', '807', '7')
+  level 3: expected ('12500', '1487', '7') actual ('12500', '1406', '23')
+  level 4: expected ('25000', '2657', '23') actual ('25000', '1819', '47')
+  level 5: expected ('50000', '3683', '47') actual ('50000', '1600', '283')
+  level 6: expected ('100000', '3477', '283') actual ('100000', '1010', '719')
+FAIL brute vs from_level2_tiny_paths H=6 B=100000
+  level 2: expected ('6250', '811', '3') actual ('6250', '807', '7')
+  level 3: expected ('12500', '1487', '7') actual ('12500', '1406', '23')
+  level 4: expected ('25000', '2657', '23') actual ('25000', '1819', '47')
+  level 5: expected ('50000', '3683', '47') actual ('50000', '1600', '283')
+  level 6: expected ('100000', '3477', '283') actual ('100000', '1010', '719')
+small controls failures: 60
+phase A up to Y_14 = 2763875480, height table 184258372 bytes
+phase A round [1048620, 2097240) in 0.0253854 s
+phase A round [2097240, 4194480) in 0.0123384 s
+phase A round [4194480, 8388960) in 0.0237572 s
+phase A round [8388960, 16777920) in 0.0458581 s
+phase A round [16777920, 33555840) in 0.0364461 s
+phase A round [33555840, 67111680) in 0.071539 s
+phase A round [67111680, 134223360) in 0.132 s
+phase A round [134223360, 268446720) in 0.239959 s
+phase A round [268446720, 536893440) in 0.472278 s
+phase A round [536893440, 1073786880) in 0.934652 s
+phase A round [1073786880, 2147573760) in 1.62397 s
+phase A round [2147573760, 2763875481) in 0.586851 s
+level 1 337387 28988 2
+level 2 674774 54663 7
+level 3 1349548 103496 7
+level 4 2699097 196180 23
+level 5 5398194 350744 47
+level 6 10796388 469237 283
+level 7 21592777 427511 719
+level 8 43185554 283313 1439
+level 9 86371108 145819 2879
+level 10 172742217 61580 34549
+level 11 345484435 22786 138197
+level 12 690968870 7706 1266767
+level 13 1381937740 2289 14619833
+level 14 2763875480 500 36449279
+level 15: 500 primes below, 64 tasks, 1 chunks, 1227 candidates, planned in 0.00779683 s
+  level 15 chunk 1/1: 99 primes in 0.0130083 s
+level 15 5527750961 99 377982107  (0.020993 s)
+level 16: 99 primes below, 64 tasks, 1 chunks, 178 candidates, planned in 0.00474154 s
+  level 16 chunk 1/1: 12 primes in 0.0110109 s
+level 16 11055501923 12 1432349099  (0.015878 s)
+level 17: 12 primes below, 12 tasks, 1 chunks, 27 candidates, planned in 0.0128225 s
+  level 17 chunk 1/1: 1 primes in 0.007007 s
+level 17 22111003847 1 22111003847  (0.019971 s)
+total 4.297699 s in this run
+phase A up to Y_14 = 2763875480, height table 184258372 bytes
+phase A round [1048620, 2097240) in 0.0165734 s
+phase A round [2097240, 4194480) in 0.00897271 s
+phase A round [4194480, 8388960) in 0.0179931 s
+phase A round [8388960, 16777920) in 0.0269935 s
+phase A round [16777920, 33555840) in 0.0287469 s
+phase A round [33555840, 67111680) in 0.0612413 s
+phase A round [67111680, 134223360) in 0.107994 s
+phase A round [134223360, 268446720) in 0.197995 s
+phase A round [268446720, 536893440) in 0.387984 s
+phase A round [536893440, 1073786880) in 0.702975 s
+phase A round [1073786880, 2147573760) in 1.16664 s
+phase A round [2147573760, 2763875481) in 0.509702 s
+level 1 337387 28988 2
+level 2 674774 54663 7
+level 3 1349548 103496 7
+level 4 2699097 196180 23
+level 5 5398194 350744 47
+level 6 10796388 469237 283
+level 7 21592777 427511 719
+level 8 43185554 283313 1439
+level 9 86371108 145819 2879
+level 10 172742217 61580 34549
+level 11 345484435 22786 138197
+level 12 690968870 7706 1266767
+level 13 1381937740 2289 14619833
+level 14 2763875480 500 36449279
+level 15: 500 primes below, 64 tasks, 1 chunks, 1227 candidates, planned in 0.00530272 s
+  level 15 chunk 1/1: 99 primes in 0.00899579 s
+level 15 5527750961 99 377982107  (0.014482 s)
+level 16: 99 primes below, 64 tasks, 1 chunks, 178 candidates, planned in 0.00575155 s
+  level 16 chunk 1/1: 12 primes in 0.00900452 s
+level 16 11055501923 12 1432349099  (0.038923 s)
+level 17: 12 primes below, 12 tasks, 1 chunks, 26 candidates, planned in 0.00377157 s
+  level 17 chunk 1/1: 0 primes in 0.0100406 s
+level 17 22111003846 0 -  (0.013988 s)
+total 3.323327 s in this run
+FAIL published M_2..M_17 from tests/out/broken/height_of_two_zero_H17_B22111003847.txt: level 2: least 7, published M_2 = 3
+PASS level 17 of tests/out/broken/height_of_two_zero_H17_B22111003847.txt: Y = 22111003847, count 1, least 22111003847; expected count 1, least 22111003847
+PASS level 17 of tests/out/broken/height_of_two_zero_H17_B22111003846.txt: Y = 22111003846, count 0, least None; expected count 0, least None

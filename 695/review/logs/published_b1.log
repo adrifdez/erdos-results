@@ -1,0 +1,98 @@
+./run_published.sh: line 18: printf: .510357892: invalid number
+PUB h=2 M=3 jd=2 PASS [TOP 1: 3 ] 0,0s
+./run_published.sh: line 18: printf: .400059877: invalid number
+PUB h=2 M=3 jd=2 PASS [TOP 1: 3 ] 0,0s
+./run_published.sh: line 18: printf: .376961057: invalid number
+PUB h=3 M=7 jd=2 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: .469339225: invalid number
+PUB h=3 M=7 jd=3 PASS [TOP 1: 7 ] 0,0s
+./run_published.sh: line 18: printf: .392266803: invalid number
+PUB h=4 M=23 jd=2 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: .378534807: invalid number
+PUB h=4 M=23 jd=4 PASS [TOP 1: 23 ] 0,0s
+./run_published.sh: line 18: printf: .460739890: invalid number
+PUB h=5 M=47 jd=2 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: .340489392: invalid number
+PUB h=5 M=47 jd=5 PASS [TOP 1: 47 ] 0,0s
+./run_published.sh: line 18: printf: .199333358: invalid number
+PUB h=6 M=283 jd=2 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: .193541625: invalid number
+PUB h=6 M=283 jd=6 PASS [TOP 1: 283 ] 0,0s
+./run_published.sh: line 18: printf: .222789038: invalid number
+PUB h=7 M=719 jd=2 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: .192159468: invalid number
+PUB h=7 M=719 jd=7 PASS [TOP 1: 719 ] 0,0s
+./run_published.sh: line 18: printf: .222691201: invalid number
+PUB h=8 M=1439 jd=2 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: .192633982: invalid number
+PUB h=8 M=1439 jd=8 PASS [TOP 1: 1439 ] 0,0s
+./run_published.sh: line 18: printf: .195882617: invalid number
+PUB h=9 M=2879 jd=2 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: .204138953: invalid number
+PUB h=9 M=2879 jd=9 PASS [TOP 1: 2879 ] 0,0s
+./run_published.sh: line 18: printf: .200636789: invalid number
+PUB h=10 M=34549 jd=2 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: .198969228: invalid number
+PUB h=10 M=34549 jd=8 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: .197558915: invalid number
+PUB h=10 M=34549 jd=9 PASS [TOP 1: 34549 ] 0,0s
+./run_published.sh: line 18: printf: .196434316: invalid number
+PUB h=11 M=138197 jd=2 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: .194529299: invalid number
+PUB h=11 M=138197 jd=8 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: .194455922: invalid number
+PUB h=11 M=138197 jd=9 PASS [TOP 1: 138197 ] 0,0s
+./run_published.sh: line 18: printf: .197930813: invalid number
+PUB h=12 M=1266767 jd=2 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: .197482911: invalid number
+PUB h=12 M=1266767 jd=8 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: .197917545: invalid number
+PUB h=12 M=1266767 jd=9 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: .196216089: invalid number
+PUB h=13 M=14619833 jd=2 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: .195277952: invalid number
+PUB h=13 M=14619833 jd=8 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: .196770230: invalid number
+PUB h=13 M=14619833 jd=9 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: .200016962: invalid number
+PUB h=14 M=36449279 jd=2 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: .200502849: invalid number
+PUB h=14 M=36449279 jd=8 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: .202581975: invalid number
+PUB h=14 M=36449279 jd=9 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: .390342417: invalid number
+PUB h=15 M=377982107 jd=2 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: .265063858: invalid number
+PUB h=15 M=377982107 jd=8 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: .523938012: invalid number
+PUB h=15 M=377982107 jd=9 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: .548639121: invalid number
+PUB h=16 M=1432349099 jd=2 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: .577739008: invalid number
+PUB h=16 M=1432349099 jd=8 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: .496269952: invalid number
+PUB h=16 M=1432349099 jd=9 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: .929226363: invalid number
+PUB h=17 M=22111003847 jd=2 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: .738391264: invalid number
+PUB h=17 M=22111003847 jd=8 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: .741700372: invalid number
+PUB h=17 M=22111003847 jd=9 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: 1.091933216: invalid number
+PUB h=18 M=54560052479 jd=2 FAIL [TOP 0: ] 1,0s
+./run_published.sh: line 18: printf: 1.288158844: invalid number
+PUB h=18 M=54560052479 jd=8 FAIL [TOP 0: ] 1,0s
+./run_published.sh: line 18: printf: .762586007: invalid number
+PUB h=18 M=54560052479 jd=9 FAIL [TOP 0: ] 0,0s
+./run_published.sh: line 18: printf: 3.928120078: invalid number
+PUB h=19 M=619108107719 jd=2 FAIL [TOP 0: ] 3,0s
+./run_published.sh: line 18: printf: 1.961124933: invalid number
+PUB h=19 M=619108107719 jd=8 FAIL [TOP 0: ] 1,0s
+./run_published.sh: line 18: printf: 1.689814186: invalid number
+PUB h=19 M=619108107719 jd=9 FAIL [TOP 0: ] 1,0s
+./run_published.sh: line 18: printf: 16.471436540: invalid number
+PUB h=20 M=7242080052479 jd=2 FAIL [TOP 0: ] 16,0s
+./run_published.sh: line 18: printf: 10.074272115: invalid number
+PUB h=20 M=7242080052479 jd=8 FAIL [TOP 0: ] 10,0s
+./run_published.sh: line 18: printf: 8.191838778: invalid number
+PUB h=20 M=7242080052479 jd=9 FAIL [TOP 0: ] 8,0s

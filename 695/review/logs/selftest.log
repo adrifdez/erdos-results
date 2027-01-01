@@ -1,0 +1,18 @@
+-rwxrwxr-x 1 mathmining mathmining 90344 ene  1 02:33 chains_b0
+-rwxrwxr-x 1 mathmining mathmining 90344 ene  1 02:33 chains_b1
+-rwxrwxr-x 1 mathmining mathmining 90344 ene  1 02:33 chains_b2
+-rwxrwxr-x 1 mathmining mathmining 90344 ene  1 02:33 chains_b3
+-rwxrwxr-x 1 mathmining mathmining 86248 ene  1 02:33 chains_b4
+-rwxrwxr-x 1 mathmining mathmining 90344 ene  1 02:33 chains_b5
+-rwxrwxr-x 1 mathmining mathmining 90296 ene  1 02:33 chains_b6
+self_test: n<=100000000 primes=5761455 mismatches=0
+self_test: is_prime(2047)=0 (composite expected)
+self_test: is_prime(1373653)=0 (composite expected)
+self_test: is_prime(25326001)=0 (composite expected)
+self_test: is_prime(3215031751)=0 (composite expected)
+self_test: is_prime(2152302898747)=0 (composite expected)
+self_test: is_prime(3474749660383)=0 (composite expected)
+self_test: is_prime(341550071728321)=0 (composite expected)
+self_test: is_prime(3825123056546413051)=0 (composite expected)
+self_test: is_prime(2305843009213693951)=1 (prime expected)
+self_test: is_prime(2957807053316399)=1 (prime expected)

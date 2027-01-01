@@ -1,0 +1,8 @@
+phase A up to Y_6 = 100000, height table 139824 bytes
+level 1 3125 445 2
+level 2 6250 807 7
+level 3 12500 1486 7
+level 4 25000 2646 23
+level 5 50000 3665 47
+level 6 100000 3473 283
+total 0.016745 s in this run

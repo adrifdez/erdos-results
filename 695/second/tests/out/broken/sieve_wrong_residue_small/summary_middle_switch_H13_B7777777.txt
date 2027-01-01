@@ -1,0 +1,29 @@
+program levelsearch (second independent program, Erdos problem 695)
+H 13
+B 7777777
+phase_a_levels 1..4 (exact sieve up to Y_4)
+phase_b_levels 5..13 (extension by p = 1 + 2mq)
+columns: level j, Y_j = floor(B / 2^(H-j)), #{p <= Y_j prime : H(p) >= j}, least such p
+level 1 1898 290 2
+level 2 3797 527 3
+level 3 7595 960 7
+level 4 15190 1684 23
+level 5 30381 1602 47
+level 6 60763 895 283
+level 7 121527 330 1699
+level 8 243055 116 28319
+level 9 486111 21 65267
+level 10 972222 7 453107
+level 11 1944444 1 1827479
+level 12 3888888 0 -
+level 13 7777777 0 -
+answer none: no prime p <= 7777777 has height >= 13
+height_check level 4 members 1684 min_height 4 ok
+height_check level 5 members 1602 min_height 5 ok
+height_check level 6 members 895 min_height 6 ok
+height_check level 7 members 330 min_height 7 ok
+height_check level 8 members 116 min_height 8 ok
+height_check level 9 members 21 min_height 9 ok
+height_check level 10 members 7 min_height 10 ok
+height_check level 11 members 1 min_height 12 ok
+height_checks all ok

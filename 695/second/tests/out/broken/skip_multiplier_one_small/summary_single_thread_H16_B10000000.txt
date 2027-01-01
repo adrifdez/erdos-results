@@ -1,0 +1,29 @@
+program levelsearch (second independent program, Erdos problem 695)
+H 16
+B 10000000
+phase_a_levels 1..4 (exact sieve up to Y_4)
+phase_b_levels 5..16 (extension by p = 1 + 2mq)
+columns: level j, Y_j = floor(B / 2^(H-j)), #{p <= Y_j prime : H(p) >= j}, least such p
+level 1 305 62 2
+level 2 610 110 3
+level 3 1220 194 7
+level 4 2441 309 23
+level 5 4882 255 139
+level 6 9765 98 557
+level 7 19531 13 3343
+level 8 39062 1 24943
+level 9 78125 0 -
+level 10 156250 0 -
+level 11 312500 0 -
+level 12 625000 0 -
+level 13 1250000 0 -
+level 14 2500000 0 -
+level 15 5000000 0 -
+level 16 10000000 0 -
+answer none: no prime p <= 10000000 has height >= 16
+height_check level 4 members 309 min_height 4 ok
+height_check level 5 members 255 min_height 5 ok
+height_check level 6 members 98 min_height 6 ok
+height_check level 7 members 13 min_height 7 ok
+height_check level 8 members 1 min_height 8 ok
+height_checks all ok

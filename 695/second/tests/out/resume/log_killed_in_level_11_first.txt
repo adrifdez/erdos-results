@@ -1,0 +1,48 @@
+phase A up to Y_9 = 15869140625, height table 1057942716 bytes
+phase A round [1048620, 2097240) in 0.00504812 s
+phase A round [2097240, 4194480) in 0.00490643 s
+phase A round [4194480, 8388960) in 0.0119911 s
+phase A round [8388960, 16777920) in 0.0120082 s
+phase A round [16777920, 33555840) in 0.0180081 s
+phase A round [33555840, 67111680) in 0.0300119 s
+phase A round [67111680, 134223360) in 0.0551216 s
+phase A round [134223360, 268446720) in 0.173311 s
+phase A round [268446720, 536893440) in 0.359083 s
+phase A round [536893440, 1073786880) in 0.681792 s
+phase A round [1073786880, 2147573760) in 1.11132 s
+phase A round [2147573760, 4295147520) in 2.05375 s
+phase A round [4295147520, 8590295040) in 4.29532 s
+phase A round [8590295040, 15869140626) in 8.0813 s
+level 1 61988830 3672973 2
+level 2 123977661 7055231 3
+level 3 247955322 13573422 7
+level 4 495910644 26150826 23
+level 5 991821289 50049300 47
+level 6 1983642578 83670919 283
+level 7 3967285156 99124376 719
+level 8 7934570312 82467592 1439
+level 9 15869140625 52086158 2879
+level 10: 52086158 primes below, 729 tasks, 19 chunks, 334508956 candidates, planned in 0.0393126 s
+  level 10 chunk 1/19: 3500658 primes in 0.622825 s
+  level 10 chunk 2/19: 3523426 primes in 0.818243 s
+  level 10 chunk 3/19: 3447245 primes in 1.25297 s
+  level 10 chunk 4/19: 3252155 primes in 1.38637 s
+  level 10 chunk 5/19: 2864516 primes in 1.27114 s
+  level 10 chunk 6/19: 2280373 primes in 0.681324 s
+  level 10 chunk 7/19: 1763659 primes in 0.43495 s
+  level 10 chunk 8/19: 1335403 primes in 0.509507 s
+  level 10 chunk 9/19: 999446 primes in 0.388286 s
+  level 10 chunk 10/19: 817321 primes in 0.332529 s
+  level 10 chunk 11/19: 513251 primes in 0.220562 s
+  level 10 chunk 12/19: 451739 primes in 0.210979 s
+  level 10 chunk 13/19: 324283 primes in 0.16161 s
+  level 10 chunk 14/19: 268656 primes in 0.142581 s
+  level 10 chunk 15/19: 267159 primes in 0.149134 s
+  level 10 chunk 16/19: 265445 primes in 0.142965 s
+  level 10 chunk 17/19: 264334 primes in 0.143226 s
+  level 10 chunk 18/19: 262961 primes in 0.147162 s
+  level 10 chunk 19/19: 121107 primes in 0.0903176 s
+level 10 31738281250 26522922 34549  (10.156151 s)
+level 11: 26522922 primes below, 371 tasks, 9 chunks, 150189801 candidates, planned in 0.0397951 s
+  level 11 chunk 1/9: 3377070 primes in 1.3239 s
+  level 11 chunk 2/9: 3035246 primes in 0.767689 s

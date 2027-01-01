@@ -1,0 +1,13 @@
+killed_in_phase_a: first run killed at trigger [grep -q 'phase A round \[4295' "tests/out/resume/log_killed_in_phase_a_first.txt"]; saved: params.txt 
+killed_in_phase_a: second run started from scratch
+killed_in_phase_a: chunks computed in the second run: 42
+PASS resume killed_in_phase_a (21 levels)
+killed_in_phase_b: first run killed at trigger [ls "tests/out/resume"/work_killed_in_phase_b/chunk_10_3_of_*.bin > /dev/null 2>&1]; saved: chunk_10_0_of_19.bin chunk_10_1_of_19.bin chunk_10_2_of_19.bin chunk_10_3_of_19.bin level_9.bin levels.txt params.txt timing.txt 
+resuming from level 9 with 52086158 members
+killed_in_phase_b: chunks computed in the second run: 38
+PASS resume killed_in_phase_b (21 levels)
+killed_in_level_11: first run killed at trigger [ls "tests/out/resume"/work_killed_in_level_11/chunk_11_1_of_*.bin > /dev/null 2>&1]; saved: chunk_11_0_of_9.bin chunk_11_1_of_9.bin level_10.bin levels.txt params.txt timing.txt 
+resuming from level 10 with 26522922 members
+killed_in_level_11: chunks computed in the second run: 21
+PASS resume killed_in_level_11 (21 levels)
+resume control failures: 0

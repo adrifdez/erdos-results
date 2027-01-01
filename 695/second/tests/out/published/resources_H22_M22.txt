@@ -1,0 +1,23 @@
+	Command being timed: "bin/levelsearch 22 866284735109723 --threads 8 --phase-a-limit 110000000000 --work tests/out/published/work_H22_M22 --summary tests/out/published/summary_H22_M22.txt --top-lists tests/out/published/top_levels_H22_M22.txt"
+	User time (seconds): 1027.43
+	System time (seconds): 16.56
+	Percent of CPU this job got: 355%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:53.35
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 10563096
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 7917652
+	Voluntary context switches: 839
+	Involuntary context switches: 329760
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 4337664
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

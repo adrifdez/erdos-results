@@ -1,0 +1,34 @@
+level 1 Y=705196154 count=36508111 min=2 equal
+level 2 Y=1410392309 count=70478517 min=3 equal
+level 3 Y=2820784619 count=136225999 min=7 equal
+level 4 Y=5641569239 count=263602805 min=23 equal
+level 5 Y=11283138478 count=509164388 min=47 equal
+level 6 Y=22566276957 count=901678876 min=283 equal
+level 7 Y=45132553914 count=1176725830 min=719 equal
+level 8 Y=90265107828 count=1071222335 min=1439 equal
+level 9 Y=180530215656 count=730834237 min=2879 equal
+level 10 Y=361060431313 count=399049705 min=34549 equal
+level 11 Y=722120862626 count=183173364 min=138197 equal
+level 12 Y=1444241725252 count=73201702 min=1266767 equal
+level 13 Y=2888483450504 count=25979143 min=14619833 equal
+level 14 Y=5776966901008 count=8164644 min=36449279 equal
+level 15 Y=11553933802017 count=2237949 min=377982107 equal
+level 16 Y=23107867604034 count=527603 min=1432349099 equal
+level 17 Y=46215735208068 count=109291 min=22111003847 equal
+level 18 Y=92431470416137 count=20296 min=54560052479 equal
+level 19 Y=184862940832274 count=3466 min=619108107719 equal
+level 20 Y=369725881664549 count=530 min=7242080052479 equal
+level 21 Y=739451763329099 count=52 min=64750853277599 equal
+level 22 Y=1478903526658199 count=5 min=866284735109723 equal
+level 23 Y=2957807053316399 count=1 min=2957807053316399 equal
+answer program1=2957807053316399 program2=2957807053316399 equal
+members level 19 size=3466 min=619108107719 consistent
+members level 20 size=530 min=7242080052479 consistent
+members level 21 size=52 min=64750853277599 consistent
+members level 22 size=5 min=866284735109723 consistent
+members level 23 size=1 min=2957807053316399 consistent
+referee set level 20 size=530 equal
+referee set level 21 size=52 equal
+referee set level 22 size=5 equal
+referee set level 23 size=1 equal
+PASS

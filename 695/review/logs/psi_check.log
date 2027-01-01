@@ -1,0 +1,8 @@
+psi_1 = 2047 composite=1 spsp to first 1 primes=1 passes to bases 2..37: [1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+psi_2 = 1373653 composite=1 spsp to first 2 primes=1 passes to bases 2..37: [1, 1, 0, 0, 0, 0, 1, 1, 0, 1, 1, 0]
+psi_3 = 25326001 composite=1 spsp to first 3 primes=1 passes to bases 2..37: [1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+psi_4 = 3215031751 composite=1 spsp to first 4 primes=1 passes to bases 2..37: [1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+psi_5 = 2152302898747 composite=1 spsp to first 5 primes=1 passes to bases 2..37: [1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 1, 1]
+psi_6 = 3474749660383 composite=1 spsp to first 6 primes=1 passes to bases 2..37: [1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 0]
+psi_7 = 341550071728321 composite=1 spsp to first 7 primes=1 passes to bases 2..37: [1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0]
+psi_9 = 3825123056546413051 composite=1 spsp to first 9 primes=1 passes to bases 2..37: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0]

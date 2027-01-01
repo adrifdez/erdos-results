@@ -1,0 +1,6 @@
+control: count of level 17 changed by one
+level 17 Y=46215735208068 count=109291 min=22111003847 DIFFER
+FAIL 1
+control: one element dropped from the referee level 20 set
+referee set level 20 size=529 DIFFER
+FAIL 1

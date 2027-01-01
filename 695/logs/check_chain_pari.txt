@@ -1,0 +1,3 @@
+length=23 all_prime_and_links=1
+factor(B-1)=[2, 1; 1478903526658199, 1]
+largest prime factor chain check: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]

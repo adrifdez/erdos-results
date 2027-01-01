@@ -1,0 +1,25 @@
+params H=21 B=64750853277598 k0=7 threads=8 small_q_limit=4194304
+sieve limit=3952078447 seconds=0.6
+level j=1 Y=61751225 count=3659740 min=2 stage=sieve seconds=0.6
+level j=2 Y=123502451 count=7029654 min=3 stage=sieve seconds=0.6
+level j=3 Y=247004902 count=13524328 min=7 stage=sieve seconds=0.1
+level j=4 Y=494009805 count=26055855 min=23 stage=sieve seconds=0.1
+level j=5 Y=988019611 count=49866548 min=47 stage=sieve seconds=0.3
+level j=6 Y=1976039223 count=83355986 min=283 stage=sieve seconds=0.5
+level j=7 Y=3952078447 count=98735477 min=719 stage=sieve seconds=0.9
+level j=8 Y=7904156894 count=82131445 min=1439 stage=mr candidates=951886144 primality_tests=237595948 seconds=29.2
+level j=9 Y=15808313788 count=51866381 min=2879 stage=mr candidates=626847003 primality_tests=154522908 seconds=19.7
+level j=10 Y=31616627576 count=26408023 min=34549 stage=mr candidates=333014126 primality_tests=81197156 seconds=11.0
+level j=11 Y=63233255153 count=11390763 min=138197 stage=mr candidates=149504216 primality_tests=36129901 seconds=4.7
+level j=12 Y=126466510307 count=4314332 min=1266767 stage=mr candidates=58715290 primality_tests=14086561 seconds=1.9
+level j=13 Y=252933020615 count=1455382 min=14619833 stage=mr candidates=20521413 primality_tests=4892243 seconds=0.7
+level j=14 Y=505866041231 count=430516 min=36449279 stage=mr candidates=6298451 primality_tests=1489600 seconds=0.2
+level j=15 Y=1011732082462 count=108642 min=377982107 stage=mr candidates=1653980 primality_tests=386275 seconds=0.1
+level j=16 Y=2023464164924 count=23347 min=1432349099 stage=mr candidates=366319 primality_tests=84548 seconds=0.0
+level j=17 Y=4046928329849 count=4355 min=22111003847 stage=mr candidates=70467 primality_tests=16160 seconds=0.0
+level j=18 Y=8093856659699 count=773 min=54560052479 stage=mr candidates=12129 primality_tests=2769 seconds=0.0
+level j=19 Y=16187713319399 count=126 min=619108107719 stage=mr candidates=2049 primality_tests=471 seconds=0.0
+level j=20 Y=32375426638799 count=12 min=7242080052479 stage=mr candidates=299 primality_tests=74 seconds=0.0
+level j=21 Y=64750853277598 count=0 min=0 stage=mr candidates=15 primality_tests=5 seconds=0.0
+totals candidates=2148891901 primality_tests=530404619 seconds=70.0
+result H=21 B=64750853277598 M=none

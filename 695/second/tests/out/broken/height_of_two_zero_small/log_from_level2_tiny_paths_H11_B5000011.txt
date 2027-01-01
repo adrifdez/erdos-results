@@ -1,0 +1,58 @@
+phase A up to Y_2 = 9765, height table 139824 bytes
+level 1 4882 653 2
+level 2 9765 1198 7
+level 3: 1198 primes below, 372 tasks, 5 chunks, 13002 candidates, planned in 0.0168476 s
+  level 3 chunk 1/5: 986 primes in 0.0829917 s
+  level 3 chunk 2/5: 996 primes in 0.0839871 s
+  level 3 chunk 3/5: 454 primes in 0.0239992 s
+  level 3 chunk 4/5: 112 primes in 0.0239798 s
+  level 3 chunk 5/5: 29 primes in 0.0359826 s
+level 3 19531 2118 23  (0.315992 s)
+level 4: 2118 primes below, 520 tasks, 7 chunks, 15805 candidates, planned in 0.0237608 s
+  level 4 chunk 1/7: 981 primes in 0.072007 s
+  level 4 chunk 2/7: 890 primes in 0.0360127 s
+  level 4 chunk 3/7: 572 primes in 0.0239804 s
+  level 4 chunk 4/7: 285 primes in 0.0239833 s
+  level 4 chunk 5/7: 115 primes in 0.0239793 s
+  level 4 chunk 6/7: 76 primes in 0.0359925 s
+  level 4 chunk 7/7: 28 primes in 0.0239948 s
+level 4 39062 2878 47  (0.311882 s)
+level 5: 2878 primes below, 584 tasks, 8 chunks, 15329 candidates, planned in 0.0237934 s
+  level 5 chunk 1/8: 947 primes in 0.0240375 s
+  level 5 chunk 2/8: 712 primes in 0.0239762 s
+  level 5 chunk 3/8: 423 primes in 0.0359786 s
+  level 5 chunk 4/8: 240 primes in 0.0239854 s
+  level 5 chunk 5/8: 129 primes in 0.0239855 s
+  level 5 chunk 6/8: 75 primes in 0.02399 s
+  level 5 chunk 7/8: 70 primes in 0.035991 s
+  level 5 chunk 8/8: 43 primes in 0.0239895 s
+level 5 78125 2638 283  (0.287910 s)
+level 6: 2638 primes below, 495 tasks, 7 chunks, 10768 candidates, planned in 0.0237954 s
+  level 6 chunk 1/7: 811 primes in 0.0240342 s
+  level 6 chunk 2/7: 428 primes in 0.0239699 s
+  level 6 chunk 3/7: 231 primes in 0.0359792 s
+  level 6 chunk 4/7: 100 primes in 0.0239877 s
+  level 6 chunk 5/7: 67 primes in 0.0239963 s
+  level 6 chunk 6/7: 79 primes in 0.0239869 s
+  level 6 chunk 7/7: 27 primes in 0.0359889 s
+level 6 156250 1743 719  (0.263914 s)
+level 7: 1743 primes below, 310 tasks, 4 chunks, 5811 candidates, planned in 0.0237899 s
+  level 7 chunk 1/4: 557 primes in 0.024023 s
+  level 7 chunk 2/4: 142 primes in 0.0239705 s
+  level 7 chunk 3/4: 82 primes in 0.0239894 s
+  level 7 chunk 4/4: 65 primes in 0.0359907 s
+level 7 312500 846 1439  (0.131930 s)
+level 8: 846 primes below, 155 tasks, 2 chunks, 2467 candidates, planned in 0.0117929 s
+  level 8 chunk 1/2: 246 primes in 0.0240156 s
+  level 8 chunk 2/2: 54 primes in 0.035981 s
+level 8 625001 300 2879  (0.071921 s)
+level 9: 300 primes below, 71 tasks, 1 chunks, 878 candidates, planned in 0.011823 s
+  level 9 chunk 1/1: 128 primes in 0.0240228 s
+level 9 1250002 128 34549  (0.035968 s)
+level 10: 128 primes below, 64 tasks, 1 chunks, 309 candidates, planned in 0.0238133 s
+  level 10 chunk 1/1: 42 primes in 0.0240083 s
+level 10 2500005 42 138197  (0.047941 s)
+level 11: 42 primes below, 42 tasks, 1 chunks, 90 candidates, planned in 0.0238401 s
+  level 11 chunk 1/1: 10 primes in 0.0240011 s
+level 11 5000011 10 1266767  (0.047960 s)
+total 1.553261 s in this run
