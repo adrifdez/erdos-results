@@ -1,0 +1,6 @@
+k=27 N=247 size=27 distinct=True size<=k=True covers=True (ok) -> VALID
+k=28 N=258 size=28 distinct=True size<=k=True covers=True (ok) -> VALID
+k=29 N=280 size=29 distinct=True size<=k=True covers=True (ok) -> VALID
+k=30 N=293 size=30 distinct=True size<=k=True covers=True (ok) -> VALID
+k=31 N=317 size=31 distinct=True size<=k=True covers=True (ok) -> VALID
+exit=0

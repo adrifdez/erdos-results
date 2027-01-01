@@ -1,0 +1,12 @@
+N=230 K=26 depth=10 pieces=14794 topnodes=4883 sampled=500 covers_in_sample=0 max_sampled_piece_nodes=1220 max_sampled_piece_seconds=0.08
+estimated_nodes=2.218e+06 (+-9e+04, one standard error) estimated_cpu_seconds=180 (+-6.2) rate=12292 nodes/s/thread wall_hours_on_8_threads=0.006
+N=248 K=27 depth=10 pieces=14666 topnodes=4829 sampled=500 covers_in_sample=0 max_sampled_piece_nodes=3127 max_sampled_piece_seconds=0.22
+estimated_nodes=4.364e+06 (+-2.1e+05, one standard error) estimated_cpu_seconds=389.1 (+-15) rate=11204 nodes/s/thread wall_hours_on_8_threads=0.014
+N=259 K=28 depth=10 pieces=14746 topnodes=4880 sampled=500 covers_in_sample=0 max_sampled_piece_nodes=5588 max_sampled_piece_seconds=0.47
+estimated_nodes=1.092e+07 (+-4.3e+05, one standard error) estimated_cpu_seconds=1062 (+-36) rate=10276 nodes/s/thread wall_hours_on_8_threads=0.037
+N=281 K=29 depth=10 pieces=14649 topnodes=4826 sampled=500 covers_in_sample=0 max_sampled_piece_nodes=11846 max_sampled_piece_seconds=1.08
+estimated_nodes=1.411e+07 (+-5.9e+05, one standard error) estimated_cpu_seconds=1623 (+-59) rate=8692 nodes/s/thread wall_hours_on_8_threads=0.056
+N=294 K=30 depth=10 pieces=14792 topnodes=4879 sampled=500 covers_in_sample=0 max_sampled_piece_nodes=21931 max_sampled_piece_seconds=2.33
+estimated_nodes=4.312e+07 (+-1.6e+06, one standard error) estimated_cpu_seconds=5320 (+-1.8e+02) rate=8105 nodes/s/thread wall_hours_on_8_threads=0.185
+N=318 K=31 depth=10 pieces=14630 topnodes=4824 sampled=500 covers_in_sample=0 max_sampled_piece_nodes=31177 max_sampled_piece_seconds=3.97
+estimated_nodes=6.235e+07 (+-2.4e+06, one standard error) estimated_cpu_seconds=8885 (+-3.1e+02) rate=7016 nodes/s/thread wall_hours_on_8_threads=0.309

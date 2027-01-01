@@ -1,0 +1,15 @@
+# Erdos 33, program 1: finite square completion, targets q(N) > k
+# threads=8 split_depth=10 updated=2027-01-01T09:59:51Z
+# controls: CONTROLS PASSED level=target
+# manifest N=259 K=28 depth=10 records=19626 internal=4880 closed=0 pieces=14746
+# pieces done=14746 missing=0 piece_nodes=11091675 max_piece_nodes=19478 cpu_seconds=3917.2
+RESULT k=28 N=259 INFEASIBLE nodes=11096555
+# manifest N=281 K=29 depth=10 records=19475 internal=4826 closed=0 pieces=14649
+# pieces done=14649 missing=0 piece_nodes=14328711 max_piece_nodes=32934 cpu_seconds=5851.1
+RESULT k=29 N=281 INFEASIBLE nodes=14333537
+# manifest N=294 K=30 depth=10 records=19671 internal=4879 closed=0 pieces=14792
+# pieces done=14792 missing=0 piece_nodes=42845553 max_piece_nodes=69955 cpu_seconds=17977.4
+RESULT k=30 N=294 INFEASIBLE nodes=42850432
+# manifest N=318 K=31 depth=10 records=19454 internal=4824 closed=0 pieces=14630
+# pieces done=14630 missing=0 piece_nodes=59674589 max_piece_nodes=65140 cpu_seconds=28624.3
+RESULT k=31 N=318 INFEASIBLE nodes=59679413

@@ -1,0 +1,10 @@
+== 281 29 8 8 - x
+N=281 K=29 NONE nodes=16928529 frontier=927 done=927 secs=159.423
+== 294 30 8 8 - x
+N=294 K=30 NONE nodes=51177770 frontier=936 done=936 secs=505.112
+== 318 31 8 8 - x
+N=318 K=31 NONE nodes=77274732 frontier=927 done=927 secs=848.444
+== 294 30 8 8 ../data/table_upto29.txt xT
+table: a(1..29) loaded, a(29)=280
+N=294 K=30 NONE nodes=53467916 frontier=962 done=962 secs=576.642
+done

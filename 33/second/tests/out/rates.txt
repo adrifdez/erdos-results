@@ -1,0 +1,34 @@
+rates 2027-01-01T08:10:41Z threads=6 cachebits=26 cpu= AMD EPYC 7502P 32-Core Processor
+k24_default k=24 N=199 opts=[] wall=11,3s | elapsed=9.890 newnodes=5013795 rate=506958 lagcalls=3136604 lagiters=38571357 | sq2: RESULT k=24 N=199 INFEASIBLE nodes=5022387 | summary: RESULT k=24 N=199 INFEASIBLE nodes=5022387
+k24_ascent_only k=24 N=199 opts=[lagrange=0] wall=24,4s | elapsed=23.016 newnodes=95839526 rate=4163970 lagcalls=0 lagiters=0 | sq2: RESULT k=24 N=199 INFEASIBLE nodes=95848118 | summary: RESULT k=24 N=199 INFEASIBLE nodes=95848118
+k24_no_cache k=24 N=199 opts=[cachebits=0] wall=21,1s | elapsed=20.995 newnodes=10404622 rate=495574 lagcalls=7393697 lagiters=87701080 | sq2: RESULT k=24 N=199 INFEASIBLE nodes=10413214 | summary: RESULT k=24 N=199 INFEASIBLE nodes=10413214
+k26 k=26 N=230 opts=[] wall=59,4s | elapsed=58.023 newnodes=27061816 rate=466397 lagcalls=16801267 lagiters=204286913 | sq2: RESULT k=26 N=230 INFEASIBLE nodes=27070408 | summary: RESULT k=26 N=230 INFEASIBLE nodes=27070408
+k27 k=27 N=248 opts=[] wall=208,7s | elapsed=207.379 newnodes=104469760 rate=503763 lagcalls=60200527 lagiters=714309562 | sq2: RESULT k=27 N=248 INFEASIBLE nodes=104478352 | summary: RESULT k=27 N=248 INFEASIBLE nodes=104478352
+k28_prefix k=28 N=259 prefix of 1200s: pieces_done=18823 progress 15198/28410 nodes=76766118 elapsed=180.0
+k30_prefix k=30 N=294 prefix of 1200s: pieces_done=16775 progress 15935/28410 nodes=439619182 elapsed=1141.3
+complete runs on 6 threads: k26 58.0s nodes=27061816, k27 207.4s nodes=104469760, time ratio 3.57
+first 1% of pieces by path: node share k26=0.005 k27=0.005
+first 5% of pieces by path: node share k26=0.035 k27=0.034
+first 10% of pieces by path: node share k26=0.069 k27=0.069
+first 25% of pieces by path: node share k26=0.198 k27=0.206
+first 50% of pieces by path: node share k26=0.396 k27=0.429
+k28_prefix: ran 234s, pieces done=18823 nodes=100682516 rate=430049/s on 6 threads; reference share k26=0.5649 k27=0.5777; estimated total nodes=1.76e+08, time 0.11 h on 6 threads, 0.09 h on 8 threads
+k30_prefix: ran 1198s, pieces done=16775 nodes=462969415 rate=386362/s on 6 threads; reference share k26=0.4715 k27=0.4991; estimated total nodes=9.54e+08, time 0.69 h on 6 threads, 0.51 h on 8 threads
+growth extrapolation k=28: 0.21 h on 6 threads, 0.15 h on 8 threads
+growth extrapolation k=29: 0.74 h on 6 threads, 0.55 h on 8 threads
+growth extrapolation k=30: 2.63 h on 6 threads, 1.97 h on 8 threads
+growth extrapolation k=31: 9.40 h on 6 threads, 7.05 h on 8 threads
+rates 2027-01-01T08:40:12Z threads=6 cachebits=26 cpu= AMD EPYC 7502P 32-Core Processor
+k28_prefix k=28 N=259 prefix of 180s: pieces_done=15124 progress 10441/28410 nodes=51086622 elapsed=120.0
+complete runs on 6 threads: k26 58.0s nodes=27061816, k27 207.4s nodes=104469760, time ratio 3.57
+first 1% of pieces by path: node share k26=0.005 k27=0.005
+first 5% of pieces by path: node share k26=0.035 k27=0.034
+first 10% of pieces by path: node share k26=0.069 k27=0.069
+first 25% of pieces by path: node share k26=0.198 k27=0.206
+first 50% of pieces by path: node share k26=0.396 k27=0.429
+k28_prefix: last progress line at 120s, pieces done=15124 nodes=76364819 rate=425722/s on 6 threads; reference share k26=0.4234 k27=0.4554; estimated total nodes=1.74e+08, time 0.11 h on 6 threads, 0.09 h on 8 threads
+k30_prefix: last progress line at 1141s, pieces done=16775 nodes=462969415 rate=385192/s on 6 threads; reference share k26=0.4715 k27=0.4991; estimated total nodes=9.54e+08, time 0.69 h on 6 threads, 0.52 h on 8 threads
+growth extrapolation k=28: 0.21 h on 6 threads, 0.15 h on 8 threads
+growth extrapolation k=29: 0.74 h on 6 threads, 0.55 h on 8 threads
+growth extrapolation k=30: 2.63 h on 6 threads, 1.97 h on 8 threads
+growth extrapolation k=31: 9.40 h on 6 threads, 7.05 h on 8 threads

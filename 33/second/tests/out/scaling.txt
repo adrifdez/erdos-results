@@ -1,0 +1,5 @@
+scaling 2027-01-01T08:43:16Z k=24 N=199 cachebits=26 cpu= AMD EPYC 7502P 32-Core Processor
+threads=1 elapsed=55.165 newnodes=4957185 rate=89860 lagcalls=3108969 lagiters=38192252 | RESULT k=24 N=199 INFEASIBLE nodes=4965777
+threads=2 elapsed=27.844 newnodes=4968939 rate=178457 lagcalls=3114754 lagiters=38271113 | RESULT k=24 N=199 INFEASIBLE nodes=4977531
+threads=3 elapsed=18.504 newnodes=4980986 rate=269180 lagcalls=3120543 lagiters=38349680 | RESULT k=24 N=199 INFEASIBLE nodes=4989578
+threads=6 elapsed=9.383 newnodes=5015440 rate=534531 lagcalls=3137698 lagiters=38582996 | RESULT k=24 N=199 INFEASIBLE nodes=5024032

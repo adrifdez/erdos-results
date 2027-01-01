@@ -1,0 +1,15 @@
+== 259 28 8 8 - x
+N=259 K=28 NONE nodes=12690091 frontier=936 done=936 secs=107.450
+== 259 28 8 8 ../data/known_values.txt xT
+table: a(1..27) loaded, a(27)=247
+N=259 K=28 NONE nodes=13560416 frontier=993 done=993 secs=125.734
+== 259 28 8 8 ../data/known_values.txt xO
+table: a(1..27) loaded, a(27)=247
+N=259 K=28 NONE nodes=24050121 frontier=1131 done=1131 secs=218.868
+== 259 28 8 8 ../data/known_values.txt xF
+table: a(1..27) loaded, a(27)=247
+N=259 K=28 NONE nodes=17934771 frontier=936 done=936 secs=167.582
+== 259 28 8 10 ../data/known_values.txt x
+table: a(1..27) loaded, a(27)=247
+N=259 K=28 NONE nodes=13333586 frontier=14122 done=14122 secs=124.527
+done

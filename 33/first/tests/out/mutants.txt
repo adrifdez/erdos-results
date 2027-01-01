@@ -1,0 +1,9 @@
+MUTANT lp-budget-off-by-one: CAUGHT (multiplicative-weights dual compared with r-1 instead of r); 21 failing controls, first: FAIL q(N) differs from brute force: N=0 brute=1 program=2 N=1 brute=1 program=2 N=2 brute=2 program=3 
+MUTANT greedy-dual-skips-own-shift: CAUGHT (augmentation pass of the greedy dual ignores the first candidate shift of each point); 21 failing controls, first: FAIL q(N) differs from brute force: N=0 brute=1 program=2 N=1 brute=1 program=3 N=2 brute=2 program=5 
+MUTANT capacity-off-by-one: CAUGHT (capacity bound prunes when the r largest coverages sum to exactly |U|); 21 failing controls, first: FAIL qtable did not finish
+MUTANT last-candidate-skipped: CAUGHT (the last kept candidate of every branching is never tried); 21 failing controls, first: FAIL qtable did not finish
+MUTANT dominance-without-subset: CAUGHT (a candidate is declared dominated by any candidate covering more uncovered points, without the subset test); 15 failing controls, first: FAIL q(N) differs from brute force: N=14 brute=5 program=6 N=19 brute=6 program=7 N=20 brute=6 program=7 
+MUTANT dominance-ties-drop-all: CAUGHT (candidates with equal coverage all dominate each other, so the whole class is dropped); 3 failing controls, first: FAIL qtable did not finish
+MUTANT forbid-later-siblings: CAUGHT (each child also forbids the candidates that come after it); 10 failing controls, first: FAIL q(N) differs from brute force: N=14 brute=5 program=6 N=19 brute=6 program=7 N=20 brute=6 program=7 
+MUTANT square-shift-missing: CAUGHT (the candidate list of a point x omits the shift x - m^2 with m^2 = x); 21 failing controls, first: FAIL qtable did not finish
+MUTANTS ALL CAUGHT

@@ -1,0 +1,3 @@
+# manifest N=281 K=29 depth=10 records=19475 internal=4826 closed=0 pieces=14649
+# pieces done=14649 missing=0 piece_nodes=14328711 max_piece_nodes=32934 cpu_seconds=5851.1
+RESULT k=29 N=281 INFEASIBLE nodes=14333537

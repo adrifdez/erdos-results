@@ -1,0 +1,2 @@
+pieces expected=28410 present=28410 missing=0 bad=0 extra=0 internal=8592
+RESULT k=29 N=281 INFEASIBLE nodes=561814302

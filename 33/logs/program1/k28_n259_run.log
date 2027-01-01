@@ -1,0 +1,10 @@
+RUN N=259 K=28 pieces=14746 todo=14746 threads=8
+progress 1728/14746 pieces nodes=1193140 elapsed=60s
+progress 3755/14746 pieces nodes=2790577 elapsed=120s
+progress 5909/14746 pieces nodes=4592743 elapsed=180s
+progress 7678/14746 pieces nodes=5907098 elapsed=240s
+progress 9255/14746 pieces nodes=7252453 elapsed=301s
+progress 10830/14746 pieces nodes=8438689 elapsed=361s
+progress 12638/14746 pieces nodes=9657290 elapsed=421s
+progress 14367/14746 pieces nodes=10883501 elapsed=481s
+RUNDONE pieces=14746 nodes=11091675 seconds=491.3 rate=22577 nodes/s

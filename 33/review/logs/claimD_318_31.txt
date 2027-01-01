@@ -1,0 +1,20 @@
+table: a(1..30) loaded, a(30)=293
+progress 50 frontier nodes finished, 86.9 s
+progress 100 frontier nodes finished, 152.6 s
+progress 150 frontier nodes finished, 200.2 s
+progress 200 frontier nodes finished, 232.8 s
+progress 250 frontier nodes finished, 272.6 s
+progress 300 frontier nodes finished, 331.6 s
+progress 350 frontier nodes finished, 378.9 s
+progress 400 frontier nodes finished, 418.1 s
+progress 450 frontier nodes finished, 488.0 s
+progress 500 frontier nodes finished, 544.6 s
+progress 550 frontier nodes finished, 592.5 s
+progress 600 frontier nodes finished, 628.8 s
+progress 650 frontier nodes finished, 680.8 s
+progress 700 frontier nodes finished, 732.2 s
+progress 750 frontier nodes finished, 774.8 s
+progress 800 frontier nodes finished, 839.0 s
+progress 850 frontier nodes finished, 888.4 s
+progress 900 frontier nodes finished, 937.4 s
+N=318 K=31 NONE nodes=79933720 frontier=927 done=927 secs=958.278

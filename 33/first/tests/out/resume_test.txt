@@ -1,0 +1,31 @@
+# resume test: run.sh with TARGETS="229:26 248:27" THREADS=6, process group killed during k=27, then relaunched
+## out/progress.log
+2027-01-01T07:34:48Z start threads=6 depth=10 targets=229:26 248:27
+2027-01-01T07:36:06Z CONTROLS PASSED level=target
+2027-01-01T07:36:08Z k=26 N=229 SPLIT N=229 K=26 depth=10 pieces=14810 topnodes=4891 cover=0
+2027-01-01T07:36:16Z k=26 N=229 RUNDONE pieces=3281 nodes=541568 seconds=7.8 rate=69388 nodes/s exit=0
+2027-01-01T07:36:16Z RESULT k=26 N=229 COVERS 0,2,4,6,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,24,26,28,30,167,185,219
+2027-01-01T07:36:16Z k=26 N=229 program check: CHECK OK k=26 N=229 size=26
+2027-01-01T07:36:16Z k=26 N=229 script check: CHECK OK k=26 N=229
+2027-01-01T07:36:18Z k=27 N=248 SPLIT N=248 K=27 depth=10 pieces=14666 topnodes=4829 cover=0
+2027-01-01T07:36:54Z start threads=6 depth=10 targets=229:26 248:27
+2027-01-01T07:38:08Z CONTROLS PASSED level=target
+2027-01-01T07:38:08Z k=26 N=229 already decided: RESULT k=26 N=229 COVERS 0,2,4,6,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,24,26,28,30,167,185,219
+2027-01-01T07:38:10Z k=27 N=248 manifest verified, resuming
+2027-01-01T07:38:43Z k=27 N=248 RUNDONE pieces=7504 nodes=2166119 seconds=32.8 rate=66018 nodes/s exit=0
+2027-01-01T07:38:43Z RESULT k=27 N=248 INFEASIBLE nodes=4034919
+2027-01-01T07:38:43Z done
+## RUN lines of out/k27_n248_run.log
+RUN N=248 K=27 pieces=14666 todo=14666 threads=6
+RUN N=248 K=27 pieces=14666 todo=7504 threads=6
+RUNDONE pieces=7504 nodes=2166119 seconds=32.8 rate=66018 nodes/s
+## out/summary.txt
+# Erdos 33, program 1: finite square completion, targets q(N) > k
+# threads=6 split_depth=10 updated=2027-01-01T07:38:43Z
+# controls: CONTROLS PASSED level=target
+# manifest N=229 K=26 depth=10 records=4296 internal=1016 closed=0 pieces=3280
+# pieces done=3280 missing=0 piece_nodes=540474 max_piece_nodes=1568 cpu_seconds=42.9
+RESULT k=26 N=229 COVERS 0,2,4,6,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,24,26,28,30,167,185,219
+# manifest N=248 K=27 depth=10 records=19495 internal=4829 closed=0 pieces=14666
+# pieces done=14666 missing=0 piece_nodes=4030090 max_piece_nodes=9864 cpu_seconds=364.2
+RESULT k=27 N=248 INFEASIBLE nodes=4034919

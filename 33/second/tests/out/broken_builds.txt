@@ -1,0 +1,48 @@
+dual_bound_off_by_one: CAUGHT
+    unit test: passes
+    brute-force control: FAILS (29 mismatches; first: 12 5 6 0,1,2,3,4 MISMATCH)
+    witness control: passes
+    known-values control k<=22: FAILS (14 runs; first: k=9 N=40 want=COVERS FAIL time=0,1s | sq2: RESULT k=9 N=40 INFEASIBLE nodes=1817 | summary: RESULT k=9 N=40 INFEASIBLE nodes=1817)
+    patch: >     if (sum >= limit) return true; >         if (sum >= limit) return true; 
+capacity_bound_off_by_one: CAUGHT
+    unit test: passes
+    brute-force control: FAILS (29 mismatches; first: 12 5 6 0,1,2,3,4 MISMATCH)
+    witness control: passes
+    known-values control k<=22: FAILS (14 runs; first: k=9 N=40 want=COVERS FAIL time=0,1s | sq2: RESULT k=9 N=40 INFEASIBLE nodes=1817 | summary: RESULT k=9 N=40 INFEASIBLE nodes=1817)
+    patch: >         if (need < 0) return false; 
+candidate_d_equals_u_skipped: CAUGHT
+    unit test: passes
+    brute-force control: FAILS (12 mismatches; first: 14 5 6 0,2,3,4,10 MISMATCH)
+    witness control: passes
+    known-values control k<=22: FAILS (13 runs; first: k=9 N=40 want=COVERS FAIL time=0,1s | sq2: RESULT k=9 N=40 INFEASIBLE nodes=1827 | summary: RESULT k=9 N=40 INFEASIBLE nodes=1827)
+    patch: >     for (int j = 0; j < c - 1; j++) { 
+cache_monotonicity_reversed: NOT CAUGHT by the end-to-end controls
+    unit test: FAILS (unit test failures=24000)
+    brute-force control: passes
+    witness control: passes
+    known-values control k<=22: passes
+    patch: >                 hit = e.r <= r; 
+child_test_off_by_one: CAUGHT
+    unit test: passes
+    brute-force control: FAILS (5 mismatches; first: 19 6 7 0,1,2,3,4,14 MISMATCH)
+    witness control: passes
+    known-values control k<=22: FAILS (7 runs; first: k=10 N=46 want=COVERS FAIL time=0,1s | sq2: RESULT k=10 N=46 INFEASIBLE nodes=2061 | summary: RESULT k=10 N=46 INFEASIBLE nodes=2061)
+    patch: >         if (wt.valid && wt.S - (int64_t)wt.w[d] >= wt.topBelow) { 
+weighted_bound_5_percent_too_strong: CAUGHT
+    unit test: passes
+    brute-force control: FAILS (16 mismatches; first: 19 6 7 0,1,2,3,4,14 MISMATCH)
+    witness control: passes
+    known-values control k<=22: FAILS (13 runs; first: k=10 N=46 want=COVERS FAIL time=0,1s | sq2: RESULT k=10 N=46 INFEASIBLE nodes=2049 | summary: RESULT k=10 N=46 INFEASIBLE nodes=2049)
+    patch: >         if (S > T - T / 20) return true; 
+last_piece_dropped: CAUGHT
+    unit test: passes
+    brute-force control: FAILS (9 mismatches; first: 0 1 -1 0 MISMATCH)
+    witness control: passes
+    known-values control k<=22: FAILS (24 runs; first: k=1 N=1 want=COVERS FAIL time=0,0s | sq2: RESULT k=1 N=1 INFEASIBLE nodes=1 | summary: RESULT k=1 N=1 INCOMPLETE)
+    patch: >     for (size_t i = 0; i + 1 < level.size(); i++) pieces.push_back(level[i]); 
+checker_tests_point_zero_only: CAUGHT
+    unit test: passes
+    brute-force control: passes
+    witness control: FAILS (10 lines; first: drop_last k=27 N=247 want=INVALID sq2=VALID check.py=INVALID FAIL)
+    known-values control k<=22: passes
+    patch: >         if (!ok && x == 0) return false; 

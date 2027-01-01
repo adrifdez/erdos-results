@@ -1,0 +1,38 @@
+# controls level=quick threads=6 binary=sqcover
+PASS q(N) for N=0..40 equals brute force: 1,1,2,2,2,3,3,4,4,4,4,4,5,5,5,6,6,6,6,6,6,7,7,7,7,7,8,8,8,8,8,8,8,8,9,9,9,9,9,9,9
+PASS witness k=27 N=247 accepted by both checkers
+PASS witness k=27 N=247 without its last element rejected by both checkers
+PASS witness k=27 rejected for N=248 by both checkers
+PASS witness k=28 N=258 accepted by both checkers
+PASS witness k=28 N=258 without its last element rejected by both checkers
+PASS witness k=28 rejected for N=259 by both checkers
+PASS witness k=29 N=280 accepted by both checkers
+PASS witness k=29 N=280 without its last element rejected by both checkers
+PASS witness k=29 rejected for N=281 by both checkers
+PASS witness k=30 N=293 accepted by both checkers
+PASS witness k=30 N=293 without its last element rejected by both checkers
+PASS witness k=30 rejected for N=294 by both checkers
+PASS witness k=31 N=317 accepted by both checkers
+PASS witness k=31 N=317 without its last element rejected by both checkers
+PASS witness k=31 rejected for N=318 by both checkers
+PASS k=1 a(k)=1 covers with 0; N=2 nodes=1
+PASS k=2 a(k)=4 covers with 0,2; N=5 nodes=1
+PASS k=3 a(k)=6 covers with 0,2,1; N=7 nodes=1
+PASS k=4 a(k)=11 covers with 0,2,4,6; N=12 nodes=1
+PASS k=5 a(k)=14 covers with 0,2,4,3,10; N=15 nodes=2
+PASS k=6 a(k)=20 covers with 0,2,4,3,6,13; N=21 nodes=7
+PASS k=7 a(k)=25 covers with 0,2,4,6,8,5,19; N=26 nodes=10
+PASS k=8 a(k)=33 covers with 0,2,4,6,3,17,23,5; N=34 nodes=7
+PASS k=9 a(k)=40 covers with 0,2,4,6,8,10,12,23,30; N=41 nodes=26
+PASS k=10 a(k)=46 covers with 0,2,4,6,10,8,7,12,30,41; N=47 nodes=23
+PASS k=11 a(k)=55 covers with 0,2,4,6,10,12,29,23,16,34,43; N=56 nodes=71
+PASS k=12 a(k)=61 covers with 0,2,4,7,10,8,14,22,12,41,18,51; N=62 nodes=113
+PASS k=13 a(k)=70 covers with 0,2,4,6,5,8,10,27,14,31,44,33,61; N=71 nodes=370
+PASS k=14 a(k)=78 covers with 0,2,4,6,10,8,14,12,9,7,51,5,11,61; N=79 nodes=408
+PASS k=15 a(k)=90 covers with 0,2,4,6,8,14,12,18,26,37,7,43,44,49,68; N=91 nodes=1142
+PASS k=16 a(k)=98 covers with 0,2,8,5,6,9,16,10,28,14,39,60,31,62,68,78; N=99 nodes=1512
+PASS k=17 a(k)=113 covers with 0,2,4,6,10,12,16,20,22,30,32,43,59,63,53,41,73; N=114 nodes=2725
+PASS k=18 a(k)=121 covers with 0,2,4,6,10,8,14,12,18,16,9,7,11,68,37,94,15,104; N=122 nodes=4158
+PASS k=19 a(k)=134 covers with 0,2,4,3,10,11,7,18,8,12,30,41,62,70,33,64,111,100,92; N=135 nodes=14576
+PASS k=20 a(k)=144 covers with 0,2,4,6,10,8,14,12,18,16,22,20,13,11,15,7,9,115,89,117; N=145 nodes=26420
+CONTROLS PASSED level=quick

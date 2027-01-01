@@ -1,0 +1,2 @@
+table: a(1..28) loaded, a(28)=258
+N=281 K=29 NONE nodes=17599953 frontier=927 done=927 secs=179.880

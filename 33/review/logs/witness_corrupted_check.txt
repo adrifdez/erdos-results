@@ -1,0 +1,41 @@
+k=27 N=247 size=26 distinct=True size<=k=True covers=False (uncovered 221,226) -> INVALID
+k=27 N=247 size=26 distinct=True size<=k=True covers=False (uncovered 2,3,123,146,171,227) -> INVALID
+k=27 N=247 size=27 distinct=True size<=k=True covers=False (uncovered 221,226) -> INVALID
+k=27 N=247 size=26 distinct=False size<=k=True covers=False (uncovered 98,117,138,161,186,213) -> INVALID
+k=27 N=248 size=27 distinct=True size<=k=True covers=False (uncovered 248) -> INVALID
+k=26 N=247 size=27 distinct=True size<=k=False covers=True (ok) -> INVALID
+k=27 N=247 size=27 distinct=True size<=k=True covers=False (element outside [0, N]) -> INVALID
+k=27 N=247 size=26 distinct=False size<=k=True covers=False (uncovered 221,226) -> INVALID
+k=28 N=258 size=27 distinct=True size<=k=True covers=False (uncovered 232,252) -> INVALID
+k=28 N=258 size=27 distinct=True size<=k=True covers=False (uncovered 2,3,123,146,227,258) -> INVALID
+k=28 N=258 size=28 distinct=True size<=k=True covers=False (uncovered 232,252) -> INVALID
+k=28 N=258 size=27 distinct=False size<=k=True covers=False (uncovered 45,56,69,84,101,120,141,189,245) -> INVALID
+k=28 N=259 size=28 distinct=True size<=k=True covers=False (uncovered 259) -> INVALID
+k=27 N=258 size=28 distinct=True size<=k=False covers=True (ok) -> INVALID
+k=28 N=258 size=28 distinct=True size<=k=True covers=False (element outside [0, N]) -> INVALID
+k=28 N=258 size=27 distinct=False size<=k=True covers=False (uncovered 232,252) -> INVALID
+k=29 N=280 size=28 distinct=True size<=k=True covers=False (uncovered 234,250,261) -> INVALID
+k=29 N=280 size=28 distinct=True size<=k=True covers=False (uncovered 2,3,171,198,258) -> INVALID
+k=29 N=280 size=29 distinct=True size<=k=True covers=False (uncovered 234,250,261) -> INVALID
+k=29 N=280 size=28 distinct=False size<=k=True covers=False (uncovered 119,140,163,188,215,244,275) -> INVALID
+k=29 N=281 size=29 distinct=True size<=k=True covers=False (uncovered 281) -> INVALID
+k=28 N=280 size=29 distinct=True size<=k=False covers=True (ok) -> INVALID
+k=29 N=280 size=29 distinct=True size<=k=True covers=False (element outside [0, N]) -> INVALID
+k=29 N=280 size=28 distinct=False size<=k=True covers=False (uncovered 234,250,261) -> INVALID
+k=30 N=293 size=29 distinct=True size<=k=True covers=False (uncovered 264,269,285) -> INVALID
+k=30 N=293 size=29 distinct=True size<=k=True covers=False (uncovered 2,3,123,258,291) -> INVALID
+k=30 N=293 size=30 distinct=True size<=k=True covers=False (uncovered 264,269,285) -> INVALID
+k=30 N=293 size=29 distinct=False size<=k=True covers=False (uncovered 221,250,281) -> INVALID
+k=30 N=294 size=30 distinct=True size<=k=True covers=False (uncovered 294) -> INVALID
+k=29 N=293 size=30 distinct=True size<=k=False covers=True (ok) -> INVALID
+k=30 N=293 size=30 distinct=True size<=k=True covers=False (element outside [0, N]) -> INVALID
+k=30 N=293 size=29 distinct=False size<=k=True covers=False (uncovered 264,269,285) -> INVALID
+k=31 N=317 size=30 distinct=True size<=k=True covers=False (uncovered 269,285,296) -> INVALID
+k=31 N=317 size=30 distinct=True size<=k=True covers=False (uncovered 2,3,227,258,291) -> INVALID
+k=31 N=317 size=31 distinct=True size<=k=True covers=False (uncovered 269,285,296) -> INVALID
+k=31 N=317 size=30 distinct=False size<=k=True covers=False (uncovered 56,69,84,101,120,141,164,216,245) -> INVALID
+k=31 N=318 size=31 distinct=True size<=k=True covers=False (uncovered 318) -> INVALID
+k=30 N=317 size=31 distinct=True size<=k=False covers=True (ok) -> INVALID
+k=31 N=317 size=31 distinct=True size<=k=True covers=False (element outside [0, N]) -> INVALID
+k=31 N=317 size=30 distinct=False size<=k=True covers=False (uncovered 269,285,296) -> INVALID
+exit=1

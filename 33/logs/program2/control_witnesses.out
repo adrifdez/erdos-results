@@ -1,0 +1,27 @@
+good k=27 N=247 want=VALID sq2=VALID check.py=VALID ok
+good k=28 N=258 want=VALID sq2=VALID check.py=VALID ok
+good k=29 N=280 want=VALID sq2=VALID check.py=VALID ok
+good k=30 N=293 want=VALID sq2=VALID check.py=VALID ok
+good k=31 N=317 want=VALID sq2=VALID check.py=VALID ok
+drop_last k=27 N=247 want=INVALID sq2=INVALID check.py=INVALID ok
+drop_last k=28 N=258 want=INVALID sq2=INVALID check.py=INVALID ok
+drop_last k=29 N=280 want=INVALID sq2=INVALID check.py=INVALID ok
+drop_last k=30 N=293 want=INVALID sq2=INVALID check.py=INVALID ok
+drop_last k=31 N=317 want=INVALID sq2=INVALID check.py=INVALID ok
+one_more k=27 N=248 want=INVALID sq2=INVALID check.py=INVALID ok
+one_more k=28 N=259 want=INVALID sq2=INVALID check.py=INVALID ok
+one_more k=29 N=281 want=INVALID sq2=INVALID check.py=INVALID ok
+one_more k=30 N=294 want=INVALID sq2=INVALID check.py=INVALID ok
+one_more k=31 N=318 want=INVALID sq2=INVALID check.py=INVALID ok
+k_too_small k=26 N=247 want=INVALID sq2=INVALID check.py=INVALID ok
+k_too_small k=27 N=258 want=INVALID sq2=INVALID check.py=INVALID ok
+k_too_small k=28 N=280 want=INVALID sq2=INVALID check.py=INVALID ok
+k_too_small k=29 N=293 want=INVALID sq2=INVALID check.py=INVALID ok
+k_too_small k=30 N=317 want=INVALID sq2=INVALID check.py=INVALID ok
+shift_first k=27 N=247 want=INVALID sq2=INVALID check.py=INVALID ok
+shift_first k=28 N=258 want=INVALID sq2=INVALID check.py=INVALID ok
+shift_first k=29 N=280 want=INVALID sq2=INVALID check.py=INVALID ok
+shift_first k=30 N=293 want=INVALID sq2=INVALID check.py=INVALID ok
+shift_first k=31 N=317 want=INVALID sq2=INVALID check.py=INVALID ok
+failures=0
+WITNESS CONTROL PASSED

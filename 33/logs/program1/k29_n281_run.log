@@ -1,0 +1,14 @@
+RUN N=281 K=29 pieces=14649 todo=14649 threads=8
+progress 641/14649 pieces nodes=996502 elapsed=60s
+progress 1538/14649 pieces nodes=2058504 elapsed=120s
+progress 2760/14649 pieces nodes=3201487 elapsed=180s
+progress 4396/14649 pieces nodes=4465451 elapsed=240s
+progress 5693/14649 pieces nodes=5434007 elapsed=300s
+progress 6857/14649 pieces nodes=6574722 elapsed=361s
+progress 8231/14649 pieces nodes=8170834 elapsed=421s
+progress 9532/14649 pieces nodes=9396857 elapsed=481s
+progress 10740/14649 pieces nodes=10487951 elapsed=541s
+progress 12025/14649 pieces nodes=11780064 elapsed=601s
+progress 13104/14649 pieces nodes=12901422 elapsed=661s
+progress 14348/14649 pieces nodes=14109008 elapsed=721s
+RUNDONE pieces=14649 nodes=14328711 seconds=733.5 rate=19535 nodes/s

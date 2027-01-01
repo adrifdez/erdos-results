@@ -8,6 +8,7 @@ Submissions go to [Erdős Problem a Day](https://erdosproblemaday.com). To repor
 
 | Problem | Result |
 |---|---|
+| [33](33) | a(29) = 280, a(30) = 293 and a(31) = 317 for the finite square completion (a(k) the longest [0, N] covered by k shifts of the squares; previously exact up to a(28) = 258 with one program): q(259) > 28, q(281) > 29, q(294) > 30 and q(318) > 31 by two exhaustive searches written separately and a blind referee's third |
 | [788](788) | f(41) to f(51) = 19, 19, 20, 20, 20, 21, 21, 21, 22, 22, 22 |
 | [866](866) | Exact values of g_k(N) for k = 6 to 10 and N ≤ 23. New: g_6(21) to g_6(23) and every value for k ≥ 7 |
 | [627](627) | Every K₄-free graph on 22 vertices is 6-colourable, so 23 ≤ N(3,7) and f(27) = 5/2; a K₄-free circulant on 29 vertices with χ = 7 gives N(3,7) ≤ 29 |
