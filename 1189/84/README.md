@@ -16,7 +16,7 @@ Part (ii) asks for the least and the greatest possible largest modulus of an irr
 - Our rf3svj (1 January 2027, not yet reviewed by the site) decided the ten sets Beltran left open and proved m(28) ≥ 84. Its full text, code and data are in `../`.
 - NachoSEO/erdos-results (folder p1189, 30 December 2026) gives lower bounds for larger k and no exact value for k ≥ 28.
 
-On 1 January 2027, at 13:52–13:55 UTC, we searched the problem page and its submissions, the repositories of Beltran, jrusakie and NachoSEO, GitHub and arXiv. None of them has an irreducible set of 28 moduli with largest modulus at most 84, a bound m(28) ≤ 84 or a value of m(28). The formula for m(k) in jrusakie's paper gives no numerical value for k = 28.
+On 1 January 2027, at 13:54–13:56 UTC, we searched the problem page and its submissions, the repositories of Beltran, jrusakie and NachoSEO, GitHub and arXiv. None of them has an irreducible set of 28 moduli with largest modulus at most 84, a bound m(28) ≤ 84 or a value of m(28). The formula for m(k) in jrusakie's paper gives no numerical value for k = 28.
 
 **What is new.** Let S be the 32 divisors of 5040 in [2, 84], minus {2, 4, 8, 12}. That is, the 28 moduli
 
