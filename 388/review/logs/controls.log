@@ -1,0 +1,22 @@
+wrote sieve1_zero
+wrote sieve1_offset
+wrote sieve2_mask
+wrote lloop1_floor
+wrote lloop1_range
+== agreement: sieve1 and sieve2 versus direct evaluation, same 7 primes in different roles
+k=52 x=[1,2000000] direct=204303 sieve1=204303 (agree) sieve2=204303 (agree) PASS
+k=6 x=[1,2000000] direct=25287 sieve1=25287 (agree) sieve2=25287 (agree) PASS
+k=52 x=[999999999937,1000001999999] direct=204382 sieve1=204382 (agree) sieve2=204382 (agree) PASS
+== control k=4: every x in [1,1000037] must survive and be a square
+sieve1 k=4 survivors=1000037 expected=1000037 survivors_tested 1000037 squares 1000037 [992062, 976061, 960060, 944059, 928058, 912057, 896056, 880055, 864054, 848053, 832052, 816051, 800050, 784049, 768048, 752047, 736046, 720045, 704044, 688043] PASS
+sieve2 k=4 survivors=1000037 expected=1000037 survivors_tested 1000037 squares 1000037 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] PASS
+== control k=6: x=2 must survive in [1,10^9]; exact squares must be exactly [2]
+sieve1 k=6 survivors=1 has_x2=yes survivors_tested 1 squares 1 [2] PASS
+sieve2 k=6 survivors=1 has_x2=yes survivors_tested 1 squares 1 [2] PASS
+== broken variants: each must be caught by at least one control (CAUGHT)
+sieve1_zero: k=4 survivors=660003 (expected 1000037), mini-vs-direct=differ CAUGHT
+sieve1_offset: k=6 has_x2=no, mini-vs-direct=differ CAUGHT
+sieve2_mask: k=4 survivors=1000036 (expected 1000037) CAUGHT
+lloop1_floor: planted lloop1 failures=15 CAUGHT
+lloop1_range: planted lloop1 failures=15 CAUGHT
+== done

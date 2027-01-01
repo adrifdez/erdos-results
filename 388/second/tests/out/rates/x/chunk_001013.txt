@@ -1,0 +1,8 @@
+tag 540ee20195c31dd2
+chunk 1013 index_begin 1968116167 index_end 1970059026
+residues_enumerated 1942859
+class_candidates 65555409629
+stage2_survivors 72672882 sum 11737281386548882350 sumsq 4083868175553695460
+final_survivors 0
+seconds 6.07593
+end

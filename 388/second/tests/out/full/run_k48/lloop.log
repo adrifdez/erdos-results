@@ -1,0 +1,27 @@
+tag f267170b8323c0ecf
+k 48
+Lo 85064571353751357875565471818380738561
+Hi 85064571353751357875565753964004242728
+l_begin 1
+l_end 65636243328
+block 536870912
+blocks 123
+lfast 33554432
+gmp_only 0
+end
+l blocks done this run 8, elapsed 17.6 s
+l blocks done this run 16, elapsed 28.8 s
+l blocks done this run 24, elapsed 39.9 s
+l blocks done this run 32, elapsed 51.1 s
+l blocks done this run 40, elapsed 62.1 s
+l blocks done this run 48, elapsed 73.1 s
+l blocks done this run 56, elapsed 84.0 s
+l blocks done this run 64, elapsed 94.8 s
+l blocks done this run 72, elapsed 105.4 s
+l blocks done this run 80, elapsed 116.0 s
+l blocks done this run 88, elapsed 126.5 s
+l blocks done this run 96, elapsed 137.2 s
+l blocks done this run 104, elapsed 147.8 s
+l blocks done this run 112, elapsed 158.5 s
+l blocks done this run 120, elapsed 167.5 s
+l loop finished blocks [0, 123) in 169.63 s with 4 threads

@@ -1,0 +1,51 @@
+k = 48, m = 24, x1 = 9000000000000
+Q from the series square root equals Q from the triangular solve: 1
+D (common denominator of the coefficients of Q) = 1
+coefficient of X^-1 in sqrt(F) = 0
+coefficient of X^-3 in sqrt(F) = 0
+coefficient of X^-5 in sqrt(F) = 0
+coefficient of X^-7 in sqrt(F) = 0
+deg(F - Q^2) = 22 (expected m - 2 = 22)
+c = -85064571353751357875565471818380738560
+c = lc(F - Q^2)/2: 1
+c' = -182830364031178897437257734163085467320320
+c' = s_{m-4}/2 - c q_{m-2}: 1
+c < 0: 1, c' < 0: 1
+|c| ~ 8.506457135375135787 E37 ~ 2^125.99989789803421156
+|c'| ~ 1.8283036403117889744 E41
+next terms: X^-6: -392793621948029947687255549098169615408693248, X^-8: -843618322638087252125678106602591779867752136704
+X1 = 2 x1 + k - 1 = 18000000000047
+eps = 2|c'|/X1^2 = 365660728062357794874515468326170934640640/324000000001692000000002209 ~ 1128582494013729.1151
+Lo = floor(D|c|) + 1 = 85064571353751357875565471818380738561
+Hi = ceil(D(|c| + eps)) - 1 = 85064571353751357875566600400874752289
+number of integers in the window [Lo, Hi] = 1128582494013729
+one X per l: (Hi - Lo)^2 < 4 Lo: 1
+L = floor(Hi / X1^2) = 262544973312
+Phi = X^4 (Rhi^2 - F) is a polynomial: 1
+Plo = X^8 (F - Rlo^2) is a polynomial: 1
+Ppos = X^4 Rlo is a polynomial: 1
+leading coefficient of Phi = 365660728062357794874515468326170934640640 = -2c': 1
+leading coefficient of Plo = 365660728062357794874515468326170934640640 = -2c': 1
+Phi: degree 24, leading coefficient 365660728062357794874515468326170934640640
+Phi: all 25 coefficients of Phi(X1 + t) are positive: 1
+Phi: minimum coefficient of Phi(X1 + t): 365660728062357794874515468326170934640640
+Phi: polsturm on [X1, +oo) = 0
+Phi: value at X1 positive: 1
+Phi: Fujiwara bound below X1 (exact rational test): 1
+Phi: Cauchy bound = 19788784368343409209062623815289279.296 (below X1: 0)
+Plo: degree 28, leading coefficient 365660728062357794874515468326170934640640
+Plo: all 29 coefficients of Plo(X1 + t) are positive: 1
+Plo: minimum coefficient of Plo(X1 + t): 365660728062357794874515468326170934640640
+Plo: polsturm on [X1, +oo) = 0
+Plo: value at X1 positive: 1
+Plo: Fujiwara bound below X1 (exact rational test): 1
+Plo: Cauchy bound = 3.6566072806235779487451546832617093464 E41 (below X1: 0)
+Ppos: degree 28, leading coefficient 1
+Ppos: all 29 coefficients of Ppos(X1 + t) are positive: 1
+Ppos: minimum coefficient of Ppos(X1 + t): 1
+Ppos: polsturm on [X1, +oo) = 0
+Ppos: value at X1 positive: 1
+Ppos: Fujiwara bound below X1 (exact rational test): 1
+Ppos: Cauchy bound = 3.6566072806235779487451546832617093464 E41 (below X1: 0)
+F > 0 on [X1, oo): X1 > 2m - 1: 1
+ENCLOSURE_AND_DATA_OK 1

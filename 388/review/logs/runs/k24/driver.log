@@ -1,0 +1,25 @@
+2027-01-01 06:30:56 start k=24 x1=1000000 threads=2 args={'k': 24, 'x1': 1000000, 'threads': 2, 'sieve1': True, 'sieve2': True, 'lloop1': True, 'lloop2': True, 'unrestricted': True, 's1chunks': 4, 's2chunks': 4, 'lchunks': 8, 'primes1': None, 'primes2': None, 'tag': ''}
+2027-01-01 06:30:56 params X1=2000023 N_lo=3528601790054401 N_hi=3528601790940705 W=886305 e=12 r0=0 l_min=4096 l_max=882 certified=True
+2027-01-01 06:30:56 sieve1 chunk 0..2234 of 8935 done
+2027-01-01 06:30:57 sieve1 chunk 2234..4468 of 8935 done
+2027-01-01 06:30:57 sieve1 chunk 4468..6702 of 8935 done
+2027-01-01 06:30:57 sieve1 chunk 6702..8935 of 8935 done
+2027-01-01 06:30:57 sieve1 {'chunks': 4, 'na': 8935, 'bits': 233640, 'survivors': 0, 'exact': 'survivors_tested 0 squares 0 []', 'seconds': 1.3}
+2027-01-01 06:30:58 sieve2 chunk 1..250000 done
+2027-01-01 06:30:59 sieve2 chunk 250001..500000 done
+2027-01-01 06:30:59 sieve2 chunk 500001..750000 done
+2027-01-01 06:31:00 sieve2 chunk 750001..1000000 done
+2027-01-01 06:31:00 sieve2 {'chunks': 4, 'bits': 1000000, 'survivors': 0, 'exact': 'survivors_tested 0 squares 0 []', 'seconds': 2.8}
+2027-01-01 06:31:00 L1 {'l_first': 4096, 'l_last': None, 'tested': 0, 'hits': 0, 'seconds': 0.0}
+2027-01-01 06:31:00 L2 {'l_first': 4096, 'l_last': None, 'tested': 0, 'hits': 0, 'seconds': 0.0}
+2027-01-01 06:31:00 U1 chunk 1..111 done
+2027-01-01 06:31:00 U1 chunk 112..222 done
+2027-01-01 06:31:00 U1 chunk 223..333 done
+2027-01-01 06:31:00 U1 chunk 334..444 done
+2027-01-01 06:31:00 U1 chunk 445..555 done
+2027-01-01 06:31:00 U1 chunk 556..666 done
+2027-01-01 06:31:00 U1 chunk 667..777 done
+2027-01-01 06:31:00 U1 chunk 778..883 done
+2027-01-01 06:31:00 U1 {'l_first': 1, 'l_last': 883, 'tested': 883, 'hits': 0, 'seconds': 0.0}
+2027-01-01 06:31:00 summary {"k": 24, "x1": 1000000, "X1": 2000023, "sieve1": {"chunks": 4, "na": 8935, "bits": 233640, "survivors": 0, "exact": "survivors_tested 0 squares 0 []", "seconds": 1.3}, "sieve2": {"chunks": 4, "bits": 1000000, "survivors": 0, "exact": "survivors_tested 0 squares 0 []", "seconds": 2.8}, "lloop1": {"l_first": 4096, "l_last": null, "tested": 0, "hits": 0, "seconds": 0.0, "exact": ["hits_total 0 odd_and_X>=X1 0 squares []"]}, "lloop2": {"l_first": 4096, "l_last": null, "tested": 0, "hits": 0, "seconds": 0.0}, "lloop1_equals_lloop2": true, "unrestricted": {"l_first": 1, "l_last": 883, "tested": 883, "hits": 0, "seconds": 0.0, "hits_all": 0, "hits_odd_X": 0, "hits_X_ge_X1": 0, "hits_odd_X_ge_X1": 0, "hits_in_class": 0, "exact_last_line": "hits_total 0 odd_and_X>=X1 0 squares []"}, "total_seconds": 4.2}
+2027-01-01 06:31:00 FINISHED

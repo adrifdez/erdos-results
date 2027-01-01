@@ -1,0 +1,11 @@
+PASS k=4 N=100000 sieve_survivors=100000 direct_survivors=100000 stage2_sieve=100000 stage2_direct=100000 sieve_exact_squares=100000 brute_solutions=100000 first_solutions=[1, 2, 3, 4, 5] keeps_every_x 1
+FAIL k=6 N=1000000 sieve_survivors=0 direct_survivors=1 stage2_sieve=450 stage2_direct=329 sieve_exact_squares=0 brute_solutions=1 first_solutions=[2] keeps_x2 0 x2_square 0
+FAIL k=8 N=1000000 sieve_survivors=0 direct_survivors=0 stage2_sieve=160 stage2_direct=162 sieve_exact_squares=0 brute_solutions=0 first_solutions=[]
+FAIL k=10 N=1000000 sieve_survivors=0 direct_survivors=0 stage2_sieve=256 stage2_direct=298 sieve_exact_squares=0 brute_solutions=0 first_solutions=[]
+FAIL k=12 N=1000000 sieve_survivors=0 direct_survivors=0 stage2_sieve=253 stage2_direct=485 sieve_exact_squares=0 brute_solutions=0 first_solutions=[]
+FAIL k=16 N=1000000 sieve_survivors=0 direct_survivors=0 stage2_sieve=690 stage2_direct=445 sieve_exact_squares=0 brute_solutions=0 first_solutions=[]
+FAIL k=20 N=1000000 sieve_survivors=0 direct_survivors=0 stage2_sieve=318 stage2_direct=302 sieve_exact_squares=0 brute_solutions=0 first_solutions=[]
+FAIL k=24 N=1000000 sieve_survivors=0 direct_survivors=0 stage2_sieve=192 stage2_direct=477 sieve_exact_squares=0 brute_solutions=0 first_solutions=[]
+FAIL k=28 N=1000000 sieve_survivors=0 direct_survivors=0 stage2_sieve=400 stage2_direct=320 sieve_exact_squares=0 brute_solutions=0 first_solutions=[]
+FAIL k=32 N=1000000 sieve_survivors=0 direct_survivors=0 stage2_sieve=852 stage2_direct=631 sieve_exact_squares=0 brute_solutions=0 first_solutions=[]
+FAIL k=52 N=1000000 sieve_survivors=0 direct_survivors=0 stage2_sieve=300 stage2_direct=509 sieve_exact_squares=0 brute_solutions=0 first_solutions=[]

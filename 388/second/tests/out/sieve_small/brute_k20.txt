@@ -1,0 +1,1 @@
+k 20 N 1000000 solutions 0

@@ -1,0 +1,92 @@
+k 48
+x1 9000000000000
+X1 18000000000047
+D 1
+c -85064571353751357875565471818380738560
+|c| 85064571353751357875565471818380738560
+c' -182830364031178897437257734163085467320320
+eps = 2|c'|/X1^2 = 365660728062357794874515468326170934640640/324000000001692000000002209 (about 1.128582e+15)
+window for l*X^2: Lo 85064571353751357875565471818380738561 <= l*X^2 <= Hi 85064571353751357875566600400874752289
+L = floor(Hi/X1^2) = 262544973312
+enclosure proof log: proof_log.txt (ENCLOSURE_AND_DATA_OK 1: 1)
+Python recheck of Q (deg(F - Q^2) = m - 2, D), c = lc(F - Q^2)/2, c' = s_(m-4)/2 - c q_(m-2): 1
+sieve x range: 1 <= x <= 9000000000000
+sieve W 57935261
+sieve wheel_residues_total 6402660
+sieve chunks 1024
+sieve wheel 383:178 457:218 331:165
+sieve stage2 419:206 491:239 359:182 569:275 317:168 241:132 443:227 757:366 313:167 397:207
+sieve stage3 1433:666 1789:848 1949:926 1811:861 1123:536 967:470 1549:755 1543:757 1291:635 1193:593 1229:611 1201:600 1279:639 761:381 643:322 1117:560 1021:512 1061:534 827:417 809:408 1069:540 941:476 1009:512 929:472 857:439 821:422 739:380 919:473 659:341 631:327 509:264 641:333 557:290 619:323 571:299 727:381 433:227 701:368 593:314 389:207 463:247 349:188 479:259 577:312 541:294 461:251 431:236 379:208 421:232 347:192 233:129 337:187 353:198 227:128 293:166 257:147 269:155 251:147 199:117 163:96
+sieve class candidates (x in allowed wheel classes): 994626398237
+sieve survivors after wheel and stage 2: 1166785122
+sieve survivors after all primes: 0
+sieve CPU seconds: 90.9
+l range: 1 <= l <= 262544973312 (262544973312 values)
+l values tested: 262544973312
+l loop steps: gmp 33554920, fast 262511418392, fallbacks 0, corrections 131346825905
+l loop CPU seconds: 2567.5
+window hits: 62
+hit l 242821937 X 591875549252840 offset 560985114328639 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 371700259 X 478385411334962 offset 76995911295435 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 431854845 X 443818560816052 offset 420364040842319 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 543519766 X 395609477831015 offset 836935863588789 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 790675418 X 328001054946241 offset 411811126510297 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 971287748 X 295937774626420 offset 560985114328639 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 1486801036 X 239192705667481 offset 76995911295435 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 1727419380 X 221909280408026 offset 420364040842319 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 1866149915 X 213501580463552 offset 92127750041599 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 3885150992 X 147968887313210 offset 560985114328639 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 6070548425 X 118375109850568 offset 560985114328639 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 6327202753 X 115949394007939 offset 823498241777352 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 6909677520 X 110954640204013 offset 420364040842319 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 7464599660 X 106750790231776 offset 92127750041599 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 7787524781 X 104514040569925 offset 549778570654564 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 8254922663 X 101512109889154 offset 692600625493147 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 9550819130 X 94374366336869 offset 1116299972131369 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 12790362685 X 81551683201936 offset 739318661459199 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 13587994150 X 79121895566203 offset 836935863588789 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 15540603968 X 73984443656605 offset 560985114328639 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 15913539651 X 73112387088117 offset 607723158935978 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 17958844537 X 68823247825709 offset 964602886415136 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 24282193700 X 59187554925284 offset 560985114328639 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 25934818631 X 57270734282942 offset 817264625668123 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 26632468534 X 56515639690145 offset 836935863588789 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 27330948155 X 55788798691841 offset 990138622887994 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 29858398640 X 53375395115888 offset 92127750041599 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 33019690652 X 50756054944577 offset 692600625493147 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 41148830942 X 45466927635393 offset 248970745042397 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 42357192569 X 44813697189159 offset 383907409636328 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 46602166805 X 42723940733159 offset 30612487928644 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 48791028886 X 41754604147634 offset 646952827018455 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 50512523682 X 41036926405749 offset 77945535967121 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 51161450740 X 40775841600968 offset 739318661459199 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 62536459477 X 36881426811391 offset 1033633193918676 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 75665932579 X 33529275121701 offset 174785710232618 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 88317120995 X 31035011261998 offset 263329084985419 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 92715755963 X 30289882393460 offset 485023670312239 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 93428156919 X 30174179407275 offset 151877285410814 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 97128774800 X 29593777462642 offset 560985114328639 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 97422751367 X 29549093598002 offset 880753772130907 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 97983531402 X 29464414475119 offset 130893517545161 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 103739274524 X 28635367141471 offset 817264625668123 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 103762496391 X 28632162689385 offset 632149215047414 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 105246069218 X 28429643688565 offset 805726519297489 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 106768613021 X 28226209357452 offset 1004158460191823 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 113853642130 X 27333855545316 offset 595456214994719 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 119433594560 X 26687697557944 offset 92127750041599 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 123545075379 X 26239867614341 offset 51529244898938 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 133761562982 X 25217886838471 offset 1040716843623301 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 137648802678 X 24859256754926 offset 635582109006167 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 137846563295 X 24841418274430 offset 1126988026306939 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 142018420018 X 24473834596796 offset 362192348362527 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 143221856859 X 24370795696039 offset 607723158935978 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 161073257826 X 22980667419791 offset 1028589305798945 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 194688119525 X 20902808113985 offset 549778570654564 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 195164115544 X 20877302073817 offset 646952827018455 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 200959749707 X 20574051299788 offset 1016287711692847 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 204645802960 X 20387920800484 offset 739318661459199 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 240208601023 X 18818286752091 offset 490139244204902 X_odd 1 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 241853692638 X 18754176444220 offset 695689590620639 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+hit l 250816316251 X 18416049195058 offset 747882263749803 X_odd 0 X_ge_X1 1 F_square (program) 0 (gmpy2) 0 reverified 1
+solutions with x >= 1: []
+RESULT k=48 solutions=0

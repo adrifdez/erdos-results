@@ -1,0 +1,37 @@
+2027-01-01 06:31:00 start k=28 x1=1000000 threads=2 args={'k': 28, 'x1': 1000000, 'threads': 2, 'sieve1': True, 'sieve2': True, 'lloop1': True, 'lloop2': True, 'unrestricted': True, 's1chunks': 4, 's2chunks': 4, 'lchunks': 8, 'primes1': None, 'primes2': None, 'tag': ''}
+2027-01-01 06:31:00 params X1=2000027 N_lo=10549379989670312449 N_hi=10549379993346327005 W=3676014557 e=11 r0=1024 l_min=1024 l_max=2637273 certified=True
+2027-01-01 06:31:01 sieve1 chunk 0..2077 of 8307 done
+2027-01-01 06:31:01 sieve1 chunk 2077..4154 of 8307 done
+2027-01-01 06:31:01 sieve1 chunk 4154..6231 of 8307 done
+2027-01-01 06:31:02 sieve1 chunk 6231..8307 of 8307 done
+2027-01-01 06:31:02 sieve1 {'chunks': 4, 'na': 8307, 'bits': 233659, 'survivors': 0, 'exact': 'survivors_tested 0 squares 0 []', 'seconds': 1.5}
+2027-01-01 06:31:02 sieve2 chunk 1..250000 done
+2027-01-01 06:31:03 sieve2 chunk 250001..500000 done
+2027-01-01 06:31:04 sieve2 chunk 500001..750000 done
+2027-01-01 06:31:04 sieve2 chunk 750001..1000000 done
+2027-01-01 06:31:04 sieve2 {'chunks': 4, 'bits': 1000000, 'survivors': 0, 'exact': 'survivors_tested 0 squares 0 []', 'seconds': 2.8}
+2027-01-01 06:31:04 L1 chunk 1024..328704 done
+2027-01-01 06:31:04 L1 chunk 330752..658432 done
+2027-01-01 06:31:04 L1 chunk 660480..988160 done
+2027-01-01 06:31:04 L1 chunk 990208..1317888 done
+2027-01-01 06:31:04 L1 chunk 1319936..1647616 done
+2027-01-01 06:31:04 L1 chunk 1649664..1977344 done
+2027-01-01 06:31:04 L1 chunk 1979392..2307072 done
+2027-01-01 06:31:04 L1 chunk 2309120..2636800 done
+2027-01-01 06:31:04 L1 {'l_first': 1024, 'l_last': 2636800, 'tested': 1288, 'hits': 0, 'seconds': 0.0}
+2027-01-01 06:31:05 L2 batch done, 6 chunks left
+2027-01-01 06:31:05 L2 batch done, 4 chunks left
+2027-01-01 06:31:05 L2 batch done, 2 chunks left
+2027-01-01 06:31:05 L2 batch done, 0 chunks left
+2027-01-01 06:31:05 L2 {'l_first': 1024, 'l_last': 2636800, 'tested': 1288, 'hits': 0, 'seconds': 0.1}
+2027-01-01 06:31:05 U1 chunk 1..329660 done
+2027-01-01 06:31:05 U1 chunk 329661..659320 done
+2027-01-01 06:31:05 U1 chunk 659321..988980 done
+2027-01-01 06:31:05 U1 chunk 988981..1318640 done
+2027-01-01 06:31:05 U1 chunk 1318641..1648300 done
+2027-01-01 06:31:05 U1 chunk 1648301..1977960 done
+2027-01-01 06:31:05 U1 chunk 1977961..2307620 done
+2027-01-01 06:31:05 U1 chunk 2307621..2637274 done
+2027-01-01 06:31:05 U1 {'l_first': 1, 'l_last': 2637274, 'tested': 2637274, 'hits': 1846, 'seconds': 0.2}
+2027-01-01 06:31:05 summary {"k": 28, "x1": 1000000, "X1": 2000027, "sieve1": {"chunks": 4, "na": 8307, "bits": 233659, "survivors": 0, "exact": "survivors_tested 0 squares 0 []", "seconds": 1.5}, "sieve2": {"chunks": 4, "bits": 1000000, "survivors": 0, "exact": "survivors_tested 0 squares 0 []", "seconds": 2.8}, "lloop1": {"l_first": 1024, "l_last": 2636800, "tested": 1288, "hits": 0, "seconds": 0.0, "exact": ["hits_total 0 odd_and_X>=X1 0 squares []"]}, "lloop2": {"l_first": 1024, "l_last": 2636800, "tested": 1288, "hits": 0, "seconds": 0.1}, "lloop1_equals_lloop2": true, "unrestricted": {"l_first": 1, "l_last": 2637274, "tested": 2637274, "hits": 1846, "seconds": 0.2, "hits_all": 1846, "hits_odd_X": 924, "hits_X_ge_X1": 1846, "hits_odd_X_ge_X1": 924, "hits_in_class": 0, "exact_last_line": "hits_total 1846 odd_and_X>=X1 924 squares []"}, "total_seconds": 4.7}
+2027-01-01 06:31:05 FINISHED

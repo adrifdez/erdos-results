@@ -1,0 +1,15 @@
+== k = 52 rates with THREADS=1 on cores 0-3
+    wall 27.1 s
+    s: 1 chunks, 200000000000 items, 7.64 thread-seconds, 2.6186e+10 items per thread-second (0.0382 ns/item); per chunk: 2.619e+10/s
+    l: 1 chunks, 10000000000 items, 16.60 thread-seconds, 6.0231e+08 items per thread-second (1.6603 ns/item); per chunk: 6.023e+08/s
+== k = 52 rates with THREADS=4 on cores 0-3
+    wall 27.2 s
+    s: 4 chunks, 800000000000 items, 30.56 thread-seconds, 2.6181e+10 items per thread-second (0.0382 ns/item); per chunk: 2.617e+10/s, 2.615e+10/s, 2.619e+10/s, 2.621e+10/s
+    l: 4 chunks, 40000000000 items, 66.45 thread-seconds, 6.0194e+08 items per thread-second (1.6613 ns/item); per chunk: 6.015e+08/s, 6.020e+08/s, 6.025e+08/s, 6.017e+08/s
+== k = 52 exact region and the smallest x
+    ell tested 2000000  (exact 672233, double-double prefilter 1327767, prefilter passes 0)
+    ell cpu_seconds 0.3
+    window hits 0  (X odd: 0; X < X1: 0; inside the sharper window M < ell X^2 < M + 2D|c'|/X^2: 0, of which X odd: 0)
+    sieve cpu_seconds 3.8
+    sieve survivors 0  (P_k(x)+1 a perfect square for 0)
+    stats tested=2000000 exact=672233 prefiltered=1327767 passes=0 hits=0 seconds=0.254444

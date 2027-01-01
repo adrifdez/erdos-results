@@ -1,0 +1,7 @@
+killed during the sieve: 300 of 1024 chunks, 0 of 123 blocks written
+summary after first kill: no l plan yet (l loop not started)
+killed during the l loop: 1024 of 1024 chunks, 40 of 123 blocks written
+summary after second kill: INCOMPLETE k=48 (83 missing blocks listed)
+sieve finished chunks [0, 1024) in 0.00 s with 4 threads
+l loop finished blocks [0, 123) in 114.73 s with 4 threads
+FAIL resumed summary differs

@@ -1,0 +1,52 @@
+{
+ "k": 44,
+ "x1": 500000000000,
+ "X1": 1000000000043,
+ "sieve1": {
+  "chunks": 16,
+  "na": 8611,
+  "bits": 119169587376,
+  "survivors": 0,
+  "exact": "survivors_tested 0 squares 0 []",
+  "seconds": 25.7
+ },
+ "sieve2": {
+  "chunks": 16,
+  "bits": 500000000000,
+  "survivors": 0,
+  "exact": "survivors_tested 0 squares 0 []",
+  "seconds": 102.7
+ },
+ "lloop1": {
+  "l_first": 16384,
+  "l_last": 9523806208,
+  "tested": 290644,
+  "hits": 0,
+  "seconds": 0.1,
+  "exact": [
+   "hits_total 0 odd_and_X>=X1 0 squares []"
+  ]
+ },
+ "lloop2": {
+  "l_first": 16384,
+  "l_last": 9523806208,
+  "tested": 290644,
+  "hits": 0,
+  "seconds": 0.4
+ },
+ "lloop1_equals_lloop2": true,
+ "unrestricted": {
+  "l_first": 1,
+  "l_last": 9523819743,
+  "tested": 9523819743,
+  "hits": 16,
+  "seconds": 199.9,
+  "hits_all": 16,
+  "hits_odd_X": 7,
+  "hits_X_ge_X1": 16,
+  "hits_odd_X_ge_X1": 7,
+  "hits_in_class": 0,
+  "exact_last_line": "hits_total 16 odd_and_X>=X1 7 squares []"
+ },
+ "total_seconds": 328.8
+}

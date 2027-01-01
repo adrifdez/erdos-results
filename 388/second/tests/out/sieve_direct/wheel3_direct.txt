@@ -1,0 +1,2 @@
+stage2_survivors 53629 sum 5365223618812 sumsq 15000781290122762062
+final_survivors 3636

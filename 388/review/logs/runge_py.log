@@ -1,0 +1,60 @@
+k 4 m 2
+deg_w A 2 deg_w q 1 deg_w S 0
+D 1
+q_integer True
+S_leading 0 2c 0 match True
+tail 1 denominator 1 approx 0.000000e+00
+tail 2 denominator 1 approx 0.000000e+00
+tail 3 denominator 1 approx 0.000000e+00
+tail 4 denominator 1 approx 0.000000e+00
+c 0
+c1 0
+
+k 8 m 4
+deg_w A 4 deg_w q 2 deg_w S 1
+D 1
+q_integer True
+S_leading -4096 2c -4096 match True
+tail 1 denominator 1 approx -2.048000e+03
+tail 2 denominator 1 approx -8.588800e+04
+tail 3 denominator 1 approx -3.392256e+06
+tail 4 denominator 1 approx -1.355537e+08
+c -2048
+c1 -85888
+
+k 44 m 22
+deg_w A 22 deg_w q 11 deg_w S 10
+D 1
+q_integer True
+S_leading -19047639486192051525713556646166528 2c -19047639486192051525713556646166528 match True
+tail 1 denominator 1 approx -9.523820e+33
+tail 2 denominator 1 approx -1.709385e+37
+tail 3 denominator 1 approx -3.066357e+40
+tail 4 denominator 1 approx -5.498280e+43
+c -9523819743096025762856778323083264
+c1 -17093852245912162259390059093831925760
+
+k 48 m 24
+deg_w A 24 deg_w q 12 deg_w S 11
+D 1
+q_integer True
+S_leading -170129142707502715751130943636761477120 2c -170129142707502715751130943636761477120 match True
+tail 1 denominator 1 approx -8.506457e+37
+tail 2 denominator 1 approx -1.828304e+41
+tail 3 denominator 1 approx -3.927936e+44
+tail 4 denominator 1 approx -8.436183e+47
+c -85064571353751357875565471818380738560
+c1 -182830364031178897437257734163085467320320
+
+k 52 m 26
+deg_w A 26 deg_w q 13 deg_w S 12
+D 1
+q_integer True
+S_leading -1787103125498446686690265305118171779563520 2c -1787103125498446686690265305118171779563520 match True
+tail 1 denominator 1 approx -8.935516e+41
+tail 2 denominator 1 approx -2.265848e+45
+tail 3 denominator 1 approx -5.743850e+48
+tail 4 denominator 1 approx -1.455703e+52
+c -893551562749223343345132652559085889781760
+c1 -2265848319326452260389185487073887048597372928
+

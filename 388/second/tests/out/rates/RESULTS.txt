@@ -1,0 +1,14 @@
+machine: Model name: AMD EPYC 7502P 32-Core Processor, threads 4 pinned to 4 cores, nice 19
+sieve: 24 chunks of 1024, mean 6.13 s per chunk per thread, 0.093 ns per class candidate, whole sieve 1.74 CPU-h
+sieve wall time for 24 chunks on 4 threads: 40.2 s
+l block 0: 536870912 values, 268435455 GMP steps, 68.27 s, 127.17 ns per l
+l block 1: 536870912 values, 1 GMP steps, 7.14 s, 13.30 ns per l
+l block 100: 536870912 values, 1 GMP steps, 5.67 s, 10.57 ns per l
+l block 101: 536870912 values, 1 GMP steps, 5.67 s, 10.56 ns per l
+l block 200: 536870912 values, 1 GMP steps, 5.64 s, 10.50 ns per l
+l block 201: 536870912 values, 1 GMP steps, 5.62 s, 10.47 ns per l
+l block 300: 536870912 values, 1 GMP steps, 5.51 s, 10.27 ns per l
+l block 301: 536870912 values, 1 GMP steps, 5.58 s, 10.39 ns per l
+l block 415: 536870912 values, 1 GMP steps, 5.52 s, 10.28 ns per l
+l block 416: 49591295 values, 1 GMP steps, 0.52 s, 10.49 ns per l
+l loop: fast blocks 10.79 ns per l; block 0 68.3 s; whole l loop 0.69 CPU-h

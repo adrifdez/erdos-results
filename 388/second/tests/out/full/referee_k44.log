@@ -1,0 +1,6 @@
+start 2027-01-01T04:04:20Z k=44 x1=450000000000 threads=4 out=tests/out/full/referee_k44
+enclosure proved 2027-01-01T04:04:24Z
+sieve done 2027-01-01T04:04:44Z
+l loop done 2027-01-01T04:05:16Z
+RESULT k=44 solutions=0
+end 2027-01-01T04:05:16Z

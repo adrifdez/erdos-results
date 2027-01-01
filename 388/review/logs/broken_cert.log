@@ -1,0 +1,6 @@
+true claim G1 certified True
+true claim G2 certified True
+true claim G3 certified True
+true claim G4 certified True
+G4 with c1 in place of 2*c1 (false claim) certified False leading_sign -1 CAUGHT
+G2 with c-1 in place of c (false claim) certified False leading_sign -1 CAUGHT

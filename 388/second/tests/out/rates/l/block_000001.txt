@@ -1,0 +1,9 @@
+tag dd2ab6700d511f77f
+block 1 l_begin 536870913 l_end 1073741824
+tested 536870912
+gmp_steps 1 fast_steps 536870911 fallbacks 0 corrections 272528210
+sumX 9081770978778963903 sumR 9846634961101503447
+final_X 28847612413704033
+hits 0
+seconds 7.13961
+end

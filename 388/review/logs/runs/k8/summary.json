@@ -1,0 +1,22 @@
+{
+ "k": 8,
+ "x1": 1000000,
+ "X1": 2000007,
+ "sieve1": {
+  "chunks": 4,
+  "na": 8900,
+  "bits": 234350,
+  "survivors": 0,
+  "exact": "survivors_tested 0 squares 0 []",
+  "seconds": 0.9
+ },
+ "sieve2": {
+  "chunks": 4,
+  "bits": 1000000,
+  "survivors": 0,
+  "exact": "survivors_tested 0 squares 0 []",
+  "seconds": 2.9
+ },
+ "window": "empty: N_hi < N_lo, no X >= X1 possible",
+ "total_seconds": 3.8
+}

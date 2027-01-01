@@ -1,0 +1,5 @@
+W 179 wheel 179:100
+class_candidates 558641
+stage2_survivors 509 sum 260598716 sumsq 174847605924742
+final_survivors 0
+exact_squares 0

@@ -1,0 +1,6 @@
+start 2027-01-01T04:35:31Z k=52 x1=1000000000000000 threads=8 out=out
+enclosure proved 2027-01-01T04:35:34Z
+sieve done 2027-01-01T04:49:08Z
+l loop done 2027-01-01T04:54:17Z
+RESULT k=52 solutions=0
+end 2027-01-01T04:54:17Z

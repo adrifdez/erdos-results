@@ -1,0 +1,118 @@
+== build
+  c45056854b54253fa122acecab0b710c1b769f1270b10102b06c69f309c0ba3f  src/search.cpp
+  1a5ab721239c120547e6da5f4d1aefea6fbbf3c3a29a03e56f29b495d72ec312  src/runge.py
+  b3a75d03bee1e512abd3e8d80dd272725c98dacb11d3ebe676bb970b3e217e19  src/summary.py
+== selfcheck (sieve block machinery, vector vs scalar prefilter, prefilter error vs exact)
+  k=52 selfcheck sieve: 136906 numbers vs direct products, 2588618 numbers across block boundaries vs residue tables: agree
+  k=52 selfcheck ell: 400000 values, vector == scalar bitwise; max |d - exact distance| = 2.613e-15 = 14.081 u^2 a (proved bound 36 u^2 a + u)
+  k=6 selfcheck sieve: 136906 numbers vs direct products, 2588618 numbers across block boundaries vs residue tables: agree
+  k=44 selfcheck sieve: 136906 numbers vs direct products, 2588618 numbers across block boundaries vs residue tables: agree
+  k=44 selfcheck ell: 400000 values, vector == scalar bitwise; max |d - exact distance| = 5.568e-17 = 4496.790 u^2 a (proved bound 36 u^2 a + u)
+== sieve controls
+  k=4 x in [1, 200000]: sieve survivors 200000  (P_k(x)+1 a perfect square for 200000)
+PASS k=4 sieve keeps every x (search)
+  k=6 x in [1, 2000000]: sieve survivors 1  (P_k(x)+1 a perfect square for 1); solutions x: [2]
+PASS k=6 sieve keeps x = 2 (search)
+== full runs k = 32, 36, 40 (x_max of Martinez Llinares)
+  k=32 x1=1000000000 wall=3s threads=4
+    ell range [1, 10343]  (floor(U/X1^2) = 10343, exact below ell_dd_min = 1)
+    ell tested 10343  (exact 0, double-double prefilter 10343, prefilter passes 0)
+    ell cpu_seconds 0.0
+    window hits 0  (X odd: 0; X < X1: 0; inside the sharper window M < ell X^2 < M + 2D|c'|/X^2: 0, of which X odd: 0)
+    sieve cpu_seconds 0.0
+    sieve survivors 0  (P_k(x)+1 a perfect square for 0)
+    RESULT k=32 solutions=0
+PASS k=32 full run with x1=1000000000 finds no solution (search)
+  k=36 x1=20000000000 wall=2s threads=4
+    ell range [1, 128835]  (floor(U/X1^2) = 128835, exact below ell_dd_min = 1)
+    ell tested 128835  (exact 0, double-double prefilter 128835, prefilter passes 0)
+    ell cpu_seconds 0.0
+    window hits 0  (X odd: 0; X < X1: 0; inside the sharper window M < ell X^2 < M + 2D|c'|/X^2: 0, of which X odd: 0)
+    sieve cpu_seconds 0.8
+    sieve survivors 0  (P_k(x)+1 a perfect square for 0)
+    RESULT k=36 solutions=0
+PASS k=36 full run with x1=20000000000 finds no solution (search)
+  k=40 x1=400000000000 wall=7s threads=4
+    ell range [1, 1987518]  (floor(U/X1^2) = 1987518, exact below ell_dd_min = 1)
+    ell tested 1987518  (exact 0, double-double prefilter 1987518, prefilter passes 0)
+    ell cpu_seconds 0.0
+    window hits 0  (X odd: 0; X < X1: 0; inside the sharper window M < ell X^2 < M + 2D|c'|/X^2: 0, of which X odd: 0)
+    sieve cpu_seconds 15.2
+    sieve survivors 0  (P_k(x)+1 a perfect square for 0)
+    RESULT k=40 solutions=0
+PASS k=40 full run with x1=400000000000 finds no solution (search)
+== full runs k = 44, 48 (x1 of Torres)
+  k=44 x1=500000000000 wall=14s threads=4
+    ell range [1, 9523819742]  (floor(U/X1^2) = 9523819742, exact below ell_dd_min = 1)
+    ell tested 9523819742  (exact 0, double-double prefilter 9523819742, prefilter passes 53)
+    ell cpu_seconds 16.2
+    window hits 16  (X odd: 7; X < X1: 0; inside the sharper window M < ell X^2 < M + 2D|c'|/X^2: 4, of which X odd: 3)
+    sieve cpu_seconds 20.2
+    sieve survivors 0  (P_k(x)+1 a perfect square for 0)
+    RESULT k=44 solutions=0
+PASS k=44 full run with x1=500000000000 finds no solution (search)
+  k=48 x1=18000000000000 wall=209s threads=4
+    ell range [1, 65636243328]  (floor(U/X1^2) = 65636243328, exact below ell_dd_min = 64)
+    ell tested 65636243328  (exact 63, double-double prefilter 65636243265, prefilter passes 32)
+    ell cpu_seconds 110.0
+    window hits 8  (X odd: 4; X < X1: 0; inside the sharper window M < ell X^2 < M + 2D|c'|/X^2: 3, of which X odd: 2)
+    sieve cpu_seconds 690.3
+    sieve survivors 0  (P_k(x)+1 a perfect square for 0)
+    RESULT k=48 solutions=0
+PASS k=48 full run with x1=18000000000000 finds no solution (search)
+== full runs k = 44, 48 (x1 of the referee of Torres)
+  k=44 x1=450000000000 wall=13s threads=4
+    ell range [1, 11757802150]  (floor(U/X1^2) = 11757802150, exact below ell_dd_min = 1)
+    ell tested 11757802150  (exact 0, double-double prefilter 11757802150, prefilter passes 79)
+    ell cpu_seconds 21.0
+    window hits 19  (X odd: 8; X < X1: 0; inside the sharper window M < ell X^2 < M + 2D|c'|/X^2: 5, of which X odd: 3)
+    sieve cpu_seconds 17.9
+    sieve survivors 0  (P_k(x)+1 a perfect square for 0)
+    RESULT k=44 solutions=0
+PASS k=44 full run with x1=450000000000 finds no solution (search)
+  k=48 x1=9000000000000 wall=210s threads=4
+    ell range [1, 262544973312]  (floor(U/X1^2) = 262544973312, exact below ell_dd_min = 64)
+    ell tested 262544973312  (exact 63, double-double prefilter 262544973249, prefilter passes 173)
+    ell cpu_seconds 436.7
+    window hits 62  (X odd: 32; X < X1: 0; inside the sharper window M < ell X^2 < M + 2D|c'|/X^2: 17, of which X odd: 10)
+    sieve cpu_seconds 355.8
+    sieve survivors 0  (P_k(x)+1 a perfect square for 0)
+    RESULT k=48 solutions=0
+PASS k=48 full run with x1=9000000000000 finds no solution (search)
+== planted solutions, k = 52 data, |c| replaced by ell0 X0^2 - delta, same eps
+  planted small_low: ell0=1000 X0=29892332842205931508 (log2 X0 = 64.7) delta=1 expect=in found=1; range [1, 3000]; window hits 6  (X odd: 1; X < X1: 0; inside the sharper window M < ell X^2 < M + 2D|c'|/X^2: 6, of which X odd: 1)
+PASS planted small_low reported (search)
+  planted small_high: ell0=1000 X0=29892332842205931508 (log2 X0 = 64.7) delta=12588046218478150 expect=in found=1; range [1, 3000]; window hits 6  (X odd: 1; X < X1: 0; inside the sharper window M < ell X^2 < M + 2D|c'|/X^2: 0, of which X odd: 0)
+PASS planted small_high reported (search)
+  planted small_out_low: ell0=1000 X0=29892332842205931508 (log2 X0 = 64.7) delta=0 expect=out found=0; range [1, 3000]; window hits 0  (X odd: 0; X < X1: 0; inside the sharper window M < ell X^2 < M + 2D|c'|/X^2: 0, of which X odd: 0)
+PASS planted small_out_low (outside the window) not reported (search)
+  planted small_out_high: ell0=1000 X0=29892332842205931508 (log2 X0 = 64.7) delta=12588046218478151 expect=out found=0; range [1, 3000]; window hits 0  (X odd: 0; X < X1: 0; inside the sharper window M < ell X^2 < M + 2D|c'|/X^2: 0, of which X odd: 0)
+PASS planted small_out_high (outside the window) not reported (search)
+  planted edge_low: ell0=672244 X0=1152912484413326168 (log2 X0 = 60.0) delta=1 expect=in found=1; range [600000, 1700000]; window hits 1  (X odd: 0; X < X1: 0; inside the sharper window M < ell X^2 < M + 2D|c'|/X^2: 1, of which X odd: 0)
+PASS planted edge_low reported (search)
+  planted edge_high: ell0=672244 X0=1152912484413326168 (log2 X0 = 60.0) delta=12588046218478150 expect=in found=1; range [600000, 1700000]; window hits 1  (X odd: 0; X < X1: 0; inside the sharper window M < ell X^2 < M + 2D|c'|/X^2: 0, of which X odd: 0)
+PASS planted edge_high reported (search)
+  planted edge_out_high: ell0=672244 X0=1152912484413326168 (log2 X0 = 60.0) delta=12588046218478151 expect=out found=0; range [600000, 1700000]; window hits 0  (X odd: 0; X < X1: 0; inside the sharper window M < ell X^2 < M + 2D|c'|/X^2: 0, of which X odd: 0)
+PASS planted edge_out_high (outside the window) not reported (search)
+  planted mid_low: ell0=1000000007 X0=29892332737582767 (log2 X0 = 54.7) delta=1 expect=in found=1; range [999000000, 1001000000]; window hits 1  (X odd: 1; X < X1: 0; inside the sharper window M < ell X^2 < M + 2D|c'|/X^2: 1, of which X odd: 1)
+PASS planted mid_low reported (search)
+  planted mid_high: ell0=1000000007 X0=29892332737582767 (log2 X0 = 54.7) delta=12588046218478150 expect=in found=1; range [999000000, 1001000000]; window hits 1  (X odd: 1; X < X1: 0; inside the sharper window M < ell X^2 < M + 2D|c'|/X^2: 0, of which X odd: 0)
+PASS planted mid_high reported (search)
+  planted mid_out_high: ell0=1000000007 X0=29892332737582767 (log2 X0 = 54.7) delta=12588046218478151 expect=out found=0; range [999000000, 1001000000]; window hits 0  (X odd: 0; X < X1: 0; inside the sharper window M < ell X^2 < M + 2D|c'|/X^2: 0, of which X odd: 0)
+PASS planted mid_out_high (outside the window) not reported (search)
+  planted mid_out_low: ell0=1000000007 X0=29892332737582767 (log2 X0 = 54.7) delta=0 expect=out found=0; range [999000000, 1001000000]; window hits 0  (X odd: 0; X < X1: 0; inside the sharper window M < ell X^2 < M + 2D|c'|/X^2: 0, of which X odd: 0)
+PASS planted mid_out_low (outside the window) not reported (search)
+  planted top_low: ell0=2482087674302 X0=600000000000051 (log2 X0 = 49.1) delta=1 expect=in found=1; range [2482085674302, 2482087674302]; window hits 1  (X odd: 1; X < X1: 0; inside the sharper window M < ell X^2 < M + 2D|c'|/X^2: 1, of which X odd: 1)
+PASS planted top_low reported (search)
+  planted top_high: ell0=2482087674302 X0=600000000000051 (log2 X0 = 49.1) delta=12588046218478150 expect=in found=1; range [2482085674302, 2482087674302]; window hits 1  (X odd: 1; X < X1: 0; inside the sharper window M < ell X^2 < M + 2D|c'|/X^2: 1, of which X odd: 1)
+PASS planted top_high reported (search)
+  planted top_out_high: ell0=2482087674302 X0=600000000000051 (log2 X0 = 49.1) delta=12588046218478151 expect=out found=0; range [2482085674302, 2482087674301]; window hits 0  (X odd: 0; X < X1: 0; inside the sharper window M < ell X^2 < M + 2D|c'|/X^2: 0, of which X odd: 0)
+PASS planted top_out_high (outside the window) not reported (search)
+== prefilter + exact vs exact-only, k = 52 data with eps x 100000
+  agreement near_dd_min: ell in [672234, 872234], eps x 100000: exact-only hits=163, prefilter run: ell tested 200001  (exact 0, double-double prefilter 200001, prefilter passes 363)
+PASS prefilter + exact == exact-only on near_dd_min (search)
+  agreement middle: ell in [1000000000, 1010000000], eps x 100000: exact-only hits=202, prefilter run: ell tested 10000001  (exact 0, double-double prefilter 10000001, prefilter passes 534)
+PASS prefilter + exact == exact-only on middle (search)
+  agreement near_top: ell in [2400000000000, 2400020000000], eps x 100000: exact-only hits=13, prefilter run: ell tested 20000001  (exact 0, double-double prefilter 20000001, prefilter passes 25)
+PASS prefilter + exact == exact-only on near_top (search)
+== collected 204 summary and proof files into tests/out/runs

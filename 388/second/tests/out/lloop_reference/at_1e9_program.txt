@@ -1,0 +1,5 @@
+tested 4000001
+sumX 7362565200491345388 sumR 7204314584595961260
+final_X 29832726934756874
+hits 0
+steps gmp_steps 5 fast_steps 3999996 fallbacks 0 corrections 2014738

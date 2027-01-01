@@ -1,0 +1,79 @@
+k 44
+xa 1
+xb 500000000000
+W 22487747
+wheel_residues_total 2955500
+chunk_size 2887
+chunks 1024
+wheel 197:100 541:257 211:115
+stage2 227:124 239:130 389:201 613:302 449:229 127:75 401:210 349:186 907:438 751:371
+stage3 2377:1086 1627:770 1571:746 1367:651 1259:600 1181:566 1193:575 1021:494 1447:703 1277:621 1453:707 1427:696 983:480 991:485 1373:673 883:436 1213:599 853:422 929:460 863:430 827:414 881:445 643:326 593:301 859:437 773:394 607:310 601:308 733:376 787:404 631:324 701:360 619:318 673:348 677:351 577:300 617:324 547:288 653:344 557:294 467:247 487:258 571:304 439:234 521:278 373:202 347:188 457:248 409:223 307:168 431:236 331:182 281:155 257:143 359:200 277:156 199:117 167:99 163:98 157:95
+wheel_fraction 0.131427
+stage2_fraction 0.00151686
+stage3_fraction 6.3682e-18
+expected_final_survivors 6.3477e-10
+sieve chunks done this run 16, elapsed 0.2 s
+sieve chunks done this run 32, elapsed 0.5 s
+sieve chunks done this run 48, elapsed 0.8 s
+sieve chunks done this run 64, elapsed 1.1 s
+sieve chunks done this run 80, elapsed 1.5 s
+sieve chunks done this run 96, elapsed 1.8 s
+sieve chunks done this run 112, elapsed 2.1 s
+sieve chunks done this run 128, elapsed 2.5 s
+sieve chunks done this run 144, elapsed 2.8 s
+sieve chunks done this run 160, elapsed 3.1 s
+sieve chunks done this run 176, elapsed 3.4 s
+sieve chunks done this run 192, elapsed 3.9 s
+sieve chunks done this run 208, elapsed 4.2 s
+sieve chunks done this run 224, elapsed 4.6 s
+sieve chunks done this run 240, elapsed 5.0 s
+sieve chunks done this run 256, elapsed 5.3 s
+sieve chunks done this run 272, elapsed 5.7 s
+sieve chunks done this run 288, elapsed 5.9 s
+sieve chunks done this run 304, elapsed 6.2 s
+sieve chunks done this run 320, elapsed 6.5 s
+sieve chunks done this run 336, elapsed 6.7 s
+sieve chunks done this run 352, elapsed 7.0 s
+sieve chunks done this run 368, elapsed 7.3 s
+sieve chunks done this run 384, elapsed 7.5 s
+sieve chunks done this run 400, elapsed 7.8 s
+sieve chunks done this run 416, elapsed 8.2 s
+sieve chunks done this run 432, elapsed 8.7 s
+sieve chunks done this run 448, elapsed 9.0 s
+sieve chunks done this run 464, elapsed 9.4 s
+sieve chunks done this run 480, elapsed 9.8 s
+sieve chunks done this run 496, elapsed 10.2 s
+sieve chunks done this run 512, elapsed 10.6 s
+sieve chunks done this run 528, elapsed 10.9 s
+sieve chunks done this run 544, elapsed 11.2 s
+sieve chunks done this run 560, elapsed 11.7 s
+sieve chunks done this run 576, elapsed 12.3 s
+sieve chunks done this run 592, elapsed 12.7 s
+sieve chunks done this run 608, elapsed 12.9 s
+sieve chunks done this run 624, elapsed 13.2 s
+sieve chunks done this run 640, elapsed 13.5 s
+sieve chunks done this run 656, elapsed 13.8 s
+sieve chunks done this run 672, elapsed 14.0 s
+sieve chunks done this run 688, elapsed 14.2 s
+sieve chunks done this run 704, elapsed 14.5 s
+sieve chunks done this run 720, elapsed 14.8 s
+sieve chunks done this run 736, elapsed 15.1 s
+sieve chunks done this run 752, elapsed 15.5 s
+sieve chunks done this run 768, elapsed 15.8 s
+sieve chunks done this run 784, elapsed 16.1 s
+sieve chunks done this run 800, elapsed 16.5 s
+sieve chunks done this run 816, elapsed 16.9 s
+sieve chunks done this run 832, elapsed 17.2 s
+sieve chunks done this run 848, elapsed 17.6 s
+sieve chunks done this run 864, elapsed 18.0 s
+sieve chunks done this run 880, elapsed 18.3 s
+sieve chunks done this run 896, elapsed 18.7 s
+sieve chunks done this run 912, elapsed 19.0 s
+sieve chunks done this run 928, elapsed 19.3 s
+sieve chunks done this run 944, elapsed 19.6 s
+sieve chunks done this run 960, elapsed 19.8 s
+sieve chunks done this run 976, elapsed 20.0 s
+sieve chunks done this run 992, elapsed 20.4 s
+sieve chunks done this run 1008, elapsed 20.6 s
+sieve chunks done this run 1024, elapsed 20.8 s
+sieve finished chunks [0, 1024) in 20.79 s with 4 threads

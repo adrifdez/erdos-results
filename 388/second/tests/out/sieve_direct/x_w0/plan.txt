@@ -1,0 +1,16 @@
+tag 3933a7d1f12bbb17
+k 52
+xa 1
+xb 200000000
+W 1
+wheel_residues_total 1
+chunk_size 1
+chunks 1
+wheel
+stage2 541:265 463:231 179:100 661:325 521:264 367:194 839:407 397:210 1097:522 971:469
+stage3 797:394 571:293 523:273 449:238
+wheel_fraction 1
+stage2_fraction 0.00106045
+stage3_fraction 0.0701877
+expected_final_survivors 14886.1
+end

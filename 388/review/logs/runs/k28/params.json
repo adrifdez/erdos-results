@@ -1,0 +1,55 @@
+{
+ "k": 28,
+ "m": 14,
+ "x1": 1000000,
+ "X1": 2000027,
+ "c": "-10549379989670312448",
+ "c1": "-7352227621826323980800",
+ "N_lo": "10549379989670312449",
+ "N_hi": "10549379993346327005",
+ "W": "3676014557",
+ "e0": 11,
+ "e": 11,
+ "r0": 1024,
+ "l_min": 1024,
+ "l_max": 2637273,
+ "l_count_restricted": 1288,
+ "l_count_unrestricted": 2637273,
+ "certificates": {
+  "G1": {
+   "degree": 8,
+   "leading": "1",
+   "positive_on_[W1,inf)": true,
+   "smallest_j_with_10^j": 3
+  },
+  "G2": {
+   "degree": 7,
+   "leading": "14704455243652647961600",
+   "positive_on_[W1,inf)": true,
+   "smallest_j_with_10^j": 3
+  },
+  "G3": {
+   "degree": 9,
+   "leading": "1",
+   "positive_on_[W1,inf)": true,
+   "smallest_j_with_10^j": 3
+  },
+  "G4": {
+   "degree": 9,
+   "leading": "14704455243652647961600",
+   "positive_on_[W1,inf)": true,
+   "smallest_j_with_10^j": 4
+  }
+ },
+ "all_certified": true,
+ "q": [
+  "-15390097202483829",
+  "68922176202951",
+  "-3998126300553",
+  "59494839075",
+  "-392855199",
+  "1240533",
+  "-1827",
+  "1"
+ ]
+}

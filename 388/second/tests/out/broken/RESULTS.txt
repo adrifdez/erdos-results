@@ -1,0 +1,11 @@
+CAUGHT BROKEN_WINDOW_STRICT by planted: exit 1, 8 FAIL lines, 32 PASS lines
+NOT_CAUGHT BROKEN_WINDOW_STRICT by lloop_reference: exit 0, 0 FAIL lines, 9 PASS lines
+CAUGHT BROKEN_NO_CORRECTION by lloop_reference: exit 2, 0 FAIL lines, 1 PASS lines
+CAUGHT BROKEN_NO_CORRECTION by planted: exit 1, 0 FAIL lines, 10 PASS lines, first error:     raise CalledProcessError(retcode, process.args,
+CAUGHT BROKEN_LO_PLUS_ONE by planted: exit 1, 24 FAIL lines, 16 PASS lines
+CAUGHT BROKEN_LO_PLUS_ONE by lloop_reference: exit 1, 9 FAIL lines, 0 PASS lines
+CAUGHT BROKEN_TRUNC128 by lloop_reference: exit 1, 7 FAIL lines, 2 PASS lines
+NOT_CAUGHT BROKEN_TRUNC128 by planted: exit 0, 0 FAIL lines, 40 PASS lines
+CAUGHT BROKEN_PHASE by sieve_small: exit 1, 10 FAIL lines, 1 PASS lines
+CAUGHT BROKEN_PHASE by sieve_direct: exit 1, 9 FAIL lines, 0 PASS lines
+CAUGHT BROKEN_ZERO by sieve_small: exit 1, 11 FAIL lines, 0 PASS lines

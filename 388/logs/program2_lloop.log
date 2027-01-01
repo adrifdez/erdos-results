@@ -1,0 +1,64 @@
+tag dd2ab6700d511f77f
+k 52
+Lo 893551562749223343345132652559085889781761
+Hi 893551562749223343345132653692010049444928
+l_begin 1
+l_end 223387890687
+block 536870912
+blocks 417
+lfast 268435456
+gmp_only 0
+end
+l blocks done this run 8, elapsed 13.1 s
+l blocks done this run 16, elapsed 19.2 s
+l blocks done this run 24, elapsed 25.2 s
+l blocks done this run 32, elapsed 31.2 s
+l blocks done this run 40, elapsed 37.1 s
+l blocks done this run 48, elapsed 42.9 s
+l blocks done this run 56, elapsed 48.8 s
+l blocks done this run 64, elapsed 60.2 s
+l blocks done this run 72, elapsed 66.1 s
+l blocks done this run 80, elapsed 71.8 s
+l blocks done this run 88, elapsed 77.5 s
+l blocks done this run 96, elapsed 83.2 s
+l blocks done this run 104, elapsed 88.9 s
+l blocks done this run 112, elapsed 94.7 s
+l blocks done this run 120, elapsed 100.4 s
+l blocks done this run 128, elapsed 106.2 s
+l blocks done this run 136, elapsed 111.9 s
+l blocks done this run 144, elapsed 117.6 s
+l blocks done this run 152, elapsed 123.3 s
+l blocks done this run 160, elapsed 129.0 s
+l blocks done this run 168, elapsed 134.7 s
+l blocks done this run 176, elapsed 140.4 s
+l blocks done this run 184, elapsed 146.0 s
+l blocks done this run 192, elapsed 151.8 s
+l blocks done this run 200, elapsed 157.5 s
+l blocks done this run 208, elapsed 163.2 s
+l blocks done this run 216, elapsed 168.9 s
+l blocks done this run 224, elapsed 174.6 s
+l blocks done this run 232, elapsed 180.3 s
+l blocks done this run 240, elapsed 186.0 s
+l blocks done this run 248, elapsed 191.7 s
+l blocks done this run 256, elapsed 197.2 s
+l blocks done this run 264, elapsed 202.8 s
+l blocks done this run 272, elapsed 208.3 s
+l blocks done this run 280, elapsed 213.9 s
+l blocks done this run 288, elapsed 219.5 s
+l blocks done this run 296, elapsed 225.1 s
+l blocks done this run 304, elapsed 230.6 s
+l blocks done this run 312, elapsed 236.2 s
+l blocks done this run 320, elapsed 241.8 s
+l blocks done this run 328, elapsed 247.4 s
+l blocks done this run 336, elapsed 253.0 s
+l blocks done this run 344, elapsed 258.6 s
+l blocks done this run 352, elapsed 264.3 s
+l blocks done this run 360, elapsed 270.0 s
+l blocks done this run 368, elapsed 275.6 s
+l blocks done this run 376, elapsed 281.2 s
+l blocks done this run 384, elapsed 286.8 s
+l blocks done this run 392, elapsed 292.4 s
+l blocks done this run 400, elapsed 298.0 s
+l blocks done this run 408, elapsed 303.6 s
+l blocks done this run 416, elapsed 309.2 s
+l loop finished blocks [0, 417) in 309.17 s with 8 threads

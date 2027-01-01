@@ -1,0 +1,5 @@
+W 127 wheel 127:64
+class_candidates 503938
+stage2_survivors 477 sum 250473961 sumsq 172520725528251
+final_survivors 0
+exact_squares 0

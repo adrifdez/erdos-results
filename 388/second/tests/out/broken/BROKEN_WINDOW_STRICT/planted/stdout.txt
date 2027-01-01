@@ -1,0 +1,40 @@
+PASS small_l_3 delta=1 l0=3 X0=545756833137623464346 X0>2^64=1 expected_hit=1 reported=[(3, 545756833137623464346, 0)] other_hits_in_range=3 tested=2000
+FAIL small_l_3 delta=E l0=3 X0=545756833137623464346 X0>2^64=1 expected_hit=1 reported=[] other_hits_in_range=0 tested=2000
+PASS small_l_3 delta=E/2 l0=3 X0=545756833137623464346 X0>2^64=1 expected_hit=1 reported=[(3, 545756833137623464346, 566462079831583)] other_hits_in_range=3 tested=2000
+PASS small_l_3 delta=0 l0=3 X0=545756833137623464346 X0>2^64=1 expected_hit=0 reported=[] other_hits_in_range=0 tested=2000
+PASS small_l_3 delta=E+1 l0=3 X0=545756833137623464346 X0>2^64=1 expected_hit=0 reported=[] other_hits_in_range=0 tested=2000
+PASS small_l_12345 delta=1 l0=12345 X0=8507741038245913415 X0>2^64=0 expected_hit=1 reported=[(12345, 8507741038245913415, 0)] other_hits_in_range=0 tested=5001
+FAIL small_l_12345 delta=E l0=12345 X0=8507741038245913415 X0>2^64=0 expected_hit=1 reported=[] other_hits_in_range=0 tested=5001
+PASS small_l_12345 delta=E/2 l0=12345 X0=8507741038245913415 X0>2^64=0 expected_hit=1 reported=[(12345, 8507741038245913415, 566462079831583)] other_hits_in_range=0 tested=5001
+PASS small_l_12345 delta=0 l0=12345 X0=8507741038245913415 X0>2^64=0 expected_hit=0 reported=[] other_hits_in_range=0 tested=5001
+PASS small_l_12345 delta=E+1 l0=12345 X0=8507741038245913415 X0>2^64=0 expected_hit=0 reported=[] other_hits_in_range=0 tested=5001
+PASS l_at_lfast delta=1 l0=268435456 X0=57695224827408064 X0>2^64=0 expected_hit=1 reported=[(268435456, 57695224827408064, 0)] other_hits_in_range=0 tested=2001
+FAIL l_at_lfast delta=E l0=268435456 X0=57695224827408064 X0>2^64=0 expected_hit=1 reported=[] other_hits_in_range=0 tested=2001
+PASS l_at_lfast delta=E/2 l0=268435456 X0=57695224827408064 X0>2^64=0 expected_hit=1 reported=[(268435456, 57695224827408064, 566462079831583)] other_hits_in_range=0 tested=2001
+PASS l_at_lfast delta=0 l0=268435456 X0=57695224827408064 X0>2^64=0 expected_hit=0 reported=[] other_hits_in_range=0 tested=2001
+PASS l_at_lfast delta=E+1 l0=268435456 X0=57695224827408064 X0>2^64=0 expected_hit=0 reported=[] other_hits_in_range=0 tested=2001
+PASS mid_987654321 delta=1 l0=987654321 X0=30078579708361889 X0>2^64=0 expected_hit=1 reported=[(987654321, 30078579708361889, 0)] other_hits_in_range=0 tested=6001
+FAIL mid_987654321 delta=E l0=987654321 X0=30078579708361889 X0>2^64=0 expected_hit=1 reported=[] other_hits_in_range=0 tested=6001
+PASS mid_987654321 delta=E/2 l0=987654321 X0=30078579708361889 X0>2^64=0 expected_hit=1 reported=[(987654321, 30078579708361889, 566462079831583)] other_hits_in_range=0 tested=6001
+PASS mid_987654321 delta=0 l0=987654321 X0=30078579708361889 X0>2^64=0 expected_hit=0 reported=[] other_hits_in_range=0 tested=6001
+PASS mid_987654321 delta=E+1 l0=987654321 X0=30078579708361889 X0>2^64=0 expected_hit=0 reported=[] other_hits_in_range=0 tested=6001
+PASS large_123456789012 delta=1 l0=123456789012 X0=2690309967908695 X0>2^64=0 expected_hit=1 reported=[(123456789012, 2690309967908695, 0)] other_hits_in_range=0 tested=6001
+FAIL large_123456789012 delta=E l0=123456789012 X0=2690309967908695 X0>2^64=0 expected_hit=1 reported=[] other_hits_in_range=0 tested=6001
+PASS large_123456789012 delta=E/2 l0=123456789012 X0=2690309967908695 X0>2^64=0 expected_hit=1 reported=[(123456789012, 2690309967908695, 566462079831583)] other_hits_in_range=0 tested=6001
+PASS large_123456789012 delta=0 l0=123456789012 X0=2690309967908695 X0>2^64=0 expected_hit=0 reported=[] other_hits_in_range=0 tested=6001
+PASS large_123456789012 delta=E+1 l0=123456789012 X0=2690309967908695 X0>2^64=0 expected_hit=0 reported=[] other_hits_in_range=0 tested=6001
+PASS block_first delta=1 l0=200000000000 X0=2113707125820915 X0>2^64=0 expected_hit=1 reported=[(200000000000, 2113707125820915, 0)] other_hits_in_range=0 tested=3000
+FAIL block_first delta=E l0=200000000000 X0=2113707125820915 X0>2^64=0 expected_hit=1 reported=[] other_hits_in_range=0 tested=3000
+PASS block_first delta=E/2 l0=200000000000 X0=2113707125820915 X0>2^64=0 expected_hit=1 reported=[(200000000000, 2113707125820915, 566462079831583)] other_hits_in_range=0 tested=3000
+PASS block_first delta=0 l0=200000000000 X0=2113707125820915 X0>2^64=0 expected_hit=0 reported=[] other_hits_in_range=0 tested=3000
+PASS block_first delta=E+1 l0=200000000000 X0=2113707125820915 X0>2^64=0 expected_hit=0 reported=[] other_hits_in_range=0 tested=3000
+PASS block_last delta=1 l0=200000000999 X0=2113707120541932 X0>2^64=0 expected_hit=1 reported=[(200000000999, 2113707120541932, 0)] other_hits_in_range=0 tested=3000
+FAIL block_last delta=E l0=200000000999 X0=2113707120541932 X0>2^64=0 expected_hit=1 reported=[] other_hits_in_range=0 tested=3000
+PASS block_last delta=E/2 l0=200000000999 X0=2113707120541932 X0>2^64=0 expected_hit=1 reported=[(200000000999, 2113707120541932, 566462079831583)] other_hits_in_range=0 tested=3000
+PASS block_last delta=0 l0=200000000999 X0=2113707120541932 X0>2^64=0 expected_hit=0 reported=[] other_hits_in_range=0 tested=3000
+PASS block_last delta=E+1 l0=200000000999 X0=2113707120541932 X0>2^64=0 expected_hit=0 reported=[] other_hits_in_range=0 tested=3000
+PASS end_L delta=1 l0=223387890687 X0=2000000000001369 X0>2^64=0 expected_hit=1 reported=[(223387890687, 2000000000001369, 0)] other_hits_in_range=0 tested=5001
+FAIL end_L delta=E l0=223387890687 X0=2000000000001369 X0>2^64=0 expected_hit=1 reported=[] other_hits_in_range=0 tested=5001
+PASS end_L delta=E/2 l0=223387890687 X0=2000000000001369 X0>2^64=0 expected_hit=1 reported=[(223387890687, 2000000000001369, 566462079831583)] other_hits_in_range=0 tested=5001
+PASS end_L delta=0 l0=223387890687 X0=2000000000001369 X0>2^64=0 expected_hit=0 reported=[] other_hits_in_range=0 tested=5001
+PASS end_L delta=E+1 l0=223387890687 X0=2000000000001369 X0>2^64=0 expected_hit=0 reported=[] other_hits_in_range=0 tested=5001

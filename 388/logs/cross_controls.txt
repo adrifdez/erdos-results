@@ -1,0 +1,5 @@
+control 1: one hit removed from program 2; control 2: one X changed by 1 in program 1
+FAIL hits differ on the shared range: program 1 [(57099372509, 3955889405385138), (109989836599, 2850253784038061)], program 2 [(57099372509, 3955889405385138)]
+exit 1
+FAIL hits differ on the shared range: program 1 [(109989836599, 2850253784038061)], program 2 [(57099372509, 3955889405385138), (109989836599, 2850253784038061)]
+exit 1

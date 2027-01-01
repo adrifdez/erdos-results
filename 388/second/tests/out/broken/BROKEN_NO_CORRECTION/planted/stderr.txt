@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "tests/planted.py", line 88, in <module>
+    main()
+  File "tests/planted.py", line 70, in main
+    hits, tested = run_loop(f"{name}_{label}", lo, hi, a, b, block)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "tests/planted.py", line 27, in run_loop
+    subprocess.run([BIN, "lloop", "--params", PARAMS, "--out", d, "--l-begin", str(a), "--l-end", str(b),
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['build/s388_BROKEN_NO_CORRECTION', 'lloop', '--params', 'tests/out/runge/params_k52.txt', '--out', 'tests/out/broken/BROKEN_NO_CORRECTION/planted/l_at_lfast_delta=1', '--l-begin', '268434456', '--l-end', '268436456', '--block', '700', '--lo', '893551562749223318642443945289074685771776', '--hi', '893551562749223318642443946421998845434943']' returned non-zero exit status 2.

@@ -1,0 +1,7 @@
+k 52
+program 1: x1 300000000000000, window hits 31, solutions 0
+program 2: x1 1000000000000000, window hits 2, solutions 0
+program 1 hits with X >= 2000000000000051 inside program 2's window: 2
+  l 57099372509 X 3955889405385138
+  l 109989836599 X 2850253784038061
+PASS

@@ -1,0 +1,14 @@
+k=44 m=22
+Q_denominator=1 odd_terms_vanish=1
+c=-9523819743096025762856778323083264
+c1=-17093852245912162259390059093831925760
+F_minus_Q2_degree=20 F_minus_Q2_leading=-19047639486192051525713556646166528 equals_2c=1
+sturm_roots_in_[X1,oo)_sign_at_X1_sign_lead H1..H4: [[0, 1, 1], [0, 1, 1], [0, 1, 1], [0, 1, 1]]
+image_of_Q_mod_2^15_over_odd_X: size=1 values=[16384]
+N_lo=9523819743096025762856778323083265
+N_hi=9523819743096025762890966027572148
+W=34187704488884
+l_max=9523819742
+false claim B2: sturm roots in [X1,oo)=1 sign at X1=1 sign lead=-1
+false claim B4: sturm roots in [X1,oo)=0 sign at X1=-1 sign lead=-1
+false claim: Q constant mod 2^16 over odd X; image size=2

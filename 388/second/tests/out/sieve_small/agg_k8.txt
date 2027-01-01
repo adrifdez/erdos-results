@@ -1,0 +1,5 @@
+W 209 wheel 19:10 11:8
+class_candidates 382771
+stage2_survivors 162 sum 80309878 sumsq 51456142701424
+final_survivors 0
+exact_squares 0

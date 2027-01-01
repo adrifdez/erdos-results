@@ -1,0 +1,9 @@
+k=44 X1=1000000000043
+samples 205 violations 0
+min and max of (l(X)X^2-|c|)X^2/|c1| over samples: 1.000000000000 1.000000000000 (window allows (0,2))
+k=48 X1=36000000000047
+samples 205 violations 0
+min and max of (l(X)X^2-|c|)X^2/|c1| over samples: 1.000000000000 1.000000000000 (window allows (0,2))
+k=52 X1=40000000000051
+samples 205 violations 0
+min and max of (l(X)X^2-|c|)X^2/|c1| over samples: 1.000000000000 1.000000000000 (window allows (0,2))

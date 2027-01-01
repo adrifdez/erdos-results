@@ -1,0 +1,8 @@
+== job/run.sh with k = 44, x1 = 5e11: uninterrupted run vs run killed mid-search (after 20 chunk files) and resumed
+  uninterrupted: RESULT k=44 solutions=0
+Terminated
+  killed process group 1201680 with 20 of 196 chunk files written (still running: 0, search had finished: 0)
+  resumed: chunks total=196 pending=176 threads=4
+  resumed: RESULT k=44 solutions=0
+PASS the kill happened mid-run and the restart resumed only the missing chunks
+PASS killed-and-resumed job gives the same summary as the uninterrupted job

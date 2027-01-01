@@ -1,0 +1,40 @@
+{
+ "k": 52,
+ "x1": 20000000000000,
+ "X1": 40000000000051,
+ "sieve1": {
+  "chunks": 64,
+  "na": 8299,
+  "bits": 4710897008775,
+  "survivors": 0,
+  "exact": "survivors_tested 0 squares 0 []",
+  "seconds": 154.2
+ },
+ "sieve2": {
+  "chunks": 64,
+  "bits": 20000000000000,
+  "survivors": 0,
+  "exact": "survivors_tested 0 squares 0 []",
+  "seconds": 938.5
+ },
+ "lloop1": {
+  "l_first": 65536,
+  "l_last": 558469726666752,
+  "tested": 4260785879,
+  "hits": 1,
+  "seconds": 17.9,
+  "exact": [
+   "HIT l=68544474710016 X=114175673753076 odd=False X>=X1=True ",
+   "hits_total 1 odd_and_X>=X1 0 squares []"
+  ]
+ },
+ "lloop2": {
+  "l_first": 65536,
+  "l_last": 558469726666752,
+  "tested": 4260785879,
+  "hits": 1,
+  "seconds": 283.7
+ },
+ "lloop1_equals_lloop2": true,
+ "total_seconds": 1394.4
+}

@@ -1,0 +1,11 @@
+start 2027-01-01T04:19:44Z k=48 x1=18000000000000 threads=4 out=tests/out/resume/run
+enclosure proved 2027-01-01T04:19:47Z
+start 2027-01-01T04:20:08Z k=48 x1=18000000000000 threads=4 out=tests/out/resume/run
+enclosure proved 2027-01-01T04:20:12Z
+sieve done 2027-01-01T04:20:53Z
+start 2027-01-01T04:21:57Z k=48 x1=18000000000000 threads=4 out=tests/out/resume/run
+enclosure proved 2027-01-01T04:22:01Z
+sieve done 2027-01-01T04:22:02Z
+l loop done 2027-01-01T04:23:57Z
+RESULT k=48 solutions=0
+end 2027-01-01T04:23:57Z

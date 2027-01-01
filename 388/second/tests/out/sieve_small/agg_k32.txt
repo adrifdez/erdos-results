@@ -1,0 +1,5 @@
+W 131 wheel 131:71
+class_candidates 541973
+stage2_survivors 631 sum 325858614 sumsq 220405562369862
+final_survivors 0
+exact_squares 0

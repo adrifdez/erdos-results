@@ -1,0 +1,5 @@
+W 5 wheel 5:5
+class_candidates 100000
+stage2_survivors 100000 sum 5000050000 sumsq 333338333350000
+final_survivors 100000
+exact_squares 100000

@@ -1,0 +1,1 @@
+hits_total 0 odd_and_X>=X1 0 squares []

@@ -1,0 +1,11 @@
+2027-01-01T04:56:11Z start k=52 x1=300000000000000 threads=8
+c45056854b54253fa122acecab0b710c1b769f1270b10102b06c69f309c0ba3f  search.cpp
+1a5ab721239c120547e6da5f4d1aefea6fbbf3c3a29a03e56f29b495d72ec312  runge.py
+b3a75d03bee1e512abd3e8d80dd272725c98dacb11d3ebe676bb970b3e217e19  summary.py
+8bb5a75c6f4df6bd0a068e2afce008d1eefa188621bd9753c50fda8cd487ee84  run.sh
+k=52 D=1 X1=600000000000051 |c|~8.935516e+41 c'~-2.265848e+45 eps~1.258805e+16 ell_max=2482087674302 ell_dd_min=672234 checks=OK
+selfcheck sieve: 136906 numbers vs direct products, 2588618 numbers across block boundaries vs residue tables: agree
+selfcheck ell: 400000 values, vector == scalar bitwise; max |d - exact distance| = 2.613e-15 = 14.081 u^2 a (proved bound 36 u^2 a + u)
+2027-01-01T05:33:28Z search finished
+RESULT k=52 solutions=0
+2027-01-01T05:33:28Z done

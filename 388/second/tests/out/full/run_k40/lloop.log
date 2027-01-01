@@ -1,0 +1,12 @@
+tag e72d815d8b93fcacf
+k 40
+Lo 1272012022218614091284480000001
+Hi 1272012022218614091290332817985
+l_begin 1
+l_end 1987518
+block 536870912
+blocks 1
+lfast 1048576
+gmp_only 0
+end
+l loop finished blocks [0, 1) in 0.28 s with 4 threads

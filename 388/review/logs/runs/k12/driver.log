@@ -1,0 +1,15 @@
+2027-01-01 06:30:43 start k=12 x1=1000000 threads=2 args={'k': 12, 'x1': 1000000, 'threads': 2, 'sieve1': True, 'sieve2': True, 'lloop1': True, 'lloop2': True, 'unrestricted': True, 's1chunks': 4, 's2chunks': 4, 'lchunks': 8, 'primes1': None, 'primes2': None, 'tag': ''}
+2027-01-01 06:30:43 params X1=2000011 N_lo=1111969 N_hi=1111968 W=0 e=6 r0=32 l_min=32 l_max=0 certified=True
+2027-01-01 06:30:44 sieve1 chunk 0..2203 of 8809 done
+2027-01-01 06:30:44 sieve1 chunk 2203..4406 of 8809 done
+2027-01-01 06:30:45 sieve1 chunk 4406..6609 of 8809 done
+2027-01-01 06:30:45 sieve1 chunk 6609..8809 of 8809 done
+2027-01-01 06:30:45 sieve1 {'chunks': 4, 'na': 8809, 'bits': 235350, 'survivors': 0, 'exact': 'survivors_tested 0 squares 0 []', 'seconds': 1.6}
+2027-01-01 06:30:46 sieve2 chunk 1..250000 done
+2027-01-01 06:30:46 sieve2 chunk 250001..500000 done
+2027-01-01 06:30:47 sieve2 chunk 500001..750000 done
+2027-01-01 06:30:48 sieve2 chunk 750001..1000000 done
+2027-01-01 06:30:48 sieve2 {'chunks': 4, 'bits': 1000000, 'survivors': 0, 'exact': 'survivors_tested 0 squares 0 []', 'seconds': 2.8}
+2027-01-01 06:30:48 empty: N_hi < N_lo, no X >= X1 possible
+2027-01-01 06:30:48 summary {"k": 12, "x1": 1000000, "X1": 2000011, "sieve1": {"chunks": 4, "na": 8809, "bits": 235350, "survivors": 0, "exact": "survivors_tested 0 squares 0 []", "seconds": 1.6}, "sieve2": {"chunks": 4, "bits": 1000000, "survivors": 0, "exact": "survivors_tested 0 squares 0 []", "seconds": 2.8}, "window": "empty: N_hi < N_lo, no X >= X1 possible", "total_seconds": 4.4}
+2027-01-01 06:30:48 FINISHED

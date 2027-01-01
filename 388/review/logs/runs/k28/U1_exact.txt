@@ -1,0 +1,1847 @@
+HIT l=1 X=3247980910 odd=False X>=X1=True 
+HIT l=4 X=1623990455 odd=True X>=X1=True x=811995214 square=False floor_l(X)=4
+HIT l=6 X=1325982654 odd=False X>=X1=True 
+HIT l=7 X=1227621393 odd=True X>=X1=True x=613810683 square=False floor_l(X)=7
+HIT l=13 X=900827824 odd=False X>=X1=True 
+HIT l=19 X=745137924 odd=False X>=X1=True 
+HIT l=24 X=662991327 odd=True X>=X1=True x=331495650 square=False floor_l(X)=24
+HIT l=25 X=649596182 odd=False X>=X1=True 
+HIT l=38 X=526892079 odd=True X>=X1=True x=263446026 square=False floor_l(X)=38
+HIT l=42 X=501174335 odd=True X>=X1=True x=250587154 square=False floor_l(X)=42
+HIT l=52 X=450413912 odd=False X>=X1=True 
+HIT l=54 X=441994218 odd=False X>=X1=True 
+HIT l=63 X=409207131 odd=True X>=X1=True x=204603552 square=False floor_l(X)=63
+HIT l=71 X=385464417 odd=True X>=X1=True x=192732195 square=False floor_l(X)=71
+HIT l=76 X=372568962 odd=False X>=X1=True 
+HIT l=100 X=324798091 odd=True X>=X1=True x=162399032 square=False floor_l(X)=100
+HIT l=171 X=248379308 odd=False X>=X1=True 
+HIT l=177 X=244133195 odd=True X>=X1=True x=122066584 square=False floor_l(X)=177
+HIT l=182 X=240756363 odd=True X>=X1=True x=120378168 square=False floor_l(X)=182
+HIT l=208 X=225206956 odd=False X>=X1=True 
+HIT l=216 X=220997109 odd=True X>=X1=True x=110498541 square=False floor_l(X)=216
+HIT l=230 X=214165519 odd=True X>=X1=True x=107082746 square=False floor_l(X)=230
+HIT l=238 X=210535332 odd=False X>=X1=True 
+HIT l=258 X=202210459 odd=True X>=X1=True x=101105216 square=False floor_l(X)=258
+HIT l=304 X=186284481 odd=True X>=X1=True x=93142227 square=False floor_l(X)=304
+HIT l=342 X=175630693 odd=True X>=X1=True x=87815333 square=False floor_l(X)=342
+HIT l=458 X=151768181 odd=True X>=X1=True x=75884077 square=False floor_l(X)=458
+HIT l=467 X=150298632 odd=False X>=X1=True 
+HIT l=481 X=148095182 odd=False X>=X1=True 
+HIT l=486 X=147331406 odd=False X>=X1=True 
+HIT l=535 X=140422460 odd=False X>=X1=True 
+HIT l=546 X=139000751 odd=True X>=X1=True x=69500362 square=False floor_l(X)=546
+HIT l=567 X=136402377 odd=True X>=X1=True x=68201175 square=False floor_l(X)=567
+HIT l=569 X=136162443 odd=True X>=X1=True x=68081208 square=False floor_l(X)=569
+HIT l=639 X=128488139 odd=True X>=X1=True x=64244056 square=False floor_l(X)=639
+HIT l=684 X=124189654 odd=False X>=X1=True 
+HIT l=713 X=121637841 odd=True X>=X1=True x=60818907 square=False floor_l(X)=713
+HIT l=718 X=121213571 odd=True X>=X1=True x=60606772 square=False floor_l(X)=718
+HIT l=761 X=117739216 odd=False X>=X1=True 
+HIT l=832 X=112603478 odd=False X>=X1=True 
+HIT l=907 X=107847436 odd=False X>=X1=True 
+HIT l=938 X=106050336 odd=False X>=X1=True 
+HIT l=952 X=105267666 odd=False X>=X1=True 
+HIT l=958 X=104937500 odd=False X>=X1=True 
+HIT l=1050 X=100234867 odd=True X>=X1=True x=50117420 square=False floor_l(X)=1050
+HIT l=1059 X=99808031 odd=True X>=X1=True x=49904002 square=False floor_l(X)=1059
+HIT l=1487 X=84228290 odd=False X>=X1=True 
+HIT l=1497 X=83946495 odd=True X>=X1=True x=41973234 square=False floor_l(X)=1497
+HIT l=1502 X=83806654 odd=False X>=X1=True 
+HIT l=1638 X=80252121 odd=True X>=X1=True x=40126047 square=False floor_l(X)=1638
+HIT l=1793 X=76704938 odd=False X>=X1=True 
+HIT l=1862 X=75270297 odd=True X>=X1=True x=37635135 square=False floor_l(X)=1862
+HIT l=1867 X=75169439 odd=True X>=X1=True x=37584706 square=False floor_l(X)=1867
+HIT l=1868 X=75149316 odd=False X>=X1=True 
+HIT l=1924 X=74047591 odd=True X>=X1=True x=37023782 square=False floor_l(X)=1924
+HIT l=1944 X=73665703 odd=True X>=X1=True x=36832838 square=False floor_l(X)=1944
+HIT l=2138 X=70244062 odd=False X>=X1=True 
+HIT l=2140 X=70211230 odd=False X>=X1=True 
+HIT l=2142 X=70178444 odd=False X>=X1=True 
+HIT l=2197 X=69294448 odd=False X>=X1=True 
+HIT l=2213 X=69043494 odd=False X>=X1=True 
+HIT l=2338 X=67172454 odd=False X>=X1=True 
+HIT l=2566 X=64118764 odd=False X>=X1=True 
+HIT l=2595 X=63759483 odd=True X>=X1=True x=31879728 square=False floor_l(X)=2595
+HIT l=2736 X=62094827 odd=True X>=X1=True x=31047400 square=False floor_l(X)=2736
+HIT l=3044 X=58869608 odd=False X>=X1=True 
+HIT l=3246 X=57008447 odd=True X>=X1=True x=28504210 square=False floor_l(X)=3246
+HIT l=3328 X=56301739 odd=True X>=X1=True x=28150856 square=False floor_l(X)=3328
+HIT l=3371 X=55941498 odd=False X>=X1=True 
+HIT l=3410 X=55620678 odd=False X>=X1=True 
+HIT l=3491 X=54971621 odd=True X>=X1=True x=27485797 square=False floor_l(X)=3491
+HIT l=3530 X=54667110 odd=False X>=X1=True 
+HIT l=3611 X=54050501 odd=True X>=X1=True x=27025237 square=False floor_l(X)=3611
+HIT l=3617 X=54005652 odd=False X>=X1=True 
+HIT l=3622 X=53968363 odd=True X>=X1=True x=26984168 square=False floor_l(X)=3622
+HIT l=3628 X=53923718 odd=False X>=X1=True 
+HIT l=3631 X=53901437 odd=True X>=X1=True x=26950705 square=False floor_l(X)=3631
+HIT l=3752 X=53025168 odd=False X>=X1=True 
+HIT l=3757 X=52989872 odd=False X>=X1=True 
+HIT l=3808 X=52633833 odd=True X>=X1=True x=26316903 square=False floor_l(X)=3808
+HIT l=3832 X=52468750 odd=False X>=X1=True 
+HIT l=4103 X=50706392 odd=False X>=X1=True 
+HIT l=4127 X=50558739 odd=True X>=X1=True x=25279356 square=False floor_l(X)=4127
+HIT l=4177 X=50255226 odd=False X>=X1=True 
+HIT l=4203 X=50099544 odd=False X>=X1=True 
+HIT l=4253 X=49804178 odd=False X>=X1=True 
+HIT l=4281 X=49641038 odd=False X>=X1=True 
+HIT l=4425 X=48826639 odd=True X>=X1=True x=24413306 square=False floor_l(X)=4425
+HIT l=4803 X=46865923 odd=True X>=X1=True x=23432948 square=False floor_l(X)=4803
+HIT l=5041 X=45746210 odd=False X>=X1=True 
+HIT l=5103 X=45467459 odd=True X>=X1=True x=22733716 square=False floor_l(X)=5103
+HIT l=5121 X=45387481 odd=True X>=X1=True x=22693727 square=False floor_l(X)=5121
+HIT l=5191 X=45080420 odd=False X>=X1=True 
+HIT l=5766 X=42773634 odd=False X>=X1=True 
+HIT l=5948 X=42114145 odd=True X>=X1=True x=21057059 square=False floor_l(X)=5948
+HIT l=6008 X=41903327 odd=True X>=X1=True x=20951650 square=False floor_l(X)=6008
+HIT l=6185 X=41299388 odd=False X>=X1=True 
+HIT l=6298 X=40927210 odd=False X>=X1=True 
+HIT l=6326 X=40836534 odd=False X>=X1=True 
+HIT l=6415 X=40552267 odd=True X>=X1=True x=20276120 square=False floor_l(X)=6415
+HIT l=6417 X=40545947 odd=True X>=X1=True x=20272960 square=False floor_l(X)=6417
+HIT l=6443 X=40464055 odd=True X>=X1=True x=20232014 square=False floor_l(X)=6443
+HIT l=7172 X=38352469 odd=True X>=X1=True x=19176221 square=False floor_l(X)=7172
+HIT l=7386 X=37792778 odd=False X>=X1=True 
+HIT l=7472 X=37574658 odd=False X>=X1=True 
+HIT l=7491 X=37526976 odd=False X>=X1=True 
+HIT l=7706 X=36999765 odd=True X>=X1=True x=18499869 square=False floor_l(X)=7706
+HIT l=8421 X=35394162 odd=False X>=X1=True 
+HIT l=8442 X=35350112 odd=False X>=X1=True 
+HIT l=8503 X=35223084 odd=False X>=X1=True 
+HIT l=8506 X=35216872 odd=False X>=X1=True 
+HIT l=8552 X=35122031 odd=True X>=X1=True x=17561002 square=False floor_l(X)=8552
+HIT l=8560 X=35105615 odd=True X>=X1=True x=17552794 square=False floor_l(X)=8560
+HIT l=8568 X=35089222 odd=False X>=X1=True 
+HIT l=8578 X=35068763 odd=True X>=X1=True x=17534368 square=False floor_l(X)=8578
+HIT l=8788 X=34647224 odd=False X>=X1=True 
+HIT l=8852 X=34521747 odd=True X>=X1=True x=17260860 square=False floor_l(X)=8852
+HIT l=9352 X=33586227 odd=True X>=X1=True x=16793100 square=False floor_l(X)=9352
+HIT l=10091 X=32333027 odd=True X>=X1=True x=16166500 square=False floor_l(X)=10091
+HIT l=10231 X=32111044 odd=False X>=X1=True 
+HIT l=10264 X=32059382 odd=False X>=X1=True 
+HIT l=11166 X=30737225 odd=True X>=X1=True x=15368599 square=False floor_l(X)=11166
+HIT l=11662 X=30076476 odd=False X>=X1=True 
+HIT l=11881 X=29797990 odd=False X>=X1=True 
+HIT l=11999 X=29651109 odd=True X>=X1=True x=14825541 square=False floor_l(X)=11999
+HIT l=12002 X=29647403 odd=True X>=X1=True x=14823688 square=False floor_l(X)=12002
+HIT l=12176 X=29434804 odd=False X>=X1=True 
+HIT l=12669 X=28856410 odd=False X>=X1=True 
+HIT l=12869 X=28631300 odd=False X>=X1=True 
+HIT l=12895 X=28602421 odd=True X>=X1=True x=14301197 square=False floor_l(X)=12895
+HIT l=13193 X=28277544 odd=False X>=X1=True 
+HIT l=13375 X=28084492 odd=False X>=X1=True 
+HIT l=13473 X=27982165 odd=True X>=X1=True x=13991069 square=False floor_l(X)=13473
+HIT l=13484 X=27970749 odd=True X>=X1=True x=13985361 square=False floor_l(X)=13484
+HIT l=13640 X=27810339 odd=True X>=X1=True x=13905156 square=False floor_l(X)=13640
+HIT l=13782 X=27666699 odd=True X>=X1=True x=13833336 square=False floor_l(X)=13782
+HIT l=14120 X=27333555 odd=True X>=X1=True x=13666764 square=False floor_l(X)=14120
+HIT l=14149 X=27305529 odd=True X>=X1=True x=13652751 square=False floor_l(X)=14149
+HIT l=14468 X=27002826 odd=False X>=X1=True 
+HIT l=14512 X=26961859 odd=True X>=X1=True x=13480916 square=False floor_l(X)=14512
+HIT l=14742 X=26750707 odd=True X>=X1=True x=13375340 square=False floor_l(X)=14742
+HIT l=14818 X=26682018 odd=False X>=X1=True 
+HIT l=14961 X=26554196 odd=False X>=X1=True 
+HIT l=15008 X=26512584 odd=False X>=X1=True 
+HIT l=15028 X=26494936 odd=False X>=X1=True 
+HIT l=15249 X=26302243 odd=True X>=X1=True x=13151108 square=False floor_l(X)=15249
+HIT l=15328 X=26234375 odd=True X>=X1=True x=13117174 square=False floor_l(X)=15328
+HIT l=16103 X=25595291 odd=True X>=X1=True x=12797632 square=False floor_l(X)=16103
+HIT l=16202 X=25516973 odd=True X>=X1=True x=12758473 square=False floor_l(X)=16202
+HIT l=16265 X=25467507 odd=True X>=X1=True x=12733740 square=False floor_l(X)=16265
+HIT l=16412 X=25353196 odd=False X>=X1=True 
+HIT l=16708 X=25127613 odd=True X>=X1=True x=12563793 square=False floor_l(X)=16708
+HIT l=16758 X=25090099 odd=True X>=X1=True x=12545036 square=False floor_l(X)=16758
+HIT l=16812 X=25049772 odd=False X>=X1=True 
+HIT l=17012 X=24902089 odd=True X>=X1=True x=12451031 square=False floor_l(X)=17012
+HIT l=17074 X=24856835 odd=True X>=X1=True x=12428404 square=False floor_l(X)=17074
+HIT l=17124 X=24820519 odd=True X>=X1=True x=12410246 square=False floor_l(X)=17124
+HIT l=17335 X=24669000 odd=False X>=X1=True 
+HIT l=17855 X=24307122 odd=False X>=X1=True 
+HIT l=19077 X=23515728 odd=False X>=X1=True 
+HIT l=19630 X=23182129 odd=True X>=X1=True x=11591051 square=False floor_l(X)=19630
+HIT l=19766 X=23102239 odd=True X>=X1=True x=11551106 square=False floor_l(X)=19766
+HIT l=19853 X=23051564 odd=False X>=X1=True 
+HIT l=19917 X=23014498 odd=False X>=X1=True 
+HIT l=20117 X=22899809 odd=True X>=X1=True x=11449891 square=False floor_l(X)=20117
+HIT l=20164 X=22873105 odd=True X>=X1=True x=11436539 square=False floor_l(X)=20164
+HIT l=20351 X=22767775 odd=True X>=X1=True x=11383874 square=False floor_l(X)=20351
+HIT l=20764 X=22540210 odd=False X>=X1=True 
+HIT l=21042 X=22390818 odd=False X>=X1=True 
+HIT l=21610 X=22094597 odd=True X>=X1=True x=11047285 square=False floor_l(X)=21610
+HIT l=21743 X=22026918 odd=False X>=X1=True 
+HIT l=22097 X=21849767 odd=True X>=X1=True x=10924870 square=False floor_l(X)=22097
+HIT l=22277 X=21761314 odd=False X>=X1=True 
+HIT l=22511 X=21647915 odd=True X>=X1=True x=10823944 square=False floor_l(X)=22511
+HIT l=22661 X=21576149 odd=True X>=X1=True x=10788061 square=False floor_l(X)=22661
+HIT l=22665 X=21574245 odd=True X>=X1=True x=10787109 square=False floor_l(X)=22665
+HIT l=22879 X=21473110 odd=False X>=X1=True 
+HIT l=23064 X=21386817 odd=True X>=X1=True x=10693395 square=False floor_l(X)=23064
+HIT l=23355 X=21253161 odd=True X>=X1=True x=10626567 square=False floor_l(X)=23355
+HIT l=23666 X=21113053 odd=True X>=X1=True x=10556513 square=False floor_l(X)=23666
+HIT l=23950 X=20987500 odd=False X>=X1=True 
+HIT l=24117 X=20914709 odd=True X>=X1=True x=10457341 square=False floor_l(X)=24117
+HIT l=24423 X=20783274 odd=False X>=X1=True 
+HIT l=24706 X=20663898 odd=False X>=X1=True 
+HIT l=24740 X=20649694 odd=False X>=X1=True 
+HIT l=24763 X=20640102 odd=False X>=X1=True 
+HIT l=25192 X=20463605 odd=True X>=X1=True x=10231789 square=False floor_l(X)=25192
+HIT l=25304 X=20418267 odd=True X>=X1=True x=10209120 square=False floor_l(X)=25304
+HIT l=25309 X=20416250 odd=False X>=X1=True 
+HIT l=25626 X=20289580 odd=False X>=X1=True 
+HIT l=25862 X=20196793 odd=True X>=X1=True x=10098383 square=False floor_l(X)=25862
+HIT l=26198 X=20066859 odd=True X>=X1=True x=10033416 square=False floor_l(X)=26198
+HIT l=26279 X=20035909 odd=True X>=X1=True x=10017941 square=False floor_l(X)=26279
+HIT l=26733 X=19865048 odd=False X>=X1=True 
+HIT l=27955 X=19426015 odd=True X>=X1=True x=9712994 square=False floor_l(X)=27955
+HIT l=28774 X=19147556 odd=False X>=X1=True 
+HIT l=29544 X=18896389 odd=True X>=X1=True x=9448181 square=False floor_l(X)=29544
+HIT l=29703 X=18845745 odd=True X>=X1=True x=9422859 square=False floor_l(X)=29703
+HIT l=29888 X=18787329 odd=True X>=X1=True x=9393651 square=False floor_l(X)=29888
+HIT l=29964 X=18763488 odd=False X>=X1=True 
+HIT l=30339 X=18647166 odd=False X>=X1=True 
+HIT l=30545 X=18584180 odd=False X>=X1=True 
+HIT l=30690 X=18540226 odd=False X>=X1=True 
+HIT l=31137 X=18406664 odd=False X>=X1=True 
+HIT l=31218 X=18382769 odd=True X>=X1=True x=9191371 square=False floor_l(X)=31218
+HIT l=31234 X=18378060 odd=False X>=X1=True 
+HIT l=31307 X=18356621 odd=True X>=X1=True x=9178297 square=False floor_l(X)=31307
+HIT l=31522 X=18293912 odd=False X>=X1=True 
+HIT l=31770 X=18222370 odd=False X>=X1=True 
+HIT l=32553 X=18001884 odd=False X>=X1=True 
+HIT l=32926 X=17899627 odd=True X>=X1=True x=8949800 square=False floor_l(X)=32926
+HIT l=33431 X=17763919 odd=True X>=X1=True x=8881946 square=False floor_l(X)=33431
+HIT l=33684 X=17697081 odd=True X>=X1=True x=8848527 square=False floor_l(X)=33684
+HIT l=33768 X=17675056 odd=False X>=X1=True 
+HIT l=34012 X=17611542 odd=False X>=X1=True 
+HIT l=34024 X=17608436 odd=False X>=X1=True 
+HIT l=34272 X=17544611 odd=True X>=X1=True x=8772292 square=False floor_l(X)=34272
+HIT l=35079 X=17341628 odd=False X>=X1=True 
+HIT l=35086 X=17339898 odd=False X>=X1=True 
+HIT l=35106 X=17334958 odd=False X>=X1=True 
+HIT l=35152 X=17323612 odd=False X>=X1=True 
+HIT l=35274 X=17293628 odd=False X>=X1=True 
+HIT l=35786 X=17169470 odd=False X>=X1=True 
+HIT l=36155 X=17081629 odd=True X>=X1=True x=8540801 square=False floor_l(X)=36155
+HIT l=37143 X=16852913 odd=True X>=X1=True x=8426443 square=False floor_l(X)=37143
+HIT l=37175 X=16845658 odd=False X>=X1=True 
+HIT l=37289 X=16819888 odd=False X>=X1=True 
+HIT l=37425 X=16789299 odd=True X>=X1=True x=8394636 square=False floor_l(X)=37425
+HIT l=37565 X=16757984 odd=False X>=X1=True 
+HIT l=37593 X=16751742 odd=False X>=X1=True 
+HIT l=37827 X=16699848 odd=False X>=X1=True 
+HIT l=39826 X=16275342 odd=False X>=X1=True 
+HIT l=40342 X=16170921 odd=True X>=X1=True x=8085447 square=False floor_l(X)=40342
+HIT l=40397 X=16159909 odd=True X>=X1=True x=8079941 square=False floor_l(X)=40397
+HIT l=40924 X=16055522 odd=False X>=X1=True 
+HIT l=41056 X=16029691 odd=True X>=X1=True x=8014832 square=False floor_l(X)=41056
+HIT l=44386 X=15416666 odd=False X>=X1=True 
+HIT l=44927 X=15323563 odd=True X>=X1=True x=7661768 square=False floor_l(X)=44927
+HIT l=45113 X=15291941 odd=True X>=X1=True x=7645957 square=False floor_l(X)=45113
+HIT l=45862 X=15166556 odd=False X>=X1=True 
+HIT l=45962 X=15150048 odd=False X>=X1=True 
+HIT l=46317 X=15091877 odd=True X>=X1=True x=7545925 square=False floor_l(X)=46317
+HIT l=46648 X=15038238 odd=False X>=X1=True 
+HIT l=47524 X=14898995 odd=True X>=X1=True x=7449484 square=False floor_l(X)=47524
+HIT l=48027 X=14820769 odd=True X>=X1=True x=7410371 square=False floor_l(X)=48027
+HIT l=48614 X=14731019 odd=True X>=X1=True x=7365496 square=False floor_l(X)=48614
+HIT l=48704 X=14717402 odd=False X>=X1=True 
+HIT l=49111 X=14656291 odd=True X>=X1=True x=7328132 square=False floor_l(X)=49111
+HIT l=49189 X=14644666 odd=False X>=X1=True 
+HIT l=50082 X=14513516 odd=False X>=X1=True 
+HIT l=50676 X=14428205 odd=True X>=X1=True x=7214089 square=False floor_l(X)=50676
+HIT l=51476 X=14315650 odd=False X>=X1=True 
+HIT l=51894 X=14257878 odd=False X>=X1=True 
+HIT l=51915 X=14254994 odd=False X>=X1=True 
+HIT l=52270 X=14206504 odd=False X>=X1=True 
+HIT l=52598 X=14162139 odd=True X>=X1=True x=7081056 square=False floor_l(X)=52598
+HIT l=52772 X=14138772 odd=False X>=X1=True 
+HIT l=53182 X=14084166 odd=False X>=X1=True 
+HIT l=53500 X=14042246 odd=False X>=X1=True 
+HIT l=54001 X=13976955 odd=True X>=X1=True x=6988464 square=False floor_l(X)=54001
+HIT l=56270 X=13692256 odd=False X>=X1=True 
+HIT l=56507 X=13663512 odd=False X>=X1=True 
+HIT l=56934 X=13612178 odd=False X>=X1=True 
+HIT l=57110 X=13591187 odd=True X>=X1=True x=6795580 square=False floor_l(X)=57110
+HIT l=57226 X=13577405 odd=True X>=X1=True x=6788689 square=False floor_l(X)=57226
+HIT l=57872 X=13501413 odd=True X>=X1=True x=6750693 square=False floor_l(X)=57872
+HIT l=58255 X=13456957 odd=True X>=X1=True x=6728465 square=False floor_l(X)=58255
+HIT l=59272 X=13341009 odd=True X>=X1=True x=6670491 square=False floor_l(X)=59272
+HIT l=59749 X=13287649 odd=True X>=X1=True x=6643811 square=False floor_l(X)=59749
+HIT l=59844 X=13277098 odd=False X>=X1=True 
+HIT l=60032 X=13256292 odd=False X>=X1=True 
+HIT l=60112 X=13247468 odd=False X>=X1=True 
+HIT l=61861 X=13058852 odd=False X>=X1=True 
+HIT l=62282 X=13014641 odd=True X>=X1=True x=6507307 square=False floor_l(X)=62282
+HIT l=62987 X=12941601 odd=True X>=X1=True x=6470787 square=False floor_l(X)=62987
+HIT l=63238 X=12915892 odd=False X>=X1=True 
+HIT l=63654 X=12873618 odd=False X>=X1=True 
+HIT l=63663 X=12872708 odd=False X>=X1=True 
+HIT l=65113 X=12728570 odd=False X>=X1=True 
+HIT l=65215 X=12718612 odd=False X>=X1=True 
+HIT l=65648 X=12676598 odd=False X>=X1=True 
+HIT l=67248 X=12524886 odd=False X>=X1=True 
+HIT l=67419 X=12508992 odd=False X>=X1=True 
+HIT l=67773 X=12476280 odd=False X>=X1=True 
+HIT l=67971 X=12458095 odd=True X>=X1=True x=6229034 square=False floor_l(X)=67971
+HIT l=69340 X=12334500 odd=False X>=X1=True 
+HIT l=69354 X=12333255 odd=True X>=X1=True x=6166614 square=False floor_l(X)=69354
+HIT l=69726 X=12300311 odd=True X>=X1=True x=6150142 square=False floor_l(X)=69726
+HIT l=69731 X=12299870 odd=False X>=X1=True 
+HIT l=69761 X=12297225 odd=True X>=X1=True x=6148599 square=False floor_l(X)=69761
+HIT l=69827 X=12291412 odd=False X>=X1=True 
+HIT l=69997 X=12276477 odd=True X>=X1=True x=6138225 square=False floor_l(X)=69997
+HIT l=70582 X=12225496 odd=False X>=X1=True 
+HIT l=70751 X=12210886 odd=False X>=X1=True 
+HIT l=71420 X=12153561 odd=True X>=X1=True x=6076767 square=False floor_l(X)=71420
+HIT l=71462 X=12149989 odd=True X>=X1=True x=6074981 square=False floor_l(X)=71462
+HIT l=72379 X=12072777 odd=True X>=X1=True x=6036375 square=False floor_l(X)=72379
+HIT l=72861 X=12032778 odd=False X>=X1=True 
+HIT l=72894 X=12030054 odd=False X>=X1=True 
+HIT l=73393 X=11989088 odd=False X>=X1=True 
+HIT l=75209 X=11843459 odd=True X>=X1=True x=5921716 square=False floor_l(X)=75209
+HIT l=75473 X=11822727 odd=True X>=X1=True x=5911350 square=False floor_l(X)=75473
+HIT l=75789 X=11798054 odd=False X>=X1=True 
+HIT l=76258 X=11761718 odd=False X>=X1=True 
+HIT l=76267 X=11761024 odd=False X>=X1=True 
+HIT l=76308 X=11757864 odd=False X>=X1=True 
+HIT l=76527 X=11741028 odd=False X>=X1=True 
+HIT l=76633 X=11732905 odd=True X>=X1=True x=5866439 square=False floor_l(X)=76633
+HIT l=79055 X=11551777 odd=True X>=X1=True x=5775875 square=False floor_l(X)=79055
+HIT l=79179 X=11542728 odd=False X>=X1=True 
+HIT l=79412 X=11525782 odd=False X>=X1=True 
+HIT l=79635 X=11509633 odd=True X>=X1=True x=5754803 square=False floor_l(X)=79635
+HIT l=79668 X=11507249 odd=True X>=X1=True x=5753611 square=False floor_l(X)=79668
+HIT l=80067 X=11478541 odd=True X>=X1=True x=5739257 square=False floor_l(X)=80067
+HIT l=80219 X=11467661 odd=True X>=X1=True x=5733817 square=False floor_l(X)=80219
+HIT l=81454 X=11380393 odd=True X>=X1=True x=5690183 square=False floor_l(X)=81454
+HIT l=83056 X=11270105 odd=True X>=X1=True x=5635039 square=False floor_l(X)=83056
+HIT l=84102 X=11199801 odd=True X>=X1=True x=5599887 square=False floor_l(X)=84102
+HIT l=84168 X=11195409 odd=True X>=X1=True x=5597691 square=False floor_l(X)=84168
+HIT l=85098 X=11134066 odd=False X>=X1=True 
+HIT l=86972 X=11013459 odd=True X>=X1=True x=5506716 square=False floor_l(X)=86972
+HIT l=88147 X=10939808 odd=False X>=X1=True 
+HIT l=88171 X=10938319 odd=True X>=X1=True x=5469146 square=False floor_l(X)=88171
+HIT l=88226 X=10934909 odd=True X>=X1=True x=5467441 square=False floor_l(X)=88226
+HIT l=88250 X=10933422 odd=False X>=X1=True 
+HIT l=88655 X=10908420 odd=False X>=X1=True 
+HIT l=89011 X=10886584 odd=False X>=X1=True 
+HIT l=89108 X=10880657 odd=True X>=X1=True x=5440315 square=False floor_l(X)=89108
+HIT l=89845 X=10835938 odd=False X>=X1=True 
+HIT l=90551 X=10793613 odd=True X>=X1=True x=5396793 square=False floor_l(X)=90551
+HIT l=91417 X=10742367 odd=True X>=X1=True x=5371170 square=False floor_l(X)=91417
+HIT l=91501 X=10737435 odd=True X>=X1=True x=5368704 square=False floor_l(X)=91501
+HIT l=91516 X=10736555 odd=True X>=X1=True x=5368264 square=False floor_l(X)=91516
+HIT l=91898 X=10714217 odd=True X>=X1=True x=5357095 square=False floor_l(X)=91898
+HIT l=92549 X=10676468 odd=False X>=X1=True 
+HIT l=93281 X=10634495 odd=True X>=X1=True x=5317234 square=False floor_l(X)=93281
+HIT l=93286 X=10634210 odd=False X>=X1=True 
+HIT l=93863 X=10601474 odd=False X>=X1=True 
+HIT l=94601 X=10560041 odd=True X>=X1=True x=5280007 square=False floor_l(X)=94601
+HIT l=95800 X=10493750 odd=False X>=X1=True 
+HIT l=96159 X=10474143 odd=True X>=X1=True x=5237058 square=False floor_l(X)=96159
+HIT l=96671 X=10446369 odd=True X>=X1=True x=5223171 square=False floor_l(X)=96671
+HIT l=97692 X=10391637 odd=True X>=X1=True x=5195805 square=False floor_l(X)=97692
+HIT l=97727 X=10389776 odd=False X>=X1=True 
+HIT l=97762 X=10387916 odd=False X>=X1=True 
+HIT l=97993 X=10375665 odd=True X>=X1=True x=5187819 square=False floor_l(X)=97993
+HIT l=98714 X=10337704 odd=False X>=X1=True 
+HIT l=98824 X=10331949 odd=True X>=X1=True x=5165961 square=False floor_l(X)=98824
+HIT l=98960 X=10324847 odd=True X>=X1=True x=5162410 square=False floor_l(X)=98960
+HIT l=99052 X=10320051 odd=True X>=X1=True x=5160012 square=False floor_l(X)=99052
+HIT l=100506 X=10245130 odd=False X>=X1=True 
+HIT l=101236 X=10208125 odd=True X>=X1=True x=5104049 square=False floor_l(X)=101236
+HIT l=101363 X=10201728 odd=False X>=X1=True 
+HIT l=101473 X=10196197 odd=True X>=X1=True x=5098085 square=False floor_l(X)=101473
+HIT l=101742 X=10182709 odd=True X>=X1=True x=5091341 square=False floor_l(X)=101742
+HIT l=102504 X=10144790 odd=False X>=X1=True 
+HIT l=102786 X=10130864 odd=False X>=X1=True 
+HIT l=102903 X=10125103 odd=True X>=X1=True x=5062538 square=False floor_l(X)=102903
+HIT l=103771 X=10082668 odd=False X>=X1=True 
+HIT l=103957 X=10073644 odd=False X>=X1=True 
+HIT l=104359 X=10054223 odd=True X>=X1=True x=5027098 square=False floor_l(X)=104359
+HIT l=104762 X=10034866 odd=False X>=X1=True 
+HIT l=104958 X=10025492 odd=False X>=X1=True 
+HIT l=104986 X=10024155 odd=True X>=X1=True x=5012064 square=False floor_l(X)=104986
+HIT l=105177 X=10015049 odd=True X>=X1=True x=5007511 square=False floor_l(X)=105177
+HIT l=106502 X=9952555 odd=True X>=X1=True x=4976264 square=False floor_l(X)=106502
+HIT l=106932 X=9932524 odd=False X>=X1=True 
+HIT l=107991 X=9883703 odd=True X>=X1=True x=4941838 square=False floor_l(X)=107991
+HIT l=108393 X=9865358 odd=False X>=X1=True 
+HIT l=108867 X=9843858 odd=False X>=X1=True 
+HIT l=109039 X=9836091 odd=True X>=X1=True x=4918032 square=False floor_l(X)=109039
+HIT l=111542 X=9725104 odd=False X>=X1=True 
+HIT l=112117 X=9700134 odd=False X>=X1=True 
+HIT l=112886 X=9667038 odd=False X>=X1=True 
+HIT l=115096 X=9573778 odd=False X>=X1=True 
+HIT l=115166 X=9570868 odd=False X>=X1=True 
+HIT l=116090 X=9532703 odd=True X>=X1=True x=4766338 square=False floor_l(X)=116090
+HIT l=116753 X=9505598 odd=False X>=X1=True 
+HIT l=117473 X=9476423 odd=True X>=X1=True x=4738198 square=False floor_l(X)=117473
+HIT l=118106 X=9450994 odd=False X>=X1=True 
+HIT l=118737 X=9425848 odd=False X>=X1=True 
+HIT l=119856 X=9381744 odd=False X>=X1=True 
+HIT l=120497 X=9356757 odd=True X>=X1=True x=4678365 square=False floor_l(X)=120497
+HIT l=120797 X=9345131 odd=True X>=X1=True x=4672552 square=False floor_l(X)=120797
+HIT l=121356 X=9323583 odd=True X>=X1=True x=4661778 square=False floor_l(X)=121356
+HIT l=121393 X=9322162 odd=False X>=X1=True 
+HIT l=122180 X=9292090 odd=False X>=X1=True 
+HIT l=122739 X=9270906 odd=False X>=X1=True 
+HIT l=122760 X=9270113 odd=True X>=X1=True x=4635043 square=False floor_l(X)=122760
+HIT l=124038 X=9222233 odd=True X>=X1=True x=4611103 square=False floor_l(X)=124038
+HIT l=124548 X=9203332 odd=False X>=X1=True 
+HIT l=124936 X=9189030 odd=False X>=X1=True 
+HIT l=124962 X=9188074 odd=False X>=X1=True 
+HIT l=126025 X=9149242 odd=False X>=X1=True 
+HIT l=126088 X=9146956 odd=False X>=X1=True 
+HIT l=126622 X=9127648 odd=False X>=X1=True 
+HIT l=127080 X=9111185 odd=True X>=X1=True x=4555579 square=False floor_l(X)=127080
+HIT l=127341 X=9101843 odd=True X>=X1=True x=4550908 square=False floor_l(X)=127341
+HIT l=129775 X=9016084 odd=False X>=X1=True 
+HIT l=129854 X=9013341 odd=True X>=X1=True x=4506657 square=False floor_l(X)=129854
+HIT l=130212 X=9000942 odd=False X>=X1=True 
+HIT l=131394 X=8960365 odd=True X>=X1=True x=4480169 square=False floor_l(X)=131394
+HIT l=132095 X=8936558 odd=False X>=X1=True 
+HIT l=133362 X=8894006 odd=False X>=X1=True 
+HIT l=134963 X=8841096 odd=False X>=X1=True 
+HIT l=135072 X=8837528 odd=False X>=X1=True 
+HIT l=135443 X=8825416 odd=False X>=X1=True 
+HIT l=136048 X=8805771 odd=True X>=X1=True x=4402872 square=False floor_l(X)=136048
+HIT l=136096 X=8804218 odd=False X>=X1=True 
+HIT l=136165 X=8801987 odd=True X>=X1=True x=4400980 square=False floor_l(X)=136165
+HIT l=136213 X=8800436 odd=False X>=X1=True 
+HIT l=136307 X=8797401 odd=True X>=X1=True x=4398687 square=False floor_l(X)=136307
+HIT l=136497 X=8791276 odd=False X>=X1=True 
+HIT l=136841 X=8780219 odd=True X>=X1=True x=4390096 square=False floor_l(X)=136841
+HIT l=137019 X=8774514 odd=False X>=X1=True 
+HIT l=137417 X=8761798 odd=False X>=X1=True 
+HIT l=137758 X=8750947 odd=True X>=X1=True x=4375460 square=False floor_l(X)=137758
+HIT l=138485 X=8727947 odd=True X>=X1=True x=4363960 square=False floor_l(X)=138485
+HIT l=139417 X=8698725 odd=True X>=X1=True x=4349349 square=False floor_l(X)=139417
+HIT l=140316 X=8670814 odd=False X>=X1=True 
+HIT l=140344 X=8669949 odd=True X>=X1=True x=4334961 square=False floor_l(X)=140344
+HIT l=140424 X=8667479 odd=True X>=X1=True x=4333726 square=False floor_l(X)=140424
+HIT l=140608 X=8661806 odd=False X>=X1=True 
+HIT l=141096 X=8646814 odd=False X>=X1=True 
+HIT l=141205 X=8643476 odd=False X>=X1=True 
+HIT l=141378 X=8638186 odd=False X>=X1=True 
+HIT l=142142 X=8614940 odd=False X>=X1=True 
+HIT l=143144 X=8584735 odd=True X>=X1=True x=4292354 square=False floor_l(X)=143144
+HIT l=143266 X=8581079 odd=True X>=X1=True x=4290526 square=False floor_l(X)=143266
+HIT l=144667 X=8539427 odd=True X>=X1=True x=4269700 square=False floor_l(X)=144667
+HIT l=145970 X=8501228 odd=False X>=X1=True 
+HIT l=146229 X=8493696 odd=False X>=X1=True 
+HIT l=146385 X=8489169 odd=True X>=X1=True x=4244571 square=False floor_l(X)=146385
+HIT l=148322 X=8433555 odd=True X>=X1=True x=4216764 square=False floor_l(X)=148322
+HIT l=148579 X=8426258 odd=False X>=X1=True 
+HIT l=148700 X=8422829 odd=True X>=X1=True x=4211401 square=False floor_l(X)=148700
+HIT l=149156 X=8409944 odd=False X>=X1=True 
+HIT l=149289 X=8406197 odd=True X>=X1=True x=4203085 square=False floor_l(X)=149289
+HIT l=149555 X=8398718 odd=False X>=X1=True 
+HIT l=149809 X=8391595 odd=True X>=X1=True x=4195784 square=False floor_l(X)=149809
+HIT l=150260 X=8378992 odd=False X>=X1=True 
+HIT l=150372 X=8375871 odd=True X>=X1=True x=4187922 square=False floor_l(X)=150372
+HIT l=151253 X=8351442 odd=False X>=X1=True 
+HIT l=151308 X=8349924 odd=False X>=X1=True 
+HIT l=151462 X=8345678 odd=False X>=X1=True 
+HIT l=152665 X=8312731 odd=True X>=X1=True x=4156352 square=False floor_l(X)=152665
+HIT l=153353 X=8294063 odd=True X>=X1=True x=4147018 square=False floor_l(X)=153353
+HIT l=154418 X=8265412 odd=False X>=X1=True 
+HIT l=156015 X=8223000 odd=False X>=X1=True 
+HIT l=156399 X=8212899 odd=True X>=X1=True x=4106436 square=False floor_l(X)=156399
+HIT l=156685 X=8205400 odd=False X>=X1=True 
+HIT l=156941 X=8198705 odd=True X>=X1=True x=4099339 square=False floor_l(X)=156941
+HIT l=157186 X=8192313 odd=True X>=X1=True x=4096143 square=False floor_l(X)=157186
+HIT l=157450 X=8185442 odd=False X>=X1=True 
+HIT l=159304 X=8137671 odd=True X>=X1=True x=4068822 square=False floor_l(X)=159304
+HIT l=159607 X=8129943 odd=True X>=X1=True x=4064958 square=False floor_l(X)=159607
+HIT l=159710 X=8127321 odd=True X>=X1=True x=4063647 square=False floor_l(X)=159710
+HIT l=160695 X=8102374 odd=False X>=X1=True 
+HIT l=161043 X=8093615 odd=True X>=X1=True x=4046794 square=False floor_l(X)=161043
+HIT l=161075 X=8092811 odd=True X>=X1=True x=4046392 square=False floor_l(X)=161075
+HIT l=162695 X=8052419 odd=True X>=X1=True x=4026196 square=False floor_l(X)=162695
+HIT l=162982 X=8045326 odd=False X>=X1=True 
+HIT l=163441 X=8034021 odd=True X>=X1=True x=4016997 square=False floor_l(X)=163441
+HIT l=163497 X=8032645 odd=True X>=X1=True x=4016309 square=False floor_l(X)=163497
+HIT l=163696 X=8027761 odd=True X>=X1=True x=4013867 square=False floor_l(X)=163696
+HIT l=164181 X=8015895 odd=True X>=X1=True x=4007934 square=False floor_l(X)=164181
+HIT l=164497 X=8008192 odd=False X>=X1=True 
+HIT l=165182 X=7991570 odd=False X>=X1=True 
+HIT l=165338 X=7987799 odd=True X>=X1=True x=3993886 square=False floor_l(X)=165338
+HIT l=166283 X=7965069 odd=True X>=X1=True x=3982521 square=False floor_l(X)=166283
+HIT l=166711 X=7954838 odd=False X>=X1=True 
+HIT l=167290 X=7941060 odd=False X>=X1=True 
+HIT l=171693 X=7838576 odd=False X>=X1=True 
+HIT l=174786 X=7768911 odd=True X>=X1=True x=3884442 square=False floor_l(X)=174786
+HIT l=175483 X=7753467 odd=True X>=X1=True x=3876720 square=False floor_l(X)=175483
+HIT l=175623 X=7750376 odd=False X>=X1=True 
+HIT l=177315 X=7713309 odd=True X>=X1=True x=3856641 square=False floor_l(X)=177315
+HIT l=177319 X=7713222 odd=False X>=X1=True 
+HIT l=177544 X=7708333 odd=True X>=X1=True x=3854153 square=False floor_l(X)=177544
+HIT l=179146 X=7673790 odd=False X>=X1=True 
+HIT l=179827 X=7659246 odd=False X>=X1=True 
+HIT l=179957 X=7656479 odd=True X>=X1=True x=3828226 square=False floor_l(X)=179957
+HIT l=180545 X=7644001 odd=True X>=X1=True x=3821987 square=False floor_l(X)=180545
+HIT l=183448 X=7583278 odd=False X>=X1=True 
+HIT l=183848 X=7575024 odd=False X>=X1=True 
+HIT l=184231 X=7567146 odd=False X>=X1=True 
+HIT l=184907 X=7553301 odd=True X>=X1=True x=3776637 square=False floor_l(X)=184907
+HIT l=186592 X=7519119 odd=True X>=X1=True x=3759546 square=False floor_l(X)=186592
+HIT l=186823 X=7514469 odd=True X>=X1=True x=3757221 square=False floor_l(X)=186823
+HIT l=187255 X=7505796 odd=False X>=X1=True 
+HIT l=188162 X=7487684 odd=False X>=X1=True 
+HIT l=189378 X=7463606 odd=False X>=X1=True 
+HIT l=189415 X=7462877 odd=True X>=X1=True x=3731425 square=False floor_l(X)=189415
+HIT l=189677 X=7457721 odd=True X>=X1=True x=3728847 square=False floor_l(X)=189677
+HIT l=190255 X=7446384 odd=False X>=X1=True 
+HIT l=191319 X=7425649 odd=True X>=X1=True x=3712811 square=False floor_l(X)=191319
+HIT l=192650 X=7399953 odd=True X>=X1=True x=3699963 square=False floor_l(X)=192650
+HIT l=194495 X=7364771 odd=True X>=X1=True x=3682372 square=False floor_l(X)=194495
+HIT l=194816 X=7358701 odd=True X>=X1=True x=3679337 square=False floor_l(X)=194816
+HIT l=194923 X=7356681 odd=True X>=X1=True x=3678327 square=False floor_l(X)=194923
+HIT l=195687 X=7342306 odd=False X>=X1=True 
+HIT l=195869 X=7338894 odd=False X>=X1=True 
+HIT l=196756 X=7322333 odd=True X>=X1=True x=3661153 square=False floor_l(X)=196756
+HIT l=196819 X=7321161 odd=True X>=X1=True x=3660567 square=False floor_l(X)=196819
+HIT l=197065 X=7316590 odd=False X>=X1=True 
+HIT l=197106 X=7315829 odd=True X>=X1=True x=3657901 square=False floor_l(X)=197106
+HIT l=197905 X=7301046 odd=False X>=X1=True 
+HIT l=200328 X=7256758 odd=False X>=X1=True 
+HIT l=202223 X=7222677 odd=True X>=X1=True x=3611325 square=False floor_l(X)=202223
+HIT l=202278 X=7221695 odd=True X>=X1=True x=3610834 square=False floor_l(X)=202278
+HIT l=202405 X=7219429 odd=True X>=X1=True x=3609701 square=False floor_l(X)=202405
+HIT l=202417 X=7219215 odd=True X>=X1=True x=3609594 square=False floor_l(X)=202417
+HIT l=203278 X=7203910 odd=False X>=X1=True 
+HIT l=203985 X=7191415 odd=True X>=X1=True x=3595694 square=False floor_l(X)=203985
+HIT l=204673 X=7179318 odd=False X>=X1=True 
+HIT l=205904 X=7157825 odd=True X>=X1=True x=3578899 square=False floor_l(X)=205904
+HIT l=206439 X=7148544 odd=False X>=X1=True 
+HIT l=207576 X=7128939 odd=True X>=X1=True x=3564456 square=False floor_l(X)=207576
+HIT l=207660 X=7127497 odd=True X>=X1=True x=3563735 square=False floor_l(X)=207660
+HIT l=208466 X=7113705 odd=True X>=X1=True x=3556839 square=False floor_l(X)=208466
+HIT l=209080 X=7103252 odd=False X>=X1=True 
+HIT l=209895 X=7089448 odd=False X>=X1=True 
+HIT l=210195 X=7084387 odd=True X>=X1=True x=3542180 square=False floor_l(X)=210195
+HIT l=210838 X=7073576 odd=False X>=X1=True 
+HIT l=211088 X=7069386 odd=False X>=X1=True 
+HIT l=212728 X=7042083 odd=True X>=X1=True x=3521028 square=False floor_l(X)=212728
+HIT l=212894 X=7039337 odd=True X>=X1=True x=3519655 square=False floor_l(X)=212894
+HIT l=214000 X=7021123 odd=True X>=X1=True x=3510548 square=False floor_l(X)=214000
+HIT l=215623 X=6994649 odd=True X>=X1=True x=3497311 square=False floor_l(X)=215623
+HIT l=218347 X=6950881 odd=True X>=X1=True x=3475427 square=False floor_l(X)=218347
+HIT l=218438 X=6949433 odd=True X>=X1=True x=3474703 square=False floor_l(X)=218439
+HIT l=218951 X=6941287 odd=True X>=X1=True x=3470630 square=False floor_l(X)=218951
+HIT l=219807 X=6927758 odd=False X>=X1=True 
+HIT l=220047 X=6923979 odd=True X>=X1=True x=3461976 square=False floor_l(X)=220047
+HIT l=222354 X=6887966 odd=False X>=X1=True 
+HIT l=222447 X=6886526 odd=False X>=X1=True 
+HIT l=222867 X=6880034 odd=False X>=X1=True 
+HIT l=223055 X=6877134 odd=False X>=X1=True 
+HIT l=223145 X=6875747 odd=True X>=X1=True x=3437860 square=False floor_l(X)=223145
+HIT l=223202 X=6874869 odd=True X>=X1=True x=3437421 square=False floor_l(X)=223202
+HIT l=223394 X=6871914 odd=False X>=X1=True 
+HIT l=223985 X=6862842 odd=False X>=X1=True 
+HIT l=225080 X=6846128 odd=False X>=X1=True 
+HIT l=225817 X=6834947 odd=True X>=X1=True x=3417460 square=False floor_l(X)=225817
+HIT l=226028 X=6831756 odd=False X>=X1=True 
+HIT l=227736 X=6806089 odd=True X>=X1=True x=3403031 square=False floor_l(X)=227736
+HIT l=228761 X=6790824 odd=False X>=X1=True 
+HIT l=229877 X=6774320 odd=False X>=X1=True 
+HIT l=230491 X=6765291 odd=True X>=X1=True x=3382632 square=False floor_l(X)=230491
+HIT l=231351 X=6752705 odd=True X>=X1=True x=3376339 square=False floor_l(X)=231351
+HIT l=232061 X=6742367 odd=True X>=X1=True x=3371170 square=False floor_l(X)=232061
+HIT l=235289 X=6695957 odd=True X>=X1=True x=3347965 square=False floor_l(X)=235289
+HIT l=235718 X=6689861 odd=True X>=X1=True x=3344917 square=False floor_l(X)=235718
+HIT l=235782 X=6688953 odd=True X>=X1=True x=3344463 square=False floor_l(X)=235782
+HIT l=238398 X=6652152 odd=False X>=X1=True 
+HIT l=239376 X=6638549 odd=True X>=X1=True x=3319261 square=False floor_l(X)=239376
+HIT l=240128 X=6628146 odd=False X>=X1=True 
+HIT l=240158 X=6627732 odd=False X>=X1=True 
+HIT l=240448 X=6623734 odd=False X>=X1=True 
+HIT l=241337 X=6611523 odd=True X>=X1=True x=3305748 square=False floor_l(X)=241337
+HIT l=241549 X=6608621 odd=True X>=X1=True x=3304297 square=False floor_l(X)=241549
+HIT l=242317 X=6598140 odd=False X>=X1=True 
+HIT l=242535 X=6595174 odd=False X>=X1=True 
+HIT l=243041 X=6588305 odd=True X>=X1=True x=3294139 square=False floor_l(X)=243041
+HIT l=243994 X=6575426 odd=False X>=X1=True 
+HIT l=246551 X=6541240 odd=False X>=X1=True 
+HIT l=247444 X=6529426 odd=False X>=X1=True 
+HIT l=251003 X=6482970 odd=False X>=X1=True 
+HIT l=251645 X=6474695 odd=True X>=X1=True x=3237334 square=False floor_l(X)=251645
+HIT l=252482 X=6463954 odd=False X>=X1=True 
+HIT l=252619 X=6462201 odd=True X>=X1=True x=3231087 square=False floor_l(X)=252619
+HIT l=252952 X=6457946 odd=False X>=X1=True 
+HIT l=253130 X=6455675 odd=True X>=X1=True x=3227824 square=False floor_l(X)=253130
+HIT l=254359 X=6440060 odd=False X>=X1=True 
+HIT l=254616 X=6436809 odd=True X>=X1=True x=3218391 square=False floor_l(X)=254616
+HIT l=254652 X=6436354 odd=False X>=X1=True 
+HIT l=256615 X=6411689 odd=True X>=X1=True x=3205831 square=False floor_l(X)=256615
+HIT l=256742 X=6410103 odd=True X>=X1=True x=3205038 square=False floor_l(X)=256742
+HIT l=257023 X=6406598 odd=False X>=X1=True 
+HIT l=258310 X=6390618 odd=False X>=X1=True 
+HIT l=258582 X=6387256 odd=False X>=X1=True 
+HIT l=260452 X=6364285 odd=True X>=X1=True x=3182129 square=False floor_l(X)=260453
+HIT l=260860 X=6359306 odd=False X>=X1=True 
+HIT l=262592 X=6338299 odd=True X>=X1=True x=3169136 square=False floor_l(X)=262592
+HIT l=264265 X=6318204 odd=False X>=X1=True 
+HIT l=264490 X=6315516 odd=False X>=X1=True 
+HIT l=265141 X=6307758 odd=False X>=X1=True 
+HIT l=265453 X=6304050 odd=False X>=X1=True 
+HIT l=266790 X=6288234 odd=False X>=X1=True 
+HIT l=267311 X=6282103 odd=True X>=X1=True x=3141038 square=False floor_l(X)=267311
+HIT l=267327 X=6281915 odd=True X>=X1=True x=3140944 square=False floor_l(X)=267327
+HIT l=268142 X=6272361 odd=True X>=X1=True x=3136167 square=False floor_l(X)=268142
+HIT l=268310 X=6270397 odd=True X>=X1=True x=3135185 square=False floor_l(X)=268310
+HIT l=268922 X=6263258 odd=False X>=X1=True 
+HIT l=268992 X=6262443 odd=True X>=X1=True x=3131208 square=False floor_l(X)=268992
+HIT l=269676 X=6254496 odd=False X>=X1=True 
+HIT l=269835 X=6252653 odd=True X>=X1=True x=3126313 square=False floor_l(X)=269835
+HIT l=270190 X=6248544 odd=False X>=X1=True 
+HIT l=270247 X=6247885 odd=True X>=X1=True x=3123929 square=False floor_l(X)=270247
+HIT l=271092 X=6238140 odd=False X>=X1=True 
+HIT l=272341 X=6223819 odd=True X>=X1=True x=3111896 square=False floor_l(X)=272341
+HIT l=273051 X=6215722 odd=False X>=X1=True 
+HIT l=274915 X=6194614 odd=False X>=X1=True 
+HIT l=276445 X=6177448 odd=False X>=X1=True 
+HIT l=277318 X=6167717 odd=True X>=X1=True x=3083845 square=False floor_l(X)=277318
+HIT l=277360 X=6167250 odd=False X>=X1=True 
+HIT l=278924 X=6149935 odd=True X>=X1=True x=3074954 square=False floor_l(X)=278924
+HIT l=279150 X=6147445 odd=True X>=X1=True x=3073709 square=False floor_l(X)=279151
+HIT l=279308 X=6145706 odd=False X>=X1=True 
+HIT l=281106 X=6126020 odd=False X>=X1=True 
+HIT l=281263 X=6124310 odd=False X>=X1=True 
+HIT l=281590 X=6120753 odd=True X>=X1=True x=3060363 square=False floor_l(X)=281590
+HIT l=281737 X=6119156 odd=False X>=X1=True 
+HIT l=282169 X=6114470 odd=False X>=X1=True 
+HIT l=282328 X=6112748 odd=False X>=X1=True 
+HIT l=282670 X=6109049 odd=True X>=X1=True x=3054511 square=False floor_l(X)=282670
+HIT l=283004 X=6105443 odd=True X>=X1=True x=3052708 square=False floor_l(X)=283004
+HIT l=286073 X=6072605 odd=True X>=X1=True x=3036289 square=False floor_l(X)=286073
+HIT l=288862 X=6043218 odd=False X>=X1=True 
+HIT l=289138 X=6040333 odd=True X>=X1=True x=3020153 square=False floor_l(X)=289138
+HIT l=289174 X=6039957 odd=True X>=X1=True x=3019965 square=False floor_l(X)=289174
+HIT l=289338 X=6038245 odd=True X>=X1=True x=3019109 square=False floor_l(X)=289338
+HIT l=290857 X=6022457 odd=True X>=X1=True x=3011215 square=False floor_l(X)=290857
+HIT l=291444 X=6016389 odd=True X>=X1=True x=3008181 square=False floor_l(X)=291444
+HIT l=291576 X=6015027 odd=True X>=X1=True x=3007500 square=False floor_l(X)=291576
+HIT l=292754 X=6002913 odd=True X>=X1=True x=3001443 square=False floor_l(X)=292754
+HIT l=292977 X=6000628 odd=False X>=X1=True 
+HIT l=293572 X=5994544 odd=False X>=X1=True 
+HIT l=293921 X=5990984 odd=False X>=X1=True 
+HIT l=295795 X=5971976 odd=False X>=X1=True 
+HIT l=297025 X=5959598 odd=False X>=X1=True 
+HIT l=298643 X=5943432 odd=False X>=X1=True 
+HIT l=299370 X=5936211 odd=True X>=X1=True x=2968092 square=False floor_l(X)=299370
+HIT l=300945 X=5920657 odd=True X>=X1=True x=2960315 square=False floor_l(X)=300945
+HIT l=302991 X=5900633 odd=True X>=X1=True x=2950303 square=False floor_l(X)=302991
+HIT l=303010 X=5900448 odd=False X>=X1=True 
+HIT l=303156 X=5899027 odd=True X>=X1=True x=2949500 square=False floor_l(X)=303156
+HIT l=305032 X=5880859 odd=True X>=X1=True x=2940416 square=False floor_l(X)=305032
+HIT l=305068 X=5880512 odd=False X>=X1=True 
+HIT l=305232 X=5878932 odd=False X>=X1=True 
+HIT l=305259 X=5878672 odd=False X>=X1=True 
+HIT l=306108 X=5870514 odd=False X>=X1=True 
+HIT l=306407 X=5867649 odd=True X>=X1=True x=2933811 square=False floor_l(X)=306407
+HIT l=306803 X=5863861 odd=True X>=X1=True x=2931917 square=False floor_l(X)=306803
+HIT l=306839 X=5863517 odd=True X>=X1=True x=2931745 square=False floor_l(X)=306839
+HIT l=310441 X=5829401 odd=True X>=X1=True x=2914687 square=False floor_l(X)=310441
+HIT l=310766 X=5826352 odd=False X>=X1=True 
+HIT l=312151 X=5813412 odd=False X>=X1=True 
+HIT l=312287 X=5812146 odd=False X>=X1=True 
+HIT l=314335 X=5793181 odd=True X>=X1=True x=2896577 square=False floor_l(X)=314335
+HIT l=314410 X=5792490 odd=False X>=X1=True 
+HIT l=314835 X=5788579 odd=True X>=X1=True x=2894276 square=False floor_l(X)=314835
+HIT l=315774 X=5779966 odd=False X>=X1=True 
+HIT l=316451 X=5773780 odd=False X>=X1=True 
+HIT l=316559 X=5772795 odd=True X>=X1=True x=2886384 square=False floor_l(X)=316559
+HIT l=316716 X=5771364 odd=False X>=X1=True 
+HIT l=316725 X=5771282 odd=False X>=X1=True 
+HIT l=317648 X=5762891 odd=True X>=X1=True x=2881432 square=False floor_l(X)=317648
+HIT l=318983 X=5750819 odd=True X>=X1=True x=2875396 square=False floor_l(X)=318983
+HIT l=321725 X=5726260 odd=False X>=X1=True 
+HIT l=323197 X=5713205 odd=True X>=X1=True x=2856589 square=False floor_l(X)=323197
+HIT l=323234 X=5712878 odd=False X>=X1=True 
+HIT l=323313 X=5712180 odd=False X>=X1=True 
+HIT l=323337 X=5711968 odd=False X>=X1=True 
+HIT l=327251 X=5677707 odd=True X>=X1=True x=2838840 square=False floor_l(X)=327251
+HIT l=329802 X=5655706 odd=False X>=X1=True 
+HIT l=330278 X=5651629 odd=True X>=X1=True x=2825801 square=False floor_l(X)=330279
+HIT l=336825 X=5596433 odd=True X>=X1=True x=2798203 square=False floor_l(X)=336825
+HIT l=337951 X=5587102 odd=False X>=X1=True 
+HIT l=338337 X=5583914 odd=False X>=X1=True 
+HIT l=339697 X=5572725 odd=True X>=X1=True x=2786349 square=False floor_l(X)=339698
+HIT l=340392 X=5567033 odd=True X>=X1=True x=2783503 square=False floor_l(X)=340392
+HIT l=340443 X=5566616 odd=False X>=X1=True 
+HIT l=340617 X=5565194 odd=False X>=X1=True 
+HIT l=341482 X=5558141 odd=True X>=X1=True x=2779057 square=False floor_l(X)=341482
+HIT l=342086 X=5553232 odd=False X>=X1=True 
+HIT l=344774 X=5531542 odd=False X>=X1=True 
+HIT l=346866 X=5514836 odd=False X>=X1=True 
+HIT l=347762 X=5507727 odd=True X>=X1=True x=2753850 square=False floor_l(X)=347762
+HIT l=348681 X=5500464 odd=False X>=X1=True 
+HIT l=350695 X=5484647 odd=True X>=X1=True x=2742310 square=False floor_l(X)=350695
+HIT l=352588 X=5469904 odd=False X>=X1=True 
+HIT l=353000 X=5466711 odd=True X>=X1=True x=2733342 square=False floor_l(X)=353000
+HIT l=353690 X=5461376 odd=False X>=X1=True 
+HIT l=354620 X=5454210 odd=False X>=X1=True 
+HIT l=356044 X=5443292 odd=False X>=X1=True 
+HIT l=358434 X=5425114 odd=False X>=X1=True 
+HIT l=358869 X=5421825 odd=True X>=X1=True x=2710899 square=False floor_l(X)=358869
+HIT l=359380 X=5417969 odd=True X>=X1=True x=2708971 square=False floor_l(X)=359380
+HIT l=359949 X=5413685 odd=True X>=X1=True x=2706829 square=False floor_l(X)=359949
+HIT l=362301 X=5396084 odd=False X>=X1=True 
+HIT l=363078 X=5390307 odd=True X>=X1=True x=2695140 square=False floor_l(X)=363078
+HIT l=365253 X=5374234 odd=False X>=X1=True 
+HIT l=370196 X=5338234 odd=False X>=X1=True 
+HIT l=371373 X=5329768 odd=False X>=X1=True 
+HIT l=371859 X=5326284 odd=False X>=X1=True 
+HIT l=373144 X=5317105 odd=True X>=X1=True x=2658539 square=False floor_l(X)=373144
+HIT l=373997 X=5311038 odd=False X>=X1=True 
+HIT l=375452 X=5300737 odd=True X>=X1=True x=2650355 square=False floor_l(X)=375452
+HIT l=376090 X=5296239 odd=True X>=X1=True x=2648106 square=False floor_l(X)=376090
+HIT l=383200 X=5246875 odd=True X>=X1=True x=2623424 square=False floor_l(X)=383200
+HIT l=384649 X=5236983 odd=True X>=X1=True x=2618478 square=False floor_l(X)=384649
+HIT l=386783 X=5222516 odd=False X>=X1=True 
+HIT l=387311 X=5218955 odd=True X>=X1=True x=2609464 square=False floor_l(X)=387312
+HIT l=388099 X=5213654 odd=False X>=X1=True 
+HIT l=388847 X=5208637 odd=True X>=X1=True x=2604305 square=False floor_l(X)=388847
+HIT l=389202 X=5206261 odd=True X>=X1=True x=2603117 square=False floor_l(X)=389202
+HIT l=390569 X=5197142 odd=False X>=X1=True 
+HIT l=390908 X=5194888 odd=False X>=X1=True 
+HIT l=391048 X=5193958 odd=False X>=X1=True 
+HIT l=392230 X=5186126 odd=False X>=X1=True 
+HIT l=392621 X=5183543 odd=True X>=X1=True x=2591758 square=False floor_l(X)=392621
+HIT l=394856 X=5168852 odd=False X>=X1=True 
+HIT l=399909 X=5136093 odd=True X>=X1=True x=2568033 square=False floor_l(X)=399909
+HIT l=400107 X=5134822 odd=False X>=X1=True 
+HIT l=400119 X=5134745 odd=True X>=X1=True x=2567359 square=False floor_l(X)=400119
+HIT l=401315 X=5127088 odd=False X>=X1=True 
+HIT l=402024 X=5122565 odd=True X>=X1=True x=2561269 square=False floor_l(X)=402024
+HIT l=402274 X=5120973 odd=True X>=X1=True x=2560473 square=False floor_l(X)=402274
+HIT l=404906 X=5104302 odd=False X>=X1=True 
+HIT l=405452 X=5100864 odd=False X>=X1=True 
+HIT l=405969 X=5097615 odd=True X>=X1=True x=2548794 square=False floor_l(X)=405969
+HIT l=409798 X=5073744 odd=False X>=X1=True 
+HIT l=410016 X=5072395 odd=True X>=X1=True x=2536184 square=False floor_l(X)=410016
+HIT l=411144 X=5065432 odd=False X>=X1=True 
+HIT l=411529 X=5063062 odd=False X>=X1=True 
+HIT l=411582 X=5062736 odd=False X>=X1=True 
+HIT l=411819 X=5061279 odd=True X>=X1=True x=2530626 square=False floor_l(X)=411819
+HIT l=413342 X=5051946 odd=False X>=X1=True 
+HIT l=413658 X=5050016 odd=False X>=X1=True 
+HIT l=414091 X=5047375 odd=True X>=X1=True x=2523674 square=False floor_l(X)=414091
+HIT l=415084 X=5041334 odd=False X>=X1=True 
+HIT l=415239 X=5040393 odd=True X>=X1=True x=2520183 square=False floor_l(X)=415239
+HIT l=415758 X=5037246 odd=False X>=X1=True 
+HIT l=415828 X=5036822 odd=False X>=X1=True 
+HIT l=416501 X=5032751 odd=True X>=X1=True x=2516362 square=False floor_l(X)=416501
+HIT l=416758 X=5031199 odd=True X>=X1=True x=2515586 square=False floor_l(X)=416758
+HIT l=417985 X=5023809 odd=True X>=X1=True x=2511891 square=False floor_l(X)=417985
+HIT l=418534 X=5020513 odd=True X>=X1=True x=2510243 square=False floor_l(X)=418534
+HIT l=419048 X=5017433 odd=True X>=X1=True x=2508703 square=False floor_l(X)=419048
+HIT l=419243 X=5016266 odd=False X>=X1=True 
+HIT l=419832 X=5012746 odd=False X>=X1=True 
+HIT l=420105 X=5011117 odd=True X>=X1=True x=2505545 square=False floor_l(X)=420105
+HIT l=420677 X=5007709 odd=True X>=X1=True x=2503841 square=False floor_l(X)=420677
+HIT l=421999 X=4999859 odd=True X>=X1=True x=2499916 square=False floor_l(X)=422000
+HIT l=424042 X=4987800 odd=False X>=X1=True 
+HIT l=426527 X=4973249 odd=True X>=X1=True x=2486611 square=False floor_l(X)=426527
+HIT l=426850 X=4971367 odd=True X>=X1=True x=2485670 square=False floor_l(X)=426850
+HIT l=427728 X=4966262 odd=False X>=X1=True 
+HIT l=429198 X=4957750 odd=False X>=X1=True 
+HIT l=429746 X=4954588 odd=False X>=X1=True 
+HIT l=433375 X=4933800 odd=False X>=X1=True 
+HIT l=433572 X=4932679 odd=True X>=X1=True x=2466326 square=False floor_l(X)=433572
+HIT l=434751 X=4925986 odd=False X>=X1=True 
+HIT l=435468 X=4921929 odd=True X>=X1=True x=2460951 square=False floor_l(X)=435468
+HIT l=438734 X=4903575 odd=True X>=X1=True x=2451774 square=False floor_l(X)=438734
+HIT l=440693 X=4892664 odd=False X>=X1=True 
+HIT l=440939 X=4891299 odd=True X>=X1=True x=2445636 square=False floor_l(X)=440939
+HIT l=441141 X=4890179 odd=True X>=X1=True x=2445076 square=False floor_l(X)=441141
+HIT l=444029 X=4874250 odd=False X>=X1=True 
+HIT l=446168 X=4862552 odd=False X>=X1=True 
+HIT l=448468 X=4850067 odd=True X>=X1=True x=2425020 square=False floor_l(X)=448468
+HIT l=451544 X=4833519 odd=True X>=X1=True x=2416746 square=False floor_l(X)=451544
+HIT l=453049 X=4825484 odd=False X>=X1=True 
+HIT l=453163 X=4824877 odd=True X>=X1=True x=2412425 square=False floor_l(X)=453163
+HIT l=453481 X=4823185 odd=True X>=X1=True x=2411579 square=False floor_l(X)=453481
+HIT l=459998 X=4788897 odd=True X>=X1=True x=2394435 square=False floor_l(X)=459998
+HIT l=460384 X=4786889 odd=True X>=X1=True x=2393431 square=False floor_l(X)=460384
+HIT l=460664 X=4785434 odd=False X>=X1=True 
+HIT l=460726 X=4785112 odd=False X>=X1=True 
+HIT l=460951 X=4783944 odd=False X>=X1=True 
+HIT l=465585 X=4760077 odd=True X>=X1=True x=2380025 square=False floor_l(X)=465585
+HIT l=466967 X=4753028 odd=False X>=X1=True 
+HIT l=467012 X=4752799 odd=True X>=X1=True x=2376386 square=False floor_l(X)=467012
+HIT l=467046 X=4752626 odd=False X>=X1=True 
+HIT l=470410 X=4735602 odd=False X>=X1=True 
+HIT l=472424 X=4725497 odd=True X>=X1=True x=2362735 square=False floor_l(X)=472424
+HIT l=473017 X=4722534 odd=False X>=X1=True 
+HIT l=473382 X=4720713 odd=True X>=X1=True x=2360343 square=False floor_l(X)=473382
+HIT l=473577 X=4719741 odd=True X>=X1=True x=2359857 square=False floor_l(X)=473577
+HIT l=474948 X=4712924 odd=False X>=X1=True 
+HIT l=475422 X=4710574 odd=False X>=X1=True 
+HIT l=478638 X=4694722 odd=False X>=X1=True 
+HIT l=478690 X=4694467 odd=True X>=X1=True x=2347220 square=False floor_l(X)=478690
+HIT l=478721 X=4694315 odd=True X>=X1=True x=2347144 square=False floor_l(X)=478721
+HIT l=479424 X=4690872 odd=False X>=X1=True 
+HIT l=479507 X=4690466 odd=False X>=X1=True 
+HIT l=482554 X=4675634 odd=False X>=X1=True 
+HIT l=485517 X=4661345 odd=True X>=X1=True x=2330659 square=False floor_l(X)=485517
+HIT l=485572 X=4661081 odd=True X>=X1=True x=2330527 square=False floor_l(X)=485573
+HIT l=486009 X=4658985 odd=True X>=X1=True x=2329479 square=False floor_l(X)=486009
+HIT l=487670 X=4651044 odd=False X>=X1=True 
+HIT l=488720 X=4646045 odd=True X>=X1=True x=2323009 square=False floor_l(X)=488721
+HIT l=489674 X=4641517 odd=True X>=X1=True x=2320745 square=False floor_l(X)=489674
+HIT l=490823 X=4636081 odd=True X>=X1=True x=2318027 square=False floor_l(X)=490823
+HIT l=490956 X=4635453 odd=True X>=X1=True x=2317713 square=False floor_l(X)=490956
+HIT l=491191 X=4634344 odd=False X>=X1=True 
+HIT l=494166 X=4620373 odd=True X>=X1=True x=2310173 square=False floor_l(X)=494166
+HIT l=494426 X=4619158 odd=False X>=X1=True 
+HIT l=496463 X=4609672 odd=False X>=X1=True 
+HIT l=498192 X=4601666 odd=False X>=X1=True 
+HIT l=498621 X=4599686 odd=False X>=X1=True 
+HIT l=498742 X=4599128 odd=False X>=X1=True 
+HIT l=499367 X=4596249 odd=True X>=X1=True x=2298111 square=False floor_l(X)=499367
+HIT l=499744 X=4594515 odd=True X>=X1=True x=2297244 square=False floor_l(X)=499744
+HIT l=499848 X=4594037 odd=True X>=X1=True x=2297005 square=False floor_l(X)=499848
+HIT l=500462 X=4591218 odd=False X>=X1=True 
+HIT l=501319 X=4587292 odd=False X>=X1=True 
+HIT l=504100 X=4574621 odd=True X>=X1=True x=2287297 square=False floor_l(X)=504100
+HIT l=504223 X=4574063 odd=True X>=X1=True x=2287018 square=False floor_l(X)=504223
+HIT l=504352 X=4573478 odd=False X>=X1=True 
+HIT l=506488 X=4563824 odd=False X>=X1=True 
+HIT l=506782 X=4562500 odd=False X>=X1=True 
+HIT l=507185 X=4560687 odd=True X>=X1=True x=2280330 square=False floor_l(X)=507185
+HIT l=508563 X=4554504 odd=False X>=X1=True 
+HIT l=508714 X=4553828 odd=False X>=X1=True 
+HIT l=508775 X=4553555 odd=True X>=X1=True x=2276764 square=False floor_l(X)=508775
+HIT l=511134 X=4543035 odd=True X>=X1=True x=2271504 square=False floor_l(X)=511134
+HIT l=515797 X=4522453 odd=True X>=X1=True x=2261213 square=False floor_l(X)=515797
+HIT l=517474 X=4515119 odd=True X>=X1=True x=2257546 square=False floor_l(X)=517474
+HIT l=519100 X=4508042 odd=False X>=X1=True 
+HIT l=520848 X=4500471 odd=True X>=X1=True x=2250222 square=False floor_l(X)=520848
+HIT l=528106 X=4469438 odd=False X>=X1=True 
+HIT l=528380 X=4468279 odd=True X>=X1=True x=2234126 square=False floor_l(X)=528381
+HIT l=530833 X=4457943 odd=True X>=X1=True x=2228958 square=False floor_l(X)=530833
+HIT l=531615 X=4454663 odd=True X>=X1=True x=2227318 square=False floor_l(X)=531615
+HIT l=532222 X=4452122 odd=False X>=X1=True 
+HIT l=533448 X=4447003 odd=True X>=X1=True x=2223488 square=False floor_l(X)=533448
+HIT l=536729 X=4433390 odd=False X>=X1=True 
+HIT l=538149 X=4427537 odd=True X>=X1=True x=2213755 square=False floor_l(X)=538149
+HIT l=539852 X=4420548 odd=False X>=X1=True 
+HIT l=540288 X=4418764 odd=False X>=X1=True 
+HIT l=540435 X=4418163 odd=True X>=X1=True x=2209068 square=False floor_l(X)=540435
+HIT l=541649 X=4413209 odd=True X>=X1=True x=2206591 square=False floor_l(X)=541649
+HIT l=541772 X=4412708 odd=False X>=X1=True 
+HIT l=542011 X=4411735 odd=True X>=X1=True x=2205854 square=False floor_l(X)=542011
+HIT l=543307 X=4406470 odd=False X>=X1=True 
+HIT l=544384 X=4402109 odd=True X>=X1=True x=2201041 square=False floor_l(X)=544384
+HIT l=544852 X=4400218 odd=False X>=X1=True 
+HIT l=545988 X=4395638 odd=False X>=X1=True 
+HIT l=548076 X=4387257 odd=True X>=X1=True x=2193615 square=False floor_l(X)=548076
+HIT l=549668 X=4380899 odd=True X>=X1=True x=2190436 square=False floor_l(X)=549668
+HIT l=553782 X=4364596 odd=False X>=X1=True 
+HIT l=555323 X=4358536 odd=False X>=X1=True 
+HIT l=555907 X=4356246 odd=False X>=X1=True 
+HIT l=557431 X=4350287 odd=True X>=X1=True x=2175130 square=False floor_l(X)=557431
+HIT l=561264 X=4335407 odd=True X>=X1=True x=2167690 square=False floor_l(X)=561264
+HIT l=561622 X=4334025 odd=True X>=X1=True x=2166999 square=False floor_l(X)=561622
+HIT l=562432 X=4330903 odd=True X>=X1=True x=2165438 square=False floor_l(X)=562432
+HIT l=562775 X=4329583 odd=True X>=X1=True x=2164778 square=False floor_l(X)=562775
+HIT l=564384 X=4323407 odd=True X>=X1=True x=2161690 square=False floor_l(X)=564384
+HIT l=564820 X=4321738 odd=False X>=X1=True 
+HIT l=564923 X=4321344 odd=False X>=X1=True 
+HIT l=565329 X=4319792 odd=False X>=X1=True 
+HIT l=565512 X=4319093 odd=True X>=X1=True x=2159533 square=False floor_l(X)=565512
+HIT l=566374 X=4315805 odd=True X>=X1=True x=2157889 square=False floor_l(X)=566374
+HIT l=566625 X=4314849 odd=True X>=X1=True x=2157411 square=False floor_l(X)=566625
+HIT l=566883 X=4313867 odd=True X>=X1=True x=2156920 square=False floor_l(X)=566883
+HIT l=568568 X=4307470 odd=False X>=X1=True 
+HIT l=571457 X=4296568 odd=False X>=X1=True 
+HIT l=571975 X=4294622 odd=False X>=X1=True 
+HIT l=572886 X=4291206 odd=False X>=X1=True 
+HIT l=577110 X=4275473 odd=True X>=X1=True x=2137723 square=False floor_l(X)=577110
+HIT l=581563 X=4259073 odd=True X>=X1=True x=2129523 square=False floor_l(X)=581563
+HIT l=583880 X=4250614 odd=False X>=X1=True 
+HIT l=584916 X=4246848 odd=False X>=X1=True 
+HIT l=588813 X=4232771 odd=True X>=X1=True x=2116372 square=False floor_l(X)=588813
+HIT l=589169 X=4231492 odd=False X>=X1=True 
+HIT l=591014 X=4224882 odd=False X>=X1=True 
+HIT l=591514 X=4223096 odd=False X>=X1=True 
+HIT l=591919 X=4221651 odd=True X>=X1=True x=2110812 square=False floor_l(X)=591919
+HIT l=592610 X=4219189 odd=True X>=X1=True x=2109581 square=False floor_l(X)=592610
+HIT l=594107 X=4213870 odd=False X>=X1=True 
+HIT l=594316 X=4213129 odd=True X>=X1=True x=2106551 square=False floor_l(X)=594316
+HIT l=596462 X=4205543 odd=True X>=X1=True x=2102758 square=False floor_l(X)=596462
+HIT l=596624 X=4204972 odd=False X>=X1=True 
+HIT l=598220 X=4199359 odd=True X>=X1=True x=2099666 square=False floor_l(X)=598221
+HIT l=598750 X=4197500 odd=False X>=X1=True 
+HIT l=598855 X=4197132 odd=False X>=X1=True 
+HIT l=598990 X=4196659 odd=True X>=X1=True x=2098316 square=False floor_l(X)=598990
+HIT l=601040 X=4189496 odd=False X>=X1=True 
+HIT l=601321 X=4188517 odd=True X>=X1=True x=2094245 square=False floor_l(X)=601322
+HIT l=602995 X=4182699 odd=True X>=X1=True x=2091336 square=False floor_l(X)=602995
+HIT l=603538 X=4180817 odd=True X>=X1=True x=2090395 square=False floor_l(X)=603538
+HIT l=603579 X=4180675 odd=True X>=X1=True x=2090324 square=False floor_l(X)=603579
+HIT l=605012 X=4175721 odd=True X>=X1=True x=2087847 square=False floor_l(X)=605012
+HIT l=605103 X=4175407 odd=True X>=X1=True x=2087690 square=False floor_l(X)=605103
+HIT l=605143 X=4175269 odd=True X>=X1=True x=2087621 square=False floor_l(X)=605143
+HIT l=605232 X=4174962 odd=False X>=X1=True 
+HIT l=605339 X=4174593 odd=True X>=X1=True x=2087283 square=False floor_l(X)=605339
+HIT l=605848 X=4172839 odd=True X>=X1=True x=2086406 square=False floor_l(X)=605848
+HIT l=606771 X=4169664 odd=False X>=X1=True 
+HIT l=609957 X=4158760 odd=False X>=X1=True 
+HIT l=610266 X=4157707 odd=True X>=X1=True x=2078840 square=False floor_l(X)=610267
+HIT l=612613 X=4149735 odd=True X>=X1=True x=2074854 square=False floor_l(X)=612613
+HIT l=613574 X=4146484 odd=False X>=X1=True 
+HIT l=614742 X=4142543 odd=True X>=X1=True x=2071258 square=False floor_l(X)=614742
+HIT l=617672 X=4132706 odd=False X>=X1=True 
+HIT l=618594 X=4129625 odd=True X>=X1=True x=2064799 square=False floor_l(X)=618594
+HIT l=621749 X=4119134 odd=False X>=X1=True 
+HIT l=624060 X=4111500 odd=False X>=X1=True 
+HIT l=624186 X=4111085 odd=True X>=X1=True x=2055529 square=False floor_l(X)=624186
+HIT l=626623 X=4103083 odd=True X>=X1=True x=2051528 square=False floor_l(X)=626623
+HIT l=626740 X=4102700 odd=False X>=X1=True 
+HIT l=627849 X=4099075 odd=True X>=X1=True x=2049524 square=False floor_l(X)=627849
+HIT l=628111 X=4098220 odd=False X>=X1=True 
+HIT l=629800 X=4092721 odd=True X>=X1=True x=2046347 square=False floor_l(X)=629800
+HIT l=629973 X=4092159 odd=True X>=X1=True x=2046066 square=False floor_l(X)=629973
+HIT l=630277 X=4091172 odd=False X>=X1=True 
+HIT l=630469 X=4090549 odd=True X>=X1=True x=2045261 square=False floor_l(X)=630469
+HIT l=630510 X=4090416 odd=False X>=X1=True 
+HIT l=630753 X=4089628 odd=False X>=X1=True 
+HIT l=632725 X=4083250 odd=False X>=X1=True 
+HIT l=634933 X=4076144 odd=False X>=X1=True 
+HIT l=638106 X=4065997 odd=True X>=X1=True x=2032985 square=False floor_l(X)=638106
+HIT l=639557 X=4061382 odd=False X>=X1=True 
+HIT l=640650 X=4057916 odd=False X>=X1=True 
+HIT l=642780 X=4051187 odd=True X>=X1=True x=2025580 square=False floor_l(X)=642780
+HIT l=646354 X=4039971 odd=True X>=X1=True x=2019972 square=False floor_l(X)=646354
+HIT l=646410 X=4039796 odd=False X>=X1=True 
+HIT l=647273 X=4037102 odd=False X>=X1=True 
+HIT l=647709 X=4035743 odd=True X>=X1=True x=2017858 square=False floor_l(X)=647709
+HIT l=647857 X=4035282 odd=False X>=X1=True 
+HIT l=649705 X=4029539 odd=True X>=X1=True x=2014756 square=False floor_l(X)=649706
+HIT l=651411 X=4024259 odd=True X>=X1=True x=2012116 square=False floor_l(X)=651411
+HIT l=651928 X=4022663 odd=True X>=X1=True x=2011318 square=False floor_l(X)=651928
+HIT l=652894 X=4019686 odd=False X>=X1=True 
+HIT l=655749 X=4010926 odd=False X>=X1=True 
+HIT l=655870 X=4010556 odd=False X>=X1=True 
+HIT l=656046 X=4010018 odd=False X>=X1=True 
+HIT l=656485 X=4008677 odd=True X>=X1=True x=2004325 square=False floor_l(X)=656486
+HIT l=657713 X=4004933 odd=True X>=X1=True x=2002453 square=False floor_l(X)=657713
+HIT l=657849 X=4004519 odd=True X>=X1=True x=2002246 square=False floor_l(X)=657849
+HIT l=657895 X=4004379 odd=True X>=X1=True x=2002176 square=False floor_l(X)=657895
+HIT l=657988 X=4004096 odd=False X>=X1=True 
+HIT l=659543 X=3999373 odd=True X>=X1=True x=1999673 square=False floor_l(X)=659543
+HIT l=660728 X=3995785 odd=True X>=X1=True x=1997879 square=False floor_l(X)=660728
+HIT l=666844 X=3977419 odd=True X>=X1=True x=1988696 square=False floor_l(X)=666845
+HIT l=667586 X=3975208 odd=False X>=X1=True 
+HIT l=669160 X=3970530 odd=False X>=X1=True 
+HIT l=670071 X=3967830 odd=False X>=X1=True 
+HIT l=670677 X=3966037 odd=True X>=X1=True x=1983005 square=False floor_l(X)=670677
+HIT l=675658 X=3951391 odd=True X>=X1=True x=1975682 square=False floor_l(X)=675658
+HIT l=675854 X=3950818 odd=False X>=X1=True 
+HIT l=677238 X=3946779 odd=True X>=X1=True x=1973376 square=False floor_l(X)=677238
+HIT l=679257 X=3940909 odd=True X>=X1=True x=1970441 square=False floor_l(X)=679258
+HIT l=679537 X=3940097 odd=True X>=X1=True x=1970035 square=False floor_l(X)=679537
+HIT l=681898 X=3933270 odd=False X>=X1=True 
+HIT l=685409 X=3923183 odd=True X>=X1=True x=1961578 square=False floor_l(X)=685409
+HIT l=686772 X=3919288 odd=False X>=X1=True 
+HIT l=687623 X=3916862 odd=False X>=X1=True 
+HIT l=688743 X=3913676 odd=False X>=X1=True 
+HIT l=694934 X=3896204 odd=False X>=X1=True 
+HIT l=698875 X=3885203 odd=True X>=X1=True x=1942588 square=False floor_l(X)=698875
+HIT l=698943 X=3885014 odd=False X>=X1=True 
+HIT l=700829 X=3879783 odd=True X>=X1=True x=1939878 square=False floor_l(X)=700829
+HIT l=702492 X=3875188 odd=False X>=X1=True 
+HIT l=702587 X=3874926 odd=False X>=X1=True 
+HIT l=702842 X=3874223 odd=True X>=X1=True x=1937098 square=False floor_l(X)=702842
+HIT l=702973 X=3873862 odd=False X>=X1=True 
+HIT l=704695 X=3869126 odd=False X>=X1=True 
+HIT l=704746 X=3868986 odd=False X>=X1=True 
+HIT l=708154 X=3859665 odd=True X>=X1=True x=1929819 square=False floor_l(X)=708155
+HIT l=709276 X=3856611 odd=True X>=X1=True x=1928292 square=False floor_l(X)=709276
+HIT l=712481 X=3847927 odd=True X>=X1=True x=1923950 square=False floor_l(X)=712481
+HIT l=712611 X=3847576 odd=False X>=X1=True 
+HIT l=716584 X=3836895 odd=True X>=X1=True x=1918434 square=False floor_l(X)=716584
+HIT l=719308 X=3829623 odd=True X>=X1=True x=1914798 square=False floor_l(X)=719308
+HIT l=720457 X=3826568 odd=False X>=X1=True 
+HIT l=720631 X=3826106 odd=False X>=X1=True 
+HIT l=720686 X=3825960 odd=False X>=X1=True 
+HIT l=723463 X=3818610 odd=False X>=X1=True 
+HIT l=725617 X=3812938 odd=False X>=X1=True 
+HIT l=726141 X=3811562 odd=False X>=X1=True 
+HIT l=730430 X=3800355 odd=True X>=X1=True x=1900164 square=False floor_l(X)=730430
+HIT l=731726 X=3796988 odd=False X>=X1=True 
+HIT l=733792 X=3791639 odd=True X>=X1=True x=1895806 square=False floor_l(X)=733792
+HIT l=735392 X=3787512 odd=False X>=X1=True 
+HIT l=736235 X=3785343 odd=True X>=X1=True x=1892658 square=False floor_l(X)=736235
+HIT l=736924 X=3783573 odd=True X>=X1=True x=1891773 square=False floor_l(X)=736924
+HIT l=738251 X=3780171 odd=True X>=X1=True x=1890072 square=False floor_l(X)=738251
+HIT l=739799 X=3776214 odd=False X>=X1=True 
+HIT l=741574 X=3771692 odd=False X>=X1=True 
+HIT l=742575 X=3769149 odd=True X>=X1=True x=1884561 square=False floor_l(X)=742575
+HIT l=747517 X=3756669 odd=True X>=X1=True x=1878321 square=False floor_l(X)=747517
+HIT l=749020 X=3752898 odd=False X>=X1=True 
+HIT l=749121 X=3752645 odd=True X>=X1=True x=1876309 square=False floor_l(X)=749121
+HIT l=750590 X=3748971 odd=True X>=X1=True x=1874472 square=False floor_l(X)=750590
+HIT l=751357 X=3747057 odd=True X>=X1=True x=1873515 square=False floor_l(X)=751357
+HIT l=752648 X=3743842 odd=False X>=X1=True 
+HIT l=753873 X=3740799 odd=True X>=X1=True x=1870386 square=False floor_l(X)=753873
+HIT l=754202 X=3739983 odd=True X>=X1=True x=1869978 square=False floor_l(X)=754202
+HIT l=756918 X=3733267 odd=True X>=X1=True x=1866620 square=False floor_l(X)=756918
+HIT l=757512 X=3731803 odd=True X>=X1=True x=1865888 square=False floor_l(X)=757512
+HIT l=758578 X=3729180 odd=False X>=X1=True 
+HIT l=761020 X=3723192 odd=False X>=X1=True 
+HIT l=761186 X=3722786 odd=False X>=X1=True 
+HIT l=763625 X=3716836 odd=False X>=X1=True 
+HIT l=763879 X=3716218 odd=False X>=X1=True 
+HIT l=771142 X=3698676 odd=False X>=X1=True 
+HIT l=774618 X=3690368 odd=False X>=X1=True 
+HIT l=776033 X=3687002 odd=False X>=X1=True 
+HIT l=777965 X=3682421 odd=True X>=X1=True x=1841197 square=False floor_l(X)=777965
+HIT l=779582 X=3678600 odd=False X>=X1=True 
+HIT l=780641 X=3676104 odd=False X>=X1=True 
+HIT l=780850 X=3675612 odd=False X>=X1=True 
+HIT l=781766 X=3673458 odd=False X>=X1=True 
+HIT l=782748 X=3671153 odd=True X>=X1=True x=1835563 square=False floor_l(X)=782749
+HIT l=783149 X=3670213 odd=True X>=X1=True x=1835093 square=False floor_l(X)=783149
+HIT l=783476 X=3669447 odd=True X>=X1=True x=1834710 square=False floor_l(X)=783476
+HIT l=784279 X=3667568 odd=False X>=X1=True 
+HIT l=784510 X=3667028 odd=False X>=X1=True 
+HIT l=785001 X=3665881 odd=True X>=X1=True x=1832927 square=False floor_l(X)=785001
+HIT l=788260 X=3658295 odd=True X>=X1=True x=1829134 square=False floor_l(X)=788261
+HIT l=791011 X=3651928 odd=False X>=X1=True 
+HIT l=791620 X=3650523 odd=True X>=X1=True x=1825248 square=False floor_l(X)=791620
+HIT l=791915 X=3649843 odd=True X>=X1=True x=1824908 square=False floor_l(X)=791915
+HIT l=791961 X=3649737 odd=True X>=X1=True x=1824855 square=False floor_l(X)=791961
+HIT l=792426 X=3648666 odd=False X>=X1=True 
+HIT l=793342 X=3646559 odd=True X>=X1=True x=1823266 square=False floor_l(X)=793342
+HIT l=794250 X=3644474 odd=False X>=X1=True 
+HIT l=794577 X=3643724 odd=False X>=X1=True 
+HIT l=794837 X=3643128 odd=False X>=X1=True 
+HIT l=797895 X=3636140 odd=False X>=X1=True 
+HIT l=799815 X=3631773 odd=True X>=X1=True x=1815873 square=False floor_l(X)=799815
+HIT l=801312 X=3628379 odd=True X>=X1=True x=1814176 square=False floor_l(X)=801313
+HIT l=802594 X=3625480 odd=False X>=X1=True 
+HIT l=804763 X=3620591 odd=True X>=X1=True x=1810282 square=False floor_l(X)=804763
+HIT l=811707 X=3605071 odd=True X>=X1=True x=1802522 square=False floor_l(X)=811708
+HIT l=813112 X=3601955 odd=True X>=X1=True x=1800964 square=False floor_l(X)=813112
+HIT l=814959 X=3597871 odd=True X>=X1=True x=1798922 square=False floor_l(X)=814959
+HIT l=818692 X=3589659 odd=True X>=X1=True x=1794816 square=False floor_l(X)=818692
+HIT l=820510 X=3585680 odd=False X>=X1=True 
+HIT l=822753 X=3580789 odd=True X>=X1=True x=1790381 square=False floor_l(X)=822753
+HIT l=823509 X=3579145 odd=True X>=X1=True x=1789559 square=False floor_l(X)=823509
+HIT l=825756 X=3574272 odd=False X>=X1=True 
+HIT l=826357 X=3572972 odd=False X>=X1=True 
+HIT l=829927 X=3565279 odd=True X>=X1=True x=1782626 square=False floor_l(X)=829928
+HIT l=830554 X=3563933 odd=True X>=X1=True x=1781953 square=False floor_l(X)=830554
+HIT l=832198 X=3560411 odd=True X>=X1=True x=1780192 square=False floor_l(X)=832198
+HIT l=834277 X=3555972 odd=False X>=X1=True 
+HIT l=835330 X=3553730 odd=False X>=X1=True 
+HIT l=836320 X=3551626 odd=False X>=X1=True 
+HIT l=837771 X=3548549 odd=True X>=X1=True x=1774261 square=False floor_l(X)=837771
+HIT l=839580 X=3544724 odd=False X>=X1=True 
+HIT l=839797 X=3544266 odd=False X>=X1=True 
+HIT l=840282 X=3543243 odd=True X>=X1=True x=1771608 square=False floor_l(X)=840282
+HIT l=841201 X=3541307 odd=True X>=X1=True x=1770640 square=False floor_l(X)=841201
+HIT l=842171 X=3539267 odd=True X>=X1=True x=1769620 square=False floor_l(X)=842171
+HIT l=842609 X=3538347 odd=True X>=X1=True x=1769160 square=False floor_l(X)=842609
+HIT l=843352 X=3536788 odd=False X>=X1=True 
+HIT l=844352 X=3534693 odd=True X>=X1=True x=1767333 square=False floor_l(X)=844352
+HIT l=844818 X=3533718 odd=False X>=X1=True 
+HIT l=845293 X=3532725 odd=True X>=X1=True x=1766349 square=False floor_l(X)=845294
+HIT l=846659 X=3529874 odd=False X>=X1=True 
+HIT l=847811 X=3527475 odd=True X>=X1=True x=1763724 square=False floor_l(X)=847811
+HIT l=848909 X=3525193 odd=True X>=X1=True x=1762583 square=False floor_l(X)=848909
+HIT l=849738 X=3523473 odd=True X>=X1=True x=1761723 square=False floor_l(X)=849738
+HIT l=849930 X=3523075 odd=True X>=X1=True x=1761524 square=False floor_l(X)=849930
+HIT l=854206 X=3514246 odd=False X>=X1=True 
+HIT l=863238 X=3495813 odd=True X>=X1=True x=1747893 square=False floor_l(X)=863238
+HIT l=863401 X=3495483 odd=True X>=X1=True x=1747728 square=False floor_l(X)=863402
+HIT l=863653 X=3494973 odd=True X>=X1=True x=1747473 square=False floor_l(X)=863654
+HIT l=864474 X=3493313 odd=True X>=X1=True x=1746643 square=False floor_l(X)=864474
+HIT l=865431 X=3491381 odd=True X>=X1=True x=1745677 square=False floor_l(X)=865431
+HIT l=866551 X=3489124 odd=False X>=X1=True 
+HIT l=868474 X=3485259 odd=True X>=X1=True x=1742616 square=False floor_l(X)=868475
+HIT l=870039 X=3482123 odd=True X>=X1=True x=1741048 square=False floor_l(X)=870039
+HIT l=870695 X=3480811 odd=True X>=X1=True x=1740392 square=False floor_l(X)=870695
+HIT l=872263 X=3477681 odd=True X>=X1=True x=1738827 square=False floor_l(X)=872263
+HIT l=872678 X=3476854 odd=False X>=X1=True 
+HIT l=874895 X=3472446 odd=False X>=X1=True 
+HIT l=876391 X=3469481 odd=True X>=X1=True x=1734727 square=False floor_l(X)=876392
+HIT l=876535 X=3469196 odd=False X>=X1=True 
+HIT l=876722 X=3468826 odd=False X>=X1=True 
+HIT l=879228 X=3463879 odd=True X>=X1=True x=1731926 square=False floor_l(X)=879229
+HIT l=880642 X=3461097 odd=True X>=X1=True x=1730535 square=False floor_l(X)=880642
+HIT l=881627 X=3459163 odd=True X>=X1=True x=1729568 square=False floor_l(X)=881627
+HIT l=881937 X=3458555 odd=True X>=X1=True x=1729264 square=False floor_l(X)=881938
+HIT l=885206 X=3452163 odd=True X>=X1=True x=1726068 square=False floor_l(X)=885206
+HIT l=887033 X=3448606 odd=False X>=X1=True 
+HIT l=889369 X=3444074 odd=False X>=X1=True 
+HIT l=889416 X=3443983 odd=True X>=X1=True x=1721978 square=False floor_l(X)=889417
+HIT l=889788 X=3443263 odd=True X>=X1=True x=1721618 square=False floor_l(X)=889788
+HIT l=891468 X=3440017 odd=True X>=X1=True x=1719995 square=False floor_l(X)=891468
+HIT l=892220 X=3438567 odd=True X>=X1=True x=1719270 square=False floor_l(X)=892220
+HIT l=893576 X=3435957 odd=True X>=X1=True x=1717965 square=False floor_l(X)=893576
+HIT l=894650 X=3433894 odd=False X>=X1=True 
+HIT l=895940 X=3431421 odd=True X>=X1=True x=1715697 square=False floor_l(X)=895940
+HIT l=897979 X=3427523 odd=True X>=X1=True x=1713748 square=False floor_l(X)=897980
+HIT l=898563 X=3426409 odd=True X>=X1=True x=1713191 square=False floor_l(X)=898563
+HIT l=900046 X=3423585 odd=True X>=X1=True x=1711779 square=False floor_l(X)=900047
+HIT l=900320 X=3423064 odd=False X>=X1=True 
+HIT l=901187 X=3421417 odd=True X>=X1=True x=1710695 square=False floor_l(X)=901187
+HIT l=904112 X=3415878 odd=False X>=X1=True 
+HIT l=906077 X=3412172 odd=False X>=X1=True 
+HIT l=907879 X=3408784 odd=False X>=X1=True 
+HIT l=908582 X=3407465 odd=True X>=X1=True x=1703719 square=False floor_l(X)=908582
+HIT l=909438 X=3405861 odd=True X>=X1=True x=1702917 square=False floor_l(X)=909439
+HIT l=910583 X=3403719 odd=True X>=X1=True x=1701846 square=False floor_l(X)=910584
+HIT l=911362 X=3402264 odd=False X>=X1=True 
+HIT l=912142 X=3400809 odd=True X>=X1=True x=1700391 square=False floor_l(X)=912142
+HIT l=912267 X=3400576 odd=False X>=X1=True 
+HIT l=912377 X=3400371 odd=True X>=X1=True x=1700172 square=False floor_l(X)=912378
+HIT l=915044 X=3395412 odd=False X>=X1=True 
+HIT l=917602 X=3390676 odd=False X>=X1=True 
+HIT l=919508 X=3387160 odd=False X>=X1=True 
+HIT l=919754 X=3386707 odd=True X>=X1=True x=1693340 square=False floor_l(X)=919754
+HIT l=925367 X=3376420 odd=False X>=X1=True 
+HIT l=925617 X=3375964 odd=False X>=X1=True 
+HIT l=925685 X=3375840 odd=False X>=X1=True 
+HIT l=931889 X=3364584 odd=False X>=X1=True 
+HIT l=932426 X=3363615 odd=True X>=X1=True x=1681794 square=False floor_l(X)=932426
+HIT l=938366 X=3352952 odd=False X>=X1=True 
+HIT l=940687 X=3348813 odd=True X>=X1=True x=1674393 square=False floor_l(X)=940687
+HIT l=944874 X=3341385 odd=True X>=X1=True x=1670679 square=False floor_l(X)=944874
+HIT l=945141 X=3340913 odd=True X>=X1=True x=1670443 square=False floor_l(X)=945141
+HIT l=953592 X=3326076 odd=False X>=X1=True 
+HIT l=958754 X=3317110 odd=False X>=X1=True 
+HIT l=959142 X=3316439 odd=True X>=X1=True x=1658206 square=False floor_l(X)=959142
+HIT l=959271 X=3316216 odd=False X>=X1=True 
+HIT l=959455 X=3315898 odd=False X>=X1=True 
+HIT l=960370 X=3314318 odd=False X>=X1=True 
+HIT l=960512 X=3314073 odd=True X>=X1=True x=1657023 square=False floor_l(X)=960512
+HIT l=960632 X=3313866 odd=False X>=X1=True 
+HIT l=961792 X=3311867 odd=True X>=X1=True x=1655920 square=False floor_l(X)=961792
+HIT l=964218 X=3307698 odd=False X>=X1=True 
+HIT l=969268 X=3299070 odd=False X>=X1=True 
+HIT l=970140 X=3297587 odd=True X>=X1=True x=1648780 square=False floor_l(X)=970140
+HIT l=972691 X=3293260 odd=False X>=X1=True 
+HIT l=973867 X=3291271 odd=True X>=X1=True x=1645622 square=False floor_l(X)=973867
+HIT l=974651 X=3289947 odd=True X>=X1=True x=1644960 square=False floor_l(X)=974651
+HIT l=975976 X=3287713 odd=True X>=X1=True x=1643843 square=False floor_l(X)=975976
+HIT l=979803 X=3281286 odd=False X>=X1=True 
+HIT l=981351 X=3278697 odd=True X>=X1=True x=1639335 square=False floor_l(X)=981352
+HIT l=981878 X=3277817 odd=True X>=X1=True x=1638895 square=False floor_l(X)=981879
+HIT l=986204 X=3270620 odd=False X>=X1=True 
+HIT l=986505 X=3270121 odd=True X>=X1=True x=1635047 square=False floor_l(X)=986506
+HIT l=989776 X=3264713 odd=True X>=X1=True x=1632343 square=False floor_l(X)=989776
+HIT l=993109 X=3259230 odd=False X>=X1=True 
+HIT l=993895 X=3257941 odd=True X>=X1=True x=1628957 square=False floor_l(X)=993895
+HIT l=993967 X=3257823 odd=True X>=X1=True x=1628898 square=False floor_l(X)=993967
+HIT l=995073 X=3256012 odd=False X>=X1=True 
+HIT l=995438 X=3255415 odd=True X>=X1=True x=1627694 square=False floor_l(X)=995438
+HIT l=1004012 X=3241485 odd=True X>=X1=True x=1620729 square=False floor_l(X)=1004012
+HIT l=1006423 X=3237600 odd=False X>=X1=True 
+HIT l=1009053 X=3233378 odd=False X>=X1=True 
+HIT l=1009928 X=3231977 odd=True X>=X1=True x=1615975 square=False floor_l(X)=1009928
+HIT l=1010018 X=3231833 odd=True X>=X1=True x=1615903 square=False floor_l(X)=1010018
+HIT l=1011808 X=3228973 odd=True X>=X1=True x=1614473 square=False floor_l(X)=1011808
+HIT l=1013506 X=3226267 odd=True X>=X1=True x=1613120 square=False floor_l(X)=1013506
+HIT l=1013577 X=3226154 odd=False X>=X1=True 
+HIT l=1015253 X=3223490 odd=False X>=X1=True 
+HIT l=1015974 X=3222346 odd=False X>=X1=True 
+HIT l=1017436 X=3220030 odd=False X>=X1=True 
+HIT l=1018489 X=3218365 odd=True X>=X1=True x=1609169 square=False floor_l(X)=1018489
+HIT l=1018608 X=3218177 odd=True X>=X1=True x=1609075 square=False floor_l(X)=1018608
+HIT l=1023674 X=3210204 odd=False X>=X1=True 
+HIT l=1026762 X=3205373 odd=True X>=X1=True x=1602673 square=False floor_l(X)=1026762
+HIT l=1028092 X=3203299 odd=True X>=X1=True x=1601636 square=False floor_l(X)=1028092
+HIT l=1028846 X=3202125 odd=True X>=X1=True x=1601049 square=False floor_l(X)=1028846
+HIT l=1031698 X=3197696 odd=False X>=X1=True 
+HIT l=1033240 X=3195309 odd=True X>=X1=True x=1597641 square=False floor_l(X)=1033240
+HIT l=1033381 X=3195091 odd=True X>=X1=True x=1597532 square=False floor_l(X)=1033381
+HIT l=1034328 X=3193628 odd=False X>=X1=True 
+HIT l=1036905 X=3189657 odd=True X>=X1=True x=1594815 square=False floor_l(X)=1036905
+HIT l=1040853 X=3183602 odd=False X>=X1=True 
+HIT l=1043440 X=3179653 odd=True X>=X1=True x=1589813 square=False floor_l(X)=1043440
+HIT l=1045265 X=3176876 odd=False X>=X1=True 
+HIT l=1048485 X=3171994 odd=False X>=X1=True 
+HIT l=1048686 X=3171690 odd=False X>=X1=True 
+HIT l=1049574 X=3170348 odd=False X>=X1=True 
+HIT l=1051070 X=3168091 odd=True X>=X1=True x=1584032 square=False floor_l(X)=1051071
+HIT l=1053323 X=3164701 odd=True X>=X1=True x=1582337 square=False floor_l(X)=1053324
+HIT l=1054785 X=3162507 odd=True X>=X1=True x=1581240 square=False floor_l(X)=1054785
+HIT l=1056971 X=3159235 odd=True X>=X1=True x=1579604 square=False floor_l(X)=1056971
+HIT l=1057060 X=3159102 odd=False X>=X1=True 
+HIT l=1057542 X=3158382 odd=False X>=X1=True 
+HIT l=1057960 X=3157758 odd=False X>=X1=True 
+HIT l=1058890 X=3156371 odd=True X>=X1=True x=1578172 square=False floor_l(X)=1058890
+HIT l=1060564 X=3153879 odd=True X>=X1=True x=1576926 square=False floor_l(X)=1060564
+HIT l=1061812 X=3152025 odd=True X>=X1=True x=1575999 square=False floor_l(X)=1061812
+HIT l=1063127 X=3150075 odd=True X>=X1=True x=1575024 square=False floor_l(X)=1063127
+HIT l=1063154 X=3150035 odd=True X>=X1=True x=1575004 square=False floor_l(X)=1063154
+HIT l=1064577 X=3147929 odd=True X>=X1=True x=1573951 square=False floor_l(X)=1064577
+HIT l=1065511 X=3146549 odd=True X>=X1=True x=1573261 square=False floor_l(X)=1065511
+HIT l=1067160 X=3144117 odd=True X>=X1=True x=1572045 square=False floor_l(X)=1067161
+HIT l=1068538 X=3142089 odd=True X>=X1=True x=1571031 square=False floor_l(X)=1068538
+HIT l=1071623 X=3137563 odd=True X>=X1=True x=1568768 square=False floor_l(X)=1071623
+HIT l=1073667 X=3134575 odd=True X>=X1=True x=1567274 square=False floor_l(X)=1073667
+HIT l=1075688 X=3131629 odd=True X>=X1=True x=1565801 square=False floor_l(X)=1075688
+HIT l=1077641 X=3128790 odd=False X>=X1=True 
+HIT l=1078704 X=3127248 odd=False X>=X1=True 
+HIT l=1080354 X=3124859 odd=True X>=X1=True x=1562416 square=False floor_l(X)=1080354
+HIT l=1080419 X=3124765 odd=True X>=X1=True x=1562369 square=False floor_l(X)=1080419
+HIT l=1080760 X=3124272 odd=False X>=X1=True 
+HIT l=1081151 X=3123707 odd=True X>=X1=True x=1561840 square=False floor_l(X)=1081152
+HIT l=1084368 X=3119070 odd=False X>=X1=True 
+HIT l=1084473 X=3118919 odd=True X>=X1=True x=1559446 square=False floor_l(X)=1084473
+HIT l=1087635 X=3114382 odd=False X>=X1=True 
+HIT l=1089718 X=3111404 odd=False X>=X1=True 
+HIT l=1090137 X=3110806 odd=False X>=X1=True 
+HIT l=1090834 X=3109812 odd=False X>=X1=True 
+HIT l=1092204 X=3107861 odd=True X>=X1=True x=1553917 square=False floor_l(X)=1092205
+HIT l=1098785 X=3098540 odd=False X>=X1=True 
+HIT l=1099660 X=3097307 odd=True X>=X1=True x=1548640 square=False floor_l(X)=1099660
+HIT l=1100669 X=3095887 odd=True X>=X1=True x=1547930 square=False floor_l(X)=1100670
+HIT l=1101579 X=3094608 odd=False X>=X1=True 
+HIT l=1103087 X=3092492 odd=False X>=X1=True 
+HIT l=1104651 X=3090302 odd=False X>=X1=True 
+HIT l=1105780 X=3088724 odd=False X>=X1=True 
+HIT l=1107377 X=3086496 odd=False X>=X1=True 
+HIT l=1109440 X=3083625 odd=True X>=X1=True x=1541799 square=False floor_l(X)=1109441
+HIT l=1110389 X=3082307 odd=True X>=X1=True x=1541140 square=False floor_l(X)=1110389
+HIT l=1110585 X=3082035 odd=True X>=X1=True x=1541004 square=False floor_l(X)=1110585
+HIT l=1110665 X=3081924 odd=False X>=X1=True 
+HIT l=1117232 X=3072853 odd=True X>=X1=True x=1536413 square=False floor_l(X)=1117232
+HIT l=1121629 X=3066824 odd=False X>=X1=True 
+HIT l=1124424 X=3063010 odd=False X>=X1=True 
+HIT l=1125052 X=3062155 odd=True X>=X1=True x=1531064 square=False floor_l(X)=1125052
+HIT l=1126948 X=3059578 odd=False X>=X1=True 
+HIT l=1127643 X=3058635 odd=True X>=X1=True x=1529304 square=False floor_l(X)=1127643
+HIT l=1128676 X=3057235 odd=True X>=X1=True x=1528604 square=False floor_l(X)=1128676
+HIT l=1129162 X=3056577 odd=True X>=X1=True x=1528275 square=False floor_l(X)=1129163
+HIT l=1129312 X=3056374 odd=False X>=X1=True 
+HIT l=1132771 X=3051704 odd=False X>=X1=True 
+HIT l=1145787 X=3034321 odd=True X>=X1=True x=1517147 square=False floor_l(X)=1145787
+HIT l=1147501 X=3032054 odd=False X>=X1=True 
+HIT l=1148522 X=3030706 odd=False X>=X1=True 
+HIT l=1149807 X=3029012 odd=False X>=X1=True 
+HIT l=1154362 X=3023030 odd=False X>=X1=True 
+HIT l=1155279 X=3021830 odd=False X>=X1=True 
+HIT l=1155448 X=3021609 odd=True X>=X1=True x=1510791 square=False floor_l(X)=1155449
+HIT l=1158918 X=3017082 odd=False X>=X1=True 
+HIT l=1159702 X=3016062 odd=False X>=X1=True 
+HIT l=1160717 X=3014743 odd=True X>=X1=True x=1507358 square=False floor_l(X)=1160717
+HIT l=1166981 X=3006641 odd=True X>=X1=True x=1503307 square=False floor_l(X)=1166981
+HIT l=1168686 X=3004447 odd=True X>=X1=True x=1502210 square=False floor_l(X)=1168686
+HIT l=1171908 X=3000314 odd=False X>=X1=True 
+HIT l=1172767 X=2999215 odd=True X>=X1=True x=1499594 square=False floor_l(X)=1172768
+HIT l=1174288 X=2997272 odd=False X>=X1=True 
+HIT l=1174861 X=2996541 odd=True X>=X1=True x=1498257 square=False floor_l(X)=1174861
+HIT l=1175684 X=2995492 odd=False X>=X1=True 
+HIT l=1183180 X=2985988 odd=False X>=X1=True 
+HIT l=1186381 X=2981957 odd=True X>=X1=True x=1490965 square=False floor_l(X)=1186381
+HIT l=1188100 X=2979799 odd=True X>=X1=True x=1489886 square=False floor_l(X)=1188100
+HIT l=1188163 X=2979720 odd=False X>=X1=True 
+HIT l=1188581 X=2979196 odd=False X>=X1=True 
+HIT l=1192377 X=2974450 odd=False X>=X1=True 
+HIT l=1194490 X=2971818 odd=False X>=X1=True 
+HIT l=1194572 X=2971716 odd=False X>=X1=True 
+HIT l=1200862 X=2963923 odd=True X>=X1=True x=1481948 square=False floor_l(X)=1200862
+HIT l=1200909 X=2963865 odd=True X>=X1=True x=1481919 square=False floor_l(X)=1200909
+HIT l=1201487 X=2963152 odd=False X>=X1=True 
+HIT l=1202438 X=2961980 odd=False X>=X1=True 
+HIT l=1205077 X=2958735 odd=True X>=X1=True x=1479354 square=False floor_l(X)=1205077
+HIT l=1206330 X=2957198 odd=False X>=X1=True 
+HIT l=1208954 X=2953987 odd=True X>=X1=True x=1476980 square=False floor_l(X)=1208955
+HIT l=1209986 X=2952727 odd=True X>=X1=True x=1476350 square=False floor_l(X)=1209986
+HIT l=1212040 X=2950224 odd=False X>=X1=True 
+HIT l=1213387 X=2948586 odd=False X>=X1=True 
+HIT l=1214667 X=2947032 odd=False X>=X1=True 
+HIT l=1216490 X=2944823 odd=True X>=X1=True x=1472398 square=False floor_l(X)=1216490
+HIT l=1217353 X=2943779 odd=True X>=X1=True x=1471876 square=False floor_l(X)=1217353
+HIT l=1220189 X=2940356 odd=False X>=X1=True 
+HIT l=1220272 X=2940256 odd=False X>=X1=True 
+HIT l=1220928 X=2939466 odd=False X>=X1=True 
+HIT l=1221036 X=2939336 odd=False X>=X1=True 
+HIT l=1221149 X=2939200 odd=False X>=X1=True 
+HIT l=1223749 X=2936076 odd=False X>=X1=True 
+HIT l=1224432 X=2935257 odd=True X>=X1=True x=1467615 square=False floor_l(X)=1224432
+HIT l=1226763 X=2932467 odd=True X>=X1=True x=1466220 square=False floor_l(X)=1226763
+HIT l=1228953 X=2929853 odd=True X>=X1=True x=1464913 square=False floor_l(X)=1228953
+HIT l=1229962 X=2928651 odd=True X>=X1=True x=1464312 square=False floor_l(X)=1229963
+HIT l=1231631 X=2926666 odd=False X>=X1=True 
+HIT l=1232185 X=2926008 odd=False X>=X1=True 
+HIT l=1233171 X=2924838 odd=False X>=X1=True 
+HIT l=1237465 X=2919759 odd=True X>=X1=True x=1459866 square=False floor_l(X)=1237466
+HIT l=1240723 X=2915923 odd=True X>=X1=True x=1457948 square=False floor_l(X)=1240723
+HIT l=1240986 X=2915614 odd=False X>=X1=True 
+HIT l=1243064 X=2913176 odd=False X>=X1=True 
+HIT l=1243443 X=2912732 odd=False X>=X1=True 
+HIT l=1245273 X=2910591 odd=True X>=X1=True x=1455282 square=False floor_l(X)=1245273
+HIT l=1245927 X=2909827 odd=True X>=X1=True x=1454900 square=False floor_l(X)=1245927
+HIT l=1247011 X=2908562 odd=False X>=X1=True 
+HIT l=1248604 X=2906706 odd=False X>=X1=True 
+HIT l=1249099 X=2906130 odd=False X>=X1=True 
+HIT l=1249148 X=2906073 odd=True X>=X1=True x=1453023 square=False floor_l(X)=1249149
+HIT l=1249289 X=2905909 odd=True X>=X1=True x=1452941 square=False floor_l(X)=1249289
+HIT l=1251506 X=2903334 odd=False X>=X1=True 
+HIT l=1254753 X=2899575 odd=True X>=X1=True x=1449774 square=False floor_l(X)=1254754
+HIT l=1257640 X=2896245 odd=True X>=X1=True x=1448109 square=False floor_l(X)=1257640
+HIT l=1260043 X=2893482 odd=False X>=X1=True 
+HIT l=1260070 X=2893451 odd=True X>=X1=True x=1446712 square=False floor_l(X)=1260070
+HIT l=1263096 X=2889983 odd=True X>=X1=True x=1444978 square=False floor_l(X)=1263097
+HIT l=1265804 X=2886890 odd=False X>=X1=True 
+HIT l=1266864 X=2885682 odd=False X>=X1=True 
+HIT l=1266900 X=2885641 odd=True X>=X1=True x=1442807 square=False floor_l(X)=1266900
+HIT l=1268314 X=2884032 odd=False X>=X1=True 
+HIT l=1269194 X=2883032 odd=False X>=X1=True 
+HIT l=1270223 X=2881864 odd=False X>=X1=True 
+HIT l=1274581 X=2876933 odd=True X>=X1=True x=1438453 square=False floor_l(X)=1274582
+HIT l=1279006 X=2871952 odd=False X>=X1=True 
+HIT l=1286900 X=2863130 odd=False X>=X1=True 
+HIT l=1291637 X=2857875 odd=True X>=X1=True x=1428924 square=False floor_l(X)=1291638
+HIT l=1292936 X=2856439 odd=True X>=X1=True x=1428206 square=False floor_l(X)=1292936
+HIT l=1293252 X=2856090 odd=False X>=X1=True 
+HIT l=1293348 X=2855984 odd=False X>=X1=True 
+HIT l=1295885 X=2853187 odd=True X>=X1=True x=1426580 square=False floor_l(X)=1295885
+HIT l=1300838 X=2847750 odd=False X>=X1=True 
+HIT l=1309917 X=2837864 odd=False X>=X1=True 
+HIT l=1313535 X=2833953 odd=True X>=X1=True x=1416963 square=False floor_l(X)=1313535
+HIT l=1314109 X=2833334 odd=False X>=X1=True 
+HIT l=1316061 X=2831232 odd=False X>=X1=True 
+HIT l=1317465 X=2829723 odd=True X>=X1=True x=1414848 square=False floor_l(X)=1317465
+HIT l=1318337 X=2828787 odd=True X>=X1=True x=1414380 square=False floor_l(X)=1318337
+HIT l=1318557 X=2828551 odd=True X>=X1=True x=1414262 square=False floor_l(X)=1318557
+HIT l=1319055 X=2828017 odd=True X>=X1=True x=1413995 square=False floor_l(X)=1319055
+HIT l=1319208 X=2827853 odd=True X>=X1=True x=1413913 square=False floor_l(X)=1319209
+HIT l=1320262 X=2826724 odd=False X>=X1=True 
+HIT l=1323186 X=2823599 odd=True X>=X1=True x=1411786 square=False floor_l(X)=1323186
+HIT l=1324409 X=2822295 odd=True X>=X1=True x=1411134 square=False floor_l(X)=1324409
+HIT l=1325333 X=2821311 odd=True X>=X1=True x=1410642 square=False floor_l(X)=1325333
+HIT l=1328354 X=2818101 odd=True X>=X1=True x=1409037 square=False floor_l(X)=1328355
+HIT l=1330147 X=2816201 odd=True X>=X1=True x=1408087 square=False floor_l(X)=1330147
+HIT l=1331831 X=2814420 odd=False X>=X1=True 
+HIT l=1332079 X=2814158 odd=False X>=X1=True 
+HIT l=1332561 X=2813649 odd=True X>=X1=True x=1406811 square=False floor_l(X)=1332562
+HIT l=1334898 X=2811185 odd=True X>=X1=True x=1405579 square=False floor_l(X)=1334898
+HIT l=1335679 X=2810363 odd=True X>=X1=True x=1405168 square=False floor_l(X)=1335679
+HIT l=1340561 X=2805241 odd=True X>=X1=True x=1402607 square=False floor_l(X)=1340561
+HIT l=1343993 X=2801657 odd=True X>=X1=True x=1400815 square=False floor_l(X)=1343994
+HIT l=1347287 X=2798230 odd=False X>=X1=True 
+HIT l=1347313 X=2798203 odd=True X>=X1=True x=1399088 square=False floor_l(X)=1347314
+HIT l=1348023 X=2797466 odd=False X>=X1=True 
+HIT l=1350025 X=2795391 odd=True X>=X1=True x=1397682 square=False floor_l(X)=1350025
+HIT l=1351804 X=2793551 odd=True X>=X1=True x=1396762 square=False floor_l(X)=1351805
+HIT l=1352289 X=2793050 odd=False X>=X1=True 
+HIT l=1353348 X=2791957 odd=True X>=X1=True x=1395965 square=False floor_l(X)=1353348
+HIT l=1358107 X=2787061 odd=True X>=X1=True x=1393517 square=False floor_l(X)=1358107
+HIT l=1358887 X=2786261 odd=True X>=X1=True x=1393117 square=False floor_l(X)=1358887
+HIT l=1359409 X=2785726 odd=False X>=X1=True 
+HIT l=1361277 X=2783814 odd=False X>=X1=True 
+HIT l=1361772 X=2783308 odd=False X>=X1=True 
+HIT l=1362468 X=2782597 odd=True X>=X1=True x=1391285 square=False floor_l(X)=1362468
+HIT l=1362658 X=2782403 odd=True X>=X1=True x=1391188 square=False floor_l(X)=1362658
+HIT l=1366669 X=2778317 odd=True X>=X1=True x=1389145 square=False floor_l(X)=1366669
+HIT l=1367741 X=2777228 odd=False X>=X1=True 
+HIT l=1367939 X=2777027 odd=True X>=X1=True x=1388500 square=False floor_l(X)=1367939
+HIT l=1368344 X=2776616 odd=False X>=X1=True 
+HIT l=1369194 X=2775754 odd=False X>=X1=True 
+HIT l=1369795 X=2775145 odd=True X>=X1=True x=1387559 square=False floor_l(X)=1369795
+HIT l=1372395 X=2772515 odd=True X>=X1=True x=1386244 square=False floor_l(X)=1372395
+HIT l=1379096 X=2765771 odd=True X>=X1=True x=1382872 square=False floor_l(X)=1379096
+HIT l=1380694 X=2764170 odd=False X>=X1=True 
+HIT l=1387138 X=2757742 odd=False X>=X1=True 
+HIT l=1387464 X=2757418 odd=False X>=X1=True 
+HIT l=1388067 X=2756819 odd=True X>=X1=True x=1378396 square=False floor_l(X)=1388068
+HIT l=1390899 X=2754011 odd=True X>=X1=True x=1376992 square=False floor_l(X)=1390899
+HIT l=1392807 X=2752124 odd=False X>=X1=True 
+HIT l=1393917 X=2751028 odd=False X>=X1=True 
+HIT l=1394724 X=2750232 odd=False X>=X1=True 
+HIT l=1396142 X=2748835 odd=True X>=X1=True x=1374404 square=False floor_l(X)=1396143
+HIT l=1396955 X=2748035 odd=True X>=X1=True x=1374004 square=False floor_l(X)=1396956
+HIT l=1397958 X=2747049 odd=True X>=X1=True x=1373511 square=False floor_l(X)=1397958
+HIT l=1400309 X=2744742 odd=False X>=X1=True 
+HIT l=1402309 X=2742784 odd=False X>=X1=True 
+HIT l=1404135 X=2741000 odd=False X>=X1=True 
+HIT l=1405355 X=2739810 odd=False X>=X1=True 
+HIT l=1405865 X=2739313 odd=True X>=X1=True x=1369643 square=False floor_l(X)=1405865
+HIT l=1407591 X=2737633 odd=True X>=X1=True x=1368803 square=False floor_l(X)=1407592
+HIT l=1409314 X=2735959 odd=True X>=X1=True x=1367966 square=False floor_l(X)=1409314
+HIT l=1410352 X=2734952 odd=False X>=X1=True 
+HIT l=1414559 X=2730882 odd=False X>=X1=True 
+HIT l=1414674 X=2730771 odd=True X>=X1=True x=1365372 square=False floor_l(X)=1414674
+HIT l=1414760 X=2730688 odd=False X>=X1=True 
+HIT l=1418480 X=2727105 odd=True X>=X1=True x=1363539 square=False floor_l(X)=1418480
+HIT l=1419171 X=2726441 odd=True X>=X1=True x=1363207 square=False floor_l(X)=1419171
+HIT l=1424176 X=2721646 odd=False X>=X1=True 
+HIT l=1428771 X=2717266 odd=False X>=X1=True 
+HIT l=1428954 X=2717092 odd=False X>=X1=True 
+HIT l=1429859 X=2716232 odd=False X>=X1=True 
+HIT l=1430650 X=2715481 odd=True X>=X1=True x=1357727 square=False floor_l(X)=1430650
+HIT l=1430963 X=2715184 odd=False X>=X1=True 
+HIT l=1433736 X=2712557 odd=True X>=X1=True x=1356265 square=False floor_l(X)=1433736
+HIT l=1436463 X=2709981 odd=True X>=X1=True x=1354977 square=False floor_l(X)=1436463
+HIT l=1437007 X=2709468 odd=False X>=X1=True 
+HIT l=1437390 X=2709107 odd=True X>=X1=True x=1354540 square=False floor_l(X)=1437390
+HIT l=1439821 X=2706819 odd=True X>=X1=True x=1353396 square=False floor_l(X)=1439821
+HIT l=1445811 X=2701206 odd=False X>=X1=True 
+HIT l=1449204 X=2698042 odd=False X>=X1=True 
+HIT l=1450409 X=2696921 odd=True X>=X1=True x=1348447 square=False floor_l(X)=1450410
+HIT l=1457869 X=2690012 odd=False X>=X1=True 
+HIT l=1461012 X=2687117 odd=True X>=X1=True x=1343545 square=False floor_l(X)=1461012
+HIT l=1461607 X=2686570 odd=False X>=X1=True 
+HIT l=1464987 X=2683469 odd=True X>=X1=True x=1341721 square=False floor_l(X)=1464987
+HIT l=1468003 X=2680711 odd=True X>=X1=True x=1340342 square=False floor_l(X)=1468004
+HIT l=1470969 X=2678007 odd=True X>=X1=True x=1338990 square=False floor_l(X)=1470969
+HIT l=1475009 X=2674337 odd=True X>=X1=True x=1337155 square=False floor_l(X)=1475009
+HIT l=1477629 X=2671965 odd=True X>=X1=True x=1335969 square=False floor_l(X)=1477629
+HIT l=1477702 X=2671899 odd=True X>=X1=True x=1335936 square=False floor_l(X)=1477703
+HIT l=1480784 X=2669117 odd=True X>=X1=True x=1334545 square=False floor_l(X)=1480785
+HIT l=1485492 X=2664884 odd=False X>=X1=True 
+HIT l=1487436 X=2663142 odd=False X>=X1=True 
+HIT l=1493355 X=2657859 odd=True X>=X1=True x=1328916 square=False floor_l(X)=1493356
+HIT l=1494323 X=2656998 odd=False X>=X1=True 
+HIT l=1495006 X=2656391 odd=True X>=X1=True x=1328182 square=False floor_l(X)=1495007
+HIT l=1495988 X=2655519 odd=True X>=X1=True x=1327746 square=False floor_l(X)=1495988
+HIT l=1496219 X=2655314 odd=False X>=X1=True 
+HIT l=1496547 X=2655023 odd=True X>=X1=True x=1327498 square=False floor_l(X)=1496547
+HIT l=1501591 X=2650560 odd=False X>=X1=True 
+HIT l=1505610 X=2647020 odd=False X>=X1=True 
+HIT l=1506459 X=2646274 odd=False X>=X1=True 
+HIT l=1510493 X=2642738 odd=False X>=X1=True 
+HIT l=1512129 X=2641308 odd=False X>=X1=True 
+HIT l=1516502 X=2637497 odd=True X>=X1=True x=1318735 square=False floor_l(X)=1516502
+HIT l=1516862 X=2637184 odd=False X>=X1=True 
+HIT l=1519787 X=2634645 odd=True X>=X1=True x=1317309 square=False floor_l(X)=1519787
+HIT l=1532949 X=2623310 odd=False X>=X1=True 
+HIT l=1535698 X=2620961 odd=True X>=X1=True x=1310467 square=False floor_l(X)=1535698
+HIT l=1536589 X=2620201 odd=True X>=X1=True x=1310087 square=False floor_l(X)=1536590
+HIT l=1540614 X=2616776 odd=False X>=X1=True 
+HIT l=1544578 X=2613416 odd=False X>=X1=True 
+HIT l=1545769 X=2612409 odd=True X>=X1=True x=1306191 square=False floor_l(X)=1545770
+HIT l=1546805 X=2611534 odd=False X>=X1=True 
+HIT l=1547132 X=2611258 odd=False X>=X1=True 
+HIT l=1552396 X=2606827 odd=True X>=X1=True x=1303400 square=False floor_l(X)=1552396
+HIT l=1555747 X=2604018 odd=False X>=X1=True 
+HIT l=1558983 X=2601314 odd=False X>=X1=True 
+HIT l=1562276 X=2598571 odd=True X>=X1=True x=1299272 square=False floor_l(X)=1562277
+HIT l=1563632 X=2597444 odd=False X>=X1=True 
+HIT l=1563809 X=2597297 odd=True X>=X1=True x=1298635 square=False floor_l(X)=1563809
+HIT l=1564192 X=2596979 odd=True X>=X1=True x=1298476 square=False floor_l(X)=1564193
+HIT l=1564997 X=2596311 odd=True X>=X1=True x=1298142 square=False floor_l(X)=1564997
+HIT l=1568920 X=2593063 odd=True X>=X1=True x=1296518 square=False floor_l(X)=1568921
+HIT l=1573074 X=2589637 odd=True X>=X1=True x=1294805 square=False floor_l(X)=1573074
+HIT l=1577785 X=2585768 odd=False X>=X1=True 
+HIT l=1578421 X=2585247 odd=True X>=X1=True x=1292610 square=False floor_l(X)=1578421
+HIT l=1579347 X=2584489 odd=True X>=X1=True x=1292231 square=False floor_l(X)=1579348
+HIT l=1579358 X=2584480 odd=False X>=X1=True 
+HIT l=1579424 X=2584426 odd=False X>=X1=True 
+HIT l=1581499 X=2582730 odd=False X>=X1=True 
+HIT l=1582451 X=2581953 odd=True X>=X1=True x=1290963 square=False floor_l(X)=1582452
+HIT l=1582489 X=2581922 odd=False X>=X1=True 
+HIT l=1584446 X=2580327 odd=True X>=X1=True x=1290150 square=False floor_l(X)=1584446
+HIT l=1587022 X=2578232 odd=False X>=X1=True 
+HIT l=1591195 X=2574849 odd=True X>=X1=True x=1287411 square=False floor_l(X)=1591196
+HIT l=1595835 X=2571103 odd=True X>=X1=True x=1285538 square=False floor_l(X)=1595835
+HIT l=1595871 X=2571074 odd=False X>=X1=True 
+HIT l=1597542 X=2569729 odd=True X>=X1=True x=1284851 square=False floor_l(X)=1597542
+HIT l=1600428 X=2567411 odd=True X>=X1=True x=1283692 square=False floor_l(X)=1600428
+HIT l=1600953 X=2566990 odd=False X>=X1=True 
+HIT l=1605260 X=2563544 odd=False X>=X1=True 
+HIT l=1607011 X=2562147 odd=True X>=X1=True x=1281060 square=False floor_l(X)=1607012
+HIT l=1608442 X=2561007 odd=True X>=X1=True x=1280490 square=False floor_l(X)=1608442
+HIT l=1610319 X=2559514 odd=False X>=X1=True 
+HIT l=1612314 X=2557930 odd=False X>=X1=True 
+HIT l=1614021 X=2556577 odd=True X>=X1=True x=1278275 square=False floor_l(X)=1614021
+HIT l=1618443 X=2553082 odd=False X>=X1=True 
+HIT l=1619223 X=2552467 odd=True X>=X1=True x=1276220 square=False floor_l(X)=1619224
+HIT l=1619624 X=2552151 odd=True X>=X1=True x=1276062 square=False floor_l(X)=1619624
+HIT l=1621808 X=2550432 odd=False X>=X1=True 
+HIT l=1622397 X=2549969 odd=True X>=X1=True x=1274971 square=False floor_l(X)=1622397
+HIT l=1625842 X=2547266 odd=False X>=X1=True 
+HIT l=1627825 X=2545714 odd=False X>=X1=True 
+HIT l=1628155 X=2545456 odd=False X>=X1=True 
+HIT l=1629330 X=2544538 odd=False X>=X1=True 
+HIT l=1632765 X=2541860 odd=False X>=X1=True 
+HIT l=1633963 X=2540928 odd=False X>=X1=True 
+HIT l=1638754 X=2537211 odd=True X>=X1=True x=1268592 square=False floor_l(X)=1638755
+HIT l=1639192 X=2536872 odd=False X>=X1=True 
+HIT l=1642902 X=2534006 odd=False X>=X1=True 
+HIT l=1644576 X=2532716 odd=False X>=X1=True 
+HIT l=1646116 X=2531531 odd=True X>=X1=True x=1265752 square=False floor_l(X)=1646116
+HIT l=1646328 X=2531368 odd=False X>=X1=True 
+HIT l=1647442 X=2530512 odd=False X>=X1=True 
+HIT l=1650749 X=2527976 odd=False X>=X1=True 
+HIT l=1653368 X=2525973 odd=True X>=X1=True x=1262973 square=False floor_l(X)=1653368
+HIT l=1653567 X=2525821 odd=True X>=X1=True x=1262897 square=False floor_l(X)=1653568
+HIT l=1654632 X=2525008 odd=False X>=X1=True 
+HIT l=1655761 X=2524147 odd=True X>=X1=True x=1262060 square=False floor_l(X)=1655761
+HIT l=1658079 X=2522382 odd=False X>=X1=True 
+HIT l=1660336 X=2520667 odd=True X>=X1=True x=1260320 square=False floor_l(X)=1660336
+HIT l=1663032 X=2518623 odd=True X>=X1=True x=1259298 square=False floor_l(X)=1663032
+HIT l=1663312 X=2518411 odd=True X>=X1=True x=1259192 square=False floor_l(X)=1663313
+HIT l=1663419 X=2518330 odd=False X>=X1=True 
+HIT l=1664163 X=2517767 odd=True X>=X1=True x=1258870 square=False floor_l(X)=1664164
+HIT l=1673294 X=2510888 odd=False X>=X1=True 
+HIT l=1676972 X=2508133 odd=True X>=X1=True x=1254053 square=False floor_l(X)=1676972
+HIT l=1679328 X=2506373 odd=True X>=X1=True x=1253173 square=False floor_l(X)=1679328
+HIT l=1681407 X=2504823 odd=True X>=X1=True x=1252398 square=False floor_l(X)=1681407
+HIT l=1685295 X=2501932 odd=False X>=X1=True 
+HIT l=1691367 X=2497437 odd=True X>=X1=True x=1248705 square=False floor_l(X)=1691367
+HIT l=1694325 X=2495256 odd=False X>=X1=True 
+HIT l=1696168 X=2493900 odd=False X>=X1=True 
+HIT l=1696519 X=2493642 odd=False X>=X1=True 
+HIT l=1697141 X=2493185 odd=True X>=X1=True x=1246579 square=False floor_l(X)=1697141
+HIT l=1697446 X=2492961 odd=True X>=X1=True x=1246467 square=False floor_l(X)=1697446
+HIT l=1699275 X=2491619 odd=True X>=X1=True x=1245796 square=False floor_l(X)=1699276
+HIT l=1699934 X=2491136 odd=False X>=X1=True 
+HIT l=1701357 X=2490094 odd=False X>=X1=True 
+HIT l=1703666 X=2488406 odd=False X>=X1=True 
+HIT l=1706714 X=2486183 odd=True X>=X1=True x=1243078 square=False floor_l(X)=1706714
+HIT l=1707093 X=2485907 odd=True X>=X1=True x=1242940 square=False floor_l(X)=1707093
+HIT l=1710912 X=2483131 odd=True X>=X1=True x=1241552 square=False floor_l(X)=1710913
+HIT l=1712295 X=2482128 odd=False X>=X1=True 
+HIT l=1713641 X=2481153 odd=True X>=X1=True x=1240563 square=False floor_l(X)=1713641
+HIT l=1716263 X=2479257 odd=True X>=X1=True x=1239615 square=False floor_l(X)=1716263
+HIT l=1716461 X=2479114 odd=False X>=X1=True 
+HIT l=1716792 X=2478875 odd=True X>=X1=True x=1239424 square=False floor_l(X)=1716793
+HIT l=1717094 X=2478657 odd=True X>=X1=True x=1239315 square=False floor_l(X)=1717095
+HIT l=1718737 X=2477472 odd=False X>=X1=True 
+HIT l=1718984 X=2477294 odd=False X>=X1=True 
+HIT l=1723343 X=2474159 odd=True X>=X1=True x=1237066 square=False floor_l(X)=1723343
+HIT l=1732153 X=2467859 odd=True X>=X1=True x=1233916 square=False floor_l(X)=1732153
+HIT l=1732886 X=2467337 odd=True X>=X1=True x=1233655 square=False floor_l(X)=1732887
+HIT l=1733500 X=2466900 odd=False X>=X1=True 
+HIT l=1733850 X=2466651 odd=True X>=X1=True x=1233312 square=False floor_l(X)=1733850
+HIT l=1737707 X=2463912 odd=False X>=X1=True 
+HIT l=1739004 X=2462993 odd=True X>=X1=True x=1231483 square=False floor_l(X)=1739004
+HIT l=1743275 X=2459974 odd=False X>=X1=True 
+HIT l=1743947 X=2459500 odd=False X>=X1=True 
+HIT l=1744025 X=2459445 odd=True X>=X1=True x=1229709 square=False floor_l(X)=1744025
+HIT l=1750349 X=2454998 odd=False X>=X1=True 
+HIT l=1753466 X=2452815 odd=True X>=X1=True x=1226394 square=False floor_l(X)=1753466
+HIT l=1754307 X=2452227 odd=True X>=X1=True x=1226100 square=False floor_l(X)=1754307
+HIT l=1754483 X=2452104 odd=False X>=X1=True 
+HIT l=1754795 X=2451886 odd=False X>=X1=True 
+HIT l=1759314 X=2448735 odd=True X>=X1=True x=1224354 square=False floor_l(X)=1759314
+HIT l=1762772 X=2446332 odd=False X>=X1=True 
+HIT l=1762821 X=2446298 odd=False X>=X1=True 
+HIT l=1764051 X=2445445 odd=True X>=X1=True x=1222709 square=False floor_l(X)=1764051
+HIT l=1765083 X=2444730 odd=False X>=X1=True 
+HIT l=1767714 X=2442910 odd=False X>=X1=True 
+HIT l=1771371 X=2440387 odd=True X>=X1=True x=1220180 square=False floor_l(X)=1771371
+HIT l=1776116 X=2437125 odd=True X>=X1=True x=1218549 square=False floor_l(X)=1776117
+HIT l=1781145 X=2433682 odd=False X>=X1=True 
+HIT l=1782110 X=2433023 odd=True X>=X1=True x=1216498 square=False floor_l(X)=1782110
+HIT l=1784672 X=2431276 odd=False X>=X1=True 
+HIT l=1786835 X=2429804 odd=False X>=X1=True 
+HIT l=1787241 X=2429528 odd=False X>=X1=True 
+HIT l=1792978 X=2425638 odd=False X>=X1=True 
+HIT l=1800006 X=2420898 odd=False X>=X1=True 
+HIT l=1806703 X=2416407 odd=True X>=X1=True x=1208190 square=False floor_l(X)=1806703
+HIT l=1808090 X=2415480 odd=False X>=X1=True 
+HIT l=1808677 X=2415088 odd=False X>=X1=True 
+HIT l=1809062 X=2414831 odd=True X>=X1=True x=1207402 square=False floor_l(X)=1809062
+HIT l=1811262 X=2413364 odd=False X>=X1=True 
+HIT l=1812196 X=2412742 odd=False X>=X1=True 
+HIT l=1814486 X=2411219 odd=True X>=X1=True x=1205596 square=False floor_l(X)=1814487
+HIT l=1820007 X=2407559 odd=True X>=X1=True x=1203766 square=False floor_l(X)=1820008
+HIT l=1821753 X=2406405 odd=True X>=X1=True x=1203189 square=False floor_l(X)=1821754
+HIT l=1822071 X=2406195 odd=True X>=X1=True x=1203084 square=False floor_l(X)=1822072
+HIT l=1829341 X=2401409 odd=True X>=X1=True x=1200691 square=False floor_l(X)=1829342
+HIT l=1830835 X=2400429 odd=True X>=X1=True x=1200201 square=False floor_l(X)=1830835
+HIT l=1839919 X=2394496 odd=False X>=X1=True 
+HIT l=1842057 X=2393106 odd=False X>=X1=True 
+HIT l=1842656 X=2392717 odd=True X>=X1=True x=1196345 square=False floor_l(X)=1842656
+HIT l=1842904 X=2392556 odd=False X>=X1=True 
+HIT l=1843169 X=2392384 odd=False X>=X1=True 
+HIT l=1843357 X=2392262 odd=False X>=X1=True 
+HIT l=1843804 X=2391972 odd=False X>=X1=True 
+HIT l=1845129 X=2391113 odd=True X>=X1=True x=1195543 square=False floor_l(X)=1845129
+HIT l=1857951 X=2382848 odd=False X>=X1=True 
+HIT l=1858082 X=2382764 odd=False X>=X1=True 
+HIT l=1858369 X=2382580 odd=False X>=X1=True 
+HIT l=1863490 X=2379304 odd=False X>=X1=True 
+HIT l=1866743 X=2377230 odd=False X>=X1=True 
+HIT l=1867868 X=2376514 odd=False X>=X1=True 
+HIT l=1868184 X=2376313 odd=True X>=X1=True x=1188143 square=False floor_l(X)=1868184
+HIT l=1870811 X=2374644 odd=False X>=X1=True 
+HIT l=1876194 X=2371235 odd=True X>=X1=True x=1185604 square=False floor_l(X)=1876194
+HIT l=1879958 X=2368860 odd=False X>=X1=True 
+HIT l=1881640 X=2367801 odd=True X>=X1=True x=1183887 square=False floor_l(X)=1881640
+HIT l=1882726 X=2367118 odd=False X>=X1=True 
+HIT l=1887263 X=2364271 odd=True X>=X1=True x=1182122 square=False floor_l(X)=1887263
+HIT l=1890817 X=2362048 odd=False X>=X1=True 
+HIT l=1892068 X=2361267 odd=True X>=X1=True x=1180620 square=False floor_l(X)=1892069
+HIT l=1893455 X=2360402 odd=False X>=X1=True 
+HIT l=1896359 X=2358594 odd=False X>=X1=True 
+HIT l=1899792 X=2356462 odd=False X>=X1=True 
+HIT l=1901688 X=2355287 odd=True X>=X1=True x=1177630 square=False floor_l(X)=1901688
+HIT l=1902751 X=2354629 odd=True X>=X1=True x=1177301 square=False floor_l(X)=1902752
+HIT l=1905691 X=2352812 odd=False X>=X1=True 
+HIT l=1905981 X=2352633 odd=True X>=X1=True x=1176303 square=False floor_l(X)=1905981
+HIT l=1906203 X=2352496 odd=False X>=X1=True 
+HIT l=1914552 X=2347361 odd=True X>=X1=True x=1173667 square=False floor_l(X)=1914553
+HIT l=1915825 X=2346581 odd=True X>=X1=True x=1173277 square=False floor_l(X)=1915826
+HIT l=1916743 X=2346019 odd=True X>=X1=True x=1172996 square=False floor_l(X)=1916743
+HIT l=1917696 X=2345436 odd=False X>=X1=True 
+HIT l=1918028 X=2345233 odd=True X>=X1=True x=1172603 square=False floor_l(X)=1918029
+HIT l=1927603 X=2339401 odd=True X>=X1=True x=1169687 square=False floor_l(X)=1927604
+HIT l=1929554 X=2338218 odd=False X>=X1=True 
+HIT l=1930003 X=2337946 odd=False X>=X1=True 
+HIT l=1930216 X=2337817 odd=True X>=X1=True x=1168895 square=False floor_l(X)=1930216
+HIT l=1941031 X=2331295 odd=True X>=X1=True x=1165634 square=False floor_l(X)=1941032
+HIT l=1945463 X=2328638 odd=False X>=X1=True 
+HIT l=1947227 X=2327583 odd=True X>=X1=True x=1163778 square=False floor_l(X)=1947228
+HIT l=1950680 X=2325522 odd=False X>=X1=True 
+HIT l=1953789 X=2323671 odd=True X>=X1=True x=1161822 square=False floor_l(X)=1953789
+HIT l=1958091 X=2321117 odd=True X>=X1=True x=1160545 square=False floor_l(X)=1958091
+HIT l=1960795 X=2319516 odd=False X>=X1=True 
+HIT l=1964491 X=2317333 odd=True X>=X1=True x=1158653 square=False floor_l(X)=1964491
+HIT l=1964764 X=2317172 odd=False X>=X1=True 
+HIT l=1968626 X=2314898 odd=False X>=X1=True 
+HIT l=1970626 X=2313723 odd=True X>=X1=True x=1156848 square=False floor_l(X)=1970626
+HIT l=1977704 X=2309579 odd=True X>=X1=True x=1154776 square=False floor_l(X)=1977704
+HIT l=1980423 X=2307993 odd=True X>=X1=True x=1153983 square=False floor_l(X)=1980423
+HIT l=1981326 X=2307467 odd=True X>=X1=True x=1153720 square=False floor_l(X)=1981326
+HIT l=1981630 X=2307290 odd=False X>=X1=True 
+HIT l=1985852 X=2304836 odd=False X>=X1=True 
+HIT l=1992768 X=2300833 odd=True X>=X1=True x=1150403 square=False floor_l(X)=1992768
+HIT l=1994484 X=2299843 odd=True X>=X1=True x=1149908 square=False floor_l(X)=1994484
+HIT l=1994968 X=2299564 odd=False X>=X1=True 
+HIT l=2001229 X=2295964 odd=False X>=X1=True 
+HIT l=2001848 X=2295609 odd=True X>=X1=True x=1147791 square=False floor_l(X)=2001849
+HIT l=2003237 X=2294813 odd=True X>=X1=True x=1147393 square=False floor_l(X)=2003237
+HIT l=2004783 X=2293928 odd=False X>=X1=True 
+HIT l=2005276 X=2293646 odd=False X>=X1=True 
+HIT l=2007495 X=2292378 odd=False X>=X1=True 
+HIT l=2008818 X=2291623 odd=True X>=X1=True x=1145798 square=False floor_l(X)=2008818
+HIT l=2010546 X=2290638 odd=False X>=X1=True 
+HIT l=2014278 X=2288515 odd=True X>=X1=True x=1144244 square=False floor_l(X)=2014278
+HIT l=2015317 X=2287925 odd=True X>=X1=True x=1143949 square=False floor_l(X)=2015317
+HIT l=2015865 X=2287614 odd=False X>=X1=True 
+HIT l=2017408 X=2286739 odd=True X>=X1=True x=1143356 square=False floor_l(X)=2017409
+HIT l=2024385 X=2282795 odd=True X>=X1=True x=1141384 square=False floor_l(X)=2024386
+HIT l=2025952 X=2281912 odd=False X>=X1=True 
+HIT l=2027128 X=2281250 odd=False X>=X1=True 
+HIT l=2034252 X=2277252 odd=False X>=X1=True 
+HIT l=2034856 X=2276914 odd=False X>=X1=True 
+HIT l=2043889 X=2271877 odd=True X>=X1=True x=1135925 square=False floor_l(X)=2043889
+HIT l=2047238 X=2270018 odd=False X>=X1=True 
+HIT l=2050890 X=2267996 odd=False X>=X1=True 
+HIT l=2052019 X=2267372 odd=False X>=X1=True 
+HIT l=2058849 X=2263608 odd=False X>=X1=True 
+HIT l=2074419 X=2255097 odd=True X>=X1=True x=1127535 square=False floor_l(X)=2074420
+HIT l=2076400 X=2254021 odd=True X>=X1=True x=1126997 square=False floor_l(X)=2076400
+HIT l=2086511 X=2248553 odd=True X>=X1=True x=1124263 square=False floor_l(X)=2086512
+HIT l=2092757 X=2245195 odd=True X>=X1=True x=1122584 square=False floor_l(X)=2092757
+HIT l=2094419 X=2244304 odd=False X>=X1=True 
+HIT l=2100410 X=2241101 odd=True X>=X1=True x=1120537 square=False floor_l(X)=2100410
+HIT l=2101931 X=2240290 odd=False X>=X1=True 
+HIT l=2103155 X=2239638 odd=False X>=X1=True 
+HIT l=2112424 X=2234719 odd=True X>=X1=True x=1117346 square=False floor_l(X)=2112425
+HIT l=2115257 X=2233222 odd=False X>=X1=True 
+HIT l=2119066 X=2231214 odd=False X>=X1=True 
+HIT l=2120305 X=2230562 odd=False X>=X1=True 
+HIT l=2122038 X=2229651 odd=True X>=X1=True x=1114812 square=False floor_l(X)=2122038
+HIT l=2124713 X=2228247 odd=True X>=X1=True x=1114110 square=False floor_l(X)=2124713
+HIT l=2125373 X=2227901 odd=True X>=X1=True x=1113937 square=False floor_l(X)=2125373
+HIT l=2127053 X=2227021 odd=True X>=X1=True x=1113497 square=False floor_l(X)=2127054
+HIT l=2128888 X=2226061 odd=True X>=X1=True x=1113017 square=False floor_l(X)=2128889
+HIT l=2130486 X=2225226 odd=False X>=X1=True 
+HIT l=2135335 X=2222698 odd=False X>=X1=True 
+HIT l=2137835 X=2221398 odd=False X>=X1=True 
+HIT l=2145582 X=2217384 odd=False X>=X1=True 
+HIT l=2146916 X=2216695 odd=True X>=X1=True x=1108334 square=False floor_l(X)=2146917
+HIT l=2148259 X=2216002 odd=False X>=X1=True 
+HIT l=2153342 X=2213385 odd=True X>=X1=True x=1106679 square=False floor_l(X)=2153342
+HIT l=2157590 X=2211205 odd=True X>=X1=True x=1105589 square=False floor_l(X)=2157590
+HIT l=2158158 X=2210914 odd=False X>=X1=True 
+HIT l=2158611 X=2210682 odd=False X>=X1=True 
+HIT l=2159408 X=2210274 odd=False X>=X1=True 
+HIT l=2161152 X=2209382 odd=False X>=X1=True 
+HIT l=2161422 X=2209244 odd=False X>=X1=True 
+HIT l=2167088 X=2206354 odd=False X>=X1=True 
+HIT l=2172033 X=2203841 odd=True X>=X1=True x=1101907 square=False floor_l(X)=2172034
+HIT l=2173228 X=2203235 odd=True X>=X1=True x=1101604 square=False floor_l(X)=2173229
+HIT l=2178006 X=2200817 odd=True X>=X1=True x=1100395 square=False floor_l(X)=2178007
+HIT l=2179408 X=2200109 odd=True X>=X1=True x=1100041 square=False floor_l(X)=2179409
+HIT l=2179945 X=2199838 odd=False X>=X1=True 
+HIT l=2180853 X=2199380 odd=False X>=X1=True 
+HIT l=2183952 X=2197819 odd=True X>=X1=True x=1098896 square=False floor_l(X)=2183952
+HIT l=2186299 X=2196639 odd=True X>=X1=True x=1098306 square=False floor_l(X)=2186299
+HIT l=2189657 X=2194954 odd=False X>=X1=True 
+HIT l=2190098 X=2194733 odd=True X>=X1=True x=1097353 square=False floor_l(X)=2190098
+HIT l=2192303 X=2193629 odd=True X>=X1=True x=1096801 square=False floor_l(X)=2192304
+HIT l=2194071 X=2192745 odd=True X>=X1=True x=1096359 square=False floor_l(X)=2194072
+HIT l=2195763 X=2191900 odd=False X>=X1=True 
+HIT l=2199183 X=2190195 odd=True X>=X1=True x=1095084 square=False floor_l(X)=2199183
+HIT l=2200093 X=2189742 odd=False X>=X1=True 
+HIT l=2204589 X=2187508 odd=False X>=X1=True 
+HIT l=2208359 X=2185640 odd=False X>=X1=True 
+HIT l=2210537 X=2184563 odd=True X>=X1=True x=1092268 square=False floor_l(X)=2210538
+HIT l=2214373 X=2182670 odd=False X>=X1=True 
+HIT l=2215128 X=2182298 odd=False X>=X1=True 
+HIT l=2216375 X=2181684 odd=False X>=X1=True 
+HIT l=2221133 X=2179346 odd=False X>=X1=True 
+HIT l=2221292 X=2179268 odd=False X>=X1=True 
+HIT l=2223628 X=2178123 odd=True X>=X1=True x=1089048 square=False floor_l(X)=2223628
+HIT l=2228393 X=2175793 odd=True X>=X1=True x=1087883 square=False floor_l(X)=2228394
+HIT l=2232785 X=2173652 odd=False X>=X1=True 
+HIT l=2234341 X=2172895 odd=True X>=X1=True x=1086434 square=False floor_l(X)=2234341
+HIT l=2238134 X=2171053 odd=True X>=X1=True x=1085513 square=False floor_l(X)=2238134
+HIT l=2243674 X=2168371 odd=True X>=X1=True x=1084172 square=False floor_l(X)=2243674
+HIT l=2244531 X=2167957 odd=True X>=X1=True x=1083965 square=False floor_l(X)=2244532
+HIT l=2250074 X=2165285 odd=True X>=X1=True x=1082629 square=False floor_l(X)=2250075
+HIT l=2254003 X=2163397 odd=True X>=X1=True x=1081685 square=False floor_l(X)=2254003
+HIT l=2258099 X=2161434 odd=False X>=X1=True 
+HIT l=2258239 X=2161367 odd=True X>=X1=True x=1080670 square=False floor_l(X)=2258239
+HIT l=2258402 X=2161289 odd=True X>=X1=True x=1080631 square=False floor_l(X)=2258403
+HIT l=2259027 X=2160990 odd=False X>=X1=True 
+HIT l=2259280 X=2160869 odd=True X>=X1=True x=1080421 square=False floor_l(X)=2259280
+HIT l=2259692 X=2160672 odd=False X>=X1=True 
+HIT l=2261316 X=2159896 odd=False X>=X1=True 
+HIT l=2264179 X=2158530 odd=False X>=X1=True 
+HIT l=2264393 X=2158428 odd=False X>=X1=True 
+HIT l=2264649 X=2158306 odd=False X>=X1=True 
+HIT l=2271938 X=2154841 odd=True X>=X1=True x=1077407 square=False floor_l(X)=2271938
+HIT l=2273571 X=2154067 odd=True X>=X1=True x=1077020 square=False floor_l(X)=2273572
+HIT l=2274272 X=2153735 odd=True X>=X1=True x=1076854 square=False floor_l(X)=2274272
+HIT l=2280918 X=2150595 odd=True X>=X1=True x=1075284 square=False floor_l(X)=2280919
+HIT l=2285828 X=2148284 odd=False X>=X1=True 
+HIT l=2287525 X=2147487 odd=True X>=X1=True x=1073730 square=False floor_l(X)=2287525
+HIT l=2287574 X=2147464 odd=False X>=X1=True 
+HIT l=2287900 X=2147311 odd=True X>=X1=True x=1073642 square=False floor_l(X)=2287900
+HIT l=2289081 X=2146757 odd=True X>=X1=True x=1073365 square=False floor_l(X)=2289082
+HIT l=2290835 X=2145935 odd=True X>=X1=True x=1072954 square=False floor_l(X)=2290835
+HIT l=2291544 X=2145603 odd=True X>=X1=True x=1072788 square=False floor_l(X)=2291544
+HIT l=2292014 X=2145383 odd=True X>=X1=True x=1072678 square=False floor_l(X)=2292015
+HIT l=2292217 X=2145288 odd=False X>=X1=True 
+HIT l=2295987 X=2143526 odd=False X>=X1=True 
+HIT l=2309383 X=2137300 odd=False X>=X1=True 
+HIT l=2310678 X=2136701 odd=True X>=X1=True x=1068337 square=False floor_l(X)=2310679
+HIT l=2311894 X=2136139 odd=True X>=X1=True x=1068056 square=False floor_l(X)=2311894
+HIT l=2312942 X=2135655 odd=True X>=X1=True x=1067814 square=False floor_l(X)=2312942
+HIT l=2316214 X=2134146 odd=False X>=X1=True 
+HIT l=2317845 X=2133395 odd=True X>=X1=True x=1066684 square=False floor_l(X)=2317845
+HIT l=2319506 X=2132631 odd=True X>=X1=True x=1066302 square=False floor_l(X)=2319507
+HIT l=2324491 X=2130343 odd=True X>=X1=True x=1065158 square=False floor_l(X)=2324492
+HIT l=2324790 X=2130206 odd=False X>=X1=True 
+HIT l=2332025 X=2126899 odd=True X>=X1=True x=1063436 square=False floor_l(X)=2332026
+HIT l=2332150 X=2126842 odd=False X>=X1=True 
+HIT l=2335520 X=2125307 odd=True X>=X1=True x=1062640 square=False floor_l(X)=2335521
+HIT l=2335997 X=2125090 odd=False X>=X1=True 
+HIT l=2338393 X=2124001 odd=True X>=X1=True x=1061987 square=False floor_l(X)=2338393
+HIT l=2339664 X=2123424 odd=False X>=X1=True 
+HIT l=2346382 X=2120382 odd=False X>=X1=True 
+HIT l=2348927 X=2119233 odd=True X>=X1=True x=1059603 square=False floor_l(X)=2348927
+HIT l=2356676 X=2115746 odd=False X>=X1=True 
+HIT l=2361578 X=2113549 odd=True X>=X1=True x=1056761 square=False floor_l(X)=2361578
+HIT l=2364056 X=2112441 odd=True X>=X1=True x=1056207 square=False floor_l(X)=2364056
+HIT l=2366056 X=2111548 odd=False X>=X1=True 
+HIT l=2376428 X=2106935 odd=True X>=X1=True x=1053454 square=False floor_l(X)=2376429
+HIT l=2378385 X=2106068 odd=False X>=X1=True 
+HIT l=2380410 X=2105172 odd=False X>=X1=True 
+HIT l=2381385 X=2104741 odd=True X>=X1=True x=1052357 square=False floor_l(X)=2381386
+HIT l=2386269 X=2102586 odd=False X>=X1=True 
+HIT l=2386496 X=2102486 odd=False X>=X1=True 
+HIT l=2388095 X=2101782 odd=False X>=X1=True 
+HIT l=2389077 X=2101350 odd=False X>=X1=True 
+HIT l=2389243 X=2101277 odd=True X>=X1=True x=1050625 square=False floor_l(X)=2389243
+HIT l=2390583 X=2100688 odd=False X>=X1=True 
+HIT l=2395000 X=2098750 odd=False X>=X1=True 
+HIT l=2395420 X=2098566 odd=False X>=X1=True 
+HIT l=2399665 X=2096709 odd=True X>=X1=True x=1048341 square=False floor_l(X)=2399666
+HIT l=2401110 X=2096078 odd=False X>=X1=True 
+HIT l=2404160 X=2094748 odd=False X>=X1=True 
+HIT l=2408327 X=2092935 odd=True X>=X1=True x=1046454 square=False floor_l(X)=2408327
+HIT l=2413278 X=2090787 odd=True X>=X1=True x=1045380 square=False floor_l(X)=2413279
+HIT l=2414666 X=2090186 odd=False X>=X1=True 
+HIT l=2418022 X=2088735 odd=True X>=X1=True x=1044354 square=False floor_l(X)=2418022
+HIT l=2420928 X=2087481 odd=True X>=X1=True x=1043727 square=False floor_l(X)=2420929
+HIT l=2424855 X=2085790 odd=False X>=X1=True 
+HIT l=2427084 X=2084832 odd=False X>=X1=True 
+HIT l=2431047 X=2083132 odd=False X>=X1=True 
+HIT l=2431710 X=2082848 odd=False X>=X1=True 
+HIT l=2432698 X=2082425 odd=True X>=X1=True x=1041199 square=False floor_l(X)=2432699
+HIT l=2435682 X=2081149 odd=True X>=X1=True x=1040561 square=False floor_l(X)=2435683
+HIT l=2439347 X=2079585 odd=True X>=X1=True x=1039779 square=False floor_l(X)=2439347
+HIT l=2439828 X=2079380 odd=False X>=X1=True 
+HIT l=2445743 X=2076864 odd=False X>=X1=True 
+HIT l=2449825 X=2075133 odd=True X>=X1=True x=1037553 square=False floor_l(X)=2449826
+HIT l=2451351 X=2074487 odd=True X>=X1=True x=1037230 square=False floor_l(X)=2451352
+HIT l=2451767 X=2074311 odd=True X>=X1=True x=1037142 square=False floor_l(X)=2451767
+HIT l=2452798 X=2073875 odd=True X>=X1=True x=1036924 square=False floor_l(X)=2452798
+HIT l=2454296 X=2073242 odd=False X>=X1=True 
+HIT l=2458511 X=2071464 odd=False X>=X1=True 
+HIT l=2460518 X=2070619 odd=True X>=X1=True x=1035296 square=False floor_l(X)=2460518
+HIT l=2466165 X=2068247 odd=True X>=X1=True x=1034110 square=False floor_l(X)=2466165
+HIT l=2468062 X=2067452 odd=False X>=X1=True 
+HIT l=2470633 X=2066376 odd=False X>=X1=True 
+HIT l=2470688 X=2066353 odd=True X>=X1=True x=1033163 square=False floor_l(X)=2470688
+HIT l=2471853 X=2065866 odd=False X>=X1=True 
+HIT l=2485842 X=2060045 odd=True X>=X1=True x=1030009 square=False floor_l(X)=2485843
+HIT l=2486402 X=2059813 odd=True X>=X1=True x=1029893 square=False floor_l(X)=2486403
+HIT l=2486996 X=2059567 odd=True X>=X1=True x=1029770 square=False floor_l(X)=2486997
+HIT l=2492182 X=2057423 odd=True X>=X1=True x=1028698 square=False floor_l(X)=2492183
+HIT l=2494570 X=2056438 odd=False X>=X1=True 
+HIT l=2495065 X=2056234 odd=False X>=X1=True 
+HIT l=2496240 X=2055750 odd=False X>=X1=True 
+HIT l=2496257 X=2055743 odd=True X>=X1=True x=1027858 square=False floor_l(X)=2496258
+HIT l=2496274 X=2055736 odd=False X>=X1=True 
+HIT l=2501187 X=2053716 odd=False X>=X1=True 
+HIT l=2506960 X=2051350 odd=False X>=X1=True 
+HIT l=2507290 X=2051215 odd=True X>=X1=True x=1025594 square=False floor_l(X)=2507290
+HIT l=2509242 X=2050417 odd=True X>=X1=True x=1025195 square=False floor_l(X)=2509242
+HIT l=2512444 X=2049110 odd=False X>=X1=True 
+HIT l=2512650 X=2049026 odd=False X>=X1=True 
+HIT l=2516033 X=2047648 odd=False X>=X1=True 
+HIT l=2517395 X=2047094 odd=False X>=X1=True 
+HIT l=2520933 X=2045657 odd=True X>=X1=True x=1022815 square=False floor_l(X)=2520933
+HIT l=2521108 X=2045586 odd=False X>=X1=True 
+HIT l=2522040 X=2045208 odd=False X>=X1=True 
+HIT l=2523012 X=2044814 odd=False X>=X1=True 
+HIT l=2530900 X=2041625 odd=True X>=X1=True x=1020799 square=False floor_l(X)=2530901
+HIT l=2534310 X=2040251 odd=True X>=X1=True x=1020112 square=False floor_l(X)=2534310
+HIT l=2539732 X=2038072 odd=False X>=X1=True 
+HIT l=2540066 X=2037938 odd=False X>=X1=True 
+HIT l=2545529 X=2035750 odd=False X>=X1=True 
+HIT l=2546387 X=2035407 odd=True X>=X1=True x=1017690 square=False floor_l(X)=2546388
+HIT l=2556581 X=2031345 odd=True X>=X1=True x=1015659 square=False floor_l(X)=2556582
+HIT l=2556727 X=2031287 odd=True X>=X1=True x=1015630 square=False floor_l(X)=2556728
+HIT l=2558228 X=2030691 odd=True X>=X1=True x=1015332 square=False floor_l(X)=2558228
+HIT l=2562600 X=2028958 odd=False X>=X1=True 
+HIT l=2566573 X=2027387 odd=True X>=X1=True x=1013680 square=False floor_l(X)=2566574
+HIT l=2566849 X=2027278 odd=False X>=X1=True 
+HIT l=2567391 X=2027064 odd=False X>=X1=True 
+HIT l=2577658 X=2023023 odd=True X>=X1=True x=1011498 square=False floor_l(X)=2577659
+HIT l=2577737 X=2022992 odd=False X>=X1=True 
+HIT l=2578517 X=2022686 odd=False X>=X1=True 
+HIT l=2585640 X=2019898 odd=False X>=X1=True 
+HIT l=2588974 X=2018597 odd=True X>=X1=True x=1009285 square=False floor_l(X)=2588975
+HIT l=2589092 X=2018551 odd=True X>=X1=True x=1009262 square=False floor_l(X)=2589092
+HIT l=2590637 X=2017949 odd=True X>=X1=True x=1008961 square=False floor_l(X)=2590638
+HIT l=2591428 X=2017641 odd=True X>=X1=True x=1008807 square=False floor_l(X)=2591429
+HIT l=2595597 X=2016020 odd=False X>=X1=True 
+HIT l=2599758 X=2014406 odd=False X>=X1=True 
+HIT l=2600233 X=2014222 odd=False X>=X1=True 
+HIT l=2600907 X=2013961 odd=True X>=X1=True x=1006967 square=False floor_l(X)=2600907
+HIT l=2602566 X=2013319 odd=True X>=X1=True x=1006646 square=False floor_l(X)=2602567
+HIT l=2603973 X=2012775 odd=True X>=X1=True x=1006374 square=False floor_l(X)=2603974
+HIT l=2611576 X=2009843 odd=True X>=X1=True x=1004908 square=False floor_l(X)=2611576
+HIT l=2614247 X=2008816 odd=False X>=X1=True 
+HIT l=2617467 X=2007580 odd=False X>=X1=True 
+HIT l=2620403 X=2006455 odd=True X>=X1=True x=1003214 square=False floor_l(X)=2620404
+HIT l=2622996 X=2005463 odd=True X>=X1=True x=1002718 square=False floor_l(X)=2622997
+HIT l=2623289 X=2005351 odd=True X>=X1=True x=1002662 square=False floor_l(X)=2623290
+HIT l=2623480 X=2005278 odd=False X>=X1=True 
+HIT l=2624184 X=2005009 odd=True X>=X1=True x=1002491 square=False floor_l(X)=2624184
+HIT l=2624650 X=2004831 odd=True X>=X1=True x=1002402 square=False floor_l(X)=2624650
+HIT l=2631952 X=2002048 odd=False X>=X1=True 
+HIT l=2634549 X=2001061 odd=True X>=X1=True x=1000517 square=False floor_l(X)=2634549
+HIT l=2634786 X=2000971 odd=True X>=X1=True x=1000472 square=False floor_l(X)=2634786
+HIT l=2636351 X=2000377 odd=True X>=X1=True x=1000175 square=False floor_l(X)=2636351
+hits_total 1846 odd_and_X>=X1 924 squares []

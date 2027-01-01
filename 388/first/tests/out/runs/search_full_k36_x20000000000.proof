@@ -1,0 +1,123 @@
+Runge data and enclosure proof for k = 36 (m = 18), exact rational arithmetic
+
+F(X) = prod_{i=1}^{m} (X^2 - (2i-1)^2) + 4^m = G(u) with u = X^2
+G(u) coefficients, u^0 .. u^m:
+  G[0] = 49125661772493450875580578755745760492361
+  G[1] = -59924230396370398190652871616736146156250
+  G[2] = 11624967146183734884317368327278105425625
+  G[3] = -857825282929812688771053827828548172400
+  G[4] = 32122808344099940921244069469609493844
+  G[5] = -705877426029541492409608651291778520
+  G[6] = 9923458726969963731953998752268612
+  G[7] = -94381332244469716502995688804880
+  G[8] = 630585131160313183317543258654
+  G[9] = -3035813466162156094097686300
+  G[10] = 10704746568125572504590510
+  G[11] = -27891302530392337251600
+  G[12] = 53788063485684007140
+  G[13] = -76314454882205400
+  G[14] = 78410332769076
+  G[15] = -56607936880
+  G[16] = 27170913
+  G[17] = -7770
+  G[18] = 1
+
+sqrt(F) = Q(X) + c/X^2 + c'/X^4 + c''/X^6 + ...,  Q(X) = q(u)
+q(u) coefficients, u^0 .. u^half:
+  q[0] = -174468909190312877341725
+  q[1] = -52363815035740537455
+  q[2] = -4429765370502693900
+  q[3] = 69973380904168540
+  q[4] = -534446549274750
+  q[5] = 2156061798870
+  q[6] = -4843059500
+  q[7] = 6038844
+  q[8] = -3885
+  q[9] = 1
+D (lcm of denominators of q) = 1
+c   = -206137003287393117076451328  ~ -2.061370e+26
+c'  = -243639067802368216334847160320  ~ -2.436391e+29
+c'' = -287652730256170273669364906176512  ~ -2.876527e+32
+S = F - Q^2 as a polynomial in u:
+  S[0] = -30439351148395868699691277557557709156665483264
+  S[1] = -18331639611054282167968954464968222539776000
+  S[2] = -1536829666300167871705658966529060898406400
+  S[3] = 23094614765461832246431241664681900441600
+  S[4] = -166660479488407195893159448761810272256
+  S[5] = 610414073029098780179566091464212480
+  S[6] = -1171888314648047907813818663436288
+  S[7] = 1114406379938308087014332497920
+  S[8] = -412274006574786234152902656
+check: q is monic: OK
+check: deg_u S <= half - 1 (deg_X S <= m - 2): OK
+check: leading coefficient of S equals 2c: OK
+check: c < 0: OK
+check: c' < 0: OK
+check: D == 1: OK
+
+x1 = 20000000000,  X1 = 2 x1 + k - 1 = 40000000035,  U1 = X1^2 = 1600000002800000001225
+Enclosure lemma: for real X >= X1, R_lo(X) < sqrt(F(X)) < R_hi(X) and R_lo(X) > 0, where
+  R_hi = Q + c/X^2,  R_lo = Q + c/X^2 + 2c'/X^4.
+Cleared polynomials in u = X^2:
+  H(u)   = (u q(u) + c)^2 - u^2 G(u)             = X^4 (R_hi^2 - F)
+  Lo(u)  = u^4 G(u) - (u^2 q(u) + c u + 2c')^2    = X^8 (F - R_lo^2)
+  Rlo(u) = u^2 q(u) + c u + 2c'                    = X^4 R_lo
+Criterion: if b_n > 0 and b_n T^n > sum_{i<n} |b_i| T^i for some T > 0, then for every u >= T
+  p(u)/u^n >= b_n - sum_{i<n} |b_i| u^(i-n) >= b_n - sum_{i<n} |b_i| T^(i-n) > 0,
+  so p has no real root u >= T (a root bound), and p(u) > 0 for all u >= T.
+  H: degree in u = 9 (degree in X = 18), leading coefficient = 487278135604736432669694320640 (~ 4.872781e+29), positive: True
+      leading coefficient equals -2c': True
+      dominance holds at T = 2^12 (root bound in X: 2^6.0); Fujiwara bound in u ~ 2^12.40
+      dominance at T = U1 = X1^2 (exact integers): OK
+      2^12 <= U1: True
+  Lo: degree in u = 11 (degree in X = 22), leading coefficient = 487278135604736432669694320640 (~ 4.872781e+29), positive: True
+      leading coefficient equals -2c': True
+      dominance holds at T = 2^13 (root bound in X: 2^6.5); Fujiwara bound in u ~ 2^13.31
+      dominance at T = U1 = X1^2 (exact integers): OK
+      2^13 <= U1: True
+  Rlo: degree in u = 11 (degree in X = 22), leading coefficient = 1 (~ 1.000000e+0), positive: True
+      dominance holds at T = 2^13 (root bound in X: 2^6.5); Fujiwara bound in u ~ 2^12.92
+      dominance at T = U1 = X1^2 (exact integers): OK
+      2^13 <= U1: True
+Enclosure lemma for X >= X1: PROVED
+Spot checks of the enclosure at single points (exact rationals, independent of the lemma):
+  X = 40000000035: R_lo^2 < F < R_hi^2 and R_lo > 0: OK;  isqrt(F) - Q(X) = -128836,  c/X^2 ~ -1.288356e+5
+  X = 40000000036: R_lo^2 < F < R_hi^2 and R_lo > 0: OK;  isqrt(F) - Q(X) = -128836,  c/X^2 ~ -1.288356e+5
+  X = 100000000000000000001: R_lo^2 < F < R_hi^2 and R_lo > 0: OK;  isqrt(F) - Q(X) = -1,  c/X^2 ~ -2.061370e-14
+  X = 3000000000000000000007: R_lo^2 < F < R_hi^2 and R_lo > 0: OK;  isqrt(F) - Q(X) = -1,  c/X^2 ~ -2.290411e-17
+
+Consequence: if F(X) = Y^2 with integers X >= X1, Y >= 0, then R_lo < Y < R_hi, so
+  ell = D (Q(X) - Y) is an integer and D|c| < ell X^2 < D|c| + D 2|c'|/X^2 <= D|c| + D eps,
+  eps = 2|c'|/X1^2.
+eps = 10828403013438587392659873792/35555555617777777805 ~ 3.045488e+8
+M = D|c| (or the planted value) = 206137003287393117076451328
+window: L = floor(M) + 1 = 206137003287393117076451329,  U = ceil(M + D eps) - 1 = 206137003287393117381000162,  W = U - L = 304548833
+One X per ell: if ell X^2 >= L then ell (2X+1) > 2 sqrt(ell * ell X^2) >= 2 sqrt(L), and 4L > W^2 gives
+  ell (X+1)^2 > L + W = U.  Check 4L > W^2: OK
+ell range: ell X^2 <= U with X >= X1 forces ell <= floor(U / X1^2) = 128835
+  (Torres-style bound floor((M + D eps)/X1^2) + 1 = 128836)
+ell range used: [1, 128835]  full_range = 1
+ell_dd_min = max(1, ceil(L / 2^120)) = 1: for ell >= ell_dd_min, sqrt(L/ell) <= 2^60
+
+Double-double split of L:
+  Lh = 0x1.55066aadec217p+87 = 206137003287393103821930496
+  Ll = 0x1.8b03f80080000p+33 = 13254520833
+  |L - Lh - Ll| = 0,  <= 2^-106 L: OK
+Prefilter error chain (README, section 'Prefilter error bound'), evaluated exactly with u = 2^-53:
+  A1       = 2.000000000 u
+  B1       = 3.000000000 u
+  B2       = 3.000000000 u
+  G2       = 3.000000000 u
+  B3       = 2.000000000 u
+  B4       = 5.000000000 u
+  K1       = 7.000000000 u
+  E2       = 2.500000000 u
+  E5       = 2.500000000 u
+  G1       = 12.000000000 u^2
+  E1       = 23.500000000 u^2
+  E3       = 3.125000000 u^2
+  E4       = 6.000000000 u^2
+  E_total  = 32.625000000 u^2
+  K_eta = ceil(E_total / u^2) = 33,  K_sl = ceil(E5 / u) = 3
+
+ALL CHECKS: OK

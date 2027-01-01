@@ -1,0 +1,5 @@
+W 541 wheel 541:265
+class_candidates 97966709
+stage2_survivors 104708 sum 10483241997809 sumsq 15530450746625417237
+final_survivors 7729
+exact_squares 0

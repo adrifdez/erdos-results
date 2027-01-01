@@ -1,0 +1,1 @@
+PASS gmp_start l=[1,3000000] sumX 7454940880566409803 sumR 11018688857463833012 hits 0  steps gmp_steps 3000000 fast_steps 0 fallbacks 0 corrections 0

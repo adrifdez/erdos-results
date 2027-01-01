@@ -1,0 +1,14 @@
+tag 516b6ac38014f465f
+k 44
+Lo 9523819743096025762856778323083265
+Hi 9523819743096025762898985365661730
+l_begin 1
+l_end 11757802150
+block 536870912
+blocks 22
+lfast 4194304
+gmp_only 0
+end
+l blocks done this run 8, elapsed 12.8 s
+l blocks done this run 16, elapsed 23.6 s
+l loop finished blocks [0, 22) in 32.02 s with 4 threads

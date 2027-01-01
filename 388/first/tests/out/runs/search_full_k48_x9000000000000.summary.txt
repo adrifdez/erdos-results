@@ -1,0 +1,83 @@
+k 48
+x1 9000000000000
+broken_variant 0  force_exact 0  full_range 1
+X1 18000000000047
+abs_c 85064571353751357875565471818380738560  (~ 8.506457e+37)
+c' -182830364031178897437257734163085467320320  (~ -1.828304e+41)
+D 1
+eps = 2|c'|/X1^2 = 365660728062357794874515468326170934640640/324000000001692000000002209  (~ 1.128582e+15)
+M 85064571353751357875565471818380738560
+window L = 85064571353751357875565471818380738561  U = 85064571353751357875566600400874752289  W = U - L = 1128582494013728
+ell range [1, 262544973312]  (floor(U/X1^2) = 262544973312, exact below ell_dd_min = 64)
+ell tested 262544973312  (exact 63, double-double prefilter 262544973249, prefilter passes 173)
+ell cpu_seconds 436.7
+window hits 62  (X odd: 32; X < X1: 0; inside the sharper window M < ell X^2 < M + 2D|c'|/X^2: 17, of which X odd: 10)
+  hit ell=242821937 X=591875549252840 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=371700259 X=478385411334962 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=431854845 X=443818560816052 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=543519766 X=395609477831015 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=790675418 X=328001054946241 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=971287748 X=295937774626420 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=1486801036 X=239192705667481 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=1727419380 X=221909280408026 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=1866149915 X=213501580463552 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=3885150992 X=147968887313210 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=6070548425 X=118375109850568 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=6327202753 X=115949394007939 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=6909677520 X=110954640204013 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=7464599660 X=106750790231776 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=7787524781 X=104514040569925 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=8254922663 X=101512109889154 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=9550819130 X=94374366336869 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=12790362685 X=81551683201936 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=13587994150 X=79121895566203 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=15540603968 X=73984443656605 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=15913539651 X=73112387088117 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=17958844537 X=68823247825709 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=24282193700 X=59187554925284 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=25934818631 X=57270734282942 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=26632468534 X=56515639690145 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=27330948155 X=55788798691841 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=29858398640 X=53375395115888 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=33019690652 X=50756054944577 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=41148830942 X=45466927635393 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=42357192569 X=44813697189159 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=46602166805 X=42723940733159 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=48791028886 X=41754604147634 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=50512523682 X=41036926405749 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=51161450740 X=40775841600968 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=62536459477 X=36881426811391 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=75665932579 X=33529275121701 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=88317120995 X=31035011261998 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=92715755963 X=30289882393460 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=93428156919 X=30174179407275 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=97128774800 X=29593777462642 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=97422751367 X=29549093598002 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=97983531402 X=29464414475119 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=103739274524 X=28635367141471 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=103762496391 X=28632162689385 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=105246069218 X=28429643688565 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=106768613021 X=28226209357452 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=113853642130 X=27333855545316 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=119433594560 X=26687697557944 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=123545075379 X=26239867614341 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=133761562982 X=25217886838471 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=137648802678 X=24859256754926 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=137846563295 X=24841418274430 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=142018420018 X=24473834596796 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=143221856859 X=24370795696039 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=161073257826 X=22980667419791 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=194688119525 X=20902808113985 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=195164115544 X=20877302073817 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=200959749707 X=20574051299788 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=204645802960 X=20387920800484 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=240208601023 X=18818286752091 X_odd=1 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=241853692638 X=18754176444220 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+  hit ell=250816316251 X=18416049195058 X_odd=0 X>=X1=1 F(X)_square=0  recheck=OK
+sieve range [1, 9000000000000]  numbers sieved 9000000000000
+sieve cpu_seconds 355.8
+sieve primes dense 383:178 1433:666 1789:848 1949:926 1811:861 457:218 1123:536 569:275 1901:919 757:366 967:470 491:239 1549:755 1993:976 | sparse 3527:1672 2371:1128 6029:2871 3457:1652 5297:2533 4049:1940 4217:2021 2713:1301 2833:1363 7687:3700 2251:1084 3833:1850 6037:2919 5939:2872 4457:2156 2087:1012 5059:2454 5011:2432 5233:2542 2953:1436 4133:2012 5167:2516 6329:3082 4373:2130 3613:1760 6971:3396 6113:2980 4283:2088 5309:2589 6311:3078 3299:1609 7717:3764 2357:1150 3137:1532 2731:1334 2683:1311 4337:2120 6287:3074 5449:2665 8039:3933 3691:1806 5573:2727 6359:3113 7001:3428 6997:3427 4877:2390 5387:2640 5923:2903 4111:2015 5477:2685 3541:1737 6317:3099
+sieve survivors 0  (P_k(x)+1 a perfect square for 0)
+independent re-verification failures 0
+solutions x: []
+RESULT k=48 solutions=0
