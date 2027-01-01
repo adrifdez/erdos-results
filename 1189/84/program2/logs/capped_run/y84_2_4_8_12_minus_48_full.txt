@@ -1,0 +1,1 @@
+candidate=y84_2_4_8_12_minus_48 full solve moduli=3,5,6,7,9,10,14,15,16,18,20,21,24,28,30,35,36,40,42,45,56,60,63,70,72,80,84 lcm=5040 levels=720x7 absorb=48 verdict=NOT_COVERING nodes=8534828481 level_nodes=5141085289/3393743192 level_solves=20952612/189680844 prefix_leaves=20952612 seconds=7074.651

@@ -1,0 +1,16 @@
+== classical controls
+ok [2, 3, 4, 6, 12] expected IRREDUCIBLE got IRREDUCIBLE
+ok [2, 3, 4, 6] expected NOT_COVERING got NOT_COVERING
+ok [2, 3, 4, 6, 12, 24] expected REDUCIBLE got REDUCIBLE
+ok [3, 4, 6, 8, 12, 24] expected NOT_COVERING got NOT_COVERING
+== brute force comparison on 300 random sets, 11 search modes
+300 sets, 65 covering, 235 not covering, 11.3s
+ok all modes agree with brute force
+== exhaustive count of covering residue choices, plain search against brute force, 0 sets
+0 sets, 0 covering residue choices in total
+ok counts agree
+== brute force irreducibility comparison on 40 random sets
+brute force verdicts {'IRREDUCIBLE': 3, 'NOT_COVERING': 31, 'REDUCIBLE': 6}
+ok irreducibility verdicts agree
+== ALL CONTROLS PASSED
+controls exit 0

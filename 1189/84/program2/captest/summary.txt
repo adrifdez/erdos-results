@@ -1,0 +1,4 @@
+verdict=NOT_COVERING seconds=27.460 	Maximum resident set size (kbytes): 41892
+verdict=NOT_COVERING seconds=26.098 	Maximum resident set size (kbytes): 41612
+verdict=NOT_COVERING seconds=28.217 	Maximum resident set size (kbytes): 41904
+verdict=COVERS DONE

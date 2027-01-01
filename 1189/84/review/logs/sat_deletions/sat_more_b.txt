@@ -1,0 +1,2 @@
+result=NOCOVER cubes=76 cube_moduli=3,6,9,16,18 unsat=76 other=0 max_cube=172.5s cpu_sum=6017.3s wall=2027.9s L=5040 | 3 5 6 7 9 10 14 15 16 18 20 21 24 28 30 35 36 40 42 45 48 60 63 70 72 80 84
+Killed

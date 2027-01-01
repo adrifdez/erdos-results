@@ -1,0 +1,5 @@
+result=NOCOVER cubes=130 cube_moduli=6,8,9,12,16 unsat=130 other=0 max_cube=0.5s cpu_sum=40.1s wall=40.2s L=5040 | 5 6 7 8 9 10 12 14 15 16 18 20 21 24 28 30 35 40 42 45 48 56 60 63 70
+result=NOCOVER cubes=92 cube_moduli=4,8,9,12,16 unsat=92 other=0 max_cube=0.8s cpu_sum=35.5s wall=36.1s L=5040 | 4 5 7 8 9 10 12 14 15 16 18 20 21 24 28 30 35 40 42 45 48 56 60 63 70
+result=NOCOVER cubes=100 cube_moduli=4,6,9,12,16 unsat=100 other=0 max_cube=0.8s cpu_sum=40.4s wall=40.8s L=5040 | 4 5 6 7 9 10 12 14 15 16 18 20 21 24 28 30 35 40 42 45 48 56 60 63 70
+result=NOCOVER cubes=100 cube_moduli=4,6,8,9,12 unsat=100 other=0 max_cube=1.3s cpu_sum=82.2s wall=82.5s L=5040 | 4 5 6 7 8 9 12 14 15 16 18 20 21 24 28 30 35 40 42 45 48 56 60 63 70
+Terminated

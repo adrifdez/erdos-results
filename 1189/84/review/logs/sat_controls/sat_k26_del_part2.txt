@@ -1,0 +1,9 @@
+result=NOCOVER cubes=100 cube_moduli=4,6,8,9,12 unsat=100 other=0 max_cube=1.0s cpu_sum=70.3s wall=70.6s L=5040 | 4 5 6 7 8 9 10 12 15 16 18 20 21 24 28 30 35 40 42 45 48 56 60 63 70
+result=NOCOVER cubes=100 cube_moduli=4,6,8,9,12 unsat=100 other=0 max_cube=0.6s cpu_sum=33.6s wall=33.9s L=5040 | 4 5 6 7 8 9 10 12 14 15 18 20 21 24 28 30 35 40 42 45 48 56 60 63 70
+result=NOCOVER cubes=100 cube_moduli=4,6,8,9,12 unsat=100 other=0 max_cube=1.0s cpu_sum=68.5s wall=68.8s L=5040 | 4 5 6 7 8 9 10 12 14 15 16 18 21 24 28 30 35 40 42 45 48 56 60 63 70
+result=NOCOVER cubes=100 cube_moduli=4,6,8,9,12 unsat=100 other=0 max_cube=1.2s cpu_sum=72.0s wall=72.3s L=5040 | 4 5 6 7 8 9 10 12 14 15 16 18 20 21 28 30 35 40 42 45 48 56 60 63 70
+result=NOCOVER cubes=100 cube_moduli=4,6,8,9,12 unsat=100 other=0 max_cube=1.0s cpu_sum=71.4s wall=71.5s L=5040 | 4 5 6 7 8 9 10 12 14 15 16 18 20 21 24 28 35 40 42 45 48 56 60 63 70
+result=NOCOVER cubes=100 cube_moduli=4,6,8,9,12 unsat=100 other=0 max_cube=1.0s cpu_sum=72.7s wall=72.9s L=5040 | 4 5 6 7 8 9 10 12 14 15 16 18 20 21 24 28 30 35 42 45 48 56 60 63 70
+result=NOCOVER cubes=100 cube_moduli=4,6,8,9,12 unsat=100 other=0 max_cube=0.9s cpu_sum=39.5s wall=39.7s L=5040 | 4 5 6 7 8 9 10 12 14 15 16 18 20 21 24 28 30 35 40 42 48 56 60 63 70
+result=NOCOVER cubes=100 cube_moduli=4,6,8,9,12 unsat=100 other=0 max_cube=1.8s cpu_sum=83.4s wall=83.5s L=5040 | 4 5 6 7 8 9 10 12 14 15 16 18 20 21 24 28 30 35 40 42 45 48 60 63 70
+result=NOCOVER cubes=100 cube_moduli=4,6,8,9,12 unsat=100 other=0 max_cube=0.8s cpu_sum=36.7s wall=36.8s L=5040 | 4 5 6 7 8 9 10 12 14 15 16 18 20 21 24 28 30 35 40 42 45 48 56 60 70

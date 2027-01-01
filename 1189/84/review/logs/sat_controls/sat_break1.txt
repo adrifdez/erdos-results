@@ -1,0 +1,2 @@
+result=NOCOVER cubes=1 cube_moduli=4,6,8,9,12 unsat=1 other=0 max_cube=6.1s cpu_sum=6.1s wall=6.1s L=5040 | 4 5 6 7 8 9 10 12 14 15 16 18 20 21 24 28 30 35 40 42 45 48 56 60 63 70
+result=NOCOVER cubes=1 cube_moduli=4,6,8,9,16 unsat=1 other=0 max_cube=32.0s cpu_sum=32.0s wall=32.0s L=5040 | 4 5 6 7 8 9 10 14 15 16 18 20 21 24 28 30 35 36 40 42 45 48 56 60 63 70 72

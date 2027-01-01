@@ -1,0 +1,4 @@
+intact: RESULT VERIFIED steps=132127 deletions=143041 inputs=19859
+truncated: RESULT FAIL no empty clause steps=67387 deletions=66776 inputs=19859
+hint changed: RESULT FAIL step 19860 not justified by its hints
+clauses reordered: RESULT FAIL step 20295 not justified by its hints

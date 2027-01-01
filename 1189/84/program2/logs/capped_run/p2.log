@@ -1,0 +1,15 @@
+08:24:32 y84_2_4_8_12_minus_72 full NOT_COVERING 5894.9s
+08:44:13 y84_2_4_8_12_minus_48 full NOT_COVERING 7075.7s
+09:02:10 y84_2_4_8_12_minus_80 full NOT_COVERING 8152.3s
+09:16:58 y84_2_4_8_12_minus_16 full NOT_COVERING 9040.4s
+11:15:46 y84_2_4_8_12_minus_63 full NOT_COVERING 16168.5s
+12:09:05 y84_2_4_8_12_minus_70 full NOT_COVERING 19367.8s
+12:16:45 y84_2_4_8_12_minus_35 full NOT_COVERING 19827.8s
+y84_2_4_8_12_minus_80 [W(84) of 5040 minus {2,4,8,12,80}] NOT_COVERING
+y84_2_4_8_12_minus_72 [W(84) of 5040 minus {2,4,8,12,72}] NOT_COVERING
+y84_2_4_8_12_minus_70 [W(84) of 5040 minus {2,4,8,12,70}] NOT_COVERING
+y84_2_4_8_12_minus_63 [W(84) of 5040 minus {2,4,8,12,63}] NOT_COVERING
+y84_2_4_8_12_minus_48 [W(84) of 5040 minus {2,4,8,12,48}] NOT_COVERING
+y84_2_4_8_12_minus_35 [W(84) of 5040 minus {2,4,8,12,35}] NOT_COVERING
+y84_2_4_8_12_minus_16 [W(84) of 5040 minus {2,4,8,12,16}] NOT_COVERING
+p2 exit 0

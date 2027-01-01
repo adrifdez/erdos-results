@@ -1,0 +1,26 @@
+s3_small.txt: instances=2706 brute_covers=105 brute_nocover=2601 compared=2706 not_run=0 disagreements=0 unverified_witnesses=0
+../validation/sat_small.txt: instances=2706 brute_covers=105 brute_nocover=2601 compared=2706 not_run=0 disagreements=0 unverified_witnesses=0
+s3_medium.txt: instances=1198 brute_covers=189 brute_nocover=1009 compared=1198 not_run=0 disagreements=0 unverified_witnesses=0
+s3_medium_nopareto.txt: instances=1198 brute_covers=189 brute_nocover=1009 compared=1198 not_run=0 disagreements=0 unverified_witnesses=0
+verified=NO lines:
+s3_small.txt:0
+s3_medium.txt:0
+s3_medium_nopareto.txt:0
+sat_small.txt:0
+k26 deletions:
+     26 result=NOCOVER
+k27 deletions:
+     27 result=NOCOVER
+a0leaves k26/k27 full:
+a0leaves=752983
+time=19.65s verified=yes
+a0leaves=41514315
+time=46.71s verified=yes
+break1: result=COVERS k=26 result=COVERS k=27  time=27.23s time=46.05s 
+break2: result=NOCOVER k=26 result=NOCOVER k=27  time=26.14s time=55.46s 
+break3: result=NOCOVER k=26 result=NOCOVER k=27  time=18.72s time=18.68s 
+break4: result=NOCOVER k=26 result=NOCOVER k=27  time=2.26s time=37.45s 
+break5: result=NOCOVER k=26 result=NOCOVER k=27  time=19.29s time=54.46s 
+S plus:
+result=COVERS k=29
+time=544.64s verified=yes

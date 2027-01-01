@@ -1,0 +1,76 @@
+{"tag": "classic_full", "verdict": "COVERS", "nodes": 5, "seconds": 0.0}
+{"tag": "nocover_full", "verdict": "NO_COVER", "nodes": 4, "seconds": 0.0}
+{"tag": "density_full", "verdict": "NO_COVER", "nodes": 2, "seconds": 0.0}
+{"tag": "reducible_full", "verdict": "COVERS", "nodes": 5, "seconds": 0.0}
+{"tag": "jr27_full", "verdict": "COVERS", "nodes": 1286207, "seconds": 0.84}
+{"tag": "jr26_full", "verdict": "COVERS", "nodes": 6303005, "seconds": 4.57}
+{"tag": "classic_minus2", "verdict": "NO_COVER", "nodes": 1, "seconds": 0.0}
+{"tag": "classic_minus4", "verdict": "NO_COVER", "nodes": 2, "seconds": 0.0}
+{"tag": "classic_minus3", "verdict": "NO_COVER", "nodes": 3, "seconds": 0.0}
+{"tag": "classic_minus12", "verdict": "NO_COVER", "nodes": 4, "seconds": 0.0}
+{"tag": "classic_minus6", "verdict": "NO_COVER", "nodes": 3, "seconds": 0.0}
+{"tag": "reducible_minus2", "verdict": "NO_COVER", "nodes": 1, "seconds": 0.0}
+{"tag": "reducible_minus3", "verdict": "NO_COVER", "nodes": 3, "seconds": 0.0}
+{"tag": "reducible_minus6", "verdict": "NO_COVER", "nodes": 3, "seconds": 0.0}
+{"tag": "reducible_minus4", "verdict": "NO_COVER", "nodes": 2, "seconds": 0.0}
+{"tag": "reducible_minus12", "verdict": "NO_COVER", "nodes": 4, "seconds": 0.0}
+{"tag": "reducible_minus24", "verdict": "COVERS", "nodes": 5, "seconds": 0.0}
+{"tag": "jr26_minus4", "verdict": "NO_COVER", "nodes": 4335, "seconds": 0.03}
+{"tag": "jr26_minus6", "verdict": "NO_COVER", "nodes": 31845, "seconds": 0.07}
+{"tag": "jr26_minus8", "verdict": "NO_COVER", "nodes": 63337, "seconds": 0.14}
+{"tag": "jr26_minus5", "verdict": "NO_COVER", "nodes": 97535, "seconds": 0.23}
+{"tag": "jr26_minus10", "verdict": "NO_COVER", "nodes": 91274, "seconds": 0.22}
+{"tag": "jr26_minus12", "verdict": "NO_COVER", "nodes": 145660, "seconds": 0.21}
+{"tag": "jr26_minus15", "verdict": "NO_COVER", "nodes": 185750, "seconds": 0.25}
+{"tag": "jr26_minus9", "verdict": "NO_COVER", "nodes": 539144, "seconds": 0.83}
+{"tag": "jr26_minus16", "verdict": "NO_COVER", "nodes": 547250, "seconds": 0.79}
+{"tag": "jr26_minus18", "verdict": "NO_COVER", "nodes": 504058, "seconds": 0.7}
+{"tag": "jr26_minus14", "verdict": "NO_COVER", "nodes": 1220414, "seconds": 1.3}
+{"tag": "jr26_minus20", "verdict": "NO_COVER", "nodes": 200191, "seconds": 0.27}
+{"tag": "jr26_minus24", "verdict": "NO_COVER", "nodes": 348446, "seconds": 0.41}
+{"tag": "jr26_minus30", "verdict": "NO_COVER", "nodes": 226292, "seconds": 0.33}
+{"tag": "jr26_minus21", "verdict": "NO_COVER", "nodes": 803598, "seconds": 0.9}
+{"tag": "jr26_minus28", "verdict": "NO_COVER", "nodes": 955116, "seconds": 1.06}
+{"tag": "jr26_minus7", "verdict": "NO_COVER", "nodes": 2779014, "seconds": 2.9}
+{"tag": "jr26_minus40", "verdict": "NO_COVER", "nodes": 803343, "seconds": 0.91}
+{"tag": "jr26_minus35", "verdict": "NO_COVER", "nodes": 1087470, "seconds": 1.44}
+{"tag": "jr26_minus45", "verdict": "NO_COVER", "nodes": 769050, "seconds": 1.14}
+{"tag": "jr26_minus48", "verdict": "NO_COVER", "nodes": 551055, "seconds": 0.88}
+{"tag": "jr26_minus42", "verdict": "NO_COVER", "nodes": 1476666, "seconds": 1.62}
+{"tag": "jr26_minus60", "verdict": "NO_COVER", "nodes": 417378, "seconds": 0.68}
+{"tag": "jr27_minus4", "verdict": "NO_COVER", "nodes": 1109, "seconds": 0.0}
+{"tag": "jr27_minus5", "verdict": "NO_COVER", "nodes": 109803, "seconds": 0.21}
+{"tag": "jr27_minus6", "verdict": "NO_COVER", "nodes": 11785, "seconds": 0.03}
+{"tag": "jr26_minus56", "verdict": "NO_COVER", "nodes": 2314290, "seconds": 2.34}
+{"tag": "jr27_minus8", "verdict": "NO_COVER", "nodes": 41991, "seconds": 0.1}
+{"tag": "jr26_minus70", "verdict": "NO_COVER", "nodes": 2151908, "seconds": 2.3}
+{"tag": "jr27_minus9", "verdict": "NO_COVER", "nodes": 376959, "seconds": 0.56}
+{"tag": "jr27_minus10", "verdict": "NO_COVER", "nodes": 141932, "seconds": 0.23}
+{"tag": "jr27_minus15", "verdict": "NO_COVER", "nodes": 166779, "seconds": 0.23}
+{"tag": "jr26_minus63", "verdict": "NO_COVER", "nodes": 2782881, "seconds": 2.93}
+{"tag": "jr27_minus18", "verdict": "NO_COVER", "nodes": 472111, "seconds": 0.62}
+{"tag": "jr27_minus20", "verdict": "NO_COVER", "nodes": 613212, "seconds": 0.59}
+{"tag": "jr27_minus16", "verdict": "NO_COVER", "nodes": 1248674, "seconds": 1.53}
+{"tag": "jr27_minus14", "verdict": "NO_COVER", "nodes": 2558012, "seconds": 2.39}
+{"tag": "jr27_minus24", "verdict": "NO_COVER", "nodes": 738137, "seconds": 0.73}
+{"tag": "jr27_minus30", "verdict": "NO_COVER", "nodes": 228368, "seconds": 0.3}
+{"tag": "jr27_minus21", "verdict": "NO_COVER", "nodes": 1569700, "seconds": 1.45}
+{"tag": "jr27_minus7", "verdict": "NO_COVER", "nodes": 6382747, "seconds": 5.97}
+{"tag": "jr27_minus28", "verdict": "NO_COVER", "nodes": 1789729, "seconds": 1.67}
+{"tag": "jr27_minus36", "verdict": "NO_COVER", "nodes": 1289783, "seconds": 1.22}
+{"tag": "jr27_minus35", "verdict": "NO_COVER", "nodes": 1577173, "seconds": 1.72}
+{"tag": "jr27_minus40", "verdict": "NO_COVER", "nodes": 1576499, "seconds": 1.45}
+{"tag": "jr27_minus48", "verdict": "NO_COVER", "nodes": 860056, "seconds": 1.13}
+{"tag": "jr27_minus45", "verdict": "NO_COVER", "nodes": 1406641, "seconds": 1.63}
+{"tag": "jr27_minus60", "verdict": "NO_COVER", "nodes": 614638, "seconds": 0.85}
+{"tag": "jr27_minus42", "verdict": "NO_COVER", "nodes": 2529150, "seconds": 2.53}
+{"tag": "jr27_minus72", "verdict": "NO_COVER", "nodes": 2732088, "seconds": 2.77}
+{"tag": "jr27_minus56", "verdict": "NO_COVER", "nodes": 4525529, "seconds": 3.94}
+{"tag": "jr27_minus70", "verdict": "NO_COVER", "nodes": 4571411, "seconds": 4.05}
+{"tag": "jr27_minus63", "verdict": "NO_COVER", "nodes": 5887303, "seconds": 5.2}
+SUMMARY {"candidate": "classic", "size": 5, "max": 12, "status": "IRREDUCIBLE", "nodes": 18}
+SUMMARY {"candidate": "nocover", "size": 4, "max": 6, "status": "NOT_COVERING", "nodes": 4}
+SUMMARY {"candidate": "reducible", "size": 6, "max": 24, "status": "REDUCIBLE", "covering_subset_without": [24], "nodes": 23}
+SUMMARY {"candidate": "density", "size": 6, "max": 24, "status": "NOT_COVERING", "nodes": 2}
+SUMMARY {"candidate": "jr26", "size": 26, "max": 70, "status": "IRREDUCIBLE", "nodes": 27400305}
+SUMMARY {"candidate": "jr27", "size": 27, "max": 72, "status": "IRREDUCIBLE", "nodes": 45307526}

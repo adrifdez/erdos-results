@@ -1,0 +1,1 @@
+removed=7 rgs=[5, 7] cube_moduli=[3, 6, 9, 16, 18] cubes=76 identical=76

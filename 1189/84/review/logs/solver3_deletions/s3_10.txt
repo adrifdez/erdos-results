@@ -1,0 +1,1 @@
+pareto=none result=NOCOVER k=27 L=5040 P=35 Q=144 q=7 |A0|=8 |row|=9 |col|=10 chat=26 chat0=8 e=2 a0leaves=682448 distinctC0=59976 calls=59976 rootRejected=34357 rowNodes=4917476262 oracleCalls=3716770965 oracleMemoHits=3707110724 coverDfsNodes=1460498411 rowMemoHits=22833475 time=4621.13s | 3 5 6 7 9 10 14 15 16 20 21 24 28 30 35 36 40 42 45 48 56 60 63 70 72 80 84

@@ -1,0 +1,10 @@
+S from definition: [3, 5, 6, 7, 9, 10, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60, 63, 70, 72, 80, 84]
+len(S) = 28  matches listed: True
+file moduli == S: True  distinct: True
+all moduli > 1: True
+residues reduced: True
+lcm = 5040
+uncovered count in Z/lcm: 0 []
+min multiplicity: 1  max multiplicity: 4
+direct check over z in [-5040, 10080): True
+sum 1/m = 991/560 1.769642857142857

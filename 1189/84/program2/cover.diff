@@ -1,0 +1,59 @@
+--- second/cover.cpp
++++ 84/program2/cover.cpp
+@@ -22,6 +22,7 @@
+ struct Options {
+     int prefixLength = 13;
+     double timeLimit = 0;
++    size_t cacheMax = 0;
+     bool splitLevels = true;
+     bool splitAll = false;
+     bool polychromaticLast = true;
+@@ -355,6 +356,11 @@
+         }
+     }
+ 
++    void storeLevel(Level& lv, std::string&& key, bool ok) {
++        if (options_.cacheMax && lv.cache.size() >= options_.cacheMax) lv.cache.clear();
++        lv.cache.emplace(std::move(key), ok);
++    }
++
+     bool solveLevel(int j, const vector<uint16_t>& input, bool capture) {
+         Level& lv = levels_[j];
+         if (input.empty()) {
+@@ -373,7 +379,7 @@
+         if (lv.last && j > 0 && options_.polychromaticLast) {
+             bool ok = solvePolychromatic(j, input);
+             if (stop_) return false;
+-            if (!capture) lv.cache.emplace(std::move(key), ok);
++            if (!capture) storeLevel(lv, std::move(key), ok);
+             return ok;
+         }
+         uint16_t* targets = lv.buffer(0);
+@@ -383,7 +389,7 @@
+         uint64_t unassigned = lv.K == 64 ? ~0ULL : ((1ULL << lv.K) - 1);
+         bool ok = dfs(j, 0, targets, n, unassigned, capture);
+         if (stop_) return false;
+-        if (!capture) lv.cache.emplace(std::move(key), ok);
++        if (!capture) storeLevel(lv, std::move(key), ok);
+         return ok;
+     }
+ 
+@@ -862,7 +868,7 @@
+ }
+ 
+ static void usage() {
+-    fprintf(stderr, "usage: cover [--prefix P] [--time SECONDS] [--split P | --split-all | --no-split] [--cell-last] solve|irr|count m1 m2 ...\n");
++    fprintf(stderr, "usage: cover [--prefix P] [--time SECONDS] [--cache-max ENTRIES] [--split P | --split-all | --no-split] [--cell-last] solve|irr|count m1 m2 ...\n");
+     exit(1);
+ }
+ 
+@@ -879,6 +885,9 @@
+         } else if (!strcmp(argv[a], "--split") && a + 1 < argc) {
+             options.splitPrimes.push_back(atoi(argv[a + 1]));
+             a += 2;
++        } else if (!strcmp(argv[a], "--cache-max") && a + 1 < argc) {
++            options.cacheMax = strtoull(argv[a + 1], nullptr, 10);
++            a += 2;
+         } else if (!strcmp(argv[a], "--cell-last")) {
+             options.polychromaticLast = false;
+             a += 1;
