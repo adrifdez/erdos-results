@@ -1,0 +1,14 @@
+CCOMPARE N=26 window=100x mutant=none achieved_by_brute=133 survivors_of_C=133 achieved_missing_from_C=0 brute_min_equals_published=True
+CCOMPARE N=27 window=100x mutant=none achieved_by_brute=39 survivors_of_C=39 achieved_missing_from_C=0 brute_min_equals_published=True
+CCOMPARE N=30 window=100x mutant=none achieved_by_brute=78 survivors_of_C=78 achieved_missing_from_C=0 brute_min_equals_published=True
+CCOMPARE N=33 window=1000x mutant=none achieved_by_brute=2149 survivors_of_C=2149 achieved_missing_from_C=0 brute_min_equals_published=True
+CCOMPARE N=37 window=1000x mutant=none achieved_by_brute=1290 survivors_of_C=1290 achieved_missing_from_C=0 brute_min_equals_published=True
+CCOMPARE N=40 window=1000x mutant=none achieved_by_brute=1862 survivors_of_C=1862 achieved_missing_from_C=0 brute_min_equals_published=True
+CCOMPARE N=43 window=1000x mutant=none achieved_by_brute=2726 survivors_of_C=2726 achieved_missing_from_C=0 brute_min_equals_published=True
+CCOMPARE N=45 window=1000x mutant=none achieved_by_brute=3477 survivors_of_C=3477 achieved_missing_from_C=0 brute_min_equals_published=True
+CCOMPARE N=46 window=1000x mutant=none achieved_by_brute=2051 survivors_of_C=2051 achieved_missing_from_C=0 brute_min_equals_published=True
+CCOMPARE N=48 window=1000x mutant=none achieved_by_brute=490 survivors_of_C=490 achieved_missing_from_C=0 brute_min_equals_published=True
+CCOMPARE N=50 window=1000x mutant=none achieved_by_brute=1963 survivors_of_C=1963 achieved_missing_from_C=0 brute_min_equals_published=True
+CCOMPARE N=33 window=1000x mutant=shift achieved_by_brute=2149 survivors_of_C=2152 achieved_missing_from_C=2149 brute_min_equals_published=True
+  first missing: [-4297800, 6463230, -8072701, 11827244, -14887440]
+CCOMPARE N=45 window=1000x mutant=skipN achieved_by_brute=3477 survivors_of_C=3477 achieved_missing_from_C=0 brute_min_equals_published=True

@@ -1,0 +1,5 @@
+MONOTONE 288->289: feasible at 288 = 1, inside window at 289 after scaling by 17 = 1, feasible at 289 = 1, infeasible survivors at 289 = 0, missing = 0
+MONOTONE 290->291: feasible at 290 = 1, inside window at 291 after scaling by 1 = 1, feasible at 291 = 2, infeasible survivors at 291 = 0, missing = 0
+MONOTONE 292->293: feasible at 292 = 2, inside window at 293 after scaling by 293 = 1, feasible at 293 = 3, infeasible survivors at 293 = 0, missing = 0
+MONOTONE 294->295: feasible at 294 = 3, inside window at 295 after scaling by 1 = 0, feasible at 295 = 1, infeasible survivors at 295 = 0, missing = 0
+DONE

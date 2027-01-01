@@ -1,0 +1,44 @@
+===== C_ratio_summary.txt =====
+RESULTC N=286 survivors=1 below_claim=0 at_claim=1 at_sides=S<1; smallest_vs_claim=equal smallest_side=S<1 selfcheck_failures=0 rule=ratio mutant=none time=7.0
+RESULTC N=287 survivors=1 below_claim=0 at_claim=1 at_sides=S<1; smallest_vs_claim=equal smallest_side=S<1 selfcheck_failures=0 rule=ratio mutant=none time=6.9
+RESULTC N=288 survivors=1 below_claim=0 at_claim=1 at_sides=S<1; smallest_vs_claim=equal smallest_side=S<1 selfcheck_failures=0 rule=ratio mutant=none time=6.9
+RESULTC N=289 survivors=1 below_claim=0 at_claim=1 at_sides=S<1; smallest_vs_claim=equal smallest_side=S<1 selfcheck_failures=0 rule=ratio mutant=none time=11.2
+RESULTC N=290 survivors=1 below_claim=0 at_claim=1 at_sides=S<1; smallest_vs_claim=equal smallest_side=S<1 selfcheck_failures=0 rule=ratio mutant=none time=11.3
+RESULTC N=291 survivors=2 below_claim=0 at_claim=1 at_sides=S<1; smallest_vs_claim=equal smallest_side=S<1 selfcheck_failures=0 rule=ratio mutant=none time=20.0
+RESULTC N=292 survivors=2 below_claim=0 at_claim=1 at_sides=S<1; smallest_vs_claim=equal smallest_side=S<1 selfcheck_failures=0 rule=ratio mutant=none time=20.0
+RESULTC N=293 survivors=3 below_claim=0 at_claim=1 at_sides=S>1; smallest_vs_claim=equal smallest_side=S>1 selfcheck_failures=0 rule=ratio mutant=none time=36.7
+RESULTC N=294 survivors=3 below_claim=0 at_claim=1 at_sides=S>1; smallest_vs_claim=equal smallest_side=S>1 selfcheck_failures=0 rule=ratio mutant=none time=37.7
+RESULTC N=295 survivors=1 below_claim=0 at_claim=1 at_sides=S>1; smallest_vs_claim=equal smallest_side=S>1 selfcheck_failures=0 rule=ratio mutant=none time=9.2
+===== C_prime_summary.txt =====
+RESULTC N=286 survivors=1 below_claim=0 at_claim=1 at_sides=S<1; smallest_vs_claim=equal smallest_side=S<1 selfcheck_failures=0 rule=prime mutant=none time=5.6
+RESULTC N=287 survivors=1 below_claim=0 at_claim=1 at_sides=S<1; smallest_vs_claim=equal smallest_side=S<1 selfcheck_failures=0 rule=prime mutant=none time=5.7
+RESULTC N=288 survivors=1 below_claim=0 at_claim=1 at_sides=S<1; smallest_vs_claim=equal smallest_side=S<1 selfcheck_failures=0 rule=prime mutant=none time=5.6
+RESULTC N=289 survivors=1 below_claim=0 at_claim=1 at_sides=S<1; smallest_vs_claim=equal smallest_side=S<1 selfcheck_failures=0 rule=prime mutant=none time=9.2
+RESULTC N=290 survivors=1 below_claim=0 at_claim=1 at_sides=S<1; smallest_vs_claim=equal smallest_side=S<1 selfcheck_failures=0 rule=prime mutant=none time=9.1
+RESULTC N=291 survivors=2 below_claim=0 at_claim=1 at_sides=S<1; smallest_vs_claim=equal smallest_side=S<1 selfcheck_failures=0 rule=prime mutant=none time=27.2
+RESULTC N=292 survivors=2 below_claim=0 at_claim=1 at_sides=S<1; smallest_vs_claim=equal smallest_side=S<1 selfcheck_failures=0 rule=prime mutant=none time=27.6
+RESULTC N=293 survivors=3 below_claim=0 at_claim=1 at_sides=S>1; smallest_vs_claim=equal smallest_side=S>1 selfcheck_failures=0 rule=prime mutant=none time=41.1
+RESULTC N=294 survivors=3 below_claim=0 at_claim=1 at_sides=S>1; smallest_vs_claim=equal smallest_side=S>1 selfcheck_failures=0 rule=prime mutant=none time=41.1
+RESULTC N=295 survivors=1 below_claim=0 at_claim=1 at_sides=S>1; smallest_vs_claim=equal smallest_side=S>1 selfcheck_failures=0 rule=prime mutant=none time=20.1
+===== A_summary.txt =====
+RESULT N=286 delta=562638488396132784948255431/17005912185262141041901020785697414169252900766461800513172952239063334988000 MATCHES_CLAIM total time 37.7
+RESULT N=287 delta=562638488396132784948255431/17005912185262141041901020785697414169252900766461800513172952239063334988000 MATCHES_CLAIM total time 36.6
+RESULT N=288 delta=562638488396132784948255431/17005912185262141041901020785697414169252900766461800513172952239063334988000 MATCHES_CLAIM total time 37.6
+RESULT N=289 delta=562638488396132784948255431/17005912185262141041901020785697414169252900766461800513172952239063334988000 MATCHES_CLAIM total time 35.8
+RESULT N=290 delta=562638488396132784948255431/17005912185262141041901020785697414169252900766461800513172952239063334988000 MATCHES_CLAIM total time 36.1
+RESULT N=291 delta=1101790618183573186641479331632360617291/52916905444123676264081167431816740582352972497641705306621540200306148591202792979936000 MATCHES_CLAIM total time 45.1
+RESULT N=292 delta=1101790618183573186641479331632360617291/52916905444123676264081167431816740582352972497641705306621540200306148591202792979936000 MATCHES_CLAIM total time 46.4
+RESULT N=293 delta=1068901603649246607450933233934024244709797/95268887923322036485289874407804088478851860886422840284605474108675737938891870758524304000 MATCHES_CLAIM total time 51.4
+RESULT N=294 delta=1068901603649246607450933233934024244709797/95268887923322036485289874407804088478851860886422840284605474108675737938891870758524304000 MATCHES_CLAIM total time 51.7
+RESULT N=295 delta=148693722870409259697059437969137917290783/52221066059913681830509851754896090791652906043447615095854285381516482651221786661577236800 MATCHES_CLAIM total time 40.2
+===== B_summary.txt =====
+STAGE1EXACT N=286 below_claim=0 at_claim=1 window_factor=2
+STAGE1EXACT N=287 below_claim=0 at_claim=1 window_factor=2
+STAGE1EXACT N=288 below_claim=0 at_claim=1 window_factor=2
+STAGE1EXACT N=295 below_claim=0 at_claim=1 window_factor=2
+STAGE1EXACT N=294 below_claim=0 at_claim=1 window_factor=2
+STAGE1EXACT N=289 below_claim=0 at_claim=1 window_factor=2
+STAGE1EXACT N=293 below_claim=0 at_claim=1 window_factor=2
+STAGE1EXACT N=290 below_claim=0 at_claim=1 window_factor=2
+STAGE1EXACT N=291 below_claim=0 at_claim=1 window_factor=2
+STAGE1EXACT N=292 below_claim=0 at_claim=1 window_factor=2

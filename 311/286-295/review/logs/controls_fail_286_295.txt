@@ -1,0 +1,20 @@
+C N=291 given claim of N=290 (larger): RESULTC N=291 survivors=2 below_claim=1 at_claim=1 at_sides=S<1; smallest_vs_claim=below smallest_side=S<1 selfcheck_failures=0 rule=ratio mutant=none time=20.1
+C N=293 given claim of N=292 (larger): RESULTC N=293 survivors=5 below_claim=2 at_claim=1 at_sides=S<1; smallest_vs_claim=below smallest_side=S>1 selfcheck_failures=0 rule=ratio mutant=none time=37.6
+C N=295 given claim of N=294 (larger): RESULTC N=295 survivors=4 below_claim=1 at_claim=1 at_sides=S>1; smallest_vs_claim=below smallest_side=S>1 selfcheck_failures=0 rule=ratio mutant=none time=36.8
+C N=291 numerator+1: RESULTC N=291 survivors=2 below_claim=1 at_claim=0 at_sides=none smallest_vs_claim=below smallest_side=S<1 selfcheck_failures=0 rule=ratio mutant=none time=19.5
+C N=295 claim*1.01: RESULTC N=295 survivors=1 below_claim=1 at_claim=0 at_sides=none smallest_vs_claim=below smallest_side=S>1 selfcheck_failures=0 rule=ratio mutant=none time=9.3
+C N=286 claim*1.01: RESULTC N=286 survivors=1 below_claim=1 at_claim=0 at_sides=none smallest_vs_claim=below smallest_side=S<1 selfcheck_failures=0 rule=ratio mutant=none time=7.1
+C N=293 numerator-1 (smaller): RESULTC N=293 survivors=3 below_claim=0 at_claim=0 at_sides=none smallest_vs_claim=above smallest_side=S>1 selfcheck_failures=0 rule=ratio mutant=none time=37.2
+C mutant shift N=286: RESULTC N=286 survivors=0 below_claim=0 at_claim=0 at_sides=none smallest_vs_claim=none smallest_side=none selfcheck_failures=0 rule=ratio mutant=shift time=7.2
+C mutant skipN N=286: RESULTC N=286 survivors=1 below_claim=0 at_claim=1 at_sides=S<1; smallest_vs_claim=equal smallest_side=S<1 selfcheck_failures=0 rule=ratio mutant=skipN time=7.0
+C mutant shift N=289: RESULTC N=289 survivors=1 below_claim=1 at_claim=0 at_sides=none smallest_vs_claim=below smallest_side=S<1 selfcheck_failures=0 rule=ratio mutant=shift time=11.6
+C mutant skipN N=289: RESULTC N=289 survivors=1 below_claim=0 at_claim=1 at_sides=S<1; smallest_vs_claim=equal smallest_side=S<1 selfcheck_failures=0 rule=ratio mutant=skipN time=7.8
+C mutant shift N=291: RESULTC N=291 survivors=1 below_claim=0 at_claim=0 at_sides=none smallest_vs_claim=above smallest_side=S<1 selfcheck_failures=0 rule=ratio mutant=shift time=19.8
+C mutant skipN N=291: RESULTC N=291 survivors=1 below_claim=0 at_claim=0 at_sides=none smallest_vs_claim=above smallest_side=S<1 selfcheck_failures=0 rule=ratio mutant=skipN time=11.1
+C mutant shift N=293: RESULTC N=293 survivors=3 below_claim=1 at_claim=0 at_sides=none smallest_vs_claim=below smallest_side=S<1 selfcheck_failures=0 rule=ratio mutant=shift time=38.1
+C mutant skipN N=293: RESULTC N=293 survivors=1 below_claim=0 at_claim=0 at_sides=none smallest_vs_claim=above smallest_side=S<1 selfcheck_failures=0 rule=ratio mutant=skipN time=20.6
+C mutant shift N=295: RESULTC N=295 survivors=0 below_claim=0 at_claim=0 at_sides=none smallest_vs_claim=none smallest_side=none selfcheck_failures=0 rule=ratio mutant=shift time=9.3
+C mutant skipN N=295: RESULTC N=295 survivors=0 below_claim=0 at_claim=0 at_sides=none smallest_vs_claim=none smallest_side=none selfcheck_failures=0 rule=ratio mutant=skipN time=9.2
+A N=293 claim*2: RESULT N=293 delta=1068901603649246607450933233934024244709797/95268887923322036485289874407804088478851860886422840284605474108675737938891870758524304000 SMALLER_THAN_CLAIM total time 65.6
+A N=291 claim of N=290: RESULT N=291 delta=1101790618183573186641479331632360617291/52916905444123676264081167431816740582352972497641705306621540200306148591202792979936000 SMALLER_THAN_CLAIM total time 50.8
+B N=291 claim of N=290: STAGE1EXACT N=291 below_claim=1 at_claim=1 window_factor=2

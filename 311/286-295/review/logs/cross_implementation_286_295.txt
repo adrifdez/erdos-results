@@ -1,0 +1,10 @@
+N=286 window 2x survivors: A 1 (64578607), B 1 (64578607), C-ratio 1 (64578607), C-prime 1 (64578607): identical
+N=287 window 2x survivors: A 1 (64578607), B 1 (64578607), C-ratio 1 (64578607), C-prime 1 (64578607): identical
+N=288 window 2x survivors: A 1 (64578607), B 1 (64578607), C-ratio 1 (64578607), C-prime 1 (64578607): identical
+N=289 window 2x survivors: A 1 (36897dba), B 1 (36897dba), C-ratio 1 (36897dba), C-prime 1 (36897dba): identical
+N=290 window 2x survivors: A 1 (36897dba), B 1 (36897dba), C-ratio 1 (36897dba), C-prime 1 (36897dba): identical
+N=291 window 2x survivors: A 2 (67f4de33), B 2 (67f4de33), C-ratio 2 (67f4de33), C-prime 2 (67f4de33): identical
+N=292 window 2x survivors: A 2 (67f4de33), B 2 (67f4de33), C-ratio 2 (67f4de33), C-prime 2 (67f4de33): identical
+N=293 window 2x survivors: A 3 (893cb410), B 3 (893cb410), C-ratio 3 (893cb410), C-prime 3 (893cb410): identical
+N=294 window 2x survivors: A 3 (893cb410), B 3 (893cb410), C-ratio 3 (893cb410), C-prime 3 (893cb410): identical
+N=295 window 2x survivors: A 1 (6a14bbf8), B 1 (6a14bbf8), C-ratio 1 (6a14bbf8), C-prime 1 (6a14bbf8): identical

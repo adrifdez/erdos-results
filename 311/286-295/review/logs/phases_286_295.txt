@@ -1,0 +1,8 @@
+2027-01-01T02:48:29Z start C ratio
+2027-01-01T02:51:17Z start C prime
+2027-01-01T02:54:31Z start A
+2027-01-01T03:01:32Z start controls that must pass
+2027-01-01T03:02:42Z start controls that must fail
+2027-01-01T03:09:53Z start B
+2027-01-01T03:24:43Z B continues in two single-threaded streams
+2027-01-01T04:02:12Z all done
